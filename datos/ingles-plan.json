@@ -1,0 +1,1309 @@
+{
+ "niveles": {
+  "A1": "Acceso",
+  "A2": "Plataforma",
+  "B1": "Umbral",
+  "B2": "Avanzado",
+  "C1": "Dominio"
+ },
+ "unidades": [
+  {
+   "n": 1,
+   "id": "verbo-to-be",
+   "t": "El verbo to be en presente",
+   "niv": "A1",
+   "bloque": "El presente",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 2,
+   "id": "presente-simple",
+   "t": "El presente simple para hechos y costumbres",
+   "niv": "A1",
+   "bloque": "El presente",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 3,
+   "id": "adverbios-frecuencia",
+   "t": "Adverbios de frecuencia",
+   "niv": "A1",
+   "bloque": "El presente",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 4,
+   "id": "presente-continuo",
+   "t": "El presente continuo: lo que pasa ahora",
+   "niv": "A1",
+   "bloque": "El presente",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 5,
+   "id": "simple-vs-continuo",
+   "t": "Presente simple o continuo",
+   "niv": "A1",
+   "bloque": "El presente",
+   "est": "nueva",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 6,
+   "id": "have-got",
+   "t": "Have y have got",
+   "niv": "A1",
+   "bloque": "El presente",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 7,
+   "id": "repaso-a1-1",
+   "t": "Repaso: el presente",
+   "niv": "A1",
+   "bloque": "El presente",
+   "est": "repaso",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 8,
+   "id": "articulos",
+   "t": "Artículos: a, an, the y sin artículo",
+   "niv": "A1",
+   "bloque": "Personas y cosas",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 9,
+   "id": "plurales",
+   "t": "Plurales y plurales irregulares",
+   "niv": "A1",
+   "bloque": "Personas y cosas",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 10,
+   "id": "pronombres",
+   "t": "Pronombres y posesivos",
+   "niv": "A1",
+   "bloque": "Personas y cosas",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 11,
+   "id": "this-that",
+   "t": "This, that, these, those",
+   "niv": "A1",
+   "bloque": "Personas y cosas",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 12,
+   "id": "genitivo",
+   "t": "El genitivo 's",
+   "niv": "A1",
+   "bloque": "Personas y cosas",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 13,
+   "id": "there-was",
+   "t": "There is / there was (hay, había)",
+   "niv": "A1",
+   "bloque": "Personas y cosas",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": [
+    "Atapuerca: The Trench That Changed History"
+   ]
+  },
+  {
+   "n": 14,
+   "id": "repaso-a1-2",
+   "t": "Repaso: personas y cosas",
+   "niv": "A1",
+   "bloque": "Personas y cosas",
+   "est": "repaso",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 15,
+   "id": "prep-lugar",
+   "t": "Preposiciones de lugar y movimiento",
+   "niv": "A1",
+   "bloque": "Dónde, cuándo y cómo se dice",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": [
+    "The Manila Galleon: Silk for Silver"
+   ]
+  },
+  {
+   "n": 16,
+   "id": "prep-tiempo",
+   "t": "In, on, at con fechas y horas",
+   "niv": "A1",
+   "bloque": "Dónde, cuándo y cómo se dice",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": [
+    "Malaspina: From Hero to Prisoner"
+   ]
+  },
+  {
+   "n": 17,
+   "id": "numeros-fechas",
+   "t": "Números, ordinales y fechas",
+   "niv": "A1",
+   "bloque": "Dónde, cuándo y cómo se dice",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 18,
+   "id": "preguntas-wh",
+   "t": "Preguntas con who, what, where, when, why",
+   "niv": "A1",
+   "bloque": "Dónde, cuándo y cómo se dice",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 19,
+   "id": "orden-frase",
+   "t": "El orden de la frase en inglés",
+   "niv": "A1",
+   "bloque": "Dónde, cuándo y cómo se dice",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 20,
+   "id": "conectores-basicos",
+   "t": "Conectores: and, but, because, so",
+   "niv": "A1",
+   "bloque": "Dónde, cuándo y cómo se dice",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 21,
+   "id": "repaso-a1-3",
+   "t": "Repaso: dónde, cuándo y cómo se dice",
+   "niv": "A1",
+   "bloque": "Dónde, cuándo y cómo se dice",
+   "est": "repaso",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 22,
+   "id": "can-could",
+   "t": "Can y could: poder",
+   "niv": "A1",
+   "bloque": "Pedir y expresarse",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 23,
+   "id": "imperativo",
+   "t": "El imperativo: dar órdenes e instrucciones",
+   "niv": "A1",
+   "bloque": "Pedir y expresarse",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 24,
+   "id": "like-ing",
+   "t": "Like, love, hate + -ing",
+   "niv": "A1",
+   "bloque": "Pedir y expresarse",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 25,
+   "id": "would-like",
+   "t": "Would like: pedir y ofrecer",
+   "niv": "A1",
+   "bloque": "Pedir y expresarse",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 26,
+   "id": "repaso-a1-4",
+   "t": "Repaso: pedir y expresarse",
+   "niv": "A1",
+   "bloque": "Pedir y expresarse",
+   "est": "repaso",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 27,
+   "id": "was-were",
+   "t": "Was y were",
+   "niv": "A2",
+   "bloque": "Contar el pasado",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 28,
+   "id": "pasado-simple",
+   "t": "El pasado simple (past simple)",
+   "niv": "A2",
+   "bloque": "Contar el pasado",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": [
+    "The Children Who Carried the Vaccine"
+   ]
+  },
+  {
+   "n": 29,
+   "id": "irregulares",
+   "t": "Los verbos irregulares más usados",
+   "niv": "A2",
+   "bloque": "Contar el pasado",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 30,
+   "id": "preguntas-did",
+   "t": "Preguntas y negativas en pasado con did",
+   "niv": "A2",
+   "bloque": "Contar el pasado",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": [
+    "Garbo: The Spy Who Fooled Hitler"
+   ]
+  },
+  {
+   "n": 31,
+   "id": "pasado-continuo",
+   "t": "El pasado continuo",
+   "niv": "A2",
+   "bloque": "Contar el pasado",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": [
+    "Altamira: The Cave Nobody Believed"
+   ]
+  },
+  {
+   "n": 32,
+   "id": "pasado-simple-continuo",
+   "t": "Pasado simple o continuo: when y while",
+   "niv": "A2",
+   "bloque": "Contar el pasado",
+   "est": "nueva",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 33,
+   "id": "repaso-a2-1",
+   "t": "Repaso: contar el pasado",
+   "niv": "A2",
+   "bloque": "Contar el pasado",
+   "est": "repaso",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 34,
+   "id": "presente-perfecto",
+   "t": "El presente perfecto (have + participio)",
+   "niv": "A2",
+   "bloque": "Del pasado al presente y al futuro",
+   "est": "por ampliar",
+   "nota": "antes en nivel intermedio",
+   "hist": []
+  },
+  {
+   "n": 35,
+   "id": "perfecto-just-yet",
+   "t": "Just, already, yet y still",
+   "niv": "A2",
+   "bloque": "Del pasado al presente y al futuro",
+   "est": "nueva",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 36,
+   "id": "futuro-will-going",
+   "t": "Will y going to para el futuro",
+   "niv": "A2",
+   "bloque": "Del pasado al presente y al futuro",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 37,
+   "id": "must-have-to",
+   "t": "Must y have to: obligación",
+   "niv": "A2",
+   "bloque": "Del pasado al presente y al futuro",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 38,
+   "id": "repaso-a2-2",
+   "t": "Repaso: del pasado al presente y al futuro",
+   "niv": "A2",
+   "bloque": "Del pasado al presente y al futuro",
+   "est": "repaso",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 39,
+   "id": "contables",
+   "t": "Contables e incontables",
+   "niv": "A2",
+   "bloque": "Cantidades y comparaciones",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 40,
+   "id": "cantidades",
+   "t": "Much, many, a few, a lot of, some, any",
+   "niv": "A2",
+   "bloque": "Cantidades y comparaciones",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": [
+    "The Victoria: The Ship That Lost a Day"
+   ]
+  },
+  {
+   "n": 41,
+   "id": "how-much-many",
+   "t": "How much, how many, how long",
+   "niv": "A2",
+   "bloque": "Cantidades y comparaciones",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 42,
+   "id": "indefinidos",
+   "t": "Somebody, nothing, everyone, anywhere",
+   "niv": "A2",
+   "bloque": "Cantidades y comparaciones",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 43,
+   "id": "all-every-each",
+   "t": "All, every, each y whole",
+   "niv": "A2",
+   "bloque": "Cantidades y comparaciones",
+   "est": "nueva",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 44,
+   "id": "comparativos",
+   "t": "Comparativos y superlativos",
+   "niv": "A2",
+   "bloque": "Cantidades y comparaciones",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": [
+    "Trafalgar: The Battle for the Seas"
+   ]
+  },
+  {
+   "n": 45,
+   "id": "adj-adv",
+   "t": "Adjetivos y adverbios en -ly",
+   "niv": "A2",
+   "bloque": "Cantidades y comparaciones",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 46,
+   "id": "repaso-a2-3",
+   "t": "Repaso: cantidades y comparaciones",
+   "niv": "A2",
+   "bloque": "Cantidades y comparaciones",
+   "est": "repaso",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 47,
+   "id": "perfecto-vs-pasado",
+   "t": "Presente perfecto o pasado simple",
+   "niv": "B1",
+   "bloque": "El present perfect a fondo",
+   "est": "unidad completa",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 48,
+   "id": "for-since-ago",
+   "t": "For, since y ago",
+   "niv": "B1",
+   "bloque": "El present perfect a fondo",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 49,
+   "id": "perfecto-continuo",
+   "t": "El presente perfecto continuo",
+   "niv": "B1",
+   "bloque": "El present perfect a fondo",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 50,
+   "id": "verbos-estado",
+   "t": "Verbos de estado: know, want, belong",
+   "niv": "B1",
+   "bloque": "El present perfect a fondo",
+   "est": "nueva",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 51,
+   "id": "repaso-b1-1",
+   "t": "Repaso: el present perfect a fondo",
+   "niv": "B1",
+   "bloque": "El present perfect a fondo",
+   "est": "repaso",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 52,
+   "id": "used-to",
+   "t": "Used to: costumbres del pasado",
+   "niv": "B1",
+   "bloque": "Otros pasados y futuros",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": [
+    "The Manila Galleon: Silk for Silver"
+   ]
+  },
+  {
+   "n": 53,
+   "id": "could-would",
+   "t": "Could y would para hablar del pasado",
+   "niv": "B1",
+   "bloque": "Otros pasados y futuros",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": [
+    "The Children Who Carried the Vaccine"
+   ]
+  },
+  {
+   "n": 54,
+   "id": "pasado-perfecto",
+   "t": "El pasado perfecto (past perfect)",
+   "niv": "B1",
+   "bloque": "Otros pasados y futuros",
+   "est": "por ampliar",
+   "nota": "antes en nivel avanzado",
+   "hist": [
+    "The Children Who Carried the Vaccine"
+   ]
+  },
+  {
+   "n": 55,
+   "id": "was-going-to",
+   "t": "Was going to: planes en el pasado",
+   "niv": "B1",
+   "bloque": "Otros pasados y futuros",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 56,
+   "id": "futuros",
+   "t": "Los tres futuros: will, going to y presente continuo",
+   "niv": "B1",
+   "bloque": "Otros pasados y futuros",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 57,
+   "id": "futuro-oraciones-tiempo",
+   "t": "El futuro con when, as soon as, until",
+   "niv": "B1",
+   "bloque": "Otros pasados y futuros",
+   "est": "nueva",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 58,
+   "id": "repaso-b1-2",
+   "t": "Repaso: otros pasados y futuros",
+   "niv": "B1",
+   "bloque": "Otros pasados y futuros",
+   "est": "repaso",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 59,
+   "id": "may-might",
+   "t": "May, might y could: posibilidad",
+   "niv": "B1",
+   "bloque": "Modales y condicionales",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 60,
+   "id": "should",
+   "t": "Should y ought to: consejo",
+   "niv": "B1",
+   "bloque": "Modales y condicionales",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 61,
+   "id": "condicional-1-2",
+   "t": "Condicionales primero y segundo",
+   "niv": "B1",
+   "bloque": "Modales y condicionales",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 62,
+   "id": "pasiva-simple",
+   "t": "La pasiva sencilla",
+   "niv": "B1",
+   "bloque": "Modales y condicionales",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": [
+    "Trafalgar: The Battle for the Seas"
+   ]
+  },
+  {
+   "n": 63,
+   "id": "repaso-b1-3",
+   "t": "Repaso: modales y condicionales",
+   "niv": "B1",
+   "bloque": "Modales y condicionales",
+   "est": "repaso",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 64,
+   "id": "gerundio-infinitivo",
+   "t": "Gerundio o infinitivo después de un verbo",
+   "niv": "B1",
+   "bloque": "Verbos que piden algo detrás",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": [
+    "Garbo: The Spy Who Fooled Hitler"
+   ]
+  },
+  {
+   "n": 65,
+   "id": "verbo-objeto-infinitivo",
+   "t": "Want someone to do: verbo + persona + infinitivo",
+   "niv": "B1",
+   "bloque": "Verbos que piden algo detrás",
+   "est": "nueva",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 66,
+   "id": "verbos-preposicion",
+   "t": "Verbos con preposición",
+   "niv": "B1",
+   "bloque": "Verbos que piden algo detrás",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 67,
+   "id": "adjetivo-preposicion",
+   "t": "Adjetivos con preposición: afraid of, good at",
+   "niv": "B1",
+   "bloque": "Verbos que piden algo detrás",
+   "est": "nueva",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 68,
+   "id": "phrasal-verbs",
+   "t": "Phrasal verbs frecuentes",
+   "niv": "B1",
+   "bloque": "Verbos que piden algo detrás",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 69,
+   "id": "make-do",
+   "t": "Make o do",
+   "niv": "B1",
+   "bloque": "Verbos que piden algo detrás",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 70,
+   "id": "get",
+   "t": "Los usos de get",
+   "niv": "B1",
+   "bloque": "Verbos que piden algo detrás",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 71,
+   "id": "repaso-b1-4",
+   "t": "Repaso: verbos que piden algo detrás",
+   "niv": "B1",
+   "bloque": "Verbos que piden algo detrás",
+   "est": "repaso",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 72,
+   "id": "relativos",
+   "t": "Who, which, that, where, whose",
+   "niv": "B1",
+   "bloque": "Unir y matizar frases",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": [
+    "Atapuerca: The Trench That Changed History"
+   ]
+  },
+  {
+   "n": 73,
+   "id": "finalidad",
+   "t": "To e in order to: para qué",
+   "niv": "B1",
+   "bloque": "Unir y matizar frases",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": [
+    "Malaspina: From Hero to Prisoner"
+   ]
+  },
+  {
+   "n": 74,
+   "id": "conectores-b1",
+   "t": "Conectores: however, although, while, as a result",
+   "niv": "B1",
+   "bloque": "Unir y matizar frases",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": [
+    "The Victoria: The Ship That Lost a Day"
+   ]
+  },
+  {
+   "n": 75,
+   "id": "too-enough",
+   "t": "Too y enough",
+   "niv": "B1",
+   "bloque": "Unir y matizar frases",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 76,
+   "id": "so-such",
+   "t": "So y such",
+   "niv": "B1",
+   "bloque": "Unir y matizar frases",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 77,
+   "id": "both-either",
+   "t": "Both, either, neither",
+   "niv": "B1",
+   "bloque": "Unir y matizar frases",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 78,
+   "id": "as-as",
+   "t": "Comparaciones con as… as",
+   "niv": "B1",
+   "bloque": "Unir y matizar frases",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 79,
+   "id": "grado",
+   "t": "Quite, rather, fairly, really",
+   "niv": "B1",
+   "bloque": "Unir y matizar frases",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 80,
+   "id": "ed-ing",
+   "t": "Adjetivos en -ed y en -ing",
+   "niv": "B1",
+   "bloque": "Unir y matizar frases",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 81,
+   "id": "reflexivos",
+   "t": "Pronombres reflexivos: myself, itself",
+   "niv": "B1",
+   "bloque": "Unir y matizar frases",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 82,
+   "id": "repaso-b1-5",
+   "t": "Repaso: unir y matizar frases",
+   "niv": "B1",
+   "bloque": "Unir y matizar frases",
+   "est": "repaso",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 83,
+   "id": "question-tags",
+   "t": "Las coletillas: isn't it?, didn't he?",
+   "niv": "B1",
+   "bloque": "Preguntar y contar lo que otros dicen",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 84,
+   "id": "preguntas-indirectas",
+   "t": "Preguntas indirectas",
+   "niv": "B1",
+   "bloque": "Preguntar y contar lo que otros dicen",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 85,
+   "id": "estilo-indirecto-basico",
+   "t": "Estilo indirecto sencillo",
+   "niv": "B1",
+   "bloque": "Preguntar y contar lo que otros dicen",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": [
+    "Altamira: The Cave Nobody Believed"
+   ]
+  },
+  {
+   "n": 86,
+   "id": "repaso-b1-6",
+   "t": "Repaso: preguntar y contar lo que otros dicen",
+   "niv": "B1",
+   "bloque": "Preguntar y contar lo que otros dicen",
+   "est": "repaso",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 87,
+   "id": "pasado-perfecto-cont",
+   "t": "El pasado perfecto continuo",
+   "niv": "B2",
+   "bloque": "Tiempos perfectos y continuos",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 88,
+   "id": "futuro-perfecto",
+   "t": "Futuro perfecto y futuro continuo",
+   "niv": "B2",
+   "bloque": "Tiempos perfectos y continuos",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 89,
+   "id": "repaso-b2-1",
+   "t": "Repaso: tiempos perfectos y continuos",
+   "niv": "B2",
+   "bloque": "Tiempos perfectos y continuos",
+   "est": "repaso",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 90,
+   "id": "condicional-3",
+   "t": "El tercer condicional",
+   "niv": "B2",
+   "bloque": "Hipótesis y deseos",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": [
+    "Trafalgar: The Battle for the Seas"
+   ]
+  },
+  {
+   "n": 91,
+   "id": "condicional-mixto",
+   "t": "Condicionales mixtos",
+   "niv": "B2",
+   "bloque": "Hipótesis y deseos",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 92,
+   "id": "unless-in-case",
+   "t": "Unless, as long as, in case",
+   "niv": "B2",
+   "bloque": "Hipótesis y deseos",
+   "est": "nueva",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 93,
+   "id": "wish",
+   "t": "Wish e if only",
+   "niv": "B2",
+   "bloque": "Hipótesis y deseos",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 94,
+   "id": "would-rather",
+   "t": "Would rather, had better, it's time",
+   "niv": "B2",
+   "bloque": "Hipótesis y deseos",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 95,
+   "id": "repaso-b2-2",
+   "t": "Repaso: hipótesis y deseos",
+   "niv": "B2",
+   "bloque": "Hipótesis y deseos",
+   "est": "repaso",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 96,
+   "id": "deduccion",
+   "t": "Modales de deducción en presente",
+   "niv": "B2",
+   "bloque": "Modales del pasado y deducción",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 97,
+   "id": "modales-pasado",
+   "t": "Must have, could have, should have",
+   "niv": "B2",
+   "bloque": "Modales del pasado y deducción",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": [
+    "Altamira: The Cave Nobody Believed"
+   ]
+  },
+  {
+   "n": 98,
+   "id": "repaso-b2-3",
+   "t": "Repaso: modales del pasado y deducción",
+   "niv": "B2",
+   "bloque": "Modales del pasado y deducción",
+   "est": "repaso",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 99,
+   "id": "pasiva-tiempos",
+   "t": "La pasiva en todos los tiempos",
+   "niv": "B2",
+   "bloque": "La pasiva y la causativa",
+   "est": "nueva",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 100,
+   "id": "pasiva-compleja",
+   "t": "La pasiva de opinión: it is said that…",
+   "niv": "B2",
+   "bloque": "La pasiva y la causativa",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": [
+    "Atapuerca: The Trench That Changed History"
+   ]
+  },
+  {
+   "n": 101,
+   "id": "causativa",
+   "t": "La causativa: have something done",
+   "niv": "B2",
+   "bloque": "La pasiva y la causativa",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 102,
+   "id": "repaso-b2-4",
+   "t": "Repaso: la pasiva y la causativa",
+   "niv": "B2",
+   "bloque": "La pasiva y la causativa",
+   "est": "repaso",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 103,
+   "id": "relativos-explicativos",
+   "t": "Oraciones de relativo explicativas",
+   "niv": "B2",
+   "bloque": "Frases complejas",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 104,
+   "id": "relativo-preposicion",
+   "t": "Relativos con preposición: in which, by whom",
+   "niv": "B2",
+   "bloque": "Frases complejas",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": [
+    "The Manila Galleon: Silk for Silver"
+   ]
+  },
+  {
+   "n": 105,
+   "id": "estilo-indirecto",
+   "t": "El estilo indirecto",
+   "niv": "B2",
+   "bloque": "Frases complejas",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 106,
+   "id": "verbos-reporte",
+   "t": "Verbos para contar lo que se dijo",
+   "niv": "B2",
+   "bloque": "Frases complejas",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": [
+    "Garbo: The Spy Who Fooled Hitler"
+   ]
+  },
+  {
+   "n": 107,
+   "id": "concesivas",
+   "t": "Although, despite, in spite of, however",
+   "niv": "B2",
+   "bloque": "Frases complejas",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 108,
+   "id": "percepcion",
+   "t": "Verbos de percepción + -ing o infinitivo",
+   "niv": "B2",
+   "bloque": "Frases complejas",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 109,
+   "id": "it-adjetivo",
+   "t": "It + adjetivo + that / to",
+   "niv": "B2",
+   "bloque": "Frases complejas",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 110,
+   "id": "repaso-b2-5",
+   "t": "Repaso: frases complejas",
+   "niv": "B2",
+   "bloque": "Frases complejas",
+   "est": "repaso",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 111,
+   "id": "articulos-avanzados",
+   "t": "Artículos con nombres de lugares y épocas",
+   "niv": "B2",
+   "bloque": "Vocabulario y forma de las palabras",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 112,
+   "id": "adjetivos-compuestos",
+   "t": "Adjetivos compuestos",
+   "niv": "B2",
+   "bloque": "Vocabulario y forma de las palabras",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 113,
+   "id": "formacion-palabras",
+   "t": "Formación de palabras: prefijos y sufijos",
+   "niv": "B2",
+   "bloque": "Vocabulario y forma de las palabras",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 114,
+   "id": "repaso-b2-6",
+   "t": "Repaso: vocabulario y forma de las palabras",
+   "niv": "B2",
+   "bloque": "Vocabulario y forma de las palabras",
+   "est": "repaso",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 115,
+   "id": "nominalizacion",
+   "t": "La nominalización: el estilo de la historia",
+   "niv": "C1",
+   "bloque": "Escribir como un historiador",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 116,
+   "id": "matizar",
+   "t": "Matizar: hedging en textos de historia",
+   "niv": "C1",
+   "bloque": "Escribir como un historiador",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 117,
+   "id": "conectores-c1",
+   "t": "Whereas, nevertheless, hence, thus",
+   "niv": "C1",
+   "bloque": "Escribir como un historiador",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 118,
+   "id": "frases-participio",
+   "t": "Frases de participio",
+   "niv": "C1",
+   "bloque": "Escribir como un historiador",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": [
+    "The Victoria: The Ship That Lost a Day"
+   ]
+  },
+  {
+   "n": 119,
+   "id": "repaso-c1-1",
+   "t": "Repaso: escribir como un historiador",
+   "niv": "C1",
+   "bloque": "Escribir como un historiador",
+   "est": "repaso",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 120,
+   "id": "cleft",
+   "t": "Frases para destacar: It was… who",
+   "niv": "C1",
+   "bloque": "Énfasis y estilo",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 121,
+   "id": "inversion",
+   "t": "La inversión para dar énfasis",
+   "niv": "C1",
+   "bloque": "Énfasis y estilo",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 122,
+   "id": "elipsis",
+   "t": "Elipsis y sustitución",
+   "niv": "C1",
+   "bloque": "Énfasis y estilo",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 123,
+   "id": "was-to",
+   "t": "Was to: el destino en el pasado",
+   "niv": "C1",
+   "bloque": "Énfasis y estilo",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": [
+    "Malaspina: From Hero to Prisoner"
+   ]
+  },
+  {
+   "n": 124,
+   "id": "subjuntivo",
+   "t": "El subjuntivo formal",
+   "niv": "C1",
+   "bloque": "Énfasis y estilo",
+   "est": "por ampliar",
+   "nota": "",
+   "hist": []
+  },
+  {
+   "n": 125,
+   "id": "repaso-c1-2",
+   "t": "Repaso: énfasis y estilo",
+   "niv": "C1",
+   "bloque": "Énfasis y estilo",
+   "est": "repaso",
+   "nota": "",
+   "hist": []
+  }
+ ]
+}
