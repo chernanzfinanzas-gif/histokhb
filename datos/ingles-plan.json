@@ -1305,5 +1305,13 @@
    "nota": "",
    "hist": []
   }
- ]
+ ],
+ "epocas": {
+  "A1": "Actualidad y siglo XX reciente",
+  "A2": "Edad Contemporánea (siglos XIX y XX)",
+  "B1": "Edad Moderna",
+  "B2": "Edad Media y Antigüedad",
+  "C1": "Prehistoria y temas de historiador (fuentes, debates, datación, excavación)"
+ },
+ "nota_epocas": "Las historias de cada unidad van de lo más moderno (A1) a lo más antiguo y a los temas de historiador (C1): el vocabulario moderno es más fácil para empezar."
 }
