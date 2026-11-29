@@ -1,4 +1,0 @@
-# Página de prueba oculta: solo la ve la vista previa del autor.
-RewriteEngine On
-RewriteCond %{TIME} <20300101000000
-RewriteRule ^(.*)$ /api/biblio.php?f=ingles-gramatica-muestra/$1 [L,QSA]

@@ -1,0 +1,4 @@
+# Libro de gramática: cerrado hasta que empiece el curso (solo la vista previa del autor).
+RewriteEngine On
+RewriteCond %{TIME} <20261207000000
+RewriteRule ^(.*)$ /api/biblio.php?f=gramatica/$1 [L,QSA]
