@@ -68,7 +68,7 @@ th{background:var(--acento-s);font-weight:700}
 .pie{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:14px}
 .aviso{font-size:14px;color:var(--suave)}
 .res h2{font:600 24px var(--f-tit);margin:0 0 6px}.res .big{font:600 48px/1 var(--f-tit);color:var(--acento)}
-.res ul{padding-left:20px}.res li{margin:4px 0}.res a{color:var(--acento);font-weight:700}
+.res ul,.res ol{padding-left:20px}.res ol.err li{margin:10px 0}.res .mal{color:var(--mal);font-weight:700}.res .bien{color:var(--ok);font-weight:700}.res small{color:var(--suave)}.res li{margin:4px 0}.res a{color:var(--acento);font-weight:700}
 .tabla{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid var(--linea);padding:6px 8px;text-align:left}
 </style>
 <div class="w">
@@ -93,7 +93,7 @@ function nivel(){const n=NIV[niv],qs=Q.map((q,i)=>[q,i]).filter(([q])=>q.niv===n
  document.querySelectorAll('.op button').forEach(b=>b.onclick=()=>{if($('#corr').dataset.hecho)return;b.parentNode.querySelectorAll('button').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');sel[b.dataset.i]=+b.dataset.j;const c=Object.keys(sel).length;$('#cuenta').textContent=c+' de 20 respondidas';$('#corr').disabled=c<20});
  $('#corr').onclick=()=>corregir(qs);window.scrollTo(0,0)}
 function corregir(qs){const n=NIV[niv];let a=0;$('#corr').dataset.hecho=1;
- qs.forEach(([q,i])=>{const ok=sel[i]===0;if(ok)a++;q.ok=ok;document.querySelectorAll(`[data-i="${i}"]`).forEach(b=>{const j=+b.dataset.j;if(j===0)b.className='si';else if(j===sel[i])b.className='no';else b.className=''})});
+ qs.forEach(([q,i])=>{const ok=sel[i]===0;if(ok)a++;q.ok=ok;q.sel=sel[i];document.querySelectorAll(`[data-i="${i}"]`).forEach(b=>{const j=+b.dataset.j;if(j===0)b.className='si';else if(j===sel[i])b.className='no';else b.className=''})});
  res[n]=a;prog();const sigue=a>=PASA&&niv<NIV.length-1;
  const opcional=sigue&&NIV[niv+1]==='C1';
  $('.pie').innerHTML=`<b>${a} de 20 en ${n}.</b> ${opcional?'Has superado B2: tu punto de partida es C1, el último nivel. Si quieres, comprueba si también lo dominas; si no, ve directo a tu resultado.':sigue?'Pasas al siguiente nivel.':a>=PASA?'Has superado todos los niveles.':'Aquí está tu nivel de trabajo.'}<button class="btn" id="sig">${opcional?'Comprobar C1 (20 preguntas)':sigue?'Seguir con '+NIV[niv+1]:'Ver mi resultado'}</button>${opcional?'<button class="btn sec" id="ya">Ver mi resultado</button>':''}`;
@@ -109,8 +109,9 @@ function final(salta){const hechos=NIV.filter(n=>res[n]!==undefined),ult=hechos[
  <p>${todo?'No necesitas el curso de gramática. Aprovecha las historias para el oído y el vocabulario, que este test no mide, y repasa solo las unidades que hayas fallado.':salta?'Has superado hasta B2. Empieza por las unidades de C1, el último nivel.':`Dominas los niveles anteriores y en ${trabajo} todavía tienes cosas que aprender: es el sitio por donde empezar.`}</p>
  <div class="tabla"><table><tr><th>Nivel</th><th>Aciertos</th></tr>${hechos.map(n=>`<tr><td>${n}</td><td>${res[n]} de 20</td></tr>`).join('')}</table></div>
  ${prim&&!todo?`<p><b>Empieza por:</b> ${enlace(prim.id)} (unidad ${prim.n} del plan).</p>`:''}
- ${repasar.length?`<p><b>Te conviene repasar</b> (fallaste estas preguntas de niveles que ya dominas):</p><ul>${[...new Set(repasar.map(q=>q.u))].map(u=>`<li>${enlace(u)}</li>`).join('')}</ul>`:''}
- ${deTrabajo.length?`<p><b>En tu nivel, presta atención a:</b></p><ul>${[...new Set(deTrabajo.map(q=>q.u))].map(u=>`<li>${enlace(u)}</li>`).join('')}</ul>`:''}
+ ${todo?(fallos.length?`<p><b>Has pasado la gramática del temario, pero te recomiendo que mires estos puntos:</b></p><ol class="err">${fallos.map(q=>`<li><i>${esc(q.q).replace('___','<b>___</b>')}</i><br>Contestaste <span class="mal">${esc(q.o[q.sel])}</span>; lo correcto es <span class="bien">${esc(q.o[0])}</span>.<br><small>${q.niv} · ${enlace(q.u)}</small></li>`).join('')}</ol>`:'<p><b>No has fallado ninguna pregunta.</b> Enhorabuena.</p>'):''}
+ ${!todo&&repasar.length?`<p><b>Te conviene repasar</b> (fallaste estas preguntas de niveles que ya dominas):</p><ul>${[...new Set(repasar.map(q=>q.u))].map(u=>`<li>${enlace(u)}</li>`).join('')}</ul>`:''}
+ ${!todo&&deTrabajo.length?`<p><b>En tu nivel, presta atención a:</b></p><ul>${[...new Set(deTrabajo.map(q=>q.u))].map(u=>`<li>${enlace(u)}</li>`).join('')}</ul>`:''}
  <div class="pie"><button class="btn sec" id="otra">Repetir el test</button></div><p class="aviso">El resultado se guarda en este aparato. Puedes repetir el test cuando quieras para ver si has subido.</p></div>`;
  $('#otra').onclick=()=>{res={};niv=0;orden={};Q.forEach(q=>delete q.ok);nivel()};window.scrollTo(0,0)}
 function inicio(){const r=g('hk_ing_test',null);prog();
