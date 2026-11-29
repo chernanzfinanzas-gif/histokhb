@@ -1,0 +1,119 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><title>Test de nivel de inglés</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<style>
+/* Layout: una columna; el test avanza nivel a nivel */
+:root{
+ --bg:#f6f3ec; --papel:#fffdf8; --tinta:#1f2a37; --suave:#5b6573; --linea:#e2dccd;
+ --acento:#1d6b72; --acento-s:#e3f0ef; --oro:#a5781b; --ok:#2f7d46; --ok-s:#e4f2e7; --mal:#b2412f; --mal-s:#f8e6e2;
+ --f-tit:"Fredoka",system-ui,sans-serif; --f-txt:"Nunito",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+ --bg:#141a21; --papel:#1b232c; --tinta:#e8e4da; --suave:#a3acb7; --linea:#2f3a46;
+ --acento:#5fb7bd; --acento-s:#1f3437; --oro:#d9ae55; --ok:#6cc487; --ok-s:#1d3324; --mal:#ee8a76; --mal-s:#3a221d; color-scheme:dark}}
+:root[data-theme="dark"]{
+ --bg:#141a21; --papel:#1b232c; --tinta:#e8e4da; --suave:#a3acb7; --linea:#2f3a46;
+ --acento:#5fb7bd; --acento-s:#1f3437; --oro:#d9ae55; --ok:#6cc487; --ok-s:#1d3324; --mal:#ee8a76; --mal-s:#3a221d; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--tinta);font:16px/1.6 var(--f-txt);padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.cab{max-width:1180px;margin:0 auto 18px}
+.cab .eti{font:600 12px var(--f-tit);letter-spacing:.14em;text-transform:uppercase;color:var(--acento)}
+.cab h1{font:600 clamp(26px,4vw,38px)/1.15 var(--f-tit);margin:4px 0 6px;text-wrap:balance}
+.cab p{margin:0;color:var(--suave);max-width:70ch}
+.libro{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:start}
+@media(max-width:900px){.libro{grid-template-columns:1fr}}
+.pag{background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:22px clamp(16px,3vw,30px);min-width:0}
+.pag>h2{font:600 15px var(--f-tit);letter-spacing:.12em;text-transform:uppercase;color:var(--oro);margin:0 0 6px}
+.ap{display:grid;grid-template-columns:34px 1fr;gap:4px 12px;padding:16px 0;border-top:1px solid var(--linea)}
+.ap:first-of-type{border-top:0}
+.ap .l{font:600 22px/1.1 var(--f-tit);color:var(--acento)}
+.ap>div{min-width:0}
+.ap h3{font:600 18px/1.3 var(--f-tit);margin:0 0 6px}
+.ap p{margin:0 0 8px}
+ul.ej{list-style:none;padding:0;margin:6px 0 10px;display:grid;gap:4px}
+ul.ej li{display:flex;gap:8px;align-items:baseline}
+ul.ej li .en{font-style:italic}
+ul.ej li .es{color:var(--suave);font-size:14px}
+.oir{flex:none;border:0;background:var(--acento-s);color:var(--acento);width:26px;height:26px;border-radius:50%;cursor:pointer;font-size:12px;line-height:26px;padding:0}
+.oir:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
+b.v{color:var(--acento)}
+.tabla{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;font-size:15px;width:100%;min-width:420px}
+th,td{border:1px solid var(--linea);padding:6px 9px;text-align:left;vertical-align:top}
+th{background:var(--acento-s);font-weight:700}
+.nota{background:var(--acento-s);border-radius:6px;padding:10px 12px;margin:8px 0;font-size:15px}
+.cuidado{margin-top:6px;border:1.5px solid var(--mal);border-radius:6px;padding:14px 16px}
+.cuidado h3{font:600 18px var(--f-tit);color:var(--mal);margin:0 0 8px}
+.cuidado ol{margin:0;padding-left:20px;display:grid;gap:8px}
+.cuidado s{color:var(--mal)}
+.cuidado .bien{color:var(--ok);font-weight:700}
+</style></head><body>
+<style>
+.w{max-width:760px;margin:0 auto}
+.cab .eti{font:600 12px var(--f-tit);letter-spacing:.14em;text-transform:uppercase;color:var(--acento)}
+.cab h1{font:600 clamp(26px,4vw,36px)/1.15 var(--f-tit);margin:4px 0 6px}
+.cab p{margin:0 0 8px;color:var(--suave)}
+.pag{background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:20px clamp(16px,3vw,28px);margin-top:16px}
+.prog{display:flex;gap:6px;margin:10px 0 4px}.prog span{flex:1;text-align:center;font:600 13px var(--f-tit);padding:5px 0;border-radius:6px;background:var(--bg);color:var(--suave)}
+.prog span.act{background:var(--acento);color:var(--papel)}.prog span.ok{background:var(--ok-s);color:var(--ok)}.prog span.no{background:var(--mal-s);color:var(--mal)}
+.pr{padding:12px 0;border-top:1px solid var(--linea)}.pr:first-of-type{border-top:0}
+.pr .fr{margin:0 0 8px}.pr .n{font:600 14px var(--f-tit);color:var(--suave);margin-right:6px}
+.op{display:flex;gap:8px;flex-wrap:wrap}
+.op button{font:inherit;font-size:15px;border:1px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:16px;padding:5px 14px;cursor:pointer}
+.op button.sel{border-color:var(--acento);background:var(--acento-s);color:var(--acento);font-weight:700}
+.op button.si{background:var(--ok-s);border-color:var(--ok);color:var(--ok);font-weight:700}
+.op button.no{background:var(--mal-s);border-color:var(--mal);color:var(--mal)}
+.btn{font:600 15px var(--f-tit);border:0;border-radius:18px;padding:9px 20px;cursor:pointer;background:var(--acento);color:var(--papel)}
+.btn[disabled]{opacity:.45;cursor:default}.btn.sec{background:transparent;color:var(--acento);border:1.5px solid var(--acento)}
+.pie{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:14px}
+.aviso{font-size:14px;color:var(--suave)}
+.res h2{font:600 24px var(--f-tit);margin:0 0 6px}.res .big{font:600 48px/1 var(--f-tit);color:var(--acento)}
+.res ul{padding-left:20px}.res li{margin:4px 0}.res a{color:var(--acento);font-weight:700}
+.tabla{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid var(--linea);padding:6px 8px;text-align:left}
+</style>
+<div class="w">
+<p style="margin:0 0 10px"><a href="../../../#/ingles/gramatica" style="color:var(--acento);font-weight:700;text-decoration:none">‹ Clases de gramática</a></p>
+<header class="cab"><div class="eti">Inglés con historia · Test de nivel</div><h1>¿Cuál es tu nivel de inglés?</h1>
+<p>50 preguntas de gramática, 10 por cada nivel, de A1 a C1. Empiezas por el más fácil; si aciertas 7 de 10 pasas al siguiente, y si no, el test para ahí. Tardarás entre 10 y 20 minutos.</p>
+<p class="aviso">Mide la gramática, no cómo hablas ni cómo escuchas: el nivel es orientativo, para saber por dónde empezar.</p></header>
+<div class="prog" id="prog"></div>
+<section class="pag" id="caja"></section>
+</div>
+<script>
+const Q=[{"niv": "A1", "u": "verbo-to-be", "q": "My grandparents ___ from Burgos.", "o": ["are", "is", "be"]}, {"niv": "A1", "u": "presente-simple", "q": "Every year, thousands of tourists ___ the Alhambra.", "o": ["visit", "visits", "are visit"]}, {"niv": "A1", "u": "presente-continuo", "q": "Look! The archaeologists ___ a new bone right now.", "o": ["are cleaning", "clean", "cleans"]}, {"niv": "A1", "u": "simple-vs-continuo", "q": "Water ___ at 100 degrees.", "o": ["boils", "is boiling", "boiling"]}, {"niv": "A1", "u": "articulos", "q": "My sister is ___ historian.", "o": ["a", "an", "the"]}, {"niv": "A1", "u": "plurales", "q": "Two ___ found the cave.", "o": ["children", "childs", "childrens"]}, {"niv": "A1", "u": "pronombres", "q": "This is my map and that one is ___.", "o": ["yours", "your", "you"]}, {"niv": "A1", "u": "there-was", "q": "___ many castles in Spain.", "o": ["There are", "It is", "There is"]}, {"niv": "A1", "u": "prep-tiempo", "q": "Columbus reached America ___ 1492.", "o": ["in", "on", "at"]}, {"niv": "A1", "u": "can-could", "q": "___ you read Latin?", "o": ["Can", "Do", "Are"]}, {"niv": "A2", "u": "pasado-simple", "q": "Elcano ___ around the world.", "o": ["sailed", "sail", "has sail"]}, {"niv": "A2", "u": "irregulares", "q": "Pizarro ___ to Peru in 1531.", "o": ["went", "goed", "go"]}, {"niv": "A2", "u": "preguntas-did", "q": "When ___ the Romans arrive in Hispania?", "o": ["did", "were", "have"]}, {"niv": "A2", "u": "pasado-continuo", "q": "They ___ along the coast when the storm started.", "o": ["were sailing", "sailed", "are sailing"]}, {"niv": "A2", "u": "presente-perfecto", "q": "I ___ never ___ the Prado Museum.", "o": ["have … visited", "did … visit", "am … visiting"]}, {"niv": "A2", "u": "perfecto-just-yet", "q": "Have you finished the chapter ___?", "o": ["yet", "already", "still"]}, {"niv": "A2", "u": "futuro-will-going", "q": "Look at those black clouds! It ___ rain.", "o": ["is going to", "goes to", "is raining to"]}, {"niv": "A2", "u": "must-have-to", "q": "In the Middle Ages, peasants ___ pay taxes to their lord.", "o": ["had to", "must", "have"]}, {"niv": "A2", "u": "comparativos", "q": "The Pacific is ___ than the Atlantic.", "o": ["bigger", "more big", "biggest"]}, {"niv": "A2", "u": "cantidades", "q": "There wasn't ___ food left on the ship.", "o": ["much", "many", "a few"]}, {"niv": "B1", "u": "perfecto-vs-pasado", "q": "Shakespeare ___ about 37 plays.", "o": ["wrote", "has written", "have written"]}, {"niv": "B1", "u": "for-since-ago", "q": "Scientists have excavated at Atapuerca ___ 1978.", "o": ["since", "for", "ago"]}, {"niv": "B1", "u": "perfecto-continuo", "q": "How long ___ English?", "o": ["have you been studying", "are you studying", "do you study"]}, {"niv": "B1", "u": "used-to", "q": "Before the railway, people ___ travel by horse.", "o": ["used to", "use to", "were used to"]}, {"niv": "B1", "u": "pasado-perfecto", "q": "When the rescuers arrived, the ship ___.", "o": ["had already sunk", "has already sunk", "already sinks"]}, {"niv": "B1", "u": "condicional-1-2", "q": "If I ___ a time machine, I would visit ancient Rome.", "o": ["had", "have", "would have"]}, {"niv": "B1", "u": "pasiva-simple", "q": "The Alhambra ___ by the Nasrid kings.", "o": ["was built", "built", "was build"]}, {"niv": "B1", "u": "gerundio-infinitivo", "q": "Columbus decided ___ west.", "o": ["to sail", "sailing", "sail"]}, {"niv": "B1", "u": "relativos", "q": "The man ___ discovered Altamira was Marcelino Sanz de Sautuola.", "o": ["who", "which", "whose"]}, {"niv": "B1", "u": "question-tags", "q": "Nelson died at Trafalgar, ___?", "o": ["didn't he", "did he", "wasn't he"]}, {"niv": "B2", "u": "pasado-perfecto-cont", "q": "They ___ for hours when they finally found the gold.", "o": ["had been digging", "have been digging", "were dig"]}, {"niv": "B2", "u": "futuro-perfecto", "q": "By the end of this year, the excavation team ___ more than a thousand bones.", "o": ["will have found", "will find", "has found"]}, {"niv": "B2", "u": "condicional-3", "q": "If the wind had changed, the Armada ___.", "o": ["might have survived", "might survive", "had survived"]}, {"niv": "B2", "u": "wish", "q": "I wish I ___ Latin; I could read the original documents.", "o": ["knew", "know", "would know"]}, {"niv": "B2", "u": "modales-pasado", "q": "After months at sea with no food, the sailors ___ terrified.", "o": ["must have been", "must be", "had to be"]}, {"niv": "B2", "u": "pasiva-compleja", "q": "The treasure ___ to be worth millions.", "o": ["is said", "says", "is saying"]}, {"niv": "B2", "u": "causativa", "q": "The king ___ a new palace built near Madrid.", "o": ["had", "made", "did"]}, {"niv": "B2", "u": "relativo-preposicion", "q": "The city ___ he was born no longer exists.", "o": ["in which", "which", "in that"]}, {"niv": "B2", "u": "concesivas", "q": "___ the storm, the ship reached port.", "o": ["Despite", "Although", "However"]}, {"niv": "B2", "u": "unless-in-case", "q": "Take a torch ___ the lights go out in the cave.", "o": ["in case", "unless", "as long as"]}, {"niv": "C1", "u": "inversion", "q": "Never before ___ such a disaster.", "o": ["had the navy suffered", "the navy had suffered", "did the navy suffered"]}, {"niv": "C1", "u": "inversion", "q": "Not only ___ the war, but they also won the peace.", "o": ["did they win", "they won", "won they"]}, {"niv": "C1", "u": "cleft", "q": "___ the Romans really brought to Hispania was a common language.", "o": ["What", "That", "Which"]}, {"niv": "C1", "u": "nominalizacion", "q": "The ___ of the city took three days.", "o": ["destruction", "destroy", "destroying"]}, {"niv": "C1", "u": "matizar", "q": "The figures given by the chroniclers ___ to have been exaggerated.", "o": ["appear", "are appearing", "appearing"]}, {"niv": "C1", "u": "frases-participio", "q": "___ by the storm, the fleet returned to port.", "o": ["Damaged", "Damaging", "Having damaging"]}, {"niv": "C1", "u": "subjuntivo", "q": "The council insisted that he ___ the city immediately.", "o": ["leave", "leaves", "would left"]}, {"niv": "C1", "u": "was-to", "q": "He sailed for the Indies in 1502; he ___ never see Spain again.", "o": ["was to", "would to", "had"]}, {"niv": "C1", "u": "elipsis", "q": "Some sailors wanted to go home; most ___ not.", "o": ["did", "were", "had"]}, {"niv": "C1", "u": "conectores-c1", "q": "The harvest failed three years in a row; ___, many peasants left for the cities.", "o": ["thus", "whereas", "despite"]}],NIV=['A1','A2','B1','B2','C1'],NOM={A1:'Acceso',A2:'Plataforma',B1:'Umbral',B2:'Avanzado',C1:'Dominio'},PASA=7;
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let PLAN=null,GR={},res={},niv=0,sel={},orden={};
+const g=(k,d)=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},s=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+function mezcla(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function prog(){$('#prog').innerHTML=NIV.map((n,i)=>`<span class="${res[n]!==undefined?(res[n]>=PASA?'ok':'no'):(i===niv?'act':'')}">${n}</span>`).join('')}
+function nivel(){const n=NIV[niv],qs=Q.map((q,i)=>[q,i]).filter(([q])=>q.niv===n);sel={};prog();
+ $('#caja').innerHTML=`<h2 style="font:600 20px var(--f-tit);margin:0 0 4px">Nivel ${n} · ${NOM[n]}</h2><p class="aviso" style="margin:0 0 6px">Elige la opción correcta en cada frase.</p>`+
+ qs.map(([q,i],k)=>{orden[i]=orden[i]||mezcla(q.o.map((_,j)=>j));return `<div class="pr"><p class="fr"><span class="n">${k+1}</span>${esc(q.q).replace('___','<b>___</b>')}</p><div class="op">${orden[i].map(j=>`<button type="button" data-i="${i}" data-j="${j}">${esc(q.o[j])}</button>`).join('')}</div></div>`}).join('')+
+ `<div class="pie"><button class="btn" id="corr" disabled>Corregir este nivel</button><span class="aviso" id="cuenta">0 de 10 respondidas</span></div>`;
+ document.querySelectorAll('.op button').forEach(b=>b.onclick=()=>{if($('#corr').dataset.hecho)return;b.parentNode.querySelectorAll('button').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');sel[b.dataset.i]=+b.dataset.j;const c=Object.keys(sel).length;$('#cuenta').textContent=c+' de 10 respondidas';$('#corr').disabled=c<10});
+ $('#corr').onclick=()=>corregir(qs);window.scrollTo(0,0)}
+function corregir(qs){const n=NIV[niv];let a=0;$('#corr').dataset.hecho=1;
+ qs.forEach(([q,i])=>{const ok=sel[i]===0;if(ok)a++;q.ok=ok;document.querySelectorAll(`[data-i="${i}"]`).forEach(b=>{const j=+b.dataset.j;if(j===0)b.className='si';else if(j===sel[i])b.className='no';else b.className=''})});
+ res[n]=a;prog();const sigue=a>=PASA&&niv<NIV.length-1;
+ $('.pie').innerHTML=`<b>${a} de 10 en ${n}.</b> ${sigue?'Pasas al siguiente nivel.':a>=PASA?'Has superado todos los niveles.':'Aquí está tu nivel de trabajo.'}<button class="btn" id="sig">${sigue?'Seguir con '+NIV[niv+1]:'Ver mi resultado'}</button>`;
+ $('#sig').onclick=()=>{if(sigue){niv++;nivel()}else final()}}
+function titulo(id){const u=PLAN&&PLAN.unidades.find(x=>x.id===id);return u?u.t:id}
+function enlace(id){const g=GR[id];return g&&g.u?`<a href="../${id}/">${esc(titulo(id))}</a>`:esc(titulo(id))}
+function final(){const hechos=NIV.filter(n=>res[n]!==undefined),ult=hechos[hechos.length-1],todo=res[ult]>=PASA;
+ const trabajo=todo?'C1':ult,fallos=Q.filter(q=>q.ok===false);
+ const prim=PLAN?PLAN.unidades.find(u=>u.niv===trabajo&&u.est!=='repaso'):null;
+ const repasar=fallos.filter(q=>NIV.indexOf(q.niv)<NIV.indexOf(trabajo)),deTrabajo=fallos.filter(q=>q.niv===trabajo);
+ const r={fecha:new Date().toISOString().slice(0,10),nivel:trabajo,todo,res};s('hk_ing_test',r);prog();
+ $('#caja').innerHTML=`<div class="res"><p class="aviso" style="margin:0">Tu nivel de trabajo</p><div class="big">${trabajo}</div><h2>${todo?'Has superado el test completo':NOM[trabajo]}</h2>
+ <p>${todo?'Dominas la gramática del plan. Te conviene leer y escuchar las historias de C1 y repasar las unidades que hayas fallado.':`Dominas los niveles anteriores y en ${trabajo} todavía tienes cosas que aprender: es el sitio por donde empezar.`}</p>
+ <div class="tabla"><table><tr><th>Nivel</th><th>Aciertos</th></tr>${hechos.map(n=>`<tr><td>${n}</td><td>${res[n]} de 10</td></tr>`).join('')}</table></div>
+ ${prim&&!todo?`<p><b>Empieza por:</b> ${enlace(prim.id)} (unidad ${prim.n} del plan).</p>`:''}
+ ${repasar.length?`<p><b>Te conviene repasar</b> (fallaste estas preguntas de niveles que ya dominas):</p><ul>${[...new Set(repasar.map(q=>q.u))].map(u=>`<li>${enlace(u)}</li>`).join('')}</ul>`:''}
+ ${deTrabajo.length?`<p><b>En tu nivel, presta atención a:</b></p><ul>${[...new Set(deTrabajo.map(q=>q.u))].map(u=>`<li>${enlace(u)}</li>`).join('')}</ul>`:''}
+ <div class="pie"><button class="btn sec" id="otra">Repetir el test</button></div><p class="aviso">El resultado se guarda en este aparato. Puedes repetir el test cuando quieras para ver si has subido.</p></div>`;
+ $('#otra').onclick=()=>{res={};niv=0;orden={};Q.forEach(q=>delete q.ok);nivel()};window.scrollTo(0,0)}
+function inicio(){const r=g('hk_ing_test',null);prog();
+ $('#caja').innerHTML=(r?`<p>La última vez (${r.fecha}) salió <b>${r.nivel}</b>.</p>`:'')+`<div class="pie"><button class="btn" id="emp">${r?'Hacer el test otra vez':'Empezar el test'}</button></div>`;$('#emp').onclick=nivel}
+Promise.all([fetch('../../../datos/ingles-plan.json').then(r=>r.json()).catch(()=>null),fetch('../../../datos/ingles.json').then(r=>r.json()).catch(()=>({}))]).then(([p,i])=>{PLAN=p;GR=(i&&i.gram)||{}});
+inicio();
+</script></body></html>
