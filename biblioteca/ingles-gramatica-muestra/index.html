@@ -1,0 +1,250 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><title>Present perfect o past simple</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<style>
+/* Layout: página de libro de gramática — explicación a la izquierda, ejercicios a la derecha (apilado en móvil) */
+:root{
+ --bg:#f6f3ec; --papel:#fffdf8; --tinta:#1f2a37; --suave:#5b6573; --linea:#e2dccd;
+ --acento:#1d6b72; --acento-s:#e3f0ef; --oro:#a5781b; --ok:#2f7d46; --ok-s:#e4f2e7; --mal:#b2412f; --mal-s:#f8e6e2;
+ --f-tit:"Fredoka",system-ui,sans-serif; --f-txt:"Nunito",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+ --bg:#141a21; --papel:#1b232c; --tinta:#e8e4da; --suave:#a3acb7; --linea:#2f3a46;
+ --acento:#5fb7bd; --acento-s:#1f3437; --oro:#d9ae55; --ok:#6cc487; --ok-s:#1d3324; --mal:#ee8a76; --mal-s:#3a221d; color-scheme:dark}}
+:root[data-theme="dark"]{
+ --bg:#141a21; --papel:#1b232c; --tinta:#e8e4da; --suave:#a3acb7; --linea:#2f3a46;
+ --acento:#5fb7bd; --acento-s:#1f3437; --oro:#d9ae55; --ok:#6cc487; --ok-s:#1d3324; --mal:#ee8a76; --mal-s:#3a221d; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--tinta);font:16px/1.6 var(--f-txt);padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.cab{max-width:1180px;margin:0 auto 18px}
+.cab .eti{font:600 12px var(--f-tit);letter-spacing:.14em;text-transform:uppercase;color:var(--acento)}
+.cab h1{font:600 clamp(26px,4vw,38px)/1.15 var(--f-tit);margin:4px 0 6px;text-wrap:balance}
+.cab p{margin:0;color:var(--suave);max-width:70ch}
+.libro{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:start}
+@media(max-width:900px){.libro{grid-template-columns:1fr}}
+.pag{background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:22px clamp(16px,3vw,30px);min-width:0}
+.pag>h2{font:600 15px var(--f-tit);letter-spacing:.12em;text-transform:uppercase;color:var(--oro);margin:0 0 6px}
+.ap{display:grid;grid-template-columns:34px 1fr;gap:4px 12px;padding:16px 0;border-top:1px solid var(--linea)}
+.ap:first-of-type{border-top:0}
+.ap .l{font:600 22px/1.1 var(--f-tit);color:var(--acento)}
+.ap>div{min-width:0}
+.ap h3{font:600 18px/1.3 var(--f-tit);margin:0 0 6px}
+.ap p{margin:0 0 8px}
+ul.ej{list-style:none;padding:0;margin:6px 0 10px;display:grid;gap:4px}
+ul.ej li{display:flex;gap:8px;align-items:baseline}
+ul.ej li .en{font-style:italic}
+ul.ej li .es{color:var(--suave);font-size:14px}
+.oir{flex:none;border:0;background:var(--acento-s);color:var(--acento);width:26px;height:26px;border-radius:50%;cursor:pointer;font-size:12px;line-height:26px;padding:0}
+.oir:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
+b.v{color:var(--acento)}
+.tabla{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;font-size:15px;width:100%;min-width:420px}
+th,td{border:1px solid var(--linea);padding:6px 9px;text-align:left;vertical-align:top}
+th{background:var(--acento-s);font-weight:700}
+.nota{background:var(--acento-s);border-radius:6px;padding:10px 12px;margin:8px 0;font-size:15px}
+.cuidado{margin-top:6px;border:1.5px solid var(--mal);border-radius:6px;padding:14px 16px}
+.cuidado h3{font:600 18px var(--f-tit);color:var(--mal);margin:0 0 8px}
+.cuidado ol{margin:0;padding-left:20px;display:grid;gap:8px}
+.cuidado s{color:var(--mal)}
+.cuidado .bien{color:var(--ok);font-weight:700}
+/* ejercicios */
+.ex{padding:16px 0;border-top:1px solid var(--linea)}
+.ex:first-of-type{border-top:0;padding-top:4px}
+.ex h3{font:600 18px/1.3 var(--f-tit);margin:0 0 4px}
+.ex .ins{color:var(--suave);font-size:15px;margin:0 0 10px}
+.it{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;padding:5px 0}
+.it .n{font:600 14px var(--f-tit);color:var(--suave);width:20px;flex:none}
+.it .fr{flex:1;min-width:0}
+.op{display:inline-flex;gap:6px;flex-wrap:wrap;margin:4px 0 0}
+.op button{font:inherit;font-size:15px;border:1px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:16px;padding:3px 12px;cursor:pointer}
+.op button.si{background:var(--ok-s);border-color:var(--ok);color:var(--ok)}
+.op button.no{background:var(--mal-s);border-color:var(--mal);color:var(--mal)}
+input.h{font:inherit;font-size:15px;border:0;border-bottom:1.5px solid var(--suave);background:transparent;color:var(--tinta);padding:0 4px;width:10em;max-width:100%}
+input.h.ancho{width:14em}
+input.h.si{border-color:var(--ok);color:var(--ok);font-weight:700}
+input.h.no{border-color:var(--mal);color:var(--mal)}
+.sol{display:block;font-size:14px;color:var(--ok);margin-top:2px}
+.pie-ex{display:flex;gap:10px;align-items:center;margin-top:10px;flex-wrap:wrap}
+.btn{font:600 14px var(--f-tit);border:0;border-radius:18px;padding:7px 16px;cursor:pointer;background:var(--acento);color:var(--papel)}
+.btn.sec{background:transparent;color:var(--acento);border:1.5px solid var(--acento)}
+.res{font:600 15px var(--f-tit);color:var(--suave)}
+.marca{font:600 13px var(--f-tit);margin-left:4px}
+.total{margin-top:14px;padding:12px 14px;border-radius:6px;background:var(--acento-s);font:600 16px var(--f-tit);font-variant-numeric:tabular-nums}
+.fin{max-width:1180px;margin:18px auto 0;color:var(--suave);font-size:14px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><p style="max-width:1180px;margin:0 auto 10px"><a href="../../#/ingles" style="color:var(--acento);font-weight:700;text-decoration:none">‹ Inglés con historia</a></p>
+
+<header class="cab">
+ <div class="eti">Inglés con historia · Gramática · Nivel intermedio (B1) · Unidad de muestra</div>
+ <h1>Present perfect o past simple <span style="font-weight:500;color:var(--suave)">(I have done / I did)</span></h1>
+ <p>Es la unidad que más cuesta a los hispanohablantes, porque el castellano usa «he hecho» y «hice» con otras reglas. Lee la explicación a la izquierda y haz los ejercicios a la derecha. Pulsa ▶ para oír cada ejemplo.</p>
+</header>
+
+<main class="libro">
+<section class="pag" aria-label="Explicación">
+ <h2>Explicación</h2>
+
+ <div class="ap"><span class="l">A</span><div>
+  <h3>Las dos formas</h3>
+  <p>El <b>past simple</b> es el verbo en pasado: los regulares añaden <i>-ed</i> (<i>sail → sailed</i>) y los irregulares hay que aprenderlos (<i>find → found</i>). El <b>present perfect</b> se forma con <b>have / has + participio</b> (<i>have sailed, has found</i>).</p>
+  <div class="tabla"><table>
+   <tr><th></th><th>Past simple</th><th>Present perfect</th></tr>
+   <tr><td>Afirmativa</td><td><i>They <b>found</b> a skull.</i></td><td><i>They <b>have found</b> a skull.</i></td></tr>
+   <tr><td>Negativa</td><td><i>They <b>didn't find</b> it.</i></td><td><i>They <b>haven't found</b> it.</i></td></tr>
+   <tr><td>Pregunta</td><td><i><b>Did</b> they <b>find</b> it?</i></td><td><i><b>Have</b> they <b>found</b> it?</i></td></tr>
+   <tr><td>Con he / she / it</td><td><i>She <b>found</b></i> (igual)</td><td><i>She <b>has found</b></i> → <i>she's found</i></td></tr>
+  </table></div>
+  <p>En la lengua hablada casi siempre se contrae: <i>I've, you've, we've, they've, he's, she's, it's</i>. Cuidado: <i>he's</i> puede ser <i>he is</i> o <i>he has</i>; lo distingue lo que viene detrás (<i>he's sailing</i> / <i>he's sailed</i>).</p>
+ </div></div>
+
+ <div class="ap"><span class="l">B</span><div>
+  <h3>Past simple: un momento terminado</h3>
+  <p>Se usa cuando decimos <b>cuándo</b> pasó algo, o cuando se entiende por el contexto, y ese momento <b>ya ha terminado</b>. Es el tiempo de la historia: casi todo lo que se cuenta de siglos pasados va en past simple.</p>
+  <ul class="ej" data-voz>
+   <li><span class="en">The Victoria <b class="v">returned</b> to Seville in 1522.</span></li>
+   <li><span class="en">Nelson <b class="v">died</b> at Trafalgar.</span></li>
+   <li><span class="en">Marcelino Sanz de Sautuola's daughter <b class="v">saw</b> the bison first.</span></li>
+  </ul>
+  <p>Van con past simple las expresiones de un tiempo cerrado: <i>yesterday, last week, last year, in 1805, two hundred years ago, when I was a child, at that moment, on Monday</i>. Y las preguntas con <b>when</b> y <b>what time</b>: <i>When <b>did</b> the war <b>end</b>?</i></p>
+ </div></div>
+
+ <div class="ap"><span class="l">C</span><div>
+  <h3>Present perfect: el pasado que llega hasta ahora</h3>
+  <p>Se usa cuando algo pasó <b>en algún momento</b>, sin decir cuándo, y lo que importa es su relación con el presente. Hay tres casos típicos:</p>
+  <p><b>1. Un resultado que se nota ahora.</b> No interesa cuándo, sino cómo están las cosas hoy.</p>
+  <ul class="ej" data-voz>
+   <li><span class="en">Archaeologists <b class="v">have found</b> thousands of human bones at Atapuerca.</span> <span class="es">(y ahí están, en el museo)</span></li>
+   <li><span class="en">I've lost my ticket.</span> <span class="es">(no lo tengo ahora)</span></li>
+  </ul>
+  <p><b>2. Experiencias de toda una vida</b>, que todavía no ha terminado. Por eso va con <i>ever, never, before, once, twice, three times</i>.</p>
+  <ul class="ej" data-voz>
+   <li><span class="en"><b class="v">Have</b> you ever <b class="v">been</b> to the Altamira museum?</span></li>
+   <li><span class="en">I've never <b class="v">seen</b> a real galleon.</span></li>
+  </ul>
+  <p><b>3. Un periodo que todavía no ha acabado</b>: <i>today, this week, this year, so far, recently, lately</i>, y las palabras <i>just</i> (ahora mismo), <i>already</i> (ya) y <i>yet</i> (todavía, en negativas y preguntas).</p>
+  <ul class="ej" data-voz>
+   <li><span class="en">The museum <b class="v">has had</b> more visitors this year than ever.</span></li>
+   <li><span class="en">Historians <b class="v">haven't found</b> Magellan's body yet.</span></li>
+  </ul>
+  <div class="nota">La prueba rápida: si puedes preguntar <b>«¿cuándo?»</b> y la respuesta es un momento cerrado (ayer, en 1805, hace un año), usa past simple. Si la respuesta es «da igual» o «hasta ahora», present perfect.</div>
+ </div></div>
+
+ <div class="ap"><span class="l">D</span><div>
+  <h3>Desde hace y desde: <i>for</i>, <i>since</i> y <i>how long</i></h3>
+  <p>Para algo que empezó en el pasado y <b>sigue hoy</b>, el castellano usa el presente («trabajan allí desde 1978»), pero el inglés usa el <b>present perfect</b>. Es el error más frecuente de los españoles.</p>
+  <ul class="ej" data-voz>
+   <li><span class="en">Scientists <b class="v">have worked</b> at Atapuerca since 1978.</span> <span class="es">Trabajan en Atapuerca desde 1978.</span></li>
+   <li><span class="en">The cave <b class="v">has been</b> almost closed for more than twenty years.</span> <span class="es">Lleva casi cerrada más de veinte años.</span></li>
+   <li><span class="en">How long <b class="v">have</b> you <b class="v">studied</b> English?</span> <span class="es">¿Cuánto tiempo llevas estudiando inglés?</span></li>
+  </ul>
+  <p><b>Since</b> va con el <b>punto de partida</b> (<i>since 1978, since Monday, since I was a child</i>). <b>For</b> va con la <b>duración</b> (<i>for three years, for a long time, for ages</i>). Si el periodo ya terminó, se vuelve al past simple: <i>Malaspina <b>was</b> in prison <b>for</b> seven years.</i></p>
+ </div></div>
+
+ <div class="ap"><span class="l">E</span><div>
+  <h3>Las noticias: se anuncian en present perfect, se cuentan en past simple</h3>
+  <p>Una noticia suele empezar en present perfect, porque es algo nuevo que importa ahora. En cuanto se dan detalles (cuándo, dónde, cómo), se pasa al past simple.</p>
+  <ul class="ej" data-voz>
+   <li><span class="en">Explorers <b class="v">have found</b> the wreck of the Endurance.</span></li>
+   <li><span class="en">They <b class="v">found</b> it on 5 March 2022, at a depth of 3,008 metres.</span></li>
+  </ul>
+ </div></div>
+
+ <div class="ap"><span class="l">F</span><div>
+  <h3>Personas muertas y épocas cerradas</h3>
+  <p>Lo que hizo alguien que ya ha muerto va en past simple, aunque su obra siga viva: <i>Cervantes <b>wrote</b> Don Quixote</i> (nunca <i>has written</i>). En cambio, de un escritor vivo se puede decir <i>She <b>has written</b> ten novels</i>, porque puede escribir más.</p>
+  <p>Lo mismo con periodos terminados: <i>this morning</i> va con present perfect si todavía es por la mañana, y con past simple si ya es por la tarde.</p>
+ </div></div>
+
+ <div class="ap"><span class="l">G</span><div>
+  <h3>Británico y americano</h3>
+  <p>En el inglés americano informal es muy común el past simple con <i>just, already</i> y <i>yet</i>: <i>Did you eat yet?</i>, <i>I just saw him</i>. En el británico se prefiere el present perfect: <i>Have you eaten yet?</i>, <i>I've just seen him</i>. Las dos son correctas en su país; en los exámenes, mejor la británica.</p>
+ </div></div>
+
+ <div class="cuidado">
+  <h3>¡Cuidado! Errores típicos de hispanohablantes</h3>
+  <ol>
+   <li><s>I have seen him yesterday.</s> → <span class="bien">I saw him yesterday.</span> En España decimos «lo he visto esta mañana» para cualquier cosa de hoy, pero en inglés un tiempo cerrado manda past simple.</li>
+   <li><s>I live here since 2015.</s> → <span class="bien">I have lived here since 2015.</span> El «desde» del castellano no lleva presente en inglés.</li>
+   <li><s>I have been in London in 2019.</s> → <span class="bien">I was in London in 2019.</span> Con año, nunca present perfect.</li>
+   <li><s>When have you arrived?</s> → <span class="bien">When did you arrive?</span> <i>When</i> pide un momento, así que va con past simple.</li>
+   <li><s>How long are you married?</s> → <span class="bien">How long have you been married?</span> «¿Cuánto llevas…?» es present perfect.</li>
+   <li><s>since three years</s> → <span class="bien">for three years</span>. Una duración va con <i>for</i>; <i>since</i> solo con un punto de partida.</li>
+  </ol>
+ </div>
+</section>
+
+<section class="pag" aria-label="Ejercicios" id="ejercicios">
+ <h2>Ejercicios</h2>
+ <div id="exs"></div>
+ <div class="total" id="total">Llevas 0 de 33 respuestas correctas.</div>
+</section>
+</main>
+<p class="fin">Unidad de muestra para revisar el formato y la extensión: unas 900 palabras de explicación y 33 ejercicios. En la app, los ejemplos irían con voz grabada; aquí suenan con la voz inglesa del navegador.</p>
+
+<script>
+const EX=[
+ {t:'1. Elige la forma correcta',i:'Mira si se dice cuándo pasó y si ese momento ha terminado.',tipo:'elige',it:[
+  ['Columbus ___ to America in 1492.',['sailed','has sailed'],0],
+  ['Look! Someone ___ the window.',['broke','has broken'],1],
+  ['___ you ever ___ a shipwreck?',['Did … see','Have … seen'],1],
+  ['Picasso ___ Guernica in 1937.',['painted','has painted'],0],
+  ['I ___ my keys. I can\'t open the door.',['lost','have lost'],1],
+  ['When ___ the Second World War end?',['did','has'],0],
+  ['We ___ three units this week, and it\'s only Wednesday.',['did','have done'],1],
+  ['Shakespeare ___ about 37 plays.',['wrote','has written'],0]]},
+ {t:'2. Completa con el verbo entre paréntesis',i:'Usa past simple o present perfect. Vale con contracción o sin ella.',tipo:'escribe',it:[
+  ['The archaeologists ___ (find) a new tooth this morning, and it\'s still only ten o\'clock.',['have found','\'ve found']],
+  ['Elcano ___ (arrive) in Sanlúcar in September 1522.',['arrived']],
+  ['I ___ never ___ (read) Don Quixote.',['have never read','\'ve never read'],1],
+  ['___ you ___ (visit) the museum last summer?',['did you visit'],1],
+  ['She ___ (live) in Burgos since 2010.',['has lived','\'s lived']],
+  ['The ship ___ (sink) in November 1915.',['sank']],
+  ['Hurry up! The tour ___ just ___ (start).',['has just started','\'s just started'],1],
+  ['How many countries ___ you ___ (be) to?',['have you been'],1]]},
+ {t:'3. For o since',i:'Since con el punto de partida; for con la duración.',tipo:'elige',it:[
+  ['They have excavated at Atapuerca ___ 1978.',['for','since'],1],
+  ['I\'ve known her ___ ten years.',['for','since'],0],
+  ['The museum has been closed ___ Monday.',['for','since'],1],
+  ['We\'ve waited here ___ two hours.',['for','since'],0],
+  ['He has played the guitar ___ he was a child.',['for','since'],1],
+  ['Malaspina was in prison ___ seven years.',['for','since'],0]]},
+ {t:'4. ¿Está bien o mal?',i:'Decide y comprueba la versión correcta.',tipo:'bienmal',it:[
+  ['I have finished the book yesterday.',1,'I finished the book yesterday.'],
+  ['She has worked here since 2018.',0,'Correcta.'],
+  ['When have you started learning English?',1,'When did you start learning English?'],
+  ['Cervantes has written many novels.',1,'Cervantes wrote many novels.'],
+  ['Have you seen my glasses? I can\'t find them.',0,'Correcta.']]},
+ {t:'5. Una noticia',i:'Completa la noticia: empieza en present perfect y sigue en past simple.',tipo:'escribe',it:[
+  ['Divers ___ (discover) a Spanish galleon off the coast of Colombia.',['have discovered','\'ve discovered']],
+  ['The ship, the San José, ___ (sink) in 1708 during a battle with the British.',['sank']],
+  ['A robot ___ (take) the first photos of the wreck last week.',['took']],
+  ['Since then, experts ___ (identify) cannons, coins and jars.',['have identified','\'ve identified']],
+  ['Nobody ___ (touch) the treasure yet.',['has touched','\'s touched']],
+  ['The government ___ (announce) the find on Tuesday.',['announced']]]}];
+const $=s=>document.querySelector(s),norm=s=>s.toLowerCase().replace(/[’`]/g,"'").replace(/[.?!,]/g,'').replace(/\s+/g,' ').trim();
+let bien={};const total=()=>{$('#total').textContent='Llevas '+Object.values(bien).filter(Boolean).length+' de 33 respuestas correctas.'};
+function hablar(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=.9;const v=speechSynthesis.getVoices().find(v=>/^en-GB/.test(v.lang))||speechSynthesis.getVoices().find(v=>/^en/.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
+document.querySelectorAll('[data-voz] li').forEach(li=>{const b=document.createElement('button');b.className='oir';b.textContent='▶';b.setAttribute('aria-label','Escuchar');const t=li.querySelector('.en').textContent;b.onclick=()=>hablar(t);li.prepend(b)});
+let h='';EX.forEach((e,ei)=>{h+=`<div class="ex"><h3>${e.t}</h3><p class="ins">${e.i}</p>`;
+ e.it.forEach((x,ii)=>{const id=ei+'-'+ii;h+=`<div class="it" id="it${id}"><span class="n">${ii+1}</span><div class="fr">`;
+  if(e.tipo==='elige'){h+=x[0].replace('___','<b>___</b>')+'<br><span class="op">'+x[1].map((o,oi)=>`<button type="button" data-id="${id}" data-o="${oi}">${o}</button>`).join('')+'</span>'}
+  else if(e.tipo==='escribe'){const largo=x[2]?' ancho':'';h+=x[0].replace(/___ ?(you )?(never |just )?___|___/,`<input class="h${largo}" id="in${id}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="respuesta">`).replace(/ \(([a-z]+)\)/,' <span class="es">($1)</span>')}
+  else{h+=`<i>${x[0]}</i><br><span class="op"><button type="button" data-id="${id}" data-o="0">Bien</button><button type="button" data-id="${id}" data-o="1">Mal</button></span>`}
+  h+=`<span class="sol" id="so${id}" hidden></span></div></div>`});
+ h+=e.tipo==='escribe'?`<div class="pie-ex"><button type="button" class="btn" data-comp="${ei}">Comprobar</button><button type="button" class="btn sec" data-ver="${ei}">Ver soluciones</button></div>`:'';h+='</div>'});
+$('#exs').innerHTML=h;
+document.querySelectorAll('.op button').forEach(b=>b.onclick=()=>{const [ei,ii]=b.dataset.id.split('-').map(Number),e=EX[ei],x=e.it[ii],ok=e.tipo==='elige'?x[2]:x[1],o=+b.dataset.o;
+ b.parentNode.querySelectorAll('button').forEach(z=>z.className='');const id=b.dataset.id;
+ if(o===ok){b.className='si';bien[id]=true}else{b.className='no';bien[id]=false}
+ if(e.tipo==='bienmal'){const s=$('#so'+id);s.hidden=false;s.textContent=(o===ok?'✓ ':'✗ ')+(x[1]?'Mal. Lo correcto: '+x[2]:'Bien: es correcta.')}
+ else if(o!==ok){const s=$('#so'+id);s.hidden=false;s.textContent='Es «'+x[1][ok]+'».'}else $('#so'+id).hidden=true;total()});
+function comp(ei,ver){EX[ei].it.forEach((x,ii)=>{const id=ei+'-'+ii,inp=$('#in'+id),v=norm(inp.value);
+ // en las frases con dos huecos el alumno escribe la parte central (p. ej. «have never read» o «did you visit»)
+ const ok=x[1].some(a=>{const n=norm(a);return v===n||v===n.replace(/^(have|has|did) you /,'$1 you ')});
+ if(ver){inp.value=x[1][0];inp.className=inp.className.replace(/ ?(si|no)/g,'')+' si';bien[id]=bien[id]||false;$('#so'+id).hidden=true;return}
+ if(!v){inp.className=inp.className.replace(/ ?(si|no)/g,'');return}
+ inp.className=inp.className.replace(/ ?(si|no)/g,'')+(ok?' si':' no');bien[id]=ok;const s=$('#so'+id);s.hidden=ok;if(!ok)s.textContent='Es «'+x[1][0]+'».'});total()}
+document.querySelectorAll('[data-comp]').forEach(b=>b.onclick=()=>comp(+b.dataset.comp,false));
+document.querySelectorAll('[data-ver]').forEach(b=>b.onclick=()=>comp(+b.dataset.ver,true));
+</script>
+</body></html>
