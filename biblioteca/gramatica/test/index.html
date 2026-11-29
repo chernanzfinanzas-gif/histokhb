@@ -95,17 +95,18 @@ function nivel(){const n=NIV[niv],qs=Q.map((q,i)=>[q,i]).filter(([q])=>q.niv===n
 function corregir(qs){const n=NIV[niv];let a=0;$('#corr').dataset.hecho=1;
  qs.forEach(([q,i])=>{const ok=sel[i]===0;if(ok)a++;q.ok=ok;document.querySelectorAll(`[data-i="${i}"]`).forEach(b=>{const j=+b.dataset.j;if(j===0)b.className='si';else if(j===sel[i])b.className='no';else b.className=''})});
  res[n]=a;prog();const sigue=a>=PASA&&niv<NIV.length-1;
- $('.pie').innerHTML=`<b>${a} de 20 en ${n}.</b> ${sigue?'Pasas al siguiente nivel.':a>=PASA?'Has superado todos los niveles.':'Aquí está tu nivel de trabajo.'}<button class="btn" id="sig">${sigue?'Seguir con '+NIV[niv+1]:'Ver mi resultado'}</button>`;
- $('#sig').onclick=()=>{if(sigue){niv++;nivel()}else final()}}
+ const opcional=sigue&&NIV[niv+1]==='C1';
+ $('.pie').innerHTML=`<b>${a} de 20 en ${n}.</b> ${opcional?'Has superado B2: tu punto de partida es C1, el último nivel. Si quieres, comprueba si también lo dominas; si no, ve directo a tu resultado.':sigue?'Pasas al siguiente nivel.':a>=PASA?'Has superado todos los niveles.':'Aquí está tu nivel de trabajo.'}<button class="btn" id="sig">${opcional?'Comprobar C1 (20 preguntas)':sigue?'Seguir con '+NIV[niv+1]:'Ver mi resultado'}</button>${opcional?'<button class="btn sec" id="ya">Ver mi resultado</button>':''}`;
+ $('#sig').onclick=()=>{if(sigue){niv++;nivel()}else final()};if(opcional)$('#ya').onclick=()=>final(true)}
 function titulo(id){const u=PLAN&&PLAN.unidades.find(x=>x.id===id);return u?u.t:id}
 function enlace(id){const g=GR[id];return g&&g.u?`<a href="../${id}/">${esc(titulo(id))}</a>`:esc(titulo(id))}
-function final(){const hechos=NIV.filter(n=>res[n]!==undefined),ult=hechos[hechos.length-1],todo=res[ult]>=PASA;
- const trabajo=todo?'C1':ult,fallos=Q.filter(q=>q.ok===false);
+function final(salta){const hechos=NIV.filter(n=>res[n]!==undefined),ult=hechos[hechos.length-1],todo=!salta&&ult==='C1'&&res[ult]>=PASA;
+ const trabajo=salta?'C1':todo?'C1':ult,fallos=Q.filter(q=>q.ok===false);
  const prim=PLAN?PLAN.unidades.find(u=>u.niv===trabajo&&u.est!=='repaso'):null;
  const repasar=fallos.filter(q=>NIV.indexOf(q.niv)<NIV.indexOf(trabajo)),deTrabajo=fallos.filter(q=>q.niv===trabajo);
  const r={fecha:new Date().toISOString().slice(0,10),nivel:trabajo,todo,res};s('hk_ing_test',r);prog();
- $('#caja').innerHTML=`<div class="res"><p class="aviso" style="margin:0">Tu nivel de trabajo</p><div class="big">${trabajo}</div><h2>${todo?'Has superado el test completo':NOM[trabajo]}</h2>
- <p>${todo?'Dominas la gramática del plan. Te conviene leer y escuchar las historias de C1 y repasar las unidades que hayas fallado.':`Dominas los niveles anteriores y en ${trabajo} todavía tienes cosas que aprender: es el sitio por donde empezar.`}</p>
+ $('#caja').innerHTML=`<div class="res"><p class="aviso" style="margin:0">Tu nivel de trabajo</p><div class="big">${todo?'C1 ✓':trabajo}</div><h2>${todo?'Has superado la gramática del curso':NOM[trabajo]}</h2>
+ <p>${todo?'No necesitas el curso de gramática. Aprovecha las historias para el oído y el vocabulario, que este test no mide, y repasa solo las unidades que hayas fallado.':salta?'Has superado hasta B2. Empieza por las unidades de C1, el último nivel.':`Dominas los niveles anteriores y en ${trabajo} todavía tienes cosas que aprender: es el sitio por donde empezar.`}</p>
  <div class="tabla"><table><tr><th>Nivel</th><th>Aciertos</th></tr>${hechos.map(n=>`<tr><td>${n}</td><td>${res[n]} de 20</td></tr>`).join('')}</table></div>
  ${prim&&!todo?`<p><b>Empieza por:</b> ${enlace(prim.id)} (unidad ${prim.n} del plan).</p>`:''}
  ${repasar.length?`<p><b>Te conviene repasar</b> (fallaste estas preguntas de niveles que ya dominas):</p><ul>${[...new Set(repasar.map(q=>q.u))].map(u=>`<li>${enlace(u)}</li>`).join('')}</ul>`:''}
