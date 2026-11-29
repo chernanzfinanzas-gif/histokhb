@@ -68,7 +68,7 @@ th{background:var(--acento-s);font-weight:700}
 .pie{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:14px}
 .aviso{font-size:14px;color:var(--suave)}
 .res h2{font:600 24px var(--f-tit);margin:0 0 6px}.res .big{font:600 48px/1 var(--f-tit);color:var(--acento)}
-.res ul,.res ol{padding-left:20px}.res ol.err li{margin:10px 0}.res .mal{color:var(--mal);font-weight:700}.res .bien{color:var(--ok);font-weight:700}.res small{color:var(--suave)}.res li{margin:4px 0}.res a{color:var(--acento);font-weight:700}
+.res ul,.res ol{padding-left:20px}.res ol.err li{margin:10px 0}.res h3.errn{font:600 16px var(--f-tit);color:var(--oro);margin:14px 0 2px}.res .mal{color:var(--mal);font-weight:700}.res .bien{color:var(--ok);font-weight:700}.res small{color:var(--suave)}.res li{margin:4px 0}.res a{color:var(--acento);font-weight:700}
 .tabla{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid var(--linea);padding:6px 8px;text-align:left}
 </style>
 <div class="w">
@@ -109,9 +109,7 @@ function final(salta){const hechos=NIV.filter(n=>res[n]!==undefined),ult=hechos[
  <p>${todo?'No necesitas el curso de gramática. Aprovecha las historias para el oído y el vocabulario, que este test no mide, y repasa solo las unidades que hayas fallado.':salta?'Has superado hasta B2. Empieza por las unidades de C1, el último nivel.':`Dominas los niveles anteriores y en ${trabajo} todavía tienes cosas que aprender: es el sitio por donde empezar.`}</p>
  <div class="tabla"><table><tr><th>Nivel</th><th>Aciertos</th></tr>${hechos.map(n=>`<tr><td>${n}</td><td>${res[n]} de 20</td></tr>`).join('')}</table></div>
  ${prim&&!todo?`<p><b>Empieza por:</b> ${enlace(prim.id)} (unidad ${prim.n} del plan).</p>`:''}
- ${todo?(fallos.length?`<p><b>Has pasado la gramática del temario, pero te recomiendo que mires estos puntos:</b></p><ol class="err">${fallos.map(q=>`<li><i>${esc(q.q).replace('___','<b>___</b>')}</i><br>Contestaste <span class="mal">${esc(q.o[q.sel])}</span>; lo correcto es <span class="bien">${esc(q.o[0])}</span>.<br><small>${q.niv} · ${enlace(q.u)}</small></li>`).join('')}</ol>`:'<p><b>No has fallado ninguna pregunta.</b> Enhorabuena.</p>'):''}
- ${!todo&&repasar.length?`<p><b>Te conviene repasar</b> (fallaste estas preguntas de niveles que ya dominas):</p><ul>${[...new Set(repasar.map(q=>q.u))].map(u=>`<li>${enlace(u)}</li>`).join('')}</ul>`:''}
- ${!todo&&deTrabajo.length?`<p><b>En tu nivel, presta atención a:</b></p><ul>${[...new Set(deTrabajo.map(q=>q.u))].map(u=>`<li>${enlace(u)}</li>`).join('')}</ul>`:''}
+ ${fallos.length?`<p><b>${todo?'Has pasado la gramática del temario, pero te recomiendo que mires estos puntos:':'Tus fallos, nivel por nivel:'}</b></p>${NIV.filter(n=>fallos.some(q=>q.niv===n)).map(n=>`<h3 class="errn">De ${n}${todo?'':n===trabajo?' (tu nivel: lo que te toca estudiar)':NIV.indexOf(n)<NIV.indexOf(trabajo)?' (nivel que ya dominas: conviene repasarlo)':''}</h3><ol class="err">${fallos.filter(q=>q.niv===n).map(q=>`<li><i>${esc(q.q).replace('___','<b>___</b>')}</i><br>Contestaste <span class="mal">${esc(q.o[q.sel])}</span>; lo correcto es <span class="bien">${esc(q.o[0])}</span>.<br><small>${enlace(q.u)}</small></li>`).join('')}</ol>`).join('')}`:'<p><b>No has fallado ninguna pregunta.</b> Enhorabuena.</p>'}
  <div class="pie"><button class="btn sec" id="otra">Repetir el test</button></div><p class="aviso">El resultado se guarda en este aparato. Puedes repetir el test cuando quieras para ver si has subido.</p></div>`;
  $('#otra').onclick=()=>{res={};niv=0;orden={};Q.forEach(q=>delete q.ok);nivel()};window.scrollTo(0,0)}
 function inicio(){const r=g('hk_ing_test',null);prog();
