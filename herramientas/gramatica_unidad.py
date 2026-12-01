@@ -27,6 +27,27 @@ for f in sys.argv[1:]:
     ap = ''.join(f'\n <div class="ap"><span class="l">{letras[i]}</span><div>\n  <h3>{a["h"]}</h3>\n  {a["html"]}\n </div></div>\n' for i, a in enumerate(U['apartados']))
     cu = ''.join(f'\n   <li><s>{html.escape(m)}</s> → <span class="bien">{html.escape(b)}</span> {e}</li>' for m, b, e in U['cuidado'])
     sub = f' <span style="font-weight:500;color:var(--suave)">({html.escape(U["sub"])})</span>' if U.get('sub') else ''
+    H = U.get('historia')
+    hist = ''
+    if H:
+        import glob as _g
+        lam = H.get('lam')
+        if not lam:
+            for fj in _g.glob(os.path.join(R, 'datos/fichas-*.json')):
+                Fx = json.load(open(fj, encoding='utf-8'))
+                if H['ficha'] in Fx: lam = Fx[H['ficha']].get('lam'); break
+        img = f'<img src="../../../{lam}" alt="" style="width:100%;border-radius:6px;margin:6px 0 10px">' if lam else ''
+        pq = json.dumps([[q, o, c] for q, o, c in H.get('preguntas', [])], ensure_ascii=False)
+        hist = (f'<section class="pag hist" aria-label="Historia"><h2>Historia · {html.escape(H.get("epoca",""))}</h2>{img}'
+                f'<h3 style="font:600 22px var(--f-tit);margin:0 0 8px">{html.escape(H["titulo"])}</h3>'
+                + ''.join(f'<p class="hp">{html.escape(x)}</p>' for x in H['texto'])
+                + f'<div class="pie-ex"><button type="button" class="btn sec" id="oirH">▶ Escuchar la historia</button>'
+                f'<a class="btn sec" style="text-decoration:none" href="../../../#/f/{H["ficha"]}">Leer más en castellano ›</a></div>'
+                f'<h3 style="font:600 17px var(--f-tit);margin:16px 0 4px">Comprueba que lo has entendido</h3><div id="hq"></div></section>'
+                f'<script>(function(){{const Q={pq};const c=document.getElementById("hq");'
+                f'c.innerHTML=Q.map((q,i)=>`<div class="it"><span class="n">${{i+1}}</span><div class="fr">${{q[0]}}<br><span class="hop">${{q[1].map((o,j)=>`<button type="button" data-hq="${{i}}" data-o="${{j}}">${{o}}</button>`).join("")}}</span></div></div>`).join("");'
+                f'c.querySelectorAll("button").forEach(b=>b.onclick=()=>{{b.parentNode.querySelectorAll("button").forEach(z=>z.className="");b.className=(+b.dataset.o===Q[+b.dataset.hq][2])?"si":"no"}});'
+                f'document.getElementById("oirH").onclick=()=>{{try{{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance([...document.querySelectorAll(".hp")].map(p=>p.textContent).join(" "));u.lang="en-GB";u.rate=.9;speechSynthesis.speak(u)}}catch(e){{}}}}}})()</script>')
     cuerpo = f'''<header class="cab">
  <div class="eti">Inglés con historia · Gramática · {NIV[U["nivel"]]} · Unidad {NUM.get(U["id"], "")}</div>
  <h1>{html.escape(U["titulo"])}{sub}</h1>
@@ -34,6 +55,7 @@ for f in sys.argv[1:]:
 </header>
 
 <main class="libro">
+{hist}
 <section class="pag" aria-label="Explicación">
  <h2>Explicación</h2>
 {ap}
@@ -56,7 +78,7 @@ for f in sys.argv[1:]:
 const EX={json.dumps(U["ejercicios"], ensure_ascii=False)};
 {JS.replace("' de 33 respuestas", f"' de {n} respuestas")}</script>
 </body></html>'''
-    head = re.sub(r'<title>.*?</title>', f'<title>{html.escape(U["titulo"])}</title>', HEAD, count=1)
+    head = re.sub(r'<title>.*?</title>', f'<title>{html.escape(U["titulo"])}</title>', HEAD, count=1).replace('</style>', '.hist{grid-column:1/-1}.hist .hp{max-width:70ch;font-size:17px}.hist img{max-height:340px;object-fit:cover}.hop{display:inline-flex;gap:6px;flex-wrap:wrap;margin:4px 0 0}.hop button{font:inherit;font-size:15px;border:1px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:16px;padding:3px 12px;cursor:pointer}.hop button.si{background:var(--ok-s);border-color:var(--ok);color:var(--ok)}.hop button.no{background:var(--mal-s);border-color:var(--mal);color:var(--mal)}</style>', 1)
     d = os.path.join(R, 'biblioteca/gramatica', U['id']); os.makedirs(d, exist_ok=True)
     open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(head + cuerpo)
     pal = len(re.sub('<[^>]+>', ' ', ap).split())
