@@ -85,6 +85,22 @@ NUMEROS = {
        'Ciencia · ¿Por qué no se cae una bici?': 'equilibrio', 'Ciencia · La marcha corta': 'marchas', 'Sociedad': 'sociedad',
        'Biografía': 'bartali', 'El documento': 'documento', 'Mito o realidad': 'mitos', 'Para saber más': 'saber',
        'Efemérides': 'efemerides', 'Curiosidades': 'curiosidades'}),
+ 7: dict(tema='Un mar que todavía vota', fecha='Marzo de 2027', alt='Portada de Bitácora del Almirante nº 7: Un mar que todavía vota',
+  carta=['Si se colorea un mapa de Alabama según lo que vota cada condado, aparece una media luna que cruza el estado de lado a lado. No la trazó ningún político: la trazó un mar que desapareció hace 66 millones de años. Sobre su fondo blanco se formó una tierra negra; en esa tierra se plantó algodón; para el algodón se llevó allí a cientos de miles de personas esclavizadas; y sus nietos tuvieron que cruzar un puente, en 1965, para poder votar.',
+         'Este número de <b>Bitácora del Almirante</b> baja capa a capa, del fondo del mar a las urnas: la ciencia de la creta y de la tierra negra, el reino del algodón, la Constitución de 1901 que quitó el voto, la marcha de Selma a Montgomery y la vida de Amelia Boynton, la mujer del puente. La tierra pone el escenario; lo que pasa encima lo deciden las personas.',
+         'La misma historia, contada para los más jóvenes, está en <b>Bitácora del Grumete</b>, la revista hermana con Ammo.'],
+  figuras={
+   'plancton': [('b7-mapa', 'Los 18 condados del Black Belt de Alabama, según la Universidad de Alabama, y el camino de la marcha de 1965 por la carretera 80.', 2)],
+   'algodon': [('b7-algodon', 'Una plantación de algodón del Black Belt hacia 1850. Ilustración de la Bitácora.', 2)],
+   'ciencia': [('b7-cretacico', 'El mar que cubría Alabama hace unos 80 millones de años: amonites, mosasaurios y una lluvia de conchas diminutas. Ilustración de la Bitácora.', 2),
+               ('b7-corte', 'La creta del Grupo Selma, el antiguo fondo del mar, asoma a la superficie en una franja: encima se forma la tierra negra. Esquema sin escala.', 8)],
+   'sociedad': [('b7-puente', 'La marcha llega al puente Edmund Pettus, en Selma, el 7 de marzo de 1965. Ilustración de la Bitácora.', 2)],
+   'boynton': [('b7-boynton', 'Amelia Boynton en Selma. Ilustración de la Bitácora; no es un retrato fotográfico.', 2)],
+   'documento': [('b7-1901', 'La convención constituyente de 1901 en el Capitolio de Montgomery. Ilustración de la Bitácora.', 1)]},
+  fichas={}, app={},
+  ids={'Historia · De plancton a papeletas': 'plancton', 'Historia · El reino del algodón': 'algodon', 'Ciencia': 'ciencia',
+       'Sociedad': 'sociedad', 'Biografía': 'boynton', 'El documento': 'documento', 'Mito o realidad': 'mitos', 'Para saber más': 'saber',
+       'Efemérides': 'efemerides', 'Curiosidades': 'curiosidades'}),
 }
 N = NUMEROS[num]
 
