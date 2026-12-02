@@ -67,6 +67,24 @@ NUMEROS = {
        'Ciencia · ¿Por qué hay hielo en los polos?': 'porque', 'Sociedad': 'inuit', 'Biografía': 'castellvi',
        'El documento': 'documento', 'Mito o realidad': 'mitos', 'Para saber más': 'saber', 'Efemérides': 'efemerides',
        'Curiosidades': 'curiosidades'}),
+ 3: dict(tema='La máquina de la libertad', fecha='Enero de 2027', alt='Portada de Bitácora del Almirante nº 3: La máquina de la libertad',
+  carta=['Hace doscientos años, un volcán dejó a media Europa sin verano y sin avena para los caballos, y a un barón alemán se le ocurrió una máquina de madera para moverse sin ellos. De aquella idea nació la bicicleta: el vehículo más sencillo, más barato y más libre que hemos inventado.',
+         'Este tercer número de <b>Bitácora del Almirante</b> pedalea con ella: de la draisiana al neumático de Dunlop, de los talleres de bicis que acabaron fabricando coches —Peugeot, Opel, Rover, Škoda— a la ciencia de por qué no se cae y por qué cuesta menos subir con el plato pequeño; las mujeres que se pusieron bombachos para ser libres y el campeón que escondía papeles en el cuadro de su bici. Además, Susan B. Anthony en 1896, los mitos que conviene desmontar y dónde seguir leyendo.',
+         'La misma historia, contada para los más jóvenes, está en <b>Bitácora del Grumete</b>, la revista hermana con Ammo.'],
+  figuras={
+   'caballo': [('b3-caballo', 'Karl Drais y su «máquina de correr» por una avenida de Mannheim, en el verano de 1817. Ilustración de la Bitácora.', 3)],
+   'coche': [('b3-taller', 'Un taller de bicicletas hacia 1895: al fondo, el primer automóvil a medio montar. Ilustración de la Bitácora.', 3)],
+   'equilibrio': [('b3-equilibrio', 'De perfil, la rueda delantera toca el suelo detrás de donde cae el eje de la dirección (el «avance»); desde atrás, al inclinarse la bici, la rueda gira hacia el lado de la caída.', 4)],
+   'marchas': [('b3-marchas', 'Las dos marchas extremas en la misma cuesta del 8 %: lo que se gana en fuerza se paga en recorrido.', 6)],
+   'sociedad': [('b3-mujeres', 'Un domingo de 1895: ciclistas con falda y con bombachos, y un caballero escandalizado. Ilustración de la Bitácora.', 3),
+                ('b3-annie', 'Annie Londonderry, en una recreación: zarpó con su bici hacia Europa a finales de 1894.', 9)],
+   'bartali': [('b3-bartali', 'Un ciclista solitario por las carreteras de la Toscana, otoño de 1943. Ilustración de la Bitácora; no es un retrato.', 4)],
+   'curiosidades': [('b3-forja', 'Eugène Christophe arregla su horquilla en la forja de Sainte-Marie-de-Campan, Tour de 1913, vigilado por los comisarios.', 3)]},
+  fichas={}, app={},
+  ids={'Historia · Un caballo que no come': 'caballo', 'Historia · De la bici al coche': 'coche',
+       'Ciencia · ¿Por qué no se cae una bici?': 'equilibrio', 'Ciencia · La marcha corta': 'marchas', 'Sociedad': 'sociedad',
+       'Biografía': 'bartali', 'El documento': 'documento', 'Mito o realidad': 'mitos', 'Para saber más': 'saber',
+       'Efemérides': 'efemerides', 'Curiosidades': 'curiosidades'}),
 }
 N = NUMEROS[num]
 
