@@ -1,0 +1,63 @@
+{
+ "id": "simple-vs-continuo",
+ "nivel": "A1",
+ "titulo": "Presente simple o presente continuo",
+ "sub": "I work / I am working",
+ "intro": "Ya conoces los dos presentes. Ahora toca elegir entre ellos, que es donde más se equivocan los españoles, porque en castellano «trabajo» sirve para las dos cosas. La pregunta clave es: ¿es algo habitual o algo que está pasando ahora? Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {"h": "Habitual o ahora mismo",
+   "html": "<div class=\"tabla\"><table><tr><th>Presente simple</th><th>Presente continuo</th></tr><tr><td>Lo habitual, lo que se repite, lo que siempre es verdad.</td><td>Lo que está pasando ahora o estos días.</td></tr><tr><td><i>I <b>work</b> in a museum.</i><br>Trabajo en un museo (es mi trabajo).</td><td><i>I<b>'m working</b> at home today.</i><br>Hoy estoy trabajando en casa.</td></tr><tr><td><i>It <b>rains</b> a lot in Galicia.</i></td><td><i>Look! It<b>'s raining</b>.</i></td></tr><tr><td>every day, usually, always, on Mondays</td><td>now, at the moment, today, this week, look!</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">She usually <b class=\"v\">walks</b> to work, but today she<b class=\"v\">'s taking</b> the bus.</span></li><li><span class=\"en\">My father <b class=\"v\">teaches</b> history. At the moment he<b class=\"v\">'s writing</b> a book.</span></li></ul>"},
+  {"h": "Permanente o temporal",
+   "html": "<p>El presente simple sirve para lo <b>permanente</b>; el continuo, para lo <b>temporal</b>, aunque dure semanas.</p><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">live</b> in Seville.</span> <span class=\"es\">Vivo en Sevilla (es mi casa).</span></li><li><span class=\"en\">I<b class=\"v\">'m living</b> with my sister until I find a flat.</span> <span class=\"es\">Estoy viviendo con mi hermana (de momento).</span></li></ul>"},
+  {"h": "Verbos que no van en -ing",
+   "html": "<p>Algunos verbos describen <b>estados</b>, no acciones: lo que piensas, sientes, sabes o tienes. Estos verbos casi nunca van en presente continuo, aunque hablemos de ahora mismo.</p><div class=\"tabla\"><table><tr><th>Tipo</th><th>Verbos</th></tr><tr><td>Pensar y saber</td><td>know, understand, believe, remember, forget, mean</td></tr><tr><td>Gustos y deseos</td><td>like, love, hate, want, need, prefer</td></tr><tr><td>Tener y ser</td><td>have (= poseer), own, belong, cost</td></tr><tr><td>Sentidos</td><td>see, hear, smell, taste (cuando no lo haces a propósito)</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">understand</b> now.</span> <span class=\"es\">(no <s>I'm understanding</s>)</span></li><li><span class=\"en\">Do you <b class=\"v\">know</b> the answer?</span></li><li><span class=\"en\">This book <b class=\"v\">belongs</b> to the library.</span></li></ul><div class=\"nota\">Cuidado con <i>have</i>: si es «poseer», va en simple (<i>I have a car</i>); si es una acción, puede ir en continuo (<i>I'm having lunch</i>, «estoy comiendo»). En B1 hay una unidad entera sobre estos verbos.</div>"},
+  {"h": "Preguntas: dos sentidos distintos",
+   "html": "<p>La misma pregunta cambia de sentido según el tiempo:</p><ul class=\"ej\" data-voz><li><span class=\"en\">What <b class=\"v\">do</b> you <b class=\"v\">do</b>?</span> <span class=\"es\">¿A qué te dedicas?</span></li><li><span class=\"en\">What <b class=\"v\">are</b> you <b class=\"v\">doing</b>?</span> <span class=\"es\">¿Qué estás haciendo?</span></li></ul><p>Si alguien te pregunta <i>What do you do?</i> no espera que le digas lo que haces en este momento, sino tu profesión: <i>I'm a nurse</i>.</p>"}
+ ],
+ "cuidado": [
+  ["I'm working in a bank since 2010.", "I've worked in a bank since 2010.", "Con «desde» no vale ninguno de los dos presentes: es present perfect (lo verás en B1)."],
+  ["Listen! She sings.", "Listen! She's singing.", "Ahora mismo: continuo."],
+  ["I'm knowing the answer.", "I know the answer.", "<i>Know</i> es un verbo de estado."],
+  ["What are you doing? — I'm a teacher.", "What do you do? — I'm a teacher.", "La profesión se pregunta con presente simple."],
+  ["Every day I'm getting up at seven.", "Every day I get up at seven.", "Lo que se repite va en simple."]
+ ],
+ "ejercicios": [
+  {"t": "1. Elige el tiempo correcto", "i": "¿Habitual o ahora?", "tipo": "elige", "it": [
+   ["Look! The museum ___ its doors.", ["is opening", "opens"], 0],
+   ["The museum ___ at ten every day.", ["opens", "is opening"], 0],
+   ["I ___ to the radio. Please be quiet.", ["'m listening", "listen"], 0],
+   ["She ___ coffee in the morning.", ["usually drinks", "is usually drinking"], 0],
+   ["Why ___ you ___ a coat? It's hot!", ["are … wearing", "do … wear"], 0],
+   ["Water ___ at 0 degrees.", ["freezes", "is freezing"], 0],
+   ["My brother ___ in Berlin this year.", ["is studying", "studies"], 0],
+   ["___ you ___ what I mean?", ["Do … understand", "Are … understanding"], 0]]},
+  {"t": "2. Completa con el verbo", "i": "Presente simple o continuo.", "tipo": "escribe", "it": [
+   ["I ___ (want) a cup of tea.", ["want"]],
+   ["Shh! The baby ___ (sleep).", ["is sleeping", "'s sleeping"]],
+   ["We ___ (go) to the beach every summer.", ["go"]],
+   ["Hurry up! Everybody ___ (wait) for you.", ["is waiting", "'s waiting"]],
+   ["This bag ___ (belong) to my mother.", ["belongs"]],
+   ["It often ___ (snow) in the mountains.", ["snows"]]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["I'm liking this film.", 1, "I like this film."],
+   ["She's having a shower at the moment.", 0, "Correcta."],
+   ["What do you do? — I'm a pilot.", 0, "Correcta."],
+   ["Look! It snows!", 1, "Look! It's snowing!"],
+   ["He is usually going to work by car.", 1, "He usually goes to work by car."]]}
+ ],
+ "historia": {
+  "titulo": "On the Way of Saint James",
+  "epoca": "Actualidad",
+  "ficha": "med2-11",
+  "texto": [
+   "Every year, hundreds of thousands of people walk the Way of Saint James, the Camino de Santiago. Most pilgrims walk the last hundred kilometres, from Sarria to Santiago de Compostela. People usually walk between twenty and thirty kilometres a day, and they sleep in simple hostels called albergues.",
+   "Today is a special day for Marta. She is walking the last kilometres of her Camino. It is raining a little, but she doesn't care. She is thinking about the people she met on the way: a German student, two Italian brothers, an old man from Korea.",
+   "Now she is arriving in the square in front of the cathedral. Some pilgrims are crying, others are laughing and taking photos. Marta is smiling. She knows she will come back."
+  ],
+  "preguntas": [
+   ["Where do most pilgrims start the last hundred kilometres?", ["In Sarria", "In Madrid", "In León"], 0],
+   ["What is the weather like today?", ["It is raining a little", "It is very hot", "It is snowing"], 0],
+   ["What is Marta doing in the square?", ["She is smiling", "She is crying", "She is sleeping"], 0]
+  ]
+ }
+}

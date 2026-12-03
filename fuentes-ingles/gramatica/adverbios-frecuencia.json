@@ -1,0 +1,277 @@
+{
+ "id": "adverbios-frecuencia",
+ "nivel": "A1",
+ "titulo": "Adverbios de frecuencia",
+ "sub": "always, usually, often, sometimes, never",
+ "intro": "Sirven para decir cada cuánto pasa algo, y van casi siempre con el presente simple. Lo difícil no es aprenderlos, sino <b>dónde se colocan</b> en la frase, que no es donde los pondríamos en castellano. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "De siempre a nunca",
+   "html": "<p>Estos son los más usados, ordenados de más a menos:</p><div class=\"tabla\"><table><tr><th>Adverbio</th><th>En castellano</th><th>Más o menos</th></tr><tr><td><b>always</b></td><td>siempre</td><td>100 %</td></tr><tr><td><b>usually</b></td><td>normalmente, por lo general</td><td>80 %</td></tr><tr><td><b>often</b></td><td>a menudo</td><td>60 %</td></tr><tr><td><b>sometimes</b></td><td>a veces</td><td>40 %</td></tr><tr><td><b>rarely / hardly ever</b></td><td>casi nunca</td><td>10 %</td></tr><tr><td><b>never</b></td><td>nunca</td><td>0 %</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">always</b> have breakfast at home.</span></li><li><span class=\"en\">We <b class=\"v\">sometimes</b> eat out on Saturdays.</span></li><li><span class=\"en\">She <b class=\"v\">never</b> drinks coffee.</span></li></ul>"
+  },
+  {
+   "h": "Dónde van: delante del verbo",
+   "html": "<p>Con casi todos los verbos, el adverbio va <b>entre el sujeto y el verbo</b>. Nunca entre el verbo y lo que viene detrás.</p><ul class=\"ej\" data-voz><li><span class=\"en\">My father <b class=\"v\">usually reads</b> the newspaper.</span> <span class=\"es\">(no <s>reads usually the newspaper</s>)</span></li><li><span class=\"en\">They <b class=\"v\">often visit</b> museums.</span></li></ul><p>Por eso <i>I like very much this film</i> o <i>I drink always tea</i> suenan mal en inglés: el adverbio no puede separar el verbo de su complemento.</p>"
+  },
+  {
+   "h": "Pero detrás de to be",
+   "html": "<p>Con el verbo <b>to be</b> (<i>am, is, are</i>) es al revés: el adverbio va <b>detrás</b>.</p><ul class=\"ej\" data-voz><li><span class=\"en\">He <b class=\"v\">is always</b> late.</span> <span class=\"es\">Siempre llega tarde.</span></li><li><span class=\"en\">The museum <b class=\"v\">is often</b> full in summer.</span></li><li><span class=\"en\">I<b class=\"v\">'m never</b> tired in the morning.</span></li></ul><div class=\"nota\">Regla rápida: <b>delante</b> de los verbos normales, <b>detrás</b> de <i>am, is, are</i>.</div>"
+  },
+  {
+   "h": "En negativas y preguntas",
+   "html": "<p>En las negativas, el adverbio va detrás de <i>don't / doesn't</i>; en las preguntas, detrás del sujeto.</p><ul class=\"ej\" data-voz><li><span class=\"en\">I don't <b class=\"v\">usually</b> watch TV.</span> <span class=\"es\">No suelo ver la tele.</span></li><li><span class=\"en\">Do you <b class=\"v\">often</b> go to the cinema?</span></li><li><span class=\"en\">Is she <b class=\"v\">always</b> so happy?</span></li></ul><p><b>Never</b> ya es negativo: no se junta con <i>don't</i>. Se dice <i>I never eat meat</i>, no <s>I don't never eat meat</s>. Para preguntar por la frecuencia se usa <b>How often…?</b>: <i>How often do you go to the gym?</i> — <i>Twice a week.</i></p>"
+  },
+  {
+   "h": "Expresiones con every, once, twice",
+   "html": "<p>Para ser más exactos se usan expresiones que van <b>al final de la frase</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I go swimming <b class=\"v\">every day</b>.</span></li><li><span class=\"en\">We go to the dentist <b class=\"v\">once a year</b>.</span> <span class=\"es\">una vez al año</span></li><li><span class=\"en\">She calls her mother <b class=\"v\">twice a week</b>.</span> <span class=\"es\">dos veces a la semana</span></li><li><span class=\"en\">The bus comes <b class=\"v\">every ten minutes</b>.</span></li></ul><p><i>Once</i> (una vez) y <i>twice</i> (dos veces) son especiales; a partir de tres se dice <i>three times, four times…</i></p><p><b>Sometimes</b> y <b>usually</b> también pueden ir al principio, para dar énfasis: <i>Sometimes I walk to work.</i></p>"
+  }
+ ],
+ "cuidado": [
+  [
+   "I drink always coffee.",
+   "I always drink coffee.",
+   "Delante del verbo, no detrás."
+  ],
+  [
+   "He always is late.",
+   "He is always late.",
+   "Con <i>to be</i>, el adverbio va detrás."
+  ],
+  [
+   "I don't never watch TV.",
+   "I never watch TV.",
+   "<i>Never</i> ya es negativo."
+  ],
+  [
+   "Two times a week.",
+   "Twice a week.",
+   "Una y dos veces tienen palabra propia: <i>once, twice</i>."
+  ],
+  [
+   "How many often do you go?",
+   "How often do you go?",
+   "Para la frecuencia, <i>How often</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. ¿Dónde va el adverbio?",
+   "i": "Elige la frase correcta.",
+   "tipo": "elige",
+   "it": [
+    [
+     "(always)",
+     [
+      "I always get up early.",
+      "I get up always early.",
+      "Always I get up early always."
+     ],
+     0
+    ],
+    [
+     "(usually)",
+     [
+      "She is usually tired.",
+      "She usually is tired.",
+      "She is tired usually always."
+     ],
+     0
+    ],
+    [
+     "(never)",
+     [
+      "We never eat meat.",
+      "We eat never meat.",
+      "We don't never eat meat."
+     ],
+     0
+    ],
+    [
+     "(often)",
+     [
+      "Do you often go out?",
+      "Do often you go out?",
+      "Often do you go out?"
+     ],
+     0
+    ],
+    [
+     "(sometimes)",
+     [
+      "They are sometimes late.",
+      "They sometimes are late.",
+      "They are late sometimes always."
+     ],
+     0
+    ],
+    [
+     "(usually)",
+     [
+      "I don't usually drink tea.",
+      "I usually don't drinks tea.",
+      "I don't drink usually tea."
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. ¿Cuánto es?",
+   "i": "Elige el adverbio que corresponde.",
+   "tipo": "elige",
+   "it": [
+    [
+     "100 % → I ___ brush my teeth before bed.",
+     [
+      "always",
+      "often",
+      "sometimes"
+     ],
+     0
+    ],
+    [
+     "0 % → He ___ eats fish.",
+     [
+      "never",
+      "rarely",
+      "sometimes"
+     ],
+     0
+    ],
+    [
+     "40 % → We ___ go to the beach in winter.",
+     [
+      "sometimes",
+      "always",
+      "never"
+     ],
+     0
+    ],
+    [
+     "80 % → She ___ walks to work.",
+     [
+      "usually",
+      "never",
+      "rarely"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "3. Completa",
+   "i": "Escribe la palabra que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "How ___ do you visit your parents?",
+     [
+      "often"
+     ]
+    ],
+    [
+     "I go to the gym ___ a week. (dos veces)",
+     [
+      "twice"
+     ]
+    ],
+    [
+     "We go on holiday ___ a year. (una vez)",
+     [
+      "once"
+     ]
+    ],
+    [
+     "The train leaves ___ hour. (cada)",
+     [
+      "every"
+     ]
+    ],
+    [
+     "She calls me three ___ a day.",
+     [
+      "times"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "4. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "I play often tennis.",
+     1,
+     "I often play tennis."
+    ],
+    [
+     "He is never at home on Sundays.",
+     0,
+     "Correcta."
+    ],
+    [
+     "She always is happy.",
+     1,
+     "She is always happy."
+    ],
+    [
+     "We don't usually work on Saturdays.",
+     0,
+     "Correcta."
+    ],
+    [
+     "I go to the cinema two times a month.",
+     1,
+     "I go to the cinema twice a month."
+    ],
+    [
+     "They don't never eat out.",
+     1,
+     "They never eat out."
+    ]
+   ]
+  }
+ ],
+ "historia": {
+  "titulo": "Christmas in Spain",
+  "epoca": "Actualidad",
+  "ficha": "con-1808-es",
+  "texto": [
+   "In Spain, Christmas always starts with a lottery. The big draw is on 22 December, and many people watch it on TV. Children from a school in Madrid sing the numbers and the prizes. Families and friends often share a ticket, so they usually win together, or lose together!",
+   "The lottery is very old. The first Christmas draw was in 1812, in Cádiz, during the war against Napoleon.",
+   "On 24 December, families usually have a big dinner. On New Year's Eve, people eat twelve grapes at midnight, one with each bell. It isn't easy, and somebody always laughs!",
+   "Spanish children don't usually wait for Father Christmas. They wait for the Three Kings, who bring presents on the night of 5 January. Children sometimes leave water and food for the kings' camels."
+  ],
+  "preguntas": [
+   [
+    "When is the big Christmas lottery draw?",
+    [
+     "On 22 December",
+     "On 24 December",
+     "On 5 January"
+    ],
+    0
+   ],
+   [
+    "Where was the first Christmas draw?",
+    [
+     "In Cádiz",
+     "In Madrid",
+     "In Seville"
+    ],
+    0
+   ],
+   [
+    "Who brings presents to most Spanish children?",
+    [
+     "The Three Kings",
+     "Father Christmas",
+     "Their teachers"
+    ],
+    0
+   ]
+  ],
+  "lam": "img/laminas/ing-navidad.webp"
+ }
+}

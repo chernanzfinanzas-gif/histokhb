@@ -1,0 +1,70 @@
+{
+ "id": "presente-continuo",
+ "nivel": "A1",
+ "titulo": "El presente continuo",
+ "sub": "I am working, she is reading",
+ "intro": "Es el tiempo de lo que está pasando <b>ahora mismo</b>, mientras hablas. En castellano equivale a «estoy trabajando», «está lloviendo». Se forma con el verbo <i>to be</i> que ya conoces y el verbo con <b>-ing</b>. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {"h": "La forma: am / is / are + -ing",
+   "html": "<p>Se usa el presente de <i>to be</i> (con sus contracciones) y el verbo principal terminado en <b>-ing</b>.</p><div class=\"tabla\"><table><tr><th>Persona</th><th>Afirmativa</th><th>Negativa</th><th>Pregunta</th></tr><tr><td>I</td><td>I'm working</td><td>I'm not working</td><td>Am I working?</td></tr><tr><td>he / she / it</td><td>she's working</td><td>she isn't working</td><td>Is she working?</td></tr><tr><td>we / you / they</td><td>they're working</td><td>they aren't working</td><td>Are they working?</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">I<b class=\"v\">'m reading</b> a book about Rome.</span> <span class=\"es\">Estoy leyendo un libro sobre Roma.</span></li><li><span class=\"en\">It<b class=\"v\">'s raining</b>.</span> <span class=\"es\">Está lloviendo.</span></li><li><span class=\"en\"><b class=\"v\">Are</b> you <b class=\"v\">listening</b>?</span> <span class=\"es\">¿Me estás escuchando?</span></li></ul><p>No se puede quitar <i>to be</i>: se dice <i>she is working</i>, nunca <s>she working</s>.</p>"},
+  {"h": "Cómo se escribe el -ing",
+   "html": "<p>Casi siempre se añade <b>-ing</b> sin más: <i>read → reading, go → going, play → playing</i>. Hay tres casos especiales:</p><div class=\"tabla\"><table><tr><th>Si el verbo termina en…</th><th>se hace así</th><th>Ejemplos</th></tr><tr><td>-e muda</td><td>se quita la -e</td><td>write → writ<b>ing</b> · make → mak<b>ing</b> · live → liv<b>ing</b></td></tr><tr><td>una vocal + una consonante, en sílaba fuerte</td><td>se dobla la consonante</td><td>sit → sit<b>ting</b> · run → run<b>ning</b> · stop → stop<b>ping</b></td></tr><tr><td>-ie</td><td>-ie pasa a -y</td><td>die → d<b>ying</b> · lie → l<b>ying</b></td></tr></table></div><div class=\"nota\">La -e no se quita si suena: <i>see → seeing, agree → agreeing</i>. Y la -w, -x, -y no se doblan: <i>snow → snowing, fix → fixing</i>.</div>"},
+  {"h": "Cuándo se usa: ahora mismo",
+   "html": "<p>Lo más importante: algo que está ocurriendo en este momento, que ha empezado y todavía no ha terminado. Suele ir con <i>now, right now, at the moment, look!, listen!</i></p><ul class=\"ej\" data-voz><li><span class=\"en\">Look! The archaeologists <b class=\"v\">are opening</b> the tomb.</span></li><li><span class=\"en\">Please be quiet. The baby<b class=\"v\">'s sleeping</b>.</span></li><li><span class=\"en\">Where's Ana? — She<b class=\"v\">'s having</b> a shower.</span></li></ul>"},
+  {"h": "También: estos días, en esta época",
+   "html": "<p>Se usa para algo que está pasando <b>en un periodo alrededor de ahora</b>, aunque no sea en este preciso momento: <i>this week, this month, these days, at the moment</i>.</p><ul class=\"ej\" data-voz><li><span class=\"en\">I<b class=\"v\">'m reading</b> a novel about the Romans.</span> <span class=\"es\">(estos días, no necesariamente ahora)</span></li><li><span class=\"en\">My brother <b class=\"v\">is working</b> in London this year.</span></li></ul><p>Y para cambios que se están produciendo: <i>The climate <b>is getting</b> warmer. Prices <b>are rising</b>.</i></p>"},
+  {"h": "Planes ya decididos",
+   "html": "<p>Con una expresión de futuro, sirve también para planes que ya están organizados, como en castellano «mañana me voy a Roma».</p><ul class=\"ej\" data-voz><li><span class=\"en\">We<b class=\"v\">'re visiting</b> the Alhambra on Saturday.</span></li><li><span class=\"en\">What <b class=\"v\">are</b> you <b class=\"v\">doing</b> tonight?</span> <span class=\"es\">¿Qué haces esta noche?</span></li></ul><div class=\"nota\">El futuro lo veremos con calma en A2. De momento basta con reconocerlo.</div>"}
+ ],
+ "cuidado": [
+  ["She working now.", "She is working now.", "Hace falta <i>to be</i>: <i>is</i>."],
+  ["I am write a letter.", "I am writing a letter.", "El verbo va en <i>-ing</i>."],
+  ["Look! It rains.", "Look! It's raining.", "Lo que pasa ahora mismo va en presente continuo."],
+  ["We are siting here.", "We are sitting here.", "Una vocal + una consonante: se dobla (<i>sit → sitting</i>)."],
+  ["Are you understanding?", "Do you understand?", "Algunos verbos no van en -ing (lo vemos en la unidad siguiente)."]
+ ],
+ "ejercicios": [
+  {"t": "1. Escribe la forma -ing", "i": "Cuidado con la ortografía.", "tipo": "escribe", "it": [
+   ["write → ___", ["writing"]],
+   ["run → ___", ["running"]],
+   ["play → ___", ["playing"]],
+   ["make → ___", ["making"]],
+   ["swim → ___", ["swimming"]],
+   ["see → ___", ["seeing"]],
+   ["lie → ___", ["lying"]]]},
+  {"t": "2. Completa con am, is o are y el verbo", "i": "Escribe las dos palabras.", "tipo": "escribe", "it": [
+   ["Listen! Someone ___ (sing).", ["is singing", "'s singing"]],
+   ["I ___ (wait) for the bus.", ["am waiting", "'m waiting"]],
+   ["The children ___ (play) in the garden.", ["are playing", "'re playing"]],
+   ["My father ___ (cook) dinner now.", ["is cooking", "'s cooking"]],
+   ["We ___ (watch) a film about Napoleon.", ["are watching", "'re watching"]]]},
+  {"t": "3. Negativas y preguntas", "i": "Elige la frase correcta.", "tipo": "elige", "it": [
+   ["(she / not / work)", ["She isn't working today.", "She doesn't working today.", "She not working today."], 0],
+   ["(you / listen?)", ["Are you listening?", "Do you listening?", "You are listening?"], 0],
+   ["(they / not / sleep)", ["They aren't sleeping.", "They don't sleeping.", "They isn't sleeping."], 0],
+   ["(what / he / do?)", ["What is he doing?", "What he is doing?", "What does he doing?"], 0],
+   ["(it / rain?)", ["Is it raining?", "Does it raining?", "Is raining?"], 0]]},
+  {"t": "4. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["I am studing English.", 1, "I am studying English."],
+   ["They are having lunch at the moment.", 0, "Correcta."],
+   ["He reading a newspaper.", 1, "He is reading a newspaper."],
+   ["Look! The bus is coming.", 0, "Correcta."],
+   ["We are stoping here.", 1, "We are stopping here."]]}
+ ],
+ "historia": {
+  "titulo": "Life on the space station",
+  "epoca": "Actualidad",
+  "ficha": "con4-15",
+  "texto": [
+   "Right now, as you are reading this, a group of astronauts is living about 400 kilometres above your head. They are on the International Space Station, and it is moving very fast: it goes around the Earth in about an hour and a half.",
+   "What are the astronauts doing at this moment? One astronaut is checking an experiment with plants. Another is doing exercise on a special bicycle, because muscles get weak in space. Two others are talking to scientists on Earth.",
+   "They aren't sleeping in beds. When they sleep, they are inside sleeping bags on the wall. And they aren't eating with plates: food floats!",
+   "Look out of the window: the astronauts are seeing a sunrise. They see about sixteen every day."
+  ],
+  "preguntas": [
+   ["How long does the station take to go around the Earth?", ["About an hour and a half", "About a day", "About a week"], 0],
+   ["Why does one astronaut do exercise?", ["Because muscles get weak in space", "Because it's fun", "Because it's cold"], 0],
+   ["How many sunrises do the astronauts see every day?", ["About sixteen", "One", "About sixty"], 0]
+  ]
+ }
+}

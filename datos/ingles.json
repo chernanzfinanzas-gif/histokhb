@@ -6422,12 +6422,12 @@
   }
  ],
  "gram": {
-  "presente-simple": {
+  "presente-simple": {"u": "2030-01-01", 
    "n": "easy",
    "t": "El presente simple para hechos y costumbres",
    "r": "the word comes from Latin; cows give milk"
   },
-  "presente-continuo": {
+  "presente-continuo": {"u": "2030-01-01", 
    "n": "easy",
    "t": "El presente continuo: lo que pasa ahora",
    "r": "the doctor is waiting"
@@ -6512,7 +6512,7 @@
    "r": "bigger, the biggest, more important",
    "ex": "Para comparar dos cosas, los adjetivos cortos añaden <b>-er</b> y van con <b>than</b>: <i>bigger than</i>, <i>faster than</i>. Los largos llevan <b>more</b>: <i>more dangerous than</i>. Para decir «el más» se usa <b>the</b> + <b>-est</b> o <b>the most</b>: <i>the biggest ship</i>, <i>the most famous battle</i>. Irregulares: <i>good → better → the best</i>, <i>bad → worse → the worst</i>."
   },
-  "adverbios-frecuencia": {
+  "adverbios-frecuencia": {"u": "2030-01-01", 
    "n": "easy",
    "t": "Adverbios de frecuencia",
    "r": "always, often, never"

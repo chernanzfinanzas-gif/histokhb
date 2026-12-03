@@ -95,10 +95,21 @@ jobs:
 
       - name: Copiar al hosting (solo lo que ha cambiado)
         run: |
+          # Desde el 2-dic-2026 el hosting no deja cambiar los permisos de la carpeta raíz www/.
+          # Ese aviso (código 23) no impide copiar los ficheros: se acepta SOLO si es el único error.
+          set +e
           rsync -rlt --omit-dir-times --compress --chmod=D755,F644 \
             --exclude '.git' --exclude '.github' \
             --info=stats2 \
-            ./ historiatotal@hl1708.dinaserver.com:www/
+            ./ historiatotal@hl1708.dinaserver.com:www/ 2>/tmp/rsync.err
+          rc=$?
+          set -e
+          cat /tmp/rsync.err
+          if [ $rc -eq 23 ] && ! grep -v -e 'failed to modify permissions on "/home/historiatotal/www/\."' -e 'some files/attrs were not transferred' -e 'post-quantum' -e 'store now, decrypt later' -e 'openssh.com/pq.html' /tmp/rsync.err | grep -q .; then
+            echo "::warning::El hosting no deja cambiar los permisos de www/ (aviso conocido); los ficheros se han copiado"
+          elif [ $rc -ne 0 ]; then
+            exit $rc
+          fi
 
       - name: Borrar del hosting los ficheros retirados (herramientas/retirados.txt)
         run: |
