@@ -7,6 +7,7 @@ en qué segundo empieza cada frase (la app resalta la frase que suena y deja oí
 Sale audio/en-<tema>-<nivel>.mp3 a 96 kbps (a 48 se pierden las consonantes finales y las sibilantes).
 
 Uso:  GEMINI_API_KEY_FILE=/ruta/aistudio.txt python3 herramientas/voces_ingles.py balmis [otro…]
+      ... voces_ingles.py unidades have-got,was-were   (historias de las unidades de gramática → audio/en-u-<id>.mp3)
       NIVELES=easy,hard ...  (solo esos niveles)
 Después: python3 herramientas/medios.py subir audio/en-<tema>-*.mp3   (y git checkout datos/sincro.json)
 """
@@ -113,8 +114,31 @@ def graba(tema, k, nv, voz, acento, clave):
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', w, '-ac', '1', '-b:a', '96k', os.path.join(REPO, out)], check=True)
     return {'audio': out, 's': round(D), 't': t}
 
+def frases_parrafo(p):
+    """Frases de un párrafo de las historias de las unidades (la página las resalta con estos mismos cortes)."""
+    return [f for f in re.split(r'(?<=[.!?])\s+(?=[A-Z"“])', p.strip()) if f]
+
+def unidades(ids, clave):
+    """Historias de las unidades de gramática (fuentes-ingles/gramatica/<id>.json): audio/en-u-<id>.mp3.
+    Misma grabación que los temas; el nivel de lectura sale del nivel de la unidad y la voz alterna con su número."""
+    K = {'A1': 'easy', 'A2': 'easy', 'B1': 'medium', 'B2': 'hard', 'C1': 'hard'}
+    NUM = {u['id']: u['n'] for u in json.load(open(os.path.join(REPO, 'datos', 'ingles-plan.json'), encoding='utf-8'))['unidades']}
+    hechos = 0
+    for uid in ids:
+        f = os.path.join(REPO, 'fuentes-ingles', 'gramatica', uid + '.json'); U = json.load(open(f, encoding='utf-8')); H = U['historia']
+        voz, acento = H.get('voz') or VOCES_EN[NUM.get(uid, 0) % len(VOCES_EN)][0], H.get('acento') or VOCES_EN[NUM.get(uid, 0) % len(VOCES_EN)][1]
+        fr = [x for p in H['texto'] for x in frases_parrafo(p)]
+        r = graba('u-' + uid, K[U['nivel']], {'fr': [[x, ''] for x in fr]}, voz, acento, clave)
+        if r:
+            os.replace(os.path.join(REPO, r['audio']), os.path.join(REPO, f'audio/en-u-{uid}.mp3')); r['audio'] = f'audio/en-u-{uid}.mp3'
+            H.update(r, voz=voz, acento=acento); json.dump(U, open(f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+            hechos += 1; print('OK', uid, r['s'], 's', voz, acento, flush=True)
+        else: print('FALTA', uid, flush=True)
+    print('FIN', hechos)
+
 if __name__ == '__main__':
     clave = V._clave(); assert clave, 'falta GEMINI_API_KEY_FILE'
+    if sys.argv[1] == 'unidades': unidades(sys.argv[2].split(','), clave); sys.exit()
     p = os.path.join(REPO, 'datos', 'ingles.json'); I = json.load(open(p, encoding='utf-8'))
     niv = (os.environ.get('NIVELES') or 'easy,medium,hard').split(',')
     temas = {t['id']: (i, t) for i, t in enumerate(I['temas'])}
