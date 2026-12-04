@@ -225,9 +225,12 @@ def genera(cod,nivel,html_,voz,kbps,cabecera=None):
     lst=os.path.join(TMP,f'{cod}-{nivel}.txt'); open(lst,'w').write(''.join(f"file '{os.path.basename(w)}'\n"+("file 'sil.wav'\n" if j<len(wavs)-1 else '') for j,w in enumerate(wavs)))
     out=os.path.join(REPO,'audio',f'{cod}-{nivel}.mp3'); os.makedirs(os.path.dirname(out),exist_ok=True)
     subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',lst,'-ac','1','-b:a',kbps,out],check=True,cwd=TMP)
+    if LENGUA=='inglés':   # Gemini mete a veces silencios de 6 s o más: se acortan a 0,8 s en vez de repetir (y pagar) la grabación
+        t2=out+'.tmp.mp3'; subprocess.run(['ffmpeg','-v','error','-y','-i',out,'-af','silenceremove=stop_periods=-1:stop_duration=1.2:stop_threshold=-40dB:stop_silence=0.8','-ac','1','-b:a',kbps,t2],check=True); os.replace(t2,out)
     dur=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',out],capture_output=True,text=True).stdout)
     import silabas as S
     v=sum(S.silabas(p) for p in ps)/max(dur,1)
+    if LENGUA=='inglés': v=sum(len(p.split()) for p in ps)/max(dur,1)*7/4   # en inglés: palabras/s (más de 4 = cortado)
     if v>7:   # Gemini a veces corta la grabación a medias (pasó con Lutero, 2-nov-2026): demasiadas sílabas para tan poco audio
         print(f'ERR: audio incompleto ({v:.1f} sílabas/s), no se acepta:',out); os.remove(out)
         for w in set(wavs+orig):
