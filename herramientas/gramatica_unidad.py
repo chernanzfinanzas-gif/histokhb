@@ -36,6 +36,7 @@ for f in sys.argv[1:]:
             for fj in _g.glob(os.path.join(R, 'datos/fichas-*.json')):
                 Fx = json.load(open(fj, encoding='utf-8'))
                 if H['ficha'] in Fx: lam = Fx[H['ficha']].get('lam'); break
+        if not lam and os.path.exists(os.path.join(R, f'img/laminas/{H["ficha"]}.webp')): lam = f'img/laminas/{H["ficha"]}.webp'
         img = f'<img src="../../../{lam}" alt="" style="width:100%;border-radius:6px;margin:6px 0 10px">' if lam else ''
         pq = json.dumps([[q, o, c] for q, o, c in H.get('preguntas', [])], ensure_ascii=False)
         hist = (f'<section class="pag hist" aria-label="Historia"><h2>Historia · {html.escape(H.get("epoca",""))}</h2>{img}'
