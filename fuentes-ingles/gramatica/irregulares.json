@@ -5,55 +5,259 @@
  "sub": "I went, she saw, they made",
  "intro": "Los verbos más usados del inglés son justamente los irregulares: <i>go, have, make, see, say, get</i>… En pasado no llevan -ed, sino una forma propia que hay que aprender. La buena noticia: siguen siendo iguales para todas las personas, y con unos 40 verbos cubres casi todo lo que vas a necesitar al hablar. Pulsa ▶ para oír cada ejemplo.",
  "apartados": [
-  {"h": "Una forma propia, igual para todos",
-   "html": "<p>El verbo irregular cambia, pero sigue sin -s y sin cambios según la persona:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">went</b> to Granada last year.</span> <span class=\"es\">Fui a Granada el año pasado.</span></li><li><span class=\"en\">She <b class=\"v\">saw</b> the Pyramids in 2019.</span></li><li><span class=\"en\">The Romans <b class=\"v\">built</b> roads all over Hispania.</span></li><li><span class=\"en\">We <b class=\"v\">had</b> a great time.</span></li></ul><p>Los verbos irregulares tienen tres formas: la básica (<i>go</i>), el pasado (<i>went</i>) y el participio (<i>gone</i>), que usarás en el presente perfecto. Aquí nos interesa la segunda.</p>"},
-  {"h": "Los 40 que más vas a usar",
-   "html": "<p>Agrupados por cómo cambian, que es más fácil de recordar que una lista alfabética:</p><div class=\"tabla\"><table><tr><th>Cambia la vocal</th><th>Terminan en -ought / -aught</th><th>Cambian del todo</th></tr><tr><td>begin → <b>began</b><br>come → <b>came</b><br>drink → <b>drank</b><br>get → <b>got</b><br>give → <b>gave</b><br>run → <b>ran</b><br>sing → <b>sang</b><br>sit → <b>sat</b><br>swim → <b>swam</b><br>win → <b>won</b><br>write → <b>wrote</b><br>ride → <b>rode</b></td><td>buy → <b>bought</b><br>bring → <b>brought</b><br>think → <b>thought</b><br>fight → <b>fought</b><br>catch → <b>caught</b><br>teach → <b>taught</b></td><td>go → <b>went</b><br>be → <b>was / were</b><br>eat → <b>ate</b><br>see → <b>saw</b><br>take → <b>took</b><br>find → <b>found</b><br>fly → <b>flew</b><br>know → <b>knew</b></td></tr><tr><th>Terminan en -t o -d</th><th>No cambian</th><th>Muy frecuentes</th></tr><tr><td>build → <b>built</b><br>send → <b>sent</b><br>spend → <b>spent</b><br>leave → <b>left</b><br>lose → <b>lost</b><br>meet → <b>met</b><br>sleep → <b>slept</b><br>feel → <b>felt</b></td><td>put → <b>put</b><br>cut → <b>cut</b><br>let → <b>let</b><br>cost → <b>cost</b><br>read → <b>read</b> (suena «red»)</td><td>have → <b>had</b><br>make → <b>made</b><br>say → <b>said</b> (suena «sed»)<br>tell → <b>told</b><br>hear → <b>heard</b><br>do → <b>did</b></td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">bought, brought, thought, caught, taught.</span></li><li><span class=\"en\">I read the book yesterday.</span> <span class=\"es\">(read en pasado suena como «red»)</span></li></ul>"},
-  {"h": "Cómo aprenderlos",
-   "html": "<ul><li><b>Pocos cada día</b>: cinco verbos al día, en voz alta, con una frase tuya: <i>Yesterday I bought bread.</i></li><li><b>Por familias</b>: <i>bought, brought, thought, fought</i> riman entre sí; <i>sing / sang, drink / drank, swim / swam</i> siguen el mismo dibujo.</li><li><b>Leyendo historias</b>: cualquier relato en pasado está lleno de ellos. La historia de esta unidad tiene más de quince.</li></ul><div class=\"nota\">No intentes aprender la lista entera de golpe. Los diez primeros (<i>went, had, did, said, made, got, saw, came, took, thought</i>) ya son la mitad de los verbos que aparecen en una conversación.</div>"},
-  {"h": "Regulares e irregulares en el mismo relato",
-   "html": "<p>En una narración se mezclan sin problema. Lo importante es que todos los verbos del relato vayan en pasado:</p><ul class=\"ej\" data-voz><li><span class=\"en\">We <b class=\"v\">arrived</b> at the station, <b class=\"v\">bought</b> the tickets and <b class=\"v\">waited</b> for the train. It <b class=\"v\">came</b> twenty minutes late.</span></li><li><span class=\"en\">Columbus <b class=\"v\">left</b> Palos in August 1492 and <b class=\"v\">reached</b> the Bahamas in October.</span></li></ul><p>Un error muy frecuente es empezar en pasado y pasar al presente sin darse cuenta: <s>Yesterday I went to the market and I buy some fruit.</s> → <i>…and I <b>bought</b> some fruit.</i></p>"}
+  {
+   "h": "Una forma propia, igual para todos",
+   "html": "<p>El verbo irregular cambia, pero sigue sin -s y sin cambios según la persona:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">went</b> to Granada last year.</span> <span class=\"es\">Fui a Granada el año pasado.</span></li><li><span class=\"en\">She <b class=\"v\">saw</b> the Pyramids in 2019.</span></li><li><span class=\"en\">The Romans <b class=\"v\">built</b> roads all over Hispania.</span></li><li><span class=\"en\">We <b class=\"v\">had</b> a great time.</span></li></ul><p>Los verbos irregulares tienen tres formas: la básica (<i>go</i>), el pasado (<i>went</i>) y el participio (<i>gone</i>), que usarás en el presente perfecto. Aquí nos interesa la segunda.</p>"
+  },
+  {
+   "h": "Los 40 que más vas a usar",
+   "html": "<p>Agrupados por cómo cambian, que es más fácil de recordar que una lista alfabética:</p><div class=\"tabla\"><table><tr><th>Cambia la vocal</th><th>Terminan en -ought / -aught</th><th>Cambian del todo</th></tr><tr><td>begin → <b>began</b><br>come → <b>came</b><br>drink → <b>drank</b><br>get → <b>got</b><br>give → <b>gave</b><br>run → <b>ran</b><br>sing → <b>sang</b><br>sit → <b>sat</b><br>swim → <b>swam</b><br>win → <b>won</b><br>write → <b>wrote</b><br>ride → <b>rode</b></td><td>buy → <b>bought</b><br>bring → <b>brought</b><br>think → <b>thought</b><br>fight → <b>fought</b><br>catch → <b>caught</b><br>teach → <b>taught</b></td><td>go → <b>went</b><br>be → <b>was / were</b><br>eat → <b>ate</b><br>see → <b>saw</b><br>take → <b>took</b><br>find → <b>found</b><br>fly → <b>flew</b><br>know → <b>knew</b></td></tr><tr><th>Terminan en -t o -d</th><th>No cambian</th><th>Muy frecuentes</th></tr><tr><td>build → <b>built</b><br>send → <b>sent</b><br>spend → <b>spent</b><br>leave → <b>left</b><br>lose → <b>lost</b><br>meet → <b>met</b><br>sleep → <b>slept</b><br>feel → <b>felt</b></td><td>put → <b>put</b><br>cut → <b>cut</b><br>let → <b>let</b><br>cost → <b>cost</b><br>read → <b>read</b> (suena «red»)</td><td>have → <b>had</b><br>make → <b>made</b><br>say → <b>said</b> (suena «sed»)<br>tell → <b>told</b><br>hear → <b>heard</b><br>do → <b>did</b></td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">bought, brought, thought, caught, taught.</span></li><li><span class=\"en\">I read the book yesterday.</span> <span class=\"es\">(read en pasado suena como «red»)</span></li></ul>"
+  },
+  {
+   "h": "Cómo aprenderlos",
+   "html": "<ul><li><b>Pocos cada día</b>: cinco verbos al día, en voz alta, con una frase tuya: <i>Yesterday I bought bread.</i></li><li><b>Por familias</b>: <i>bought, brought, thought, fought</i> riman entre sí; <i>sing / sang, drink / drank, swim / swam</i> siguen el mismo dibujo.</li><li><b>Leyendo historias</b>: cualquier relato en pasado está lleno de ellos. La historia de esta unidad tiene más de quince.</li></ul><div class=\"nota\">No intentes aprender la lista entera de golpe. Los diez primeros (<i>went, had, did, said, made, got, saw, came, took, thought</i>) ya son la mitad de los verbos que aparecen en una conversación.</div>"
+  },
+  {
+   "h": "Regulares e irregulares en el mismo relato",
+   "html": "<p>En una narración se mezclan sin problema. Lo importante es que todos los verbos del relato vayan en pasado:</p><ul class=\"ej\" data-voz><li><span class=\"en\">We <b class=\"v\">arrived</b> at the station, <b class=\"v\">bought</b> the tickets and <b class=\"v\">waited</b> for the train. It <b class=\"v\">came</b> twenty minutes late.</span></li><li><span class=\"en\">Columbus <b class=\"v\">left</b> Palos in August 1492 and <b class=\"v\">reached</b> the Bahamas in October.</span></li></ul><p>Un error muy frecuente es empezar en pasado y pasar al presente sin darse cuenta: <s>Yesterday I went to the market and I buy some fruit.</s> → <i>…and I <b>bought</b> some fruit.</i></p>"
+  }
  ],
  "cuidado": [
-  ["I goed to the cinema.", "I went to the cinema.", "<i>Go</i> es irregular: <i>went</i>."],
-  ["She buyed a new car.", "She bought a new car.", "<i>Buy → bought</i>."],
-  ["We eated paella.", "We ate paella.", "<i>Eat → ate</i>."],
-  ["He sayed hello.", "He said hello.", "<i>Say → said</i>, y suena «sed»."],
-  ["Yesterday I went out and I meet a friend.", "…and I met a friend.", "Todo el relato en pasado."],
-  ["I thinked it was easy.", "I thought it was easy.", "<i>Think → thought</i>."]
+  [
+   "I goed to the cinema.",
+   "I went to the cinema.",
+   "<i>Go</i> es irregular: <i>went</i>."
+  ],
+  [
+   "She buyed a new car.",
+   "She bought a new car.",
+   "<i>Buy → bought</i>."
+  ],
+  [
+   "We eated paella.",
+   "We ate paella.",
+   "<i>Eat → ate</i>."
+  ],
+  [
+   "He sayed hello.",
+   "He said hello.",
+   "<i>Say → said</i>, y suena «sed»."
+  ],
+  [
+   "Yesterday I went out and I meet a friend.",
+   "…and I met a friend.",
+   "Todo el relato en pasado."
+  ],
+  [
+   "I thinked it was easy.",
+   "I thought it was easy.",
+   "<i>Think → thought</i>."
+  ]
  ],
  "ejercicios": [
-  {"t": "1. Escribe el pasado", "i": "Son todos irregulares.", "tipo": "escribe", "it": [
-   ["go → ___", ["went"]],
-   ["see → ___", ["saw"]],
-   ["buy → ___", ["bought"]],
-   ["make → ___", ["made"]],
-   ["take → ___", ["took"]],
-   ["write → ___", ["wrote"]],
-   ["meet → ___", ["met"]],
-   ["think → ___", ["thought"]],
-   ["give → ___", ["gave"]],
-   ["leave → ___", ["left"]]]},
-  {"t": "2. Elige el pasado correcto", "i": "Una sola opción es correcta.", "tipo": "elige", "it": [
-   ["Cervantes ___ Don Quixote.", ["wrote", "writed", "written"], 0],
-   ["We ___ a lot of photos in Rome.", ["took", "taked", "take"], 0],
-   ["The Spanish team ___ the World Cup in 2010.", ["won", "winned", "win"], 0],
-   ["I ___ my keys yesterday.", ["lost", "losed", "lose"], 0],
-   ["They ___ a new bridge in 1990.", ["built", "builded", "build"], 0],
-   ["She ___ me the news.", ["told", "telled", "tell"], 0]]},
-  {"t": "3. Completa el relato", "i": "Escribe el verbo en pasado (regular o irregular).", "tipo": "escribe", "it": [
-   ["Last Sunday we ___ (get) up early.", ["got"]],
-   ["We ___ (drive) to the mountains.", ["drove"]],
-   ["We ___ (walk) for three hours.", ["walked"]],
-   ["Then we ___ (have) lunch by a river.", ["had"]],
-   ["My son ___ (find) an old coin.", ["found"]],
-   ["We ___ (come) home very tired.", ["came"]]]},
-  {"t": "4. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
-   ["I readed the newspaper this morning.", 1, "I read the newspaper this morning."],
-   ["She brought a cake to the party.", 0, "Correcta."],
-   ["We sang and danced all night.", 0, "Correcta."],
-   ["He catched the bus at eight.", 1, "He caught the bus at eight."],
-   ["The film costed ten euros.", 1, "The film cost ten euros."]]}
+  {
+   "t": "1. Escribe el pasado",
+   "i": "Son todos irregulares.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "go → ___",
+     [
+      "went"
+     ]
+    ],
+    [
+     "see → ___",
+     [
+      "saw"
+     ]
+    ],
+    [
+     "buy → ___",
+     [
+      "bought"
+     ]
+    ],
+    [
+     "make → ___",
+     [
+      "made"
+     ]
+    ],
+    [
+     "take → ___",
+     [
+      "took"
+     ]
+    ],
+    [
+     "write → ___",
+     [
+      "wrote"
+     ]
+    ],
+    [
+     "meet → ___",
+     [
+      "met"
+     ]
+    ],
+    [
+     "think → ___",
+     [
+      "thought"
+     ]
+    ],
+    [
+     "give → ___",
+     [
+      "gave"
+     ]
+    ],
+    [
+     "leave → ___",
+     [
+      "left"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "2. Elige el pasado correcto",
+   "i": "Una sola opción es correcta.",
+   "tipo": "elige",
+   "it": [
+    [
+     "Cervantes ___ Don Quixote.",
+     [
+      "wrote",
+      "writed",
+      "written"
+     ],
+     0
+    ],
+    [
+     "We ___ a lot of photos in Rome.",
+     [
+      "took",
+      "taked",
+      "take"
+     ],
+     0
+    ],
+    [
+     "The Spanish team ___ the World Cup in 2010.",
+     [
+      "won",
+      "winned",
+      "win"
+     ],
+     0
+    ],
+    [
+     "I ___ my keys yesterday.",
+     [
+      "lost",
+      "losed",
+      "lose"
+     ],
+     0
+    ],
+    [
+     "They ___ a new bridge in 1990.",
+     [
+      "built",
+      "builded",
+      "build"
+     ],
+     0
+    ],
+    [
+     "She ___ me the news.",
+     [
+      "told",
+      "telled",
+      "tell"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "3. Completa el relato",
+   "i": "Escribe el verbo en pasado (regular o irregular).",
+   "tipo": "escribe",
+   "it": [
+    [
+     "Last Sunday we ___ (get) up early.",
+     [
+      "got"
+     ]
+    ],
+    [
+     "We ___ (drive) to the mountains.",
+     [
+      "drove"
+     ]
+    ],
+    [
+     "We ___ (walk) for three hours.",
+     [
+      "walked"
+     ]
+    ],
+    [
+     "Then we ___ (have) lunch by a river.",
+     [
+      "had"
+     ]
+    ],
+    [
+     "My son ___ (find) an old coin.",
+     [
+      "found"
+     ]
+    ],
+    [
+     "We ___ (come) home very tired.",
+     [
+      "came"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "4. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "I readed the newspaper this morning.",
+     1,
+     "I read the newspaper this morning."
+    ],
+    [
+     "She brought a cake to the party.",
+     0,
+     "Correcta."
+    ],
+    [
+     "We sang and danced all night.",
+     0,
+     "Correcta."
+    ],
+    [
+     "He catched the bus at eight.",
+     1,
+     "He caught the bus at eight."
+    ],
+    [
+     "The film costed ten euros.",
+     1,
+     "The film cost ten euros."
+    ]
+   ]
+  }
  ],
  "historia": {
   "titulo": "Football in no man's land",
@@ -66,10 +270,57 @@
    "The generals were angry, and the truce didn't last. A few days later the fighting began again, and the war went on for four more years. But the soldiers never forgot that Christmas, when enemies became friends for one day."
   ],
   "preguntas": [
-   ["Where were the soldiers?", ["In Belgium", "In Spain", "In Russia"], 0],
-   ["What did the German soldiers sing?", ["Silent Night", "God Save the King", "A football song"], 0],
-   ["What did the soldiers give each other?", ["Chocolate, cigarettes and buttons", "Guns", "Money"], 0]
-  ]
+   [
+    "Where were the soldiers?",
+    [
+     "In Belgium",
+     "In Spain",
+     "In Russia"
+    ],
+    0
+   ],
+   [
+    "What did the German soldiers sing?",
+    [
+     "Silent Night",
+     "God Save the King",
+     "A football song"
+    ],
+    0
+   ],
+   [
+    "What did the soldiers give each other?",
+    [
+     "Chocolate, cigarettes and buttons",
+     "Guns",
+     "Money"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-irregulares.mp3",
+  "s": 88,
+  "t": [
+   0.0,
+   15.13,
+   26.39,
+   30.51,
+   36.96,
+   39.99,
+   45.14,
+   54.18,
+   55.99,
+   59.42,
+   66.79,
+   71.97,
+   75.96,
+   82.16
+  ],
+  "voz": "Leda",
+  "acento": "American"
  },
- "escritura": {"tarea": "Cuenta en 6-8 frases unas vacaciones o una Navidad que recuerdes: adónde fuiste, con quién, qué hiciste, qué comiste y qué te regalaron. Usa al menos ocho verbos irregulares (went, had, saw, ate, gave, got, came, made…). Léelo en voz alta.", "ejemplo": "Three years ago we went to my grandparents' house for Christmas. We ate a big dinner and my aunt made..."}
+ "escritura": {
+  "tarea": "Cuenta en 6-8 frases unas vacaciones o una Navidad que recuerdes: adónde fuiste, con quién, qué hiciste, qué comiste y qué te regalaron. Usa al menos ocho verbos irregulares (went, had, saw, ate, gave, got, came, made…). Léelo en voz alta.",
+  "ejemplo": "Three years ago we went to my grandparents' house for Christmas. We ate a big dinner and my aunt made..."
+ }
 }
