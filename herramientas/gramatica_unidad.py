@@ -20,6 +20,7 @@ JS = JS.replace("x[0].replace(/___ ?(you )?(never |just )?___|___/,", "x[0].repl
 NIV = {'A1': 'Nivel A1 · Acceso', 'A2': 'Nivel A2 · Plataforma', 'B1': 'Nivel B1 · Umbral', 'B2': 'Nivel B2 · Avanzado', 'C1': 'Nivel C1 · Dominio'}
 plan = json.load(open(os.path.join(R, 'datos/ingles-plan.json'), encoding='utf-8'))
 NUM = {u['id']: u['n'] for u in plan['unidades']}
+AUD = json.load(open(os.path.join(R, 'datos/audio.json'), encoding='utf-8')).get('fichas', {})
 for f in sys.argv[1:]:
     U = json.load(open(f, encoding='utf-8'))
     n = sum(len(e['it']) for e in U['ejercicios'])
@@ -48,7 +49,10 @@ for f in sys.argv[1:]:
                 f'<script>(function(){{const Q={pq};const c=document.getElementById("hq");'
                 f'c.innerHTML=Q.map((q,i)=>`<div class="it"><span class="n">${{i+1}}</span><div class="fr">${{q[0]}}<br><span class="hop">${{q[1].map((o,j)=>`<button type="button" data-hq="${{i}}" data-o="${{j}}">${{o}}</button>`).join("")}}</span></div></div>`).join("");'
                 f'c.querySelectorAll("button").forEach(b=>b.onclick=()=>{{b.parentNode.querySelectorAll("button").forEach(z=>z.className="");b.className=(+b.dataset.o===Q[+b.dataset.hq][2])?"si":"no"}});'
-                f'document.getElementById("oirH").onclick=()=>{{try{{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance([...document.querySelectorAll(".hp")].map(p=>p.textContent).join(" "));u.lang="en-GB";u.rate=.9;speechSynthesis.speak(u)}}catch(e){{}}}}}})()</script>')
+                + (f'const A=new Audio("../../../audio/ing-{U["id"]}-h.mp3"),B=document.getElementById("oirH");A.preload="none";'
+                 f'B.onclick=()=>{{if(A.paused){{A.play();B.textContent="⏸ Pausa"}}else{{A.pause();B.textContent="▶ Escuchar la historia"}}}};A.onended=()=>B.textContent="▶ Escuchar la historia"}})()</script>'
+                 if AUD.get('ing-'+U['id'],{}).get('h') else
+                 f'document.getElementById("oirH").onclick=()=>{{try{{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance([...document.querySelectorAll(".hp")].map(p=>p.textContent).join(" "));u.lang="en-GB";u.rate=.9;speechSynthesis.speak(u)}}catch(e){{}}}}}})()</script>'))
     W = U.get('escritura')
     esc = (f'<section class="pag" aria-label="Escribe y habla"><h2>Día 3 · Escribe y habla</h2><p>{W["tarea"]}</p>'
            f'<p style="color:var(--suave)"><b>Para empezar:</b> <i>{html.escape(W["ejemplo"])}</i></p>'

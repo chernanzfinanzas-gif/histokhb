@@ -14,6 +14,13 @@ from comun import REPO,PROJ,TMP,sess,J,fichas_de,seccion_de
 VOCES=["Aoede","Despina","Gacrux","Leda","Vindemiatrix","Achird","Algieba","Iapetus","Rasalgethi","Sadaltager"]
 P_AD="Lee en castellano de España como el narrador de un buen documental de historia: voz cálida, cercana y pausada, con curiosidad y pequeñas pausas entre párrafos y apartados, sin dramatizar."
 P_NI="Lee en castellano de España para niños de 8 a 12 años, como un cuentacuentos: voz juvenil, alegre y muy clara, despacio y con entusiasmo, con pausas entre párrafos."
+PR={}            # indicación de estilo por código (modo ing)
+LENGUA='español' # idioma con el que se dicta el final para comprobarlo
+P_ING={'A1':"Read this in clear British English for beginners learning English: warm, friendly and slow, pronouncing every word clearly, with short pauses between sentences and longer pauses between paragraphs.",
+ 'A2':"Read this in clear British English for elementary learners of English: warm and friendly, a little slower than normal, with natural pauses between paragraphs.",
+ 'B1':"Read this in natural British English for intermediate learners: warm, clear storytelling at a calm, natural pace, with pauses between paragraphs.",
+ 'B2':"Read this in natural British English like a documentary narrator: warm, engaging, at a normal pace.",
+ 'C1':"Read this in natural British English like a documentary narrator: warm, engaging, at a normal pace."}
 def limpia(h):
     h=re.sub(r'<button[^>]*>.*?</button>','',h,flags=re.S); h=re.sub(r'<div class="biblio">.*?</div>','',h,flags=re.S)
     h=re.sub(r'<div class="tt">.*?</div>','<p>Y ahora, para los más pequeños.</p>',h,flags=re.S); h=re.sub(r'<ul class="crono">','<p>Cronología.</p><ul>',h)
@@ -82,7 +89,7 @@ def oye(dst,a,d,clave):
     t=tempfile.mktemp(suffix='.mp3'); subprocess.run(['ffmpeg','-y','-loglevel','error','-ss',str(a),'-t',str(d),'-i',dst,'-ac','1','-ar','16000','-b:a','32k',t])
     au={"inline_data":{"mime_type":"audio/mp3","data":base64.b64encode(open(t,'rb').read()).decode()}}
     for m in list(MODELOS_OIDO):
-        b={"contents":[{"parts":[au,{"text":"Transcribe" if 'transcribe' in m else "Transcribe literalmente este audio en español. Solo el texto."}]}]}
+        b={"contents":[{"parts":[au,{"text":"Transcribe" if 'transcribe' in m else f"Transcribe literalmente este audio en {LENGUA}. Solo el texto."}]}]}
         for i in range(4):
             try:
                 r=requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",headers={"x-goog-api-key":clave},json=b,timeout=120)
@@ -101,7 +108,7 @@ def quita_instruccion(dst,clave):
     Si el dictado del principio la contiene, recorta hasta la primera pausa tras la que ya empieza el texto.
     Si no se puede dictar (sin cupo), el audio NO se acepta: mejor que falte a que se publique con la instrucción."""
     import sincro_dictado as SD
-    malo=lambda t:any(x in t for x in ('dramatizar','castellano de espana','pausas entre','cuentacuentos','documental de historia','narrador de un buen'))
+    malo=lambda t:any(x in t for x in ('dramatizar','castellano de espana','pausas entre','cuentacuentos','documental de historia','narrador de un buen','british english','learners','pauses between','documentary narrator'))
     x=oye(dst,0,8,clave)
     if x is None: print('ERR: no hay cupo para comprobar la instrucción; se repetirá',dst); os.remove(dst); return False
     if not malo(SD.norm(x)): return True
@@ -208,7 +215,7 @@ def genera(cod,nivel,html_,voz,kbps,cabecera=None):
     wavs=[]
     for i,c in enumerate(trozos(ps)):
         w=os.path.join(TMP,f'{cod}-{nivel}-{i}-{hashlib.md5((voz+c).encode()).hexdigest()[:10]}.wav')  # el nombre lleva el hash del texto: un trozo solo se reutiliza si el texto no ha cambiado
-        if not os.path.exists(w) and not tts(c,voz,P_NI if nivel=='n' else P_AD,w): return None
+        if not os.path.exists(w) and not tts(c,voz,PR.get(cod) or (P_NI if nivel=='n' else P_AD),w): return None
         wavs.append(w)
     orig=list(wavs)   # 10-nov-2026: al rechazar hay que borrar también los trozos originales, no solo las copias retocadas (.lb.wav, atempo): si no, el reintento reutiliza el mismo audio malo
     wavs=iguala_ritmo(wavs,trozos(ps))
@@ -244,6 +251,15 @@ if __name__=='__main__':
             T=J(f'datos/fichas-{seccion_de(k)}.json')[k]; A=J('datos/audio.json').get('fichas',{}).get(k,{}); v=A.get('voz_g') or orden_voz(k)
             for nv,voz,kb in (('n','Leda','48k'),('g',v,'48k'),('p',v,'32k')):
                 if T.get(nv) and nv in os.environ.get('NIVELES','ngp'): jobs.append((k,nv,T[nv],voz,kb,None))
+    elif modo=='ing':   # historias de las unidades de gramática: audio/ing-<id>-h.mp3
+        import glob; LENGUA='inglés'
+        fs=sorted(glob.glob(os.path.join(REPO,'fuentes-ingles/gramatica/*.json')))
+        for f in fs:
+            U=json.load(open(f,encoding='utf-8')); H=U.get('historia')
+            if not H or (arg!='todas' and U['id'] not in arg.split(',')): continue
+            cod='ing-'+U['id']; PR[cod]=P_ING[U['nivel']]
+            voz={'A1':'Aoede','A2':'Iapetus','B1':'Vindemiatrix','B2':'Algieba','C1':'Sadaltager'}[U['nivel']]
+            jobs.append((cod,'h',''.join(f'<p>{html.escape(x)}</p>' for x in H['texto']),voz,'48k',H['titulo']))
     else:
         D=J('datos/desarrollos.json'); TX={}
         for dk in arg.split(','):
