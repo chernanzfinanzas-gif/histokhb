@@ -5,48 +5,231 @@
  "sub": "I've got a car / I have a car",
  "intro": "Para decir lo que tienes (cosas, familia, características y también enfermedades) el inglés tiene dos formas que significan lo mismo: <i>have got</i> y <i>have</i>. Las dos son correctas; la diferencia está en cómo se hacen las negativas y las preguntas. Pulsa ▶ para oír cada ejemplo.",
  "apartados": [
-  {"h": "Have got: la forma más británica",
-   "html": "<p><i>Have got</i> es muy frecuente en el inglés británico hablado. Se forma con <b>have / has</b> + <b>got</b>, casi siempre contraído.</p><div class=\"tabla\"><table><tr><th></th><th>Afirmativa</th><th>Negativa</th><th>Pregunta</th></tr><tr><td>I / you / we / they</td><td>I<b>'ve got</b> a car</td><td>I <b>haven't got</b> a car</td><td><b>Have</b> you <b>got</b> a car?</td></tr><tr><td>he / she / it</td><td>she<b>'s got</b> a car</td><td>she <b>hasn't got</b> a car</td><td><b>Has</b> she <b>got</b> a car?</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">I<b class=\"v\">'ve got</b> two brothers.</span> <span class=\"es\">Tengo dos hermanos.</span></li><li><span class=\"en\">The museum<b class=\"v\">'s got</b> a new room.</span></li><li><span class=\"en\"><b class=\"v\">Have</b> you <b class=\"v\">got</b> a pen? — Yes, I have.</span></li></ul><p>En las respuestas cortas desaparece <i>got</i>: <i>Yes, I have. No, she hasn't.</i></p>"},
-  {"h": "Have: la forma de siempre",
-   "html": "<p>El verbo <i>have</i> solo funciona como cualquier verbo en presente simple: <b>have / has</b> en afirmativa, y <b>don't / doesn't</b> o <b>do / does</b> para negar y preguntar.</p><div class=\"tabla\"><table><tr><th></th><th>Afirmativa</th><th>Negativa</th><th>Pregunta</th></tr><tr><td>I / you / we / they</td><td>I <b>have</b> a car</td><td>I <b>don't have</b> a car</td><td><b>Do</b> you <b>have</b> a car?</td></tr><tr><td>he / she / it</td><td>she <b>has</b> a car</td><td>she <b>doesn't have</b> a car</td><td><b>Does</b> she <b>have</b> a car?</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">Spain <b class=\"v\">has</b> seventeen autonomous communities.</span></li><li><span class=\"en\">We <b class=\"v\">don't have</b> much time.</span></li></ul><p>Esta es la forma normal en Estados Unidos y en el inglés escrito. Si dudas, usa <i>have</i>: siempre es correcta.</p>"},
-  {"h": "No mezcles las dos",
-   "html": "<p>El error más común es juntar piezas de una forma y de otra. Cada una lleva su propio auxiliar:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Have</b> you <b class=\"v\">got</b> a car?</span> <span class=\"es\">o</span> <span class=\"en\"><b class=\"v\">Do</b> you <b class=\"v\">have</b> a car?</span></li></ul><p>Pero nunca <s>Do you have got a car?</s> ni <s>I don't have got</s>. Y la forma sin contraer <i>I have a car</i> está bien, pero <s>I have got not</s> no existe.</p>"},
-  {"h": "Para qué se usan",
-   "html": "<p>Las dos sirven para la <b>posesión</b> y para describir:</p><ul class=\"ej\" data-voz><li><span class=\"en\">She<b class=\"v\">'s got</b> blue eyes and long hair.</span> <span class=\"es\">Tiene los ojos azules y el pelo largo.</span></li><li><span class=\"en\">I<b class=\"v\">'ve got</b> a headache.</span> <span class=\"es\">Me duele la cabeza.</span></li><li><span class=\"en\">Have you got any questions?</span></li></ul><p>Pero cuando <i>have</i> es una <b>acción</b> y no posesión, solo vale <i>have</i>, nunca <i>have got</i>: <i>have breakfast</i> (desayunar), <i>have a shower</i> (ducharse), <i>have a good time</i> (pasarlo bien), <i>have a look</i> (echar un vistazo).</p><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">have</b> breakfast at eight.</span> <span class=\"es\">(no <s>I've got breakfast</s>)</span></li></ul><div class=\"nota\">Recuerda de la unidad 1: la edad, el hambre o el frío no van con <i>have</i>, sino con <i>to be</i>: <i>I'm 40, I'm hungry</i>.</div>"}
+  {
+   "h": "Have got: la forma más británica",
+   "html": "<p><i>Have got</i> es muy frecuente en el inglés británico hablado. Se forma con <b>have / has</b> + <b>got</b>, casi siempre contraído.</p><div class=\"tabla\"><table><tr><th></th><th>Afirmativa</th><th>Negativa</th><th>Pregunta</th></tr><tr><td>I / you / we / they</td><td>I<b>'ve got</b> a car</td><td>I <b>haven't got</b> a car</td><td><b>Have</b> you <b>got</b> a car?</td></tr><tr><td>he / she / it</td><td>she<b>'s got</b> a car</td><td>she <b>hasn't got</b> a car</td><td><b>Has</b> she <b>got</b> a car?</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">I<b class=\"v\">'ve got</b> two brothers.</span> <span class=\"es\">Tengo dos hermanos.</span></li><li><span class=\"en\">The museum<b class=\"v\">'s got</b> a new room.</span></li><li><span class=\"en\"><b class=\"v\">Have</b> you <b class=\"v\">got</b> a pen? — Yes, I have.</span></li></ul><p>En las respuestas cortas desaparece <i>got</i>: <i>Yes, I have. No, she hasn't.</i></p>"
+  },
+  {
+   "h": "Have: la forma de siempre",
+   "html": "<p>El verbo <i>have</i> solo funciona como cualquier verbo en presente simple: <b>have / has</b> en afirmativa, y <b>don't / doesn't</b> o <b>do / does</b> para negar y preguntar.</p><div class=\"tabla\"><table><tr><th></th><th>Afirmativa</th><th>Negativa</th><th>Pregunta</th></tr><tr><td>I / you / we / they</td><td>I <b>have</b> a car</td><td>I <b>don't have</b> a car</td><td><b>Do</b> you <b>have</b> a car?</td></tr><tr><td>he / she / it</td><td>she <b>has</b> a car</td><td>she <b>doesn't have</b> a car</td><td><b>Does</b> she <b>have</b> a car?</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">Spain <b class=\"v\">has</b> seventeen autonomous communities.</span></li><li><span class=\"en\">We <b class=\"v\">don't have</b> much time.</span></li></ul><p>Esta es la forma normal en Estados Unidos y en el inglés escrito. Si dudas, usa <i>have</i>: siempre es correcta.</p>"
+  },
+  {
+   "h": "No mezcles las dos",
+   "html": "<p>El error más común es juntar piezas de una forma y de otra. Cada una lleva su propio auxiliar:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Have</b> you <b class=\"v\">got</b> a car?</span> <span class=\"es\">o</span> <span class=\"en\"><b class=\"v\">Do</b> you <b class=\"v\">have</b> a car?</span></li></ul><p>Pero nunca <s>Do you have got a car?</s> ni <s>I don't have got</s>. Y la forma sin contraer <i>I have a car</i> está bien, pero <s>I have got not</s> no existe.</p>"
+  },
+  {
+   "h": "Para qué se usan",
+   "html": "<p>Las dos sirven para la <b>posesión</b> y para describir:</p><ul class=\"ej\" data-voz><li><span class=\"en\">She<b class=\"v\">'s got</b> blue eyes and long hair.</span> <span class=\"es\">Tiene los ojos azules y el pelo largo.</span></li><li><span class=\"en\">I<b class=\"v\">'ve got</b> a headache.</span> <span class=\"es\">Me duele la cabeza.</span></li><li><span class=\"en\">Have you got any questions?</span></li></ul><p>Pero cuando <i>have</i> es una <b>acción</b> y no posesión, solo vale <i>have</i>, nunca <i>have got</i>: <i>have breakfast</i> (desayunar), <i>have a shower</i> (ducharse), <i>have a good time</i> (pasarlo bien), <i>have a look</i> (echar un vistazo).</p><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">have</b> breakfast at eight.</span> <span class=\"es\">(no <s>I've got breakfast</s>)</span></li></ul><div class=\"nota\">Recuerda de la unidad 1: la edad, el hambre o el frío no van con <i>have</i>, sino con <i>to be</i>: <i>I'm 40, I'm hungry</i>.</div>"
+  }
  ],
  "cuidado": [
-  ["Do you have got a car?", "Do you have a car? / Have you got a car?", "No mezcles las dos formas."],
-  ["She have a dog.", "She has a dog.", "Con he, she, it: <i>has</i>."],
-  ["I've got breakfast at eight.", "I have breakfast at eight.", "Cuando es una acción, solo <i>have</i>."],
-  ["Have you got a pen? — Yes, I've got.", "Yes, I have.", "En la respuesta corta no va <i>got</i>."],
-  ["I have 30 years.", "I'm 30.", "La edad va con <i>to be</i>."]
+  [
+   "Do you have got a car?",
+   "Do you have a car? / Have you got a car?",
+   "No mezcles las dos formas."
+  ],
+  [
+   "She have a dog.",
+   "She has a dog.",
+   "Con he, she, it: <i>has</i>."
+  ],
+  [
+   "I've got breakfast at eight.",
+   "I have breakfast at eight.",
+   "Cuando es una acción, solo <i>have</i>."
+  ],
+  [
+   "Have you got a pen? — Yes, I've got.",
+   "Yes, I have.",
+   "En la respuesta corta no va <i>got</i>."
+  ],
+  [
+   "I have 30 years.",
+   "I'm 30.",
+   "La edad va con <i>to be</i>."
+  ]
  ],
  "ejercicios": [
-  {"t": "1. Elige la forma correcta", "i": "Cuidado con he, she, it.", "tipo": "elige", "it": [
-   ["My brother ___ a new bike.", ["has got", "have got", "has get"], 0],
-   ["We ___ a big garden.", ["'ve got", "'s got", "got"], 0],
-   ["___ your sister got a car?", ["Has", "Have", "Does"], 0],
-   ["___ they have children?", ["Do", "Have", "Does"], 0],
-   ["She ___ a computer.", ["doesn't have", "hasn't have", "don't have"], 0],
-   ["I ___ any money.", ["haven't got", "haven't get", "don't got"], 0]]},
-  {"t": "2. Respuestas cortas", "i": "Escribe la respuesta corta.", "tipo": "escribe", "it": [
-   ["Have you got a dog? — Yes, I ___.", ["have"]],
-   ["Has she got a brother? — No, she ___.", ["hasn't", "has not"]],
-   ["Do they have a car? — Yes, they ___.", ["do"]],
-   ["Does he have a job? — No, he ___.", ["doesn't", "does not"]],
-   ["Have we got time? — No, we ___.", ["haven't", "have not"]]]},
-  {"t": "3. Have o have got", "i": "Elige la que vale. Si es una acción, solo have.", "tipo": "elige", "it": [
-   ["I ___ a shower every morning.", ["have", "'ve got"], 0],
-   ["She ___ green eyes.", ["'s got", "has got got"], 0],
-   ["We usually ___ lunch at two.", ["have", "'ve got"], 0],
-   ["___ a good time!", ["Have", "Have got"], 0],
-   ["He ___ a cold.", ["'s got", "have"], 0]]},
-  {"t": "4. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
-   ["Do you have got a brother?", 1, "Do you have a brother? / Have you got a brother?"],
-   ["My parents have got a flat in Cádiz.", 0, "Correcta."],
-   ["He don't have a car.", 1, "He doesn't have a car."],
-   ["I've got dinner at nine.", 1, "I have dinner at nine."],
-   ["Has the hotel got a pool?", 0, "Correcta."]]}
+  {
+   "t": "1. Elige la forma correcta",
+   "i": "Cuidado con he, she, it.",
+   "tipo": "elige",
+   "it": [
+    [
+     "My brother ___ a new bike.",
+     [
+      "has got",
+      "have got",
+      "has get"
+     ],
+     0
+    ],
+    [
+     "We ___ a big garden.",
+     [
+      "'ve got",
+      "'s got",
+      "got"
+     ],
+     0
+    ],
+    [
+     "___ your sister got a car?",
+     [
+      "Has",
+      "Have",
+      "Does"
+     ],
+     0
+    ],
+    [
+     "___ they have children?",
+     [
+      "Do",
+      "Have",
+      "Does"
+     ],
+     0
+    ],
+    [
+     "She ___ a computer.",
+     [
+      "doesn't have",
+      "hasn't have",
+      "don't have"
+     ],
+     0
+    ],
+    [
+     "I ___ any money.",
+     [
+      "haven't got",
+      "haven't get",
+      "don't got"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Respuestas cortas",
+   "i": "Escribe la respuesta corta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "Have you got a dog? — Yes, I ___.",
+     [
+      "have"
+     ]
+    ],
+    [
+     "Has she got a brother? — No, she ___.",
+     [
+      "hasn't",
+      "has not"
+     ]
+    ],
+    [
+     "Do they have a car? — Yes, they ___.",
+     [
+      "do"
+     ]
+    ],
+    [
+     "Does he have a job? — No, he ___.",
+     [
+      "doesn't",
+      "does not"
+     ]
+    ],
+    [
+     "Have we got time? — No, we ___.",
+     [
+      "haven't",
+      "have not"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. Have o have got",
+   "i": "Elige la que vale. Si es una acción, solo have.",
+   "tipo": "elige",
+   "it": [
+    [
+     "I ___ a shower every morning.",
+     [
+      "have",
+      "'ve got"
+     ],
+     0
+    ],
+    [
+     "She ___ green eyes.",
+     [
+      "'s got",
+      "has got got"
+     ],
+     0
+    ],
+    [
+     "We usually ___ lunch at two.",
+     [
+      "have",
+      "'ve got"
+     ],
+     0
+    ],
+    [
+     "___ a good time!",
+     [
+      "Have",
+      "Have got"
+     ],
+     0
+    ],
+    [
+     "He ___ a cold.",
+     [
+      "'s got",
+      "have"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "4. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "Do you have got a brother?",
+     1,
+     "Do you have a brother? / Have you got a brother?"
+    ],
+    [
+     "My parents have got a flat in Cádiz.",
+     0,
+     "Correcta."
+    ],
+    [
+     "He don't have a car.",
+     1,
+     "He doesn't have a car."
+    ],
+    [
+     "I've got dinner at nine.",
+     1,
+     "I have dinner at nine."
+    ],
+    [
+     "Has the hotel got a pool?",
+     0,
+     "Correcta."
+    ]
+   ]
+  }
  ],
  "historia": {
   "titulo": "A planet with a fever",
@@ -59,10 +242,56 @@
    "Have we got solutions? Yes, we have. Spain has got a lot of sun and a lot of wind, and today many houses and factories use that energy. Do you have solar panels at home?"
   ],
   "preguntas": [
-   ["How much warmer is the Earth than in 1900?", ["More than one degree", "Ten degrees", "Half a degree"], 0],
-   ["What does carbon dioxide do?", ["It keeps the heat in the air", "It makes the air cold", "It cleans the rivers"], 0],
-   ["What has Spain got a lot of?", ["Sun and wind", "Oil and gas", "Snow and ice"], 0]
-  ]
+   [
+    "How much warmer is the Earth than in 1900?",
+    [
+     "More than one degree",
+     "Ten degrees",
+     "Half a degree"
+    ],
+    0
+   ],
+   [
+    "What does carbon dioxide do?",
+    [
+     "It keeps the heat in the air",
+     "It makes the air cold",
+     "It cleans the rivers"
+    ],
+    0
+   ],
+   [
+    "What has Spain got a lot of?",
+    [
+     "Sun and wind",
+     "Oil and gas",
+     "Snow and ice"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-have-got.mp3",
+  "s": 88,
+  "t": [
+   0.0,
+   7.14,
+   15.66,
+   23.87,
+   32.14,
+   40.02,
+   50.19,
+   56.66,
+   66.88,
+   71.82,
+   74.63,
+   75.94,
+   83.67
+  ],
+  "voz": "Sadaltager",
+  "acento": "British"
  },
- "escritura": {"tarea": "Describe tu casa o tu barrio en 5-6 frases con have got / have: qué tiene, qué no tiene y qué te gustaría que tuviera. Después léelo en voz alta.", "ejemplo": "My neighbourhood has got a small park and two schools. It hasn't got a cinema. My flat has got three bedrooms..."}
+ "escritura": {
+  "tarea": "Describe tu casa o tu barrio en 5-6 frases con have got / have: qué tiene, qué no tiene y qué te gustaría que tuviera. Después léelo en voz alta.",
+  "ejemplo": "My neighbourhood has got a small park and two schools. It hasn't got a cinema. My flat has got three bedrooms..."
+ }
 }
