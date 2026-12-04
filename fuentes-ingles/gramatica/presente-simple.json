@@ -5,60 +5,308 @@
  "sub": "I work, she works",
  "intro": "Es el tiempo de lo habitual: lo que haces todos los días, lo que siempre es verdad, tus gustos y tu trabajo. Tiene una sola trampa, la <b>-s</b> de <i>he, she, it</i>, y casi todos los errores vienen de ahí. Pulsa ▶ para oír cada ejemplo.",
  "apartados": [
-  {"h": "La forma: el verbo tal cual… menos con he, she, it",
-   "html": "<p>En afirmativa, el presente simple es el verbo en su forma básica, sin <i>to</i>. Solo cambia con <b>he, she, it</b> (y con cualquier persona o cosa en singular: <i>my father, the museum</i>), que llevan <b>-s</b> al final.</p><div class=\"tabla\"><table><tr><th>Persona</th><th>Verbo</th></tr><tr><td>I / you / we / they</td><td><b>work</b> · <b>live</b> · <b>speak</b></td></tr><tr><td>he / she / it</td><td><b>works</b> · <b>lives</b> · <b>speaks</b></td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">live</b> in Madrid.</span> <span class=\"es\">Vivo en Madrid.</span></li><li><span class=\"en\">My sister <b class=\"v\">works</b> in a museum.</span> <span class=\"es\">Mi hermana trabaja en un museo.</span></li><li><span class=\"en\">The Prado <b class=\"v\">opens</b> at ten.</span> <span class=\"es\">El Prado abre a las diez.</span></li></ul>"},
-  {"h": "Cómo se escribe la -s",
-   "html": "<p>Casi siempre basta con añadir <b>-s</b>. Hay tres casos especiales:</p><div class=\"tabla\"><table><tr><th>Si el verbo termina en…</th><th>se añade</th><th>Ejemplos</th></tr><tr><td>-s, -sh, -ch, -x, -o</td><td><b>-es</b></td><td>watch → watch<b>es</b> · go → go<b>es</b> · do → do<b>es</b> · fix → fix<b>es</b></td></tr><tr><td>consonante + y</td><td><b>-ies</b></td><td>study → stud<b>ies</b> · fly → fl<b>ies</b></td></tr><tr><td>vocal + y</td><td><b>-s</b></td><td>play → play<b>s</b> · stay → stay<b>s</b></td></tr></table></div><p>Y un verbo irregular: <b>have → has</b> (<i>she has two children</i>).</p><div class=\"nota\">La -s se pronuncia de tres maneras: /s/ en <i>works</i>, /z/ en <i>lives</i> y /ɪz/ (una sílaba más) en <i>watches</i> o <i>uses</i>. Escucha los ejemplos.</div>"},
-  {"h": "Negativa: don't y doesn't",
-   "html": "<p>Para negar hace falta un verbo de ayuda: <b>do not</b> (<i>don't</i>) o, con he, she, it, <b>does not</b> (<i>doesn't</i>). Fíjate: cuando aparece <i>doesn't</i>, el verbo principal <b>pierde la -s</b>, porque ya la lleva <i>does</i>.</p><div class=\"tabla\"><table><tr><th>Persona</th><th>Negativa</th></tr><tr><td>I / you / we / they</td><td><b>don't</b> work</td></tr><tr><td>he / she / it</td><td><b>doesn't</b> work (no <s>doesn't works</s>)</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">don't</b> speak German.</span></li><li><span class=\"en\">The museum <b class=\"v\">doesn't open</b> on Mondays.</span> <span class=\"es\">El museo no abre los lunes.</span></li></ul>"},
-  {"h": "Preguntas: Do you…? Does she…?",
-   "html": "<p>Para preguntar se pone <b>Do</b> o <b>Does</b> delante del sujeto, y el verbo va sin -s. Las respuestas cortas repiten el auxiliar.</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Do</b> you <b class=\"v\">like</b> history? — Yes, I do.</span></li><li><span class=\"en\"><b class=\"v\">Does</b> your brother <b class=\"v\">live</b> here? — No, he doesn't.</span></li><li><span class=\"en\">Where <b class=\"v\">do</b> they <b class=\"v\">work</b>?</span></li><li><span class=\"en\">What time <b class=\"v\">does</b> the train <b class=\"v\">leave</b>?</span></li></ul><div class=\"nota\">Con el verbo <i>to be</i> no se usa <i>do</i>: <i>Are you tired?</i>, nunca <s>Do you are tired?</s> (unidad anterior).</div>"},
-  {"h": "Cuándo se usa",
-   "html": "<p><b>1. Costumbres y cosas que se repiten.</b> Muchas veces va con palabras como <i>every day, on Sundays, always, usually, often, never</i>.</p><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">get up</b> at seven every day.</span></li><li><span class=\"en\">We <b class=\"v\">visit</b> my grandparents on Sundays.</span></li></ul><p><b>2. Verdades generales y hechos permanentes.</b></p><ul class=\"ej\" data-voz><li><span class=\"en\">The Ebro <b class=\"v\">flows</b> into the Mediterranean.</span></li><li><span class=\"en\">Spain <b class=\"v\">uses</b> the euro.</span></li></ul><p><b>3. Gustos, opiniones y lo que sabes o piensas.</b></p><ul class=\"ej\" data-voz><li><span class=\"en\">She <b class=\"v\">loves</b> old films.</span></li><li><span class=\"en\">I <b class=\"v\">think</b> you're right.</span></li></ul><p><b>4. Horarios fijos</b>, aunque sean del futuro: <i>The train <b>leaves</b> at 9.15 tomorrow.</i></p><div class=\"nota\">Lo que está pasando <b>ahora mismo</b> no va en presente simple sino en presente continuo (<i>I'm reading</i>). Lo vemos en las dos unidades siguientes.</div>"}
+  {
+   "h": "La forma: el verbo tal cual… menos con he, she, it",
+   "html": "<p>En afirmativa, el presente simple es el verbo en su forma básica, sin <i>to</i>. Solo cambia con <b>he, she, it</b> (y con cualquier persona o cosa en singular: <i>my father, the museum</i>), que llevan <b>-s</b> al final.</p><div class=\"tabla\"><table><tr><th>Persona</th><th>Verbo</th></tr><tr><td>I / you / we / they</td><td><b>work</b> · <b>live</b> · <b>speak</b></td></tr><tr><td>he / she / it</td><td><b>works</b> · <b>lives</b> · <b>speaks</b></td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">live</b> in Madrid.</span> <span class=\"es\">Vivo en Madrid.</span></li><li><span class=\"en\">My sister <b class=\"v\">works</b> in a museum.</span> <span class=\"es\">Mi hermana trabaja en un museo.</span></li><li><span class=\"en\">The Prado <b class=\"v\">opens</b> at ten.</span> <span class=\"es\">El Prado abre a las diez.</span></li></ul>"
+  },
+  {
+   "h": "Cómo se escribe la -s",
+   "html": "<p>Casi siempre basta con añadir <b>-s</b>. Hay tres casos especiales:</p><div class=\"tabla\"><table><tr><th>Si el verbo termina en…</th><th>se añade</th><th>Ejemplos</th></tr><tr><td>-s, -sh, -ch, -x, -o</td><td><b>-es</b></td><td>watch → watch<b>es</b> · go → go<b>es</b> · do → do<b>es</b> · fix → fix<b>es</b></td></tr><tr><td>consonante + y</td><td><b>-ies</b></td><td>study → stud<b>ies</b> · fly → fl<b>ies</b></td></tr><tr><td>vocal + y</td><td><b>-s</b></td><td>play → play<b>s</b> · stay → stay<b>s</b></td></tr></table></div><p>Y un verbo irregular: <b>have → has</b> (<i>she has two children</i>).</p><div class=\"nota\">La -s se pronuncia de tres maneras: /s/ en <i>works</i>, /z/ en <i>lives</i> y /ɪz/ (una sílaba más) en <i>watches</i> o <i>uses</i>. Escucha los ejemplos.</div>"
+  },
+  {
+   "h": "Negativa: don't y doesn't",
+   "html": "<p>Para negar hace falta un verbo de ayuda: <b>do not</b> (<i>don't</i>) o, con he, she, it, <b>does not</b> (<i>doesn't</i>). Fíjate: cuando aparece <i>doesn't</i>, el verbo principal <b>pierde la -s</b>, porque ya la lleva <i>does</i>.</p><div class=\"tabla\"><table><tr><th>Persona</th><th>Negativa</th></tr><tr><td>I / you / we / they</td><td><b>don't</b> work</td></tr><tr><td>he / she / it</td><td><b>doesn't</b> work (no <s>doesn't works</s>)</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">don't</b> speak German.</span></li><li><span class=\"en\">The museum <b class=\"v\">doesn't open</b> on Mondays.</span> <span class=\"es\">El museo no abre los lunes.</span></li></ul>"
+  },
+  {
+   "h": "Preguntas: Do you…? Does she…?",
+   "html": "<p>Para preguntar se pone <b>Do</b> o <b>Does</b> delante del sujeto, y el verbo va sin -s. Las respuestas cortas repiten el auxiliar.</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Do</b> you <b class=\"v\">like</b> history? — Yes, I do.</span></li><li><span class=\"en\"><b class=\"v\">Does</b> your brother <b class=\"v\">live</b> here? — No, he doesn't.</span></li><li><span class=\"en\">Where <b class=\"v\">do</b> they <b class=\"v\">work</b>?</span></li><li><span class=\"en\">What time <b class=\"v\">does</b> the train <b class=\"v\">leave</b>?</span></li></ul><div class=\"nota\">Con el verbo <i>to be</i> no se usa <i>do</i>: <i>Are you tired?</i>, nunca <s>Do you are tired?</s> (unidad anterior).</div>"
+  },
+  {
+   "h": "Cuándo se usa",
+   "html": "<p><b>1. Costumbres y cosas que se repiten.</b> Muchas veces va con palabras como <i>every day, on Sundays, always, usually, often, never</i>.</p><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">get up</b> at seven every day.</span></li><li><span class=\"en\">We <b class=\"v\">visit</b> my grandparents on Sundays.</span></li></ul><p><b>2. Verdades generales y hechos permanentes.</b></p><ul class=\"ej\" data-voz><li><span class=\"en\">The Ebro <b class=\"v\">flows</b> into the Mediterranean.</span></li><li><span class=\"en\">Spain <b class=\"v\">uses</b> the euro.</span></li></ul><p><b>3. Gustos, opiniones y lo que sabes o piensas.</b></p><ul class=\"ej\" data-voz><li><span class=\"en\">She <b class=\"v\">loves</b> old films.</span></li><li><span class=\"en\">I <b class=\"v\">think</b> you're right.</span></li></ul><p><b>4. Horarios fijos</b>, aunque sean del futuro: <i>The train <b>leaves</b> at 9.15 tomorrow.</i></p><div class=\"nota\">Lo que está pasando <b>ahora mismo</b> no va en presente simple sino en presente continuo (<i>I'm reading</i>). Lo vemos en las dos unidades siguientes.</div>"
+  }
  ],
  "cuidado": [
-  ["She work in a bank.", "She works in a bank.", "Con he, she, it el verbo lleva -s."],
-  ["He doesn't works here.", "He doesn't work here.", "Con <i>doesn't</i> el verbo va sin -s."],
-  ["Does she likes coffee?", "Does she like coffee?", "En la pregunta la -s la lleva <i>does</i>."],
-  ["You like history?", "Do you like history?", "Al escribir, la pregunta necesita <i>do</i>."],
-  ["I no speak German.", "I don't speak German.", "La negación necesita <i>don't</i>; <i>no</i> no sirve."],
-  ["My father have a car.", "My father has a car.", "<i>Have</i> es irregular: <i>has</i>."]
+  [
+   "She work in a bank.",
+   "She works in a bank.",
+   "Con he, she, it el verbo lleva -s."
+  ],
+  [
+   "He doesn't works here.",
+   "He doesn't work here.",
+   "Con <i>doesn't</i> el verbo va sin -s."
+  ],
+  [
+   "Does she likes coffee?",
+   "Does she like coffee?",
+   "En la pregunta la -s la lleva <i>does</i>."
+  ],
+  [
+   "You like history?",
+   "Do you like history?",
+   "Al escribir, la pregunta necesita <i>do</i>."
+  ],
+  [
+   "I no speak German.",
+   "I don't speak German.",
+   "La negación necesita <i>don't</i>; <i>no</i> no sirve."
+  ],
+  [
+   "My father have a car.",
+   "My father has a car.",
+   "<i>Have</i> es irregular: <i>has</i>."
+  ]
  ],
  "ejercicios": [
-  {"t": "1. Elige la forma correcta", "i": "Fíjate en el sujeto: ¿lleva -s el verbo?", "tipo": "elige", "it": [
-   ["My brother ___ in Bilbao.", ["lives", "live", "living"], 0],
-   ["They ___ English at school.", ["study", "studies", "studys"], 0],
-   ["The shop ___ at nine.", ["opens", "open", "is open at"], 0],
-   ["I ___ coffee in the morning.", ["drink", "drinks", "drinking"], 0],
-   ["Water ___ at 100 degrees.", ["boils", "boil", "boiling"], 0],
-   ["She ___ two children.", ["has", "have", "haves"], 0],
-   ["We ___ to the cinema on Fridays.", ["go", "goes", "gos"], 0],
-   ["My grandmother ___ TV every evening.", ["watches", "watchs", "watch"], 0]]},
-  {"t": "2. Escribe el verbo con -s", "i": "Escribe la forma para he, she, it.", "tipo": "escribe", "it": [
-   ["work → she ___", ["works"]],
-   ["watch → he ___", ["watches"]],
-   ["study → she ___", ["studies"]],
-   ["play → he ___", ["plays"]],
-   ["go → it ___", ["goes"]],
-   ["have → she ___", ["has"]]]},
-  {"t": "3. Frases negativas", "i": "Escribe don't o doesn't y el verbo.", "tipo": "escribe", "it": [
-   ["I ___ (like) football.", ["don't like", "do not like"]],
-   ["The museum ___ (open) on Mondays.", ["doesn't open", "does not open"]],
-   ["My parents ___ (live) in Madrid.", ["don't live", "do not live"]],
-   ["She ___ (speak) Italian.", ["doesn't speak", "does not speak"]],
-   ["It ___ (rain) much in summer.", ["doesn't rain", "does not rain"]]]},
-  {"t": "4. Do o does", "i": "Elige el auxiliar de la pregunta.", "tipo": "elige", "it": [
-   ["___ you like history?", ["Do", "Does", "Are"], 0],
-   ["___ your sister work here?", ["Does", "Do", "Is"], 0],
-   ["Where ___ they live?", ["do", "does", "are"], 0],
-   ["What time ___ the bus leave?", ["does", "do", "is"], 0],
-   ["___ he speak English? — Yes, he ___.", ["Does … does", "Do … do", "Does … is"], 0]]},
-  {"t": "5. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
-   ["She doesn't likes tea.", 1, "She doesn't like tea."],
-   ["My father works in a hospital.", 0, "Correcta."],
-   ["Do she live near here?", 1, "Does she live near here?"],
-   ["I no understand.", 1, "I don't understand."],
-   ["The train leaves at 8.30.", 0, "Correcta."]]}
+  {
+   "t": "1. Elige la forma correcta",
+   "i": "Fíjate en el sujeto: ¿lleva -s el verbo?",
+   "tipo": "elige",
+   "it": [
+    [
+     "My brother ___ in Bilbao.",
+     [
+      "lives",
+      "live",
+      "living"
+     ],
+     0
+    ],
+    [
+     "They ___ English at school.",
+     [
+      "study",
+      "studies",
+      "studys"
+     ],
+     0
+    ],
+    [
+     "The shop ___ at nine.",
+     [
+      "opens",
+      "open",
+      "is open at"
+     ],
+     0
+    ],
+    [
+     "I ___ coffee in the morning.",
+     [
+      "drink",
+      "drinks",
+      "drinking"
+     ],
+     0
+    ],
+    [
+     "Water ___ at 100 degrees.",
+     [
+      "boils",
+      "boil",
+      "boiling"
+     ],
+     0
+    ],
+    [
+     "She ___ two children.",
+     [
+      "has",
+      "have",
+      "haves"
+     ],
+     0
+    ],
+    [
+     "We ___ to the cinema on Fridays.",
+     [
+      "go",
+      "goes",
+      "gos"
+     ],
+     0
+    ],
+    [
+     "My grandmother ___ TV every evening.",
+     [
+      "watches",
+      "watchs",
+      "watch"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Escribe el verbo con -s",
+   "i": "Escribe la forma para he, she, it.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "work → she ___",
+     [
+      "works"
+     ]
+    ],
+    [
+     "watch → he ___",
+     [
+      "watches"
+     ]
+    ],
+    [
+     "study → she ___",
+     [
+      "studies"
+     ]
+    ],
+    [
+     "play → he ___",
+     [
+      "plays"
+     ]
+    ],
+    [
+     "go → it ___",
+     [
+      "goes"
+     ]
+    ],
+    [
+     "have → she ___",
+     [
+      "has"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. Frases negativas",
+   "i": "Escribe don't o doesn't y el verbo.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "I ___ (like) football.",
+     [
+      "don't like",
+      "do not like"
+     ]
+    ],
+    [
+     "The museum ___ (open) on Mondays.",
+     [
+      "doesn't open",
+      "does not open"
+     ]
+    ],
+    [
+     "My parents ___ (live) in Madrid.",
+     [
+      "don't live",
+      "do not live"
+     ]
+    ],
+    [
+     "She ___ (speak) Italian.",
+     [
+      "doesn't speak",
+      "does not speak"
+     ]
+    ],
+    [
+     "It ___ (rain) much in summer.",
+     [
+      "doesn't rain",
+      "does not rain"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "4. Do o does",
+   "i": "Elige el auxiliar de la pregunta.",
+   "tipo": "elige",
+   "it": [
+    [
+     "___ you like history?",
+     [
+      "Do",
+      "Does",
+      "Are"
+     ],
+     0
+    ],
+    [
+     "___ your sister work here?",
+     [
+      "Does",
+      "Do",
+      "Is"
+     ],
+     0
+    ],
+    [
+     "Where ___ they live?",
+     [
+      "do",
+      "does",
+      "are"
+     ],
+     0
+    ],
+    [
+     "What time ___ the bus leave?",
+     [
+      "does",
+      "do",
+      "is"
+     ],
+     0
+    ],
+    [
+     "___ he speak English? — Yes, he ___.",
+     [
+      "Does … does",
+      "Do … do",
+      "Does … is"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "5. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "She doesn't likes tea.",
+     1,
+     "She doesn't like tea."
+    ],
+    [
+     "My father works in a hospital.",
+     0,
+     "Correcta."
+    ],
+    [
+     "Do she live near here?",
+     1,
+     "Does she live near here?"
+    ],
+    [
+     "I no understand.",
+     1,
+     "I don't understand."
+    ],
+    [
+     "The train leaves at 8.30.",
+     0,
+     "Correcta."
+    ]
+   ]
+  }
  ],
  "historia": {
   "titulo": "One money for Europe",
@@ -71,9 +319,54 @@
    "Do you remember the peseta? Many Spanish people do. Some still think in pesetas when they see a price!"
   ],
   "preguntas": [
-   ["What do the euro notes show?", ["Bridges, windows and doors", "Famous kings and queens", "Different things in each country"], 0],
-   ["What is different in each country?", ["One side of the coins", "The notes", "The colour of the notes"], 0],
-   ["Which country never used the euro?", ["The United Kingdom", "Italy", "Spain"], 0]
-  ]
+   [
+    "What do the euro notes show?",
+    [
+     "Bridges, windows and doors",
+     "Famous kings and queens",
+     "Different things in each country"
+    ],
+    0
+   ],
+   [
+    "What is different in each country?",
+    [
+     "One side of the coins",
+     "The notes",
+     "The colour of the notes"
+    ],
+    0
+   ],
+   [
+    "Which country never used the euro?",
+    [
+     "The United Kingdom",
+     "Italy",
+     "Spain"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-presente-simple.mp3",
+  "s": 69,
+  "t": [
+   0.0,
+   7.95,
+   12.57,
+   17.15,
+   21.84,
+   25.79,
+   31.63,
+   36.13,
+   42.39,
+   47.19,
+   50.3,
+   53.99,
+   60.43,
+   62.95,
+   65.35
+  ],
+  "voz": "Achird",
+  "acento": "British"
  }
 }
