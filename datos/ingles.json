@@ -6468,7 +6468,7 @@
    "r": "killed, noticed / had, lost, said",
    "ex": "Para contar lo que pasó se usa el pasado simple. Los verbos regulares añaden <b>-ed</b>: <i>kill → killed</i>, <i>notice → noticed</i>. Los irregulares cambian y hay que aprenderlos: <i>have → had</i>, <i>lose → lost</i>, <i>say → said</i>, <i>catch → caught</i>. Es igual para todas las personas: I, he, they… <b>killed</b>."
   },
-  "irregulares": {
+  "irregulares": {"u": "2030-01-01", 
    "n": "easy",
    "t": "Los verbos irregulares más usados",
    "r": "go → went, take → took, give → gave"
@@ -6485,7 +6485,7 @@
    "r": "there were twenty-two children",
    "ex": "<b>There is / there are</b> es «hay»; en pasado, <b>there was</b> (con singular) y <b>there were</b> (con plural): <i>there was a cave</i>, había una cueva; <i>there were many bones</i>, había muchos huesos. Pregunta: <i>Was there…?</i>; negativa: <i>there wasn't…</i>."
   },
-  "preguntas-did": {
+  "preguntas-did": {"u": "2030-01-01", 
    "n": "easy",
    "t": "Preguntas y negativas en pasado con did",
    "r": "Did he…? He didn't…",

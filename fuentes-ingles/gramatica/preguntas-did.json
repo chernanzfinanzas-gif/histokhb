@@ -1,0 +1,69 @@
+{
+ "id": "preguntas-did",
+ "nivel": "A2",
+ "titulo": "Negativas y preguntas en pasado: did",
+ "sub": "I didn't go · Did you go?",
+ "intro": "Igual que el presente simple necesita <i>do / does</i> para negar y preguntar, el pasado simple necesita <b>did</b>. Y aquí está la gran ventaja: cuando aparece <i>did</i>, el verbo vuelve a su forma básica. Da igual que sea regular o irregular: <i>I didn't go</i>, <i>Did you see?</i> Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {"h": "Negativa: didn't + verbo básico",
+   "html": "<div class=\"tabla\"><table><tr><th>Afirmativa</th><th>Negativa</th></tr><tr><td>I <b>worked</b></td><td>I <b>didn't work</b></td></tr><tr><td>She <b>went</b></td><td>She <b>didn't go</b></td></tr><tr><td>They <b>saw</b> it</td><td>They <b>didn't see</b> it</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">didn't sleep</b> well last night.</span> <span class=\"es\">No dormí bien anoche.</span></li><li><span class=\"en\">The Vikings <b class=\"v\">didn't stay</b> in America.</span></li><li><span class=\"en\">We <b class=\"v\">didn't have</b> time.</span></li></ul><p><i>Didn't</i> es la forma corta de <i>did not</i>; al hablar se usa casi siempre la corta.</p><div class=\"nota\">El pasado ya lo lleva <i>did</i>. Por eso <s>I didn't went</s> es un error doble: el verbo tiene que ir en su forma básica, <i>I didn't go</i>.</div>"},
+  {"h": "Preguntas: Did + sujeto + verbo básico",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Did</b> you <b class=\"v\">enjoy</b> the film? — Yes, I did.</span></li><li><span class=\"en\"><b class=\"v\">Did</b> she <b class=\"v\">call</b> you? — No, she didn't.</span></li><li><span class=\"en\"><b class=\"v\">Did</b> the Romans <b class=\"v\">build</b> this bridge?</span></li></ul><p>Las respuestas cortas repiten <i>did</i> o <i>didn't</i>, sin el verbo: <i>Yes, I did. No, they didn't.</i> Nunca <s>Yes, I went</s> como respuesta corta, aunque se entienda.</p>"},
+  {"h": "Preguntas con where, when, what, why, how",
+   "html": "<p>La palabra interrogativa va delante, y después todo igual: <b>did + sujeto + verbo básico</b>.</p><div class=\"tabla\"><table><tr><th>Interrogativa</th><th>did</th><th>sujeto</th><th>verbo</th><th></th></tr><tr><td>Where</td><td>did</td><td>you</td><td>go</td><td>on holiday?</td></tr><tr><td>When</td><td>did</td><td>the war</td><td>end?</td><td></td></tr><tr><td>What</td><td>did</td><td>she</td><td>say?</td><td></td></tr><tr><td>Why</td><td>did</td><td>they</td><td>leave?</td><td></td></tr><tr><td>How</td><td>did</td><td>you</td><td>know?</td><td></td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">Where <b class=\"v\">did</b> you <b class=\"v\">go</b> last summer?</span></li><li><span class=\"en\">What time <b class=\"v\">did</b> the train <b class=\"v\">arrive</b>?</span></li><li><span class=\"en\">How long <b class=\"v\">did</b> the journey <b class=\"v\">take</b>?</span></li></ul>"},
+  {"h": "Dos casos sin did",
+   "html": "<p><b>1. El verbo to be.</b> Ya lo viste: <i>was / were</i> se niegan y preguntan solos.</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Were</b> you tired? — I <b class=\"v\">wasn't</b> tired.</span> <span class=\"es\">(no <s>Did you be tired?</s>)</span></li></ul><p><b>2. Cuando preguntas por el sujeto</b> con <i>who</i> o <i>what</i>. Si la respuesta es quién hizo la acción, no hay <i>did</i> y el verbo va en pasado:</p><ul class=\"ej\" data-voz><li><span class=\"en\">Who <b class=\"v\">wrote</b> Don Quixote? — Cervantes.</span></li><li><span class=\"en\">What <b class=\"v\">happened</b>?</span> <span class=\"es\">¿Qué pasó?</span></li></ul><p>Compara: <i>Who <b>did</b> you <b>see</b>?</i> (¿A quién viste? — tú viste a alguien) frente a <i>Who <b>saw</b> you?</i> (¿Quién te vio? — alguien te vio a ti).</p>"}
+ ],
+ "cuidado": [
+  ["I didn't went to work.", "I didn't go to work.", "Con <i>didn't</i>, verbo básico."],
+  ["Did you saw the match?", "Did you see the match?", "Con <i>did</i>, verbo básico."],
+  ["Where you went?", "Where did you go?", "La pregunta necesita <i>did</i>."],
+  ["Who did write this book?", "Who wrote this book?", "Pregunta por el sujeto: sin <i>did</i>."],
+  ["Did you be at home?", "Were you at home?", "<i>To be</i> no usa <i>did</i>."],
+  ["What did happen?", "What happened?", "Pregunta por el sujeto: sin <i>did</i>."]
+ ],
+ "ejercicios": [
+  {"t": "1. Frases negativas", "i": "Escribe didn't y el verbo.", "tipo": "escribe", "it": [
+   ["I ___ (watch) TV yesterday.", ["didn't watch", "did not watch"]],
+   ["She ___ (go) to the party.", ["didn't go", "did not go"]],
+   ["We ___ (see) the castle. It was closed.", ["didn't see", "did not see"]],
+   ["They ___ (have) breakfast.", ["didn't have", "did not have"]],
+   ["He ___ (buy) the tickets.", ["didn't buy", "did not buy"]]]},
+  {"t": "2. Elige la forma correcta", "i": "¿did, was / were o nada?", "tipo": "elige", "it": [
+   ["___ you enjoy the trip?", ["Did", "Were", "Was"], 0],
+   ["___ you at the concert?", ["Were", "Did", "Was"], 0],
+   ["Where did you ___?", ["go", "went", "going"], 0],
+   ["Who ___ the telephone?", ["invented", "did invent", "invent"], 0],
+   ["What time ___ you get up?", ["did", "were", "was"], 0],
+   ["She didn't ___ anything.", ["say", "said", "says"], 0],
+   ["What ___? — There was an accident.", ["happened", "did happen", "happen"], 0]]},
+  {"t": "3. Respuestas cortas", "i": "Escribe la respuesta corta.", "tipo": "escribe", "it": [
+   ["Did you like the book? — Yes, I ___.", ["did"]],
+   ["Did they win? — No, they ___.", ["didn't", "did not"]],
+   ["Was it expensive? — No, it ___.", ["wasn't", "was not"]],
+   ["Did she phone you? — Yes, she ___.", ["did"]]]},
+  {"t": "4. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["Why did you leave so early?", 0, "Correcta."],
+   ["He didn't knew the answer.", 1, "He didn't know the answer."],
+   ["Who painted Las Meninas?", 0, "Correcta."],
+   ["When you arrived?", 1, "When did you arrive?"],
+   ["Did they went to Paris?", 1, "Did they go to Paris?"]]}
+ ],
+ "historia": {
+  "titulo": "What did Darwin see?",
+  "epoca": "Edad Contemporánea",
+  "ficha": "con1-14",
+  "texto": [
+   "In December 1831 a small ship called the Beagle left Plymouth, in England. On board there was a young man of twenty-two, Charles Darwin. Did he want to be a scientist? Not exactly. His father wanted him to be a doctor, but Darwin didn't like blood, so he studied to be a priest. What he really loved was collecting insects and rocks.",
+   "The trip didn't last two years, as planned. It lasted five. Darwin went to Brazil, Argentina, Chile and Peru. He collected thousands of plants, animals and fossils, and he wrote everything in his notebooks.",
+   "In 1835 the Beagle arrived at the Galápagos Islands, in the Pacific. What did Darwin notice there? The birds and the giant tortoises were a little different on each island. Why did that happen? Darwin didn't have an answer yet.",
+   "Back in England, he thought about it for more than twenty years. In 1859 he published On the Origin of Species, and he explained his idea: living things change slowly, over many generations. Many people didn't accept it at first. Today it is the base of modern biology."
+  ],
+  "preguntas": [
+   ["What did Darwin's father want?", ["He wanted him to be a doctor", "He wanted him to be a sailor", "He wanted him to be a scientist"], 0],
+   ["How long did the trip last?", ["Five years", "Two years", "Six months"], 0],
+   ["What did Darwin notice in the Galápagos?", ["The animals were different on each island", "There were no birds", "The islands were very cold"], 0]
+  ]
+ },
+ "escritura": {"tarea": "Día 3 en pareja (o solo, en voz alta): escribe 8 preguntas con did para hacerle a alguien sobre su último viaje (Where did you go? Who did you go with? What did you eat?...). Después contesta tú mismo a las 8 con frases completas, alguna en negativa.", "ejemplo": "Where did you go? — I went to Asturias. Did you go by car? — No, I didn't. I went by train..."}
+}
