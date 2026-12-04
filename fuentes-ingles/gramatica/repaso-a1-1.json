@@ -1,0 +1,49 @@
+{
+ "id": "repaso-a1-1",
+ "nivel": "A1",
+ "titulo": "Repaso: el presente",
+ "sub": "to be, presente simple, presente continuo, have got",
+ "intro": "Fin del primer bloque. Esta unidad no trae teoría nueva: junta en una página lo esencial de las seis anteriores y te pone a prueba con ejercicios mezclados, como en la vida real, donde nadie te avisa de qué tiempo toca. Si fallas algo, vuelve a la unidad de ese tema.",
+ "apartados": [
+  {"h": "Los cuatro presentes de un vistazo",
+   "html": "<div class=\"tabla\"><table><tr><th>Forma</th><th>Para qué</th><th>Ejemplo</th></tr><tr><td><b>to be</b>: am / is / are</td><td>Ser y estar; edad, sensaciones, tiempo</td><td><i>I'm 30. It's cold.</i></td></tr><tr><td><b>Presente simple</b>: work / works</td><td>Costumbres, verdades, gustos</td><td><i>She works in a museum.</i></td></tr><tr><td><b>Presente continuo</b>: am / is / are + -ing</td><td>Ahora mismo, estos días, planes</td><td><i>She's working at home today.</i></td></tr><tr><td><b>have got / have</b></td><td>Lo que tienes</td><td><i>She's got two children.</i></td></tr></table></div>"},
+  {"h": "Negativas y preguntas: quién ayuda a quién",
+   "html": "<div class=\"tabla\"><table><tr><th>Forma</th><th>Negativa</th><th>Pregunta</th></tr><tr><td>to be</td><td>She <b>isn't</b> tired.</td><td><b>Is</b> she tired?</td></tr><tr><td>Presente simple</td><td>She <b>doesn't</b> work.</td><td><b>Does</b> she work?</td></tr><tr><td>Presente continuo</td><td>She <b>isn't</b> working.</td><td><b>Is</b> she working?</td></tr><tr><td>have got</td><td>She <b>hasn't</b> got…</td><td><b>Has</b> she got…?</td></tr><tr><td>have</td><td>She <b>doesn't</b> have…</td><td><b>Does</b> she have…?</td></tr></table></div><div class=\"nota\">La regla de oro: <i>do / does</i> solo aparecen con el presente simple (y con <i>have</i>). Con <i>to be</i>, el continuo y <i>have got</i>, el verbo se las arregla solo.</div>"},
+  {"h": "Las cinco trampas del bloque",
+   "html": "<ul><li>La <b>-s</b> de he, she, it: <i>she works, he has</i>.</li><li>La -s desaparece con <i>doesn't</i> y <i>does</i>: <i>she doesn't work, does she work?</i></li><li>Lo que pasa <b>ahora</b> va en continuo: <i>Look! It's raining.</i></li><li>Los verbos de estado no van en -ing: <i>I know, I want, I understand.</i></li><li>Edad, hambre, frío y miedo van con <i>to be</i>: <i>I'm 30, I'm hungry.</i></li></ul>"}
+ ],
+ "cuidado": [
+  ["She don't like coffee.", "She doesn't like coffee.", "He, she, it: <i>doesn't</i>."],
+  ["Are you like jazz?", "Do you like jazz?", "<i>Like</i> va en presente simple: pregunta con <i>do</i>."],
+  ["I'm agree.", "I agree.", "<i>Agree</i> es un verbo, no un adjetivo: sin <i>to be</i>."],
+  ["Is raining.", "It's raining.", "Siempre hay sujeto."]
+ ],
+ "ejercicios": [
+  {"t": "1. Elige la forma correcta", "i": "Mezclamos todo el bloque.", "tipo": "elige", "it": [
+   ["My father ___ a doctor.", ["is", "has", "does"], 0],
+   ["Listen! The baby ___.", ["is crying", "cries", "cry"], 0],
+   ["___ you speak French?", ["Do", "Are", "Have"], 0],
+   ["She ___ two sisters.", ["has got", "is", "have got"], 0],
+   ["I ___ hungry. Let's eat.", ["am", "have", "do"], 0],
+   ["The shop ___ on Sundays.", ["doesn't open", "isn't open on", "don't open"], 0],
+   ["What ___ you doing?", ["are", "do", "have"], 0],
+   ["He usually ___ to work by bus.", ["goes", "is going", "go"], 0],
+   ["___ she got a car?", ["Has", "Does", "Is"], 0],
+   ["I ___ what you mean.", ["understand", "am understanding", "understanding"], 0]]},
+  {"t": "2. Completa con la forma correcta", "i": "Escribe el verbo en el tiempo que toque.", "tipo": "escribe", "it": [
+   ["Water ___ (boil) at 100 degrees.", ["boils"]],
+   ["Shh! I ___ (talk) on the phone.", ["am talking", "'m talking"]],
+   ["My sister ___ (not / like) football.", ["doesn't like", "does not like"]],
+   ["They ___ (be) from Mexico. They speak Spanish.", ["are"]],
+   ["We ___ (have) dinner at nine every day.", ["have"]],
+   ["It ___ (snow) a lot in the Pyrenees in winter.", ["snows"]]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["He haves a big house.", 1, "He has a big house."],
+   ["I'm reading a book about Rome these days.", 0, "Correcta."],
+   ["Do she work here?", 1, "Does she work here?"],
+   ["I have 25 years.", 1, "I'm 25."],
+   ["Have you got a minute?", 0, "Correcta."],
+   ["We are wanting a coffee.", 1, "We want a coffee."]]}
+ ],
+ "escritura": {"tarea": "Escribe 6 frases sobre ti: quién eres (to be), qué haces normalmente (presente simple), qué estás haciendo estos días (presente continuo) y qué tienes (have got). Léelas en voz alta.", "ejemplo": "I'm Carlos and I'm from Madrid. I usually walk to work. These days I'm learning English. I've got two..."}
+}

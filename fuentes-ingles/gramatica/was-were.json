@@ -1,0 +1,268 @@
+{
+ "id": "was-were",
+ "nivel": "A2",
+ "titulo": "El pasado de to be: was y were",
+ "sub": "I was, they were",
+ "intro": "Empezamos A2 con el pasado, y lo primero es el verbo <i>to be</i>: «era», «estaba», «fue», «estuvo». Es fácil, porque solo tiene dos formas, <b>was</b> y <b>were</b>, y no necesita ayuda para negar ni para preguntar. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Dos formas: was y were",
+   "html": "<div class=\"tabla\"><table><tr><th>Persona</th><th>Afirmativa</th><th>Negativa</th><th>Pregunta</th></tr><tr><td>I / he / she / it</td><td>I <b>was</b></td><td>I <b>wasn't</b></td><td><b>Was</b> I…?</td></tr><tr><td>you / we / they</td><td>you <b>were</b></td><td>you <b>weren't</b></td><td><b>Were</b> you…?</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">Picasso <b class=\"v\">was</b> from Málaga.</span> <span class=\"es\">Picasso era de Málaga.</span></li><li><span class=\"en\">We <b class=\"v\">were</b> in Rome last summer.</span> <span class=\"es\">Estuvimos en Roma el verano pasado.</span></li><li><span class=\"en\">It <b class=\"v\">wasn't</b> easy.</span> <span class=\"es\">No fue fácil.</span></li><li><span class=\"en\"><b class=\"v\">Were</b> you at home yesterday? — No, I <b class=\"v\">wasn't</b>.</span></li></ul><p>Fíjate: <i>I</i> va con <b>was</b>, igual que he, she, it. Y <i>you</i> siempre va con <b>were</b>, aunque sea una sola persona.</p>"
+  },
+  {
+   "h": "Era, estaba, fue, estuvo: todo es was / were",
+   "html": "<p>El castellano tiene cuatro pasados de «ser» y «estar»; el inglés, uno solo. Todos estos se traducen igual:</p><ul class=\"ej\" data-voz><li><span class=\"en\">The house <b class=\"v\">was</b> very old.</span> <span class=\"es\">La casa era muy vieja.</span></li><li><span class=\"en\">I <b class=\"v\">was</b> tired.</span> <span class=\"es\">Estaba cansado.</span></li><li><span class=\"en\">The film <b class=\"v\">was</b> great.</span> <span class=\"es\">La película fue estupenda.</span></li><li><span class=\"en\">They <b class=\"v\">were</b> in Paris for a week.</span> <span class=\"es\">Estuvieron una semana en París.</span></li></ul><p>Y lo que en presente era <i>I'm hungry, I'm 30, it's cold</i>, en pasado es <i>I was hungry, I was 30, it was cold</i>.</p>"
+  },
+  {
+   "h": "There was, there were",
+   "html": "<p>Para decir «había» o «hubo» se usa <b>there was</b> con singular y <b>there were</b> con plural. Ojo: en castellano «había» no cambia, pero en inglés sí.</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">There was</b> a small church in the square.</span> <span class=\"es\">Había una iglesia pequeña.</span></li><li><span class=\"en\"><b class=\"v\">There were</b> two hundred people at the concert.</span> <span class=\"es\">Había doscientas personas.</span></li><li><span class=\"en\"><b class=\"v\">Was there</b> a lot of traffic?</span></li></ul>"
+  },
+  {
+   "h": "Preguntas con where, when, who, how",
+   "html": "<p>La palabra interrogativa va delante y después <b>was / were</b> + sujeto, igual que en presente con <i>is / are</i>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">Where <b class=\"v\">were</b> you born?</span> <span class=\"es\">¿Dónde naciste?</span></li><li><span class=\"en\">When <b class=\"v\">was</b> the Battle of Trafalgar? — In 1805.</span></li><li><span class=\"en\">How <b class=\"v\">was</b> the trip? — It <b class=\"v\">was</b> fantastic.</span> <span class=\"es\">¿Qué tal el viaje?</span></li><li><span class=\"en\">Why <b class=\"v\">were</b> they late?</span></li></ul><p>Con <b>who</b> como sujeto no hay inversión: <i>Who <b>was</b> the first President of the USA?</i> — <i>George Washington <b>was</b>.</i></p><div class=\"nota\"><i>How was…?</i> es la forma natural de preguntar por una experiencia: <i>How was your weekend? How was the film?</i> No digas <s>How was it the film?</s></div>"
+  },
+  {
+   "h": "Cuándo: palabras de tiempo pasado",
+   "html": "<p>Suele ir con expresiones de tiempo terminado: <i>yesterday, last night, last week, last year, in 1990, two days ago, when I was a child</i>.</p><ul class=\"ej\" data-voz><li><span class=\"en\">Where <b class=\"v\">were</b> you <b class=\"v\">last night</b>?</span></li><li><span class=\"en\">I <b class=\"v\">was</b> born <b class=\"v\">in</b> 1975.</span> <span class=\"es\">Nací en 1975.</span></li></ul><div class=\"nota\">«Nacer» en inglés es <b>to be born</b>, y por eso va en pasado con <i>was / were</i>: <i>I was born in Seville</i>, nunca <s>I born</s> ni <s>I am born</s>.</div>"
+  }
+ ],
+ "cuidado": [
+  [
+   "I born in 1980.",
+   "I was born in 1980.",
+   "«Nacer» es <i>to be born</i>."
+  ],
+  [
+   "You was very kind.",
+   "You were very kind.",
+   "<i>You</i> siempre va con <i>were</i>."
+  ],
+  [
+   "There was many people.",
+   "There were many people.",
+   "Plural: <i>there were</i>."
+  ],
+  [
+   "Did you be at home?",
+   "Were you at home?",
+   "<i>To be</i> no usa <i>did</i>."
+  ],
+  [
+   "I wasn't hungry, I was have dinner.",
+   "I wasn't hungry. I had dinner.",
+   "No pongas <i>was</i> delante de otro verbo en pasado."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Was o were",
+   "i": "Elige la forma correcta.",
+   "tipo": "elige",
+   "it": [
+    [
+     "Columbus ___ an Italian sailor.",
+     [
+      "was",
+      "were"
+     ],
+     0
+    ],
+    [
+     "My grandparents ___ farmers.",
+     [
+      "were",
+      "was"
+     ],
+     0
+    ],
+    [
+     "I ___ very tired last night.",
+     [
+      "was",
+      "were"
+     ],
+     0
+    ],
+    [
+     "You ___ right!",
+     [
+      "were",
+      "was"
+     ],
+     0
+    ],
+    [
+     "___ the museum open yesterday?",
+     [
+      "Was",
+      "Were"
+     ],
+     0
+    ],
+    [
+     "There ___ three ships in the port.",
+     [
+      "were",
+      "was"
+     ],
+     0
+    ],
+    [
+     "There ___ a storm last night.",
+     [
+      "was",
+      "were"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe was, were, wasn't o weren't.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "Where ___ you born? — In Valencia.",
+     [
+      "were"
+     ]
+    ],
+    [
+     "The film ___ good. I didn't like it. (negativa)",
+     [
+      "wasn't",
+      "was not"
+     ]
+    ],
+    [
+     "We ___ at school when the news came.",
+     [
+      "were"
+     ]
+    ],
+    [
+     "They ___ at the party. They were ill. (negativa)",
+     [
+      "weren't",
+      "were not"
+     ]
+    ],
+    [
+     "It ___ very cold in Burgos last winter.",
+     [
+      "was"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. Del presente al pasado",
+   "i": "Escribe la frase en pasado (solo el verbo).",
+   "tipo": "escribe",
+   "it": [
+    [
+     "I am at home. → Yesterday I ___ at home.",
+     [
+      "was"
+     ]
+    ],
+    [
+     "There are many tourists. → Last year there ___ many tourists.",
+     [
+      "were"
+     ]
+    ],
+    [
+     "Is she your teacher? → ___ she your teacher last year?",
+     [
+      "Was"
+     ]
+    ],
+    [
+     "We aren't late. → We ___ late yesterday.",
+     [
+      "weren't",
+      "were not"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "4. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "My father born in Lugo.",
+     1,
+     "My father was born in Lugo."
+    ],
+    [
+     "There were a lot of people in the square.",
+     0,
+     "Correcta."
+    ],
+    [
+     "You was at the meeting, weren't you?",
+     1,
+     "You were at the meeting, weren't you?"
+    ],
+    [
+     "Were you tired after the trip?",
+     0,
+     "Correcta."
+    ],
+    [
+     "There was two cars in the street.",
+     1,
+     "There were two cars in the street."
+    ]
+   ]
+  }
+ ],
+ "historia": {
+  "titulo": "The first photograph",
+  "epoca": "Edad Contemporánea",
+  "ficha": "con1-19",
+  "texto": [
+   "Two hundred years ago there were no cameras and there were no photographs. If you wanted a picture of your family, you needed a painter, and painters were expensive.",
+   "In the 1820s a French inventor, Nicéphore Niépce, was at his country house near Chalon-sur-Saône. He was interested in light and chemicals. Around 1826 he put a metal plate with a special chemical inside a box with a lens, next to a window.",
+   "The result was the oldest photograph in the world that we still have today. It was not very clear: there were some roofs, a tower and a tree. The image was grey and dark, because the plate was in the box for many hours, maybe for days.",
+   "Niépce was the first, but he wasn't famous. His partner, Louis Daguerre, was the man who made photography popular, in 1839. Soon there were photographers in every big city."
+  ],
+  "preguntas": [
+   [
+    "Where was Niépce from?",
+    [
+     "France",
+     "England",
+     "Spain"
+    ],
+    0
+   ],
+   [
+    "Why was the image dark?",
+    [
+     "The plate was in the box for many hours",
+     "It was night",
+     "The window was closed"
+    ],
+    0
+   ],
+   [
+    "Who made photography popular?",
+    [
+     "Louis Daguerre",
+     "Niépce's son",
+     "A painter"
+    ],
+    0
+   ]
+  ]
+ },
+ "escritura": {
+  "tarea": "Escribe 5-6 frases sobre un lugar donde estuviste de niño (una casa, un pueblo, un colegio): cómo era, qué había y quién estaba allí. Usa was, were, there was y there were. Léelas en voz alta.",
+  "ejemplo": "When I was a child, I was in a village every summer. There was a small square and there were..."
+ }
+}

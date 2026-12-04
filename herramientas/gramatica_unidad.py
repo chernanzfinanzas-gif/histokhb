@@ -48,6 +48,10 @@ for f in sys.argv[1:]:
                 f'c.innerHTML=Q.map((q,i)=>`<div class="it"><span class="n">${{i+1}}</span><div class="fr">${{q[0]}}<br><span class="hop">${{q[1].map((o,j)=>`<button type="button" data-hq="${{i}}" data-o="${{j}}">${{o}}</button>`).join("")}}</span></div></div>`).join("");'
                 f'c.querySelectorAll("button").forEach(b=>b.onclick=()=>{{b.parentNode.querySelectorAll("button").forEach(z=>z.className="");b.className=(+b.dataset.o===Q[+b.dataset.hq][2])?"si":"no"}});'
                 f'document.getElementById("oirH").onclick=()=>{{try{{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance([...document.querySelectorAll(".hp")].map(p=>p.textContent).join(" "));u.lang="en-GB";u.rate=.9;speechSynthesis.speak(u)}}catch(e){{}}}}}})()</script>')
+    W = U.get('escritura')
+    esc = (f'<section class="pag" aria-label="Escribe y habla"><h2>Día 3 · Escribe y habla</h2><p>{W["tarea"]}</p>'
+           f'<p style="color:var(--suave)"><b>Para empezar:</b> <i>{html.escape(W["ejemplo"])}</i></p>'
+           f'<textarea rows="7" style="width:100%;box-sizing:border-box;font:inherit;padding:8px" placeholder="Write here…"></textarea></section>') if W else ''
     cuerpo = f'''<header class="cab">
  <div class="eti">Inglés con historia · Gramática · {NIV[U["nivel"]]} · Unidad {NUM.get(U["id"], "")}</div>
  <h1>{html.escape(U["titulo"])}{sub}</h1>
@@ -71,6 +75,7 @@ for f in sys.argv[1:]:
  <div id="exs"></div>
  <div class="total" id="total">Llevas 0 de {n} respuestas correctas.</div>
 </section>
+{esc}
 </main>
 <p class="fin">Los ejemplos suenan con la voz inglesa de tu navegador.</p>
 

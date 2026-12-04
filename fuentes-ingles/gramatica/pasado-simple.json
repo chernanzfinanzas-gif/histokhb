@@ -1,0 +1,69 @@
+{
+ "id": "pasado-simple",
+ "nivel": "A2",
+ "titulo": "El pasado simple: verbos regulares",
+ "sub": "I worked, she visited",
+ "intro": "El pasado simple es el tiempo de contar: lo que pasó en un momento terminado. Es también el tiempo de la historia, porque casi todo lo que se cuenta de otras épocas va en pasado simple. En esta unidad vemos los verbos regulares, los que terminan en <b>-ed</b>; los irregulares van en la siguiente. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {"h": "La forma: verbo + -ed, igual para todos",
+   "html": "<p>Buena noticia: en pasado simple el verbo es <b>igual para todas las personas</b>. No hay -s de he, she, it.</p><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">worked</b> in a bank for ten years.</span></li><li><span class=\"en\">She <b class=\"v\">visited</b> the Alhambra last summer.</span></li><li><span class=\"en\">The Romans <b class=\"v\">arrived</b> in Hispania in 218 before Christ.</span></li></ul><p>En castellano decimos «trabajé», «trabajaba» o «he trabajado» según el caso; el pasado simple inglés cubre sobre todo el primero, «trabajé», y a menudo también el segundo.</p>"},
+  {"h": "Cómo se escribe el -ed",
+   "html": "<div class=\"tabla\"><table><tr><th>Si el verbo termina en…</th><th>se hace así</th><th>Ejemplos</th></tr><tr><td>casi todos</td><td>+ <b>-ed</b></td><td>work → work<b>ed</b> · play → play<b>ed</b></td></tr><tr><td>-e</td><td>+ <b>-d</b></td><td>live → live<b>d</b> · arrive → arrive<b>d</b></td></tr><tr><td>consonante + y</td><td><b>-ied</b></td><td>study → stud<b>ied</b> · carry → carr<b>ied</b></td></tr><tr><td>una vocal + una consonante, sílaba fuerte</td><td>se dobla</td><td>stop → stop<b>ped</b> · plan → plan<b>ned</b></td></tr></table></div>"},
+  {"h": "Cómo se pronuncia: tres sonidos",
+   "html": "<p>Aquí está la trampa para los españoles: la <i>-ed</i> casi nunca se pronuncia como una sílaba.</p><div class=\"tabla\"><table><tr><th>Sonido</th><th>Cuándo</th><th>Ejemplos</th></tr><tr><td>/t/</td><td>después de p, k, s, sh, ch, f</td><td>work<b>ed</b> («workt»), stopp<b>ed</b>, watch<b>ed</b></td></tr><tr><td>/d/</td><td>después de vocal y de b, g, l, m, n, v, z…</td><td>play<b>ed</b>, liv<b>ed</b>, call<b>ed</b></td></tr><tr><td>/ɪd/ (una sílaba más)</td><td>solo después de t y d</td><td>want<b>ed</b>, visit<b>ed</b>, need<b>ed</b></td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">I walked, I played, I wanted.</span></li></ul><div class=\"nota\">Decir <i>work-ed</i> en dos sílabas es el error de pronunciación más típico de un hispanohablante. Solo <i>wanted, needed, visited</i> y los demás en -t y -d suenan con sílaba extra.</div>"},
+  {"h": "Cuándo se usa",
+   "html": "<p>Para acciones <b>terminadas en un momento del pasado</b>, que decimos o se entiende. Suele ir con <i>yesterday, last week, in 1492, two years ago, when I was young</i>.</p><ul class=\"ej\" data-voz><li><span class=\"en\">We <b class=\"v\">watched</b> a film last night.</span></li><li><span class=\"en\">Columbus <b class=\"v\">reached</b> America in 1492.</span></li></ul><p>También para una serie de acciones, una tras otra, como en un relato:</p><ul class=\"ej\" data-voz><li><span class=\"en\">He <b class=\"v\">opened</b> the door, <b class=\"v\">looked</b> outside and <b class=\"v\">closed</b> it again.</span></li></ul><p>Y para costumbres del pasado: <i>When I was a child, I <b>played</b> football every day.</i> (Para esto hay otra forma, <i>used to</i>, que verás en B1.)</p><p><b>Ago</b> significa «hace» y va detrás: <i>two years <b>ago</b></i>, «hace dos años».</p>"}
+ ],
+ "cuidado": [
+  ["She worked-ed yesterday.", "She worked yesterday.", "Una sola -ed."],
+  ["I studyed history.", "I studied history.", "Consonante + y: <i>-ied</i>."],
+  ["Two years before I lived in Paris.", "Two years ago I lived in Paris.", "«Hace dos años» es <i>two years ago</i>."],
+  ["He stoped the car.", "He stopped the car.", "Vocal + consonante: se dobla."],
+  ["Yesterday I watch TV.", "Yesterday I watched TV.", "Con <i>yesterday</i>, pasado."]
+ ],
+ "ejercicios": [
+  {"t": "1. Escribe el pasado", "i": "Cuidado con la ortografía.", "tipo": "escribe", "it": [
+   ["play → ___", ["played"]],
+   ["live → ___", ["lived"]],
+   ["study → ___", ["studied"]],
+   ["stop → ___", ["stopped"]],
+   ["visit → ___", ["visited"]],
+   ["carry → ___", ["carried"]],
+   ["plan → ___", ["planned"]]]},
+  {"t": "2. ¿Cómo suena la -ed?", "i": "Elige el sonido final.", "tipo": "elige", "it": [
+   ["worked", ["/t/", "/d/", "/ɪd/"], 0],
+   ["played", ["/d/", "/t/", "/ɪd/"], 0],
+   ["wanted", ["/ɪd/", "/t/", "/d/"], 0],
+   ["watched", ["/t/", "/d/", "/ɪd/"], 0],
+   ["needed", ["/ɪd/", "/d/", "/t/"], 0],
+   ["called", ["/d/", "/t/", "/ɪd/"], 0]]},
+  {"t": "3. Completa en pasado", "i": "Escribe el verbo en pasado simple.", "tipo": "escribe", "it": [
+   ["Last summer we ___ (travel) to Portugal.", ["travelled", "traveled"]],
+   ["The museum ___ (open) in 1819.", ["opened"]],
+   ["I ___ (call) you yesterday, but you didn't answer.", ["called"]],
+   ["She ___ (live) in London for two years.", ["lived"]],
+   ["The war ___ (end) in 1945.", ["ended"]]]},
+  {"t": "4. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["I visited my aunt two weeks ago.", 0, "Correcta."],
+   ["He tryed to open the door.", 1, "He tried to open the door."],
+   ["Last night we watch a documentary.", 1, "Last night we watched a documentary."],
+   ["They arrived late.", 0, "Correcta."]]}
+ ],
+ "historia": {
+  "titulo": "Twelve seconds in the air",
+  "epoca": "Edad Contemporánea",
+  "ficha": "con2-9",
+  "texto": [
+   "Orville and Wilbur Wright were two brothers from Dayton, in Ohio. They owned a small bicycle shop, but they dreamed of flying. For years they studied birds, tested wings and built gliders.",
+   "In the autumn of 1903 they travelled to Kitty Hawk, a windy beach in North Carolina, with a new machine: a plane with two wings and a small petrol engine. They called it the Flyer.",
+   "On 17 December 1903, at about half past ten in the morning, Orville climbed onto the plane. The engine started, the Flyer moved along a wooden rail, and then it lifted into the air. It stayed there for twelve seconds and travelled about thirty-seven metres.",
+   "Only five people watched. The brothers tried three more times that day, and the longest flight lasted fifty-nine seconds. Few newspapers believed the story at first. Today a plane takes off somewhere in the world every second."
+  ],
+  "preguntas": [
+   ["What did the Wright brothers own?", ["A bicycle shop", "A newspaper", "A car factory"], 0],
+   ["How long did the first flight last?", ["Twelve seconds", "Fifty-nine seconds", "One hour"], 0],
+   ["How many people watched the first flight?", ["Five", "Thousands", "Nobody"], 0]
+  ]
+ },
+ "escritura": {"tarea": "Cuenta en 6-8 frases lo que hiciste ayer o el último fin de semana, en orden, con verbos regulares (visit, watch, walk, cook, call, play, stay, start, finish…). Léelo en voz alta y fíjate en cómo suena cada -ed.", "ejemplo": "Last Saturday I stayed at home in the morning. I cooked lunch and then I called my sister. In the afternoon we walked..."}
+}
