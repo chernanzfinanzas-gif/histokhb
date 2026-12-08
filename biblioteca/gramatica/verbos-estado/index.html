@@ -1,0 +1,157 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><title>Verbos de estado y de acción</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<style>
+/* Layout: página de libro de gramática — explicación a la izquierda, ejercicios a la derecha (apilado en móvil) */
+:root{
+ --bg:#f6f3ec; --papel:#fffdf8; --tinta:#1f2a37; --suave:#5b6573; --linea:#e2dccd;
+ --acento:#1d6b72; --acento-s:#e3f0ef; --oro:#a5781b; --ok:#2f7d46; --ok-s:#e4f2e7; --mal:#b2412f; --mal-s:#f8e6e2;
+ --f-tit:"Fredoka",system-ui,sans-serif; --f-txt:"Nunito",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+ --bg:#141a21; --papel:#1b232c; --tinta:#e8e4da; --suave:#a3acb7; --linea:#2f3a46;
+ --acento:#5fb7bd; --acento-s:#1f3437; --oro:#d9ae55; --ok:#6cc487; --ok-s:#1d3324; --mal:#ee8a76; --mal-s:#3a221d; color-scheme:dark}}
+:root[data-theme="dark"]{
+ --bg:#141a21; --papel:#1b232c; --tinta:#e8e4da; --suave:#a3acb7; --linea:#2f3a46;
+ --acento:#5fb7bd; --acento-s:#1f3437; --oro:#d9ae55; --ok:#6cc487; --ok-s:#1d3324; --mal:#ee8a76; --mal-s:#3a221d; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--tinta);font:16px/1.6 var(--f-txt);padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.cab{max-width:1180px;margin:0 auto 18px}
+.cab .eti{font:600 12px var(--f-tit);letter-spacing:.14em;text-transform:uppercase;color:var(--acento)}
+.cab h1{font:600 clamp(26px,4vw,38px)/1.15 var(--f-tit);margin:4px 0 6px;text-wrap:balance}
+.cab p{margin:0;color:var(--suave);max-width:70ch}
+.libro{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:start}
+@media(max-width:900px){.libro{grid-template-columns:1fr}}
+.pag{background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:22px clamp(16px,3vw,30px);min-width:0}
+.pag>h2{font:600 15px var(--f-tit);letter-spacing:.12em;text-transform:uppercase;color:var(--oro);margin:0 0 6px}
+.ap{display:grid;grid-template-columns:34px 1fr;gap:4px 12px;padding:16px 0;border-top:1px solid var(--linea)}
+.ap:first-of-type{border-top:0}
+.ap .l{font:600 22px/1.1 var(--f-tit);color:var(--acento)}
+.ap>div{min-width:0}
+.ap h3{font:600 18px/1.3 var(--f-tit);margin:0 0 6px}
+.ap p{margin:0 0 8px}
+ul.ej{list-style:none;padding:0;margin:6px 0 10px;display:grid;gap:4px}
+ul.ej li{display:flex;gap:8px;align-items:baseline}
+ul.ej li .en{font-style:italic}
+ul.ej li .es{color:var(--suave);font-size:14px}
+.oir{flex:none;border:0;background:var(--acento-s);color:var(--acento);width:26px;height:26px;border-radius:50%;cursor:pointer;font-size:12px;line-height:26px;padding:0}
+.oir:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
+b.v{color:var(--acento)}
+.tabla{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;font-size:15px;width:100%;min-width:420px}
+th,td{border:1px solid var(--linea);padding:6px 9px;text-align:left;vertical-align:top}
+th{background:var(--acento-s);font-weight:700}
+.nota{background:var(--acento-s);border-radius:6px;padding:10px 12px;margin:8px 0;font-size:15px}
+.cuidado{margin-top:6px;border:1.5px solid var(--mal);border-radius:6px;padding:14px 16px}
+.cuidado h3{font:600 18px var(--f-tit);color:var(--mal);margin:0 0 8px}
+.cuidado ol{margin:0;padding-left:20px;display:grid;gap:8px}
+.cuidado s{color:var(--mal)}
+.cuidado .bien{color:var(--ok);font-weight:700}
+/* ejercicios */
+.ex{padding:16px 0;border-top:1px solid var(--linea)}
+.ex:first-of-type{border-top:0;padding-top:4px}
+.ex h3{font:600 18px/1.3 var(--f-tit);margin:0 0 4px}
+.ex .ins{color:var(--suave);font-size:15px;margin:0 0 10px}
+.it{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;padding:5px 0}
+.it .n{font:600 14px var(--f-tit);color:var(--suave);width:20px;flex:none}
+.it .fr{flex:1;min-width:0}
+.op{display:inline-flex;gap:6px;flex-wrap:wrap;margin:4px 0 0}
+.op button{font:inherit;font-size:15px;border:1px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:16px;padding:3px 12px;cursor:pointer}
+.op button.si{background:var(--ok-s);border-color:var(--ok);color:var(--ok)}
+.op button.no{background:var(--mal-s);border-color:var(--mal);color:var(--mal)}
+input.h{font:inherit;font-size:15px;border:0;border-bottom:1.5px solid var(--suave);background:transparent;color:var(--tinta);padding:0 4px;width:10em;max-width:100%}
+input.h.ancho{width:14em}
+input.h.si{border-color:var(--ok);color:var(--ok);font-weight:700}
+input.h.no{border-color:var(--mal);color:var(--mal)}
+.sol{display:block;font-size:14px;color:var(--ok);margin-top:2px}
+.pie-ex{display:flex;gap:10px;align-items:center;margin-top:10px;flex-wrap:wrap}
+.btn{font:600 14px var(--f-tit);border:0;border-radius:18px;padding:7px 16px;cursor:pointer;background:var(--acento);color:var(--papel)}
+.btn.sec{background:transparent;color:var(--acento);border:1.5px solid var(--acento)}
+.res{font:600 15px var(--f-tit);color:var(--suave)}
+.marca{font:600 13px var(--f-tit);margin-left:4px}
+.total{margin-top:14px;padding:12px 14px;border-radius:6px;background:var(--acento-s);font:600 16px var(--f-tit);font-variant-numeric:tabular-nums}
+.fin{max-width:1180px;margin:18px auto 0;color:var(--suave);font-size:14px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.hist{grid-column:1/-1}.hist .hp{max-width:70ch;font-size:17px}.hist img{max-height:340px;object-fit:cover}.hop{display:inline-flex;gap:6px;flex-wrap:wrap;margin:4px 0 0}.hop button{font:inherit;font-size:15px;border:1px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:16px;padding:3px 12px;cursor:pointer}.hop button.si{background:var(--ok-s);border-color:var(--ok);color:var(--ok)}.hop button.no{background:var(--mal-s);border-color:var(--mal);color:var(--mal)}</style></head><body><p style="max-width:1180px;margin:0 auto 10px"><a href="../../../#/ingles/gramatica" style="color:var(--acento);font-weight:700;text-decoration:none">‹ Clases de gramática</a></p>
+
+<header class="cab">
+ <div class="eti">Inglés con historia · Gramática · Nivel B1 · Umbral · Unidad 50</div>
+ <h1>Verbos de estado y de acción <span style="font-weight:500;color:var(--suave)">(I know · I&#x27;m thinking · I think)</span></h1>
+ <p>Algunos verbos hablan de <b>acciones</b> (correr, escribir, comer) y otros de <b>estados</b>: lo que sabes, piensas, sientes, posees o percibes. Los verbos de estado normalmente no se usan en formas continuas, aunque en castellano digamos «estoy queriendo» o «estaba sabiendo». Y algunos cambian de significado según se usen como estado o como acción. Pulsa ▶ para oír cada ejemplo.</p>
+</header>
+
+<main class="libro">
+<section class="pag hist" aria-label="Historia"><h2>Historia · Edad Moderna</h2><img src="../../../img/laminas/mod2-15.webp" alt="" style="width:100%;border-radius:6px;margin:6px 0 10px"><h3 style="font:600 22px var(--f-tit);margin:0 0 8px">What Galileo knew</h3><p class="hp"><span class="hf">In 1609 Galileo Galilei, a professor in Padua, heard that a Dutch lens maker had made a tube that made distant things look closer.</span> <span class="hf">Galileo didn&#x27;t have one, but he understood how it worked, and in a few weeks he built his own telescope.</span> <span class="hf">Then he pointed it at the sky.</span></p><p class="hp"><span class="hf">What he saw surprised him.</span> <span class="hf">The Moon wasn&#x27;t smooth: it had mountains and craters.</span> <span class="hf">Jupiter had four small moons that went round it.</span> <span class="hf">Venus had phases, like the Moon.</span> <span class="hf">Galileo believed that all this proved something that the Polish astronomer Copernicus had suggested in 1543: the Earth isn&#x27;t the centre of the universe; it moves around the Sun.</span></p><p class="hp"><span class="hf">Many people didn&#x27;t agree.</span> <span class="hf">Most scholars thought that the Earth stood still, and the Church considered that idea part of the faith.</span> <span class="hf">In 1616 Galileo was told not to defend Copernicus.</span> <span class="hf">For years he was careful, but he didn&#x27;t change his mind.</span> <span class="hf">In 1632 he published a book, the Dialogue, in which a character who believed in the old ideas seemed rather foolish.</span></p><p class="hp"><span class="hf">In 1633 the Inquisition put him on trial in Rome.</span> <span class="hf">He was nearly seventy.</span> <span class="hf">He had to say publicly that he was wrong, and he spent the rest of his life under house arrest near Florence.</span> <span class="hf">A famous story says that he whispered «And yet it moves».</span> <span class="hf">Nobody knows if he really said it, but everybody knows that he was right.</span></p><div class="pie-ex"><button type="button" class="btn sec" id="oirH">▶ Escuchar la historia</button><a class="btn sec" style="text-decoration:none" href="../../../#/f/mod2-15">Leer más en castellano ›</a></div><h3 style="font:600 17px var(--f-tit);margin:16px 0 4px">Comprueba que lo has entendido</h3><div id="hq"></div></section><script>(function(){const Q=[["What did Galileo see on the Moon?", ["Mountains and craters", "Four small moons", "Nothing, it was smooth"], 0], ["What did Galileo believe?", ["That the Earth moves around the Sun", "That the Earth stands still", "That the Moon is flat"], 0], ["What happened to him after the trial?", ["He lived under house arrest", "He became a professor in Rome", "He went to Poland"], 0]];const c=document.getElementById("hq");c.innerHTML=Q.map((q,i)=>`<div class="it"><span class="n">${i+1}</span><div class="fr">${q[0]}<br><span class="hop">${q[1].map((o,j)=>`<button type="button" data-hq="${i}" data-o="${j}">${o}</button>`).join("")}</span></div></div>`).join("");c.querySelectorAll("button").forEach(b=>b.onclick=()=>{b.parentNode.querySelectorAll("button").forEach(z=>z.className="");b.className=(+b.dataset.o===Q[+b.dataset.hq][2])?"si":"no"});document.getElementById("oirH").onclick=()=>{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance([...document.querySelectorAll(".hp")].map(p=>p.textContent).join(" "));u.lang="en-GB";u.rate=.9;speechSynthesis.speak(u)}catch(e){}}})()</script>
+<section class="pag" aria-label="Explicación">
+ <h2>Explicación</h2>
+
+ <div class="ap"><span class="l">A</span><div>
+  <h3>Los grupos de verbos de estado</h3>
+  <div class="tabla"><table><tr><th>Grupo</th><th>Verbos</th></tr><tr><td>Mente y opinión</td><td>know, believe, understand, remember, forget, mean, realise, suppose, agree, doubt</td></tr><tr><td>Gustos y deseos</td><td>like, love, hate, prefer, want, need, wish</td></tr><tr><td>Posesión y relación</td><td>have (poseer), own, belong, contain, include, consist of</td></tr><tr><td>Sentidos</td><td>see, hear, smell, taste</td></tr><tr><td>Otros</td><td>seem, look like, cost, weigh, matter, depend, deserve</td></tr></table></div><ul class="ej" data-voz><li><span class="en">I <b class="v">don't understand</b> this sentence.</span> <span class="es">No estoy entendiendo esta frase.</span></li><li><span class="en">This house <b class="v">belongs</b> to my uncle.</span></li><li><span class="en">It <b class="v">depends</b> on the weather.</span></li><li><span class="en">Do you <b class="v">remember</b> his name?</span></li></ul>
+ </div></div>
+
+ <div class="ap"><span class="l">B</span><div>
+  <h3>Por qué no van en -ing</h3>
+  <p>Las formas continuas presentan algo como una actividad en marcha, que empieza y acaba. Un estado, en cambio, simplemente <b>es</b>: no «se está sabiendo» algo, se sabe. Por eso, aunque hablemos de ahora mismo, se usa el tiempo simple:</p><ul class="ej" data-voz><li><span class="en">I <b class="v">need</b> help right now.</span> <span class="es">(no <s>I'm needing</s>)</span></li><li><span class="en">She <b class="v">didn't believe</b> me.</span> <span class="es">No me creía.</span></li><li><span class="en">We<b class="v">'ve known</b> each other for ages.</span> <span class="es">(no <s>We've been knowing</s>)</span></li></ul><p>Con los sentidos se usa mucho <b>can</b>: <i>I <b>can see</b> the sea from here. Can you <b>hear</b> that noise?</i></p>
+ </div></div>
+
+ <div class="ap"><span class="l">C</span><div>
+  <h3>Verbos con dos caras</h3>
+  <p>Algunos verbos son de estado con un significado y de acción con otro. Con el significado de acción sí admiten <i>-ing</i>:</p><div class="tabla"><table><tr><th>Verbo</th><th>Estado</th><th>Acción</th></tr><tr><td>think</td><td><i>I <b>think</b> you're right.</i> (opinar)</td><td><i>I'm <b>thinking</b> about the trip.</i> (pensar en, darle vueltas)</td></tr><tr><td>have</td><td><i>She <b>has</b> two cars.</i> (poseer)</td><td><i>She's <b>having</b> lunch.</i> (comer, tomar)</td></tr><tr><td>see</td><td><i>I <b>see</b> what you mean.</i> (entender)</td><td><i>I'm <b>seeing</b> the doctor tomorrow.</i> (tener cita)</td></tr><tr><td>taste</td><td><i>This soup <b>tastes</b> great.</i> (saber a)</td><td><i>He's <b>tasting</b> the soup.</i> (probar)</td></tr><tr><td>look</td><td><i>You <b>look</b> tired.</i> (parecer)</td><td><i>What are you <b>looking</b> at?</i> (mirar)</td></tr><tr><td>be</td><td><i>He <b>is</b> rude.</i> (es así)</td><td><i>He's <b>being</b> rude.</i> (se está comportando así ahora)</td></tr></table></div><ul class="ej" data-voz><li><span class="en">What <b class="v">do</b> you <b class="v">think</b> of the film? — I <b class="v">think</b> it's brilliant.</span></li><li><span class="en">Be quiet, I<b class="v">'m thinking</b>.</span></li></ul>
+ </div></div>
+
+ <div class="ap"><span class="l">D</span><div>
+  <h3>Casos que se oyen en la calle</h3>
+  <p>En el inglés hablado a veces se rompe la regla para dar un matiz de algo temporal o creciente:</p><ul class="ej" data-voz><li><span class="en">I<b class="v">'m loving</b> this weather!</span> <span class="es">¡Me está encantando este tiempo! (muy coloquial)</span></li><li><span class="en">More and more people <b class="v">are wanting</b> to work from home.</span> <span class="es">(un cambio en marcha)</span></li></ul><div class="nota">Son usos coloquiales y conscientes. Mientras aprendes, la regla segura es: con verbos de estado, tiempos simples. El famoso <i>I'm lovin' it</i> de un anuncio funciona precisamente porque suena raro.</div>
+ </div></div>
+
+ <div class="cuidado">
+  <h3>¡Cuidado! Errores típicos de hispanohablantes</h3>
+  <ol>
+   <li><s>I&#x27;m not understanding you.</s> → <span class="bien">I don&#x27;t understand you.</span> <i>Understand</i> es de estado.</li>
+   <li><s>This book is belonging to me.</s> → <span class="bien">This book belongs to me.</span> <i>Belong</i>: posesión, sin <i>-ing</i>.</li>
+   <li><s>I&#x27;m thinking you&#x27;re right.</s> → <span class="bien">I think you&#x27;re right.</span> Opinión: <i>think</i> simple.</li>
+   <li><s>She&#x27;s having a car.</s> → <span class="bien">She has a car.</span> <i>Have</i> = poseer: simple.</li>
+   <li><s>Are you hearing that noise?</s> → <span class="bien">Can you hear that noise?</span> Con los sentidos, mejor <i>can</i>.</li>
+  </ol>
+ </div>
+</section>
+
+<section class="pag" aria-label="Ejercicios" id="ejercicios">
+ <h2>Ejercicios</h2>
+ <div id="exs"></div>
+ <div class="total" id="total">Llevas 0 de 18 respuestas correctas.</div>
+</section>
+<section class="pag" aria-label="Escribe y habla"><h2>Día 3 · Escribe y habla</h2><p>Día 3: escribe 8 frases sobre tus opiniones y gustos y sobre lo que estás haciendo estos días. Usa al menos cinco verbos de estado (think, believe, prefer, need, belong…) y dos verbos con dos caras (think, have, see) en sus dos sentidos. Léelo en voz alta.</p><p style="color:var(--suave)"><b>Para empezar:</b> <i>I think history is fascinating. I prefer old films to new ones. These days I&#x27;m thinking about a trip to Japan. I don&#x27;t have much time, but I&#x27;m having lunch with a friend tomorrow...</i></p><textarea rows="7" style="width:100%;box-sizing:border-box;font:inherit;padding:8px" placeholder="Write here…"></textarea></section>
+</main>
+<p class="fin">Los ejemplos suenan con la voz inglesa de tu navegador.</p>
+
+<script>
+const EX=[{"t": "1. Elige la forma correcta", "i": "¿Estado o acción?", "tipo": "elige", "it": [["I ___ what you mean.", ["know", "am knowing"], 0], ["She ___ a shower at the moment.", ["is having", "has"], 0], ["This bag ___ to Laura.", ["belongs", "is belonging"], 0], ["Quiet! I ___ about the answer.", ["'m thinking", "think"], 0], ["How much ___ this jacket ___?", ["does … cost", "is … costing"], 0], ["We ___ the doctor at five tomorrow.", ["are seeing", "see"], 0], ["I ___ you're wrong about that.", ["think", "am thinking"], 0], ["The soup ___ delicious.", ["tastes", "is tasting"], 0]]}, {"t": "2. Completa con el verbo en la forma correcta", "i": "Presente simple o continuo.", "tipo": "escribe", "it": [["Sorry, I ___ (not / remember) your name.", ["don't remember", "do not remember"]], ["Look! The chef ___ (taste) the sauce.", ["is tasting", "'s tasting"]], ["My brother ___ (own) three bikes.", ["owns"]], ["Why ___ you ___ (look) at me like that?", ["are you looking"]], ["It ___ (seem) that nobody is at home.", ["seems"]]]}, {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [["I'm needing a holiday.", 1, "I need a holiday."], ["He's being very silly today.", 0, "Correcta: se está comportando así."], ["Do you believe in ghosts?", 0, "Correcta."], ["They are owning a restaurant.", 1, "They own a restaurant."], ["I've been knowing her since school.", 1, "I've known her since school."]]}];
+const $=s=>document.querySelector(s),norm=s=>s.toLowerCase().replace(/[’`]/g,"'").replace(/[.?!,]/g,'').replace(/\s+/g,' ').trim();
+let bien={};const total=()=>{$('#total').textContent='Llevas '+Object.values(bien).filter(Boolean).length+' de 18 respuestas correctas.'};
+function hablar(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=.9;const v=speechSynthesis.getVoices().find(v=>/^en-GB/.test(v.lang))||speechSynthesis.getVoices().find(v=>/^en/.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
+document.querySelectorAll('[data-voz] li').forEach(li=>{const b=document.createElement('button');b.className='oir';b.textContent='▶';b.setAttribute('aria-label','Escuchar');const t=li.querySelector('.en').textContent;b.onclick=()=>hablar(t);li.prepend(b)});
+let h='';EX.forEach((e,ei)=>{h+=`<div class="ex"><h3>${e.t}</h3><p class="ins">${e.i}</p>`;
+ e.it.forEach((x,ii)=>{const id=ei+'-'+ii;h+=`<div class="it" id="it${id}"><span class="n">${ii+1}</span><div class="fr">`;
+  if(e.tipo==='elige'){h+=x[0].replace('___','<b>___</b>')+'<br><span class="op">'+x[1].map((o,oi)=>`<button type="button" data-id="${id}" data-o="${oi}">${o}</button>`).join('')+'</span>'}
+  else if(e.tipo==='escribe'){const largo=x[2]?' ancho':'';h+=x[0].replace(/___( [a-z']+){0,2} ___|___/,`<input class="h${largo}" id="in${id}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="respuesta">`).replace(/ \(([a-z]+)\)/,' <span class="es">($1)</span>')}
+  else{h+=`<i>${x[0]}</i><br><span class="op"><button type="button" data-id="${id}" data-o="0">Bien</button><button type="button" data-id="${id}" data-o="1">Mal</button></span>`}
+  h+=`<span class="sol" id="so${id}" hidden></span></div></div>`});
+ h+=e.tipo==='escribe'?`<div class="pie-ex"><button type="button" class="btn" data-comp="${ei}">Comprobar</button><button type="button" class="btn sec" data-ver="${ei}">Ver soluciones</button></div>`:'';h+='</div>'});
+$('#exs').innerHTML=h;
+document.querySelectorAll('.op button').forEach(b=>b.onclick=()=>{const [ei,ii]=b.dataset.id.split('-').map(Number),e=EX[ei],x=e.it[ii],ok=e.tipo==='elige'?x[2]:x[1],o=+b.dataset.o;
+ b.parentNode.querySelectorAll('button').forEach(z=>z.className='');const id=b.dataset.id;
+ if(o===ok){b.className='si';bien[id]=true}else{b.className='no';bien[id]=false}
+ if(e.tipo==='bienmal'){const s=$('#so'+id);s.hidden=false;s.textContent=(o===ok?'✓ ':'✗ ')+(x[1]?'Mal. Lo correcto: '+x[2]:'Bien: es correcta.')}
+ else if(o!==ok){const s=$('#so'+id);s.hidden=false;s.textContent='Es «'+x[1][ok]+'».'}else $('#so'+id).hidden=true;total()});
+function comp(ei,ver){EX[ei].it.forEach((x,ii)=>{const id=ei+'-'+ii,inp=$('#in'+id),v=norm(inp.value);
+ // en las frases con dos huecos el alumno escribe la parte central (p. ej. «have never read» o «did you visit»)
+ const ok=x[1].some(a=>{const n=norm(a);return v===n||v===n.replace(/^(have|has|did) you /,'$1 you ')});
+ if(ver){inp.value=x[1][0];inp.className=inp.className.replace(/ ?(si|no)/g,'')+' si';bien[id]=bien[id]||false;$('#so'+id).hidden=true;return}
+ if(!v){inp.className=inp.className.replace(/ ?(si|no)/g,'');return}
+ inp.className=inp.className.replace(/ ?(si|no)/g,'')+(ok?' si':' no');bien[id]=ok;const s=$('#so'+id);s.hidden=ok;if(!ok)s.textContent='Es «'+x[1][0]+'».'});total()}
+document.querySelectorAll('[data-comp]').forEach(b=>b.onclick=()=>comp(+b.dataset.comp,false));
+document.querySelectorAll('[data-ver]').forEach(b=>b.onclick=()=>comp(+b.dataset.ver,true));
+</script>
+</body></html>

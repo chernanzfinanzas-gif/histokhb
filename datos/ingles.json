@@ -6610,12 +6610,12 @@
    "t": "Presente perfecto o pasado simple",
    "r": "has saved / saved in 1803"
   },
-  "for-since-ago": {
+  "for-since-ago": {"u": "2030-01-01", 
    "n": "medium",
    "t": "For, since y ago",
    "r": "for ten years, since 1803, 200 years ago"
   },
-  "perfecto-continuo": {
+  "perfecto-continuo": {"u": "2030-01-01", 
    "n": "medium",
    "t": "El presente perfecto continuo",
    "r": "they have been working for…"

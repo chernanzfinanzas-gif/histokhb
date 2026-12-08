@@ -1,0 +1,49 @@
+{
+ "id": "repaso-b1-1",
+ "nivel": "B1",
+ "titulo": "Repaso: el present perfect a fondo",
+ "sub": "present perfect, pasado simple, for / since / ago, formas continuas",
+ "intro": "Fin del bloque del present perfect. Esta unidad no trae teoría nueva: reúne lo esencial de las cuatro anteriores y te pone a prueba con ejercicios mezclados. El reto de este bloque es decidir, en cada frase, si el pasado sigue conectado con el ahora. Si fallas algo, vuelve a la unidad de ese tema.",
+ "apartados": [
+  {"h": "Cuatro formas de mirar el pasado",
+   "html": "<div class=\"tabla\"><table><tr><th>Forma</th><th>Para qué</th><th>Ejemplo</th></tr><tr><td><b>Pasado simple</b>: I visited</td><td>Algo terminado en un momento pasado (con fecha o <i>ago</i>)</td><td><i>I visited Lisbon in 2019.</i></td></tr><tr><td><b>Present perfect</b>: I've visited</td><td>Experiencias y resultados que importan ahora, sin fecha</td><td><i>I've visited Lisbon three times.</i></td></tr><tr><td><b>Present perfect continuo</b>: I've been visiting</td><td>Una actividad que dura hasta ahora o acaba de terminar</td><td><i>I've been visiting museums all week.</i></td></tr><tr><td><b>Verbos de estado</b></td><td>Solo formas simples</td><td><i>I've known him for years.</i></td></tr></table></div>"},
+  {"h": "For, since y ago en una tabla",
+   "html": "<div class=\"tabla\"><table><tr><th>Palabra</th><th>Va con</th><th>Tiempo</th><th>Ejemplo</th></tr><tr><td><b>for</b></td><td>una duración</td><td>cualquiera</td><td><i>for ten years</i></td></tr><tr><td><b>since</b></td><td>un punto de partida</td><td>present perfect</td><td><i>since 2015</i></td></tr><tr><td><b>ago</b></td><td>un momento terminado</td><td>pasado simple</td><td><i>ten years ago</i></td></tr></table></div><div class=\"nota\">La gran trampa del castellano: «vivo aquí desde 2015» es <i>I've lived here since 2015</i>, nunca <s>I live here since 2015</s>.</div>"},
+  {"h": "Las cinco trampas del bloque",
+   "html": "<ul><li>Con una fecha o con <i>ago</i>, pasado simple: <i>I saw it yesterday</i>, no <s>I've seen it yesterday</s>.</li><li>Con <i>since</i> y <i>for</i> hasta ahora, present perfect: <i>I've been here for an hour</i>.</li><li>Resultado o cantidad, simple; duración, continuo: <i>I've read three books / I've been reading all day</i>.</li><li>Verbos de estado sin <i>-ing</i>: <i>I understand, I've known</i>.</li><li><i>Been</i> y <i>gone</i>: <i>She's been to Paris</i> (fue y volvió) / <i>She's gone to Paris</i> (está allí).</li></ul>"}
+ ],
+ "cuidado": [
+  ["I've seen him two days ago.", "I saw him two days ago.", "Con <i>ago</i>, pasado simple."],
+  ["I'm living here since 2015.", "I've been living here since 2015.", "Con <i>since</i>, present perfect."],
+  ["How many cakes have you been making?", "How many cakes have you made?", "Una cantidad: simple."],
+  ["I've been knowing her for years.", "I've known her for years.", "<i>Know</i>: solo simple."]
+ ],
+ "ejercicios": [
+  {"t": "1. Elige la forma correcta", "i": "Mezclamos todo el bloque.", "tipo": "elige", "it": [
+   ["I ___ to Japan twice.", ["have been", "went", "have been going"], 0],
+   ["We ___ to Japan in 2019.", ["went", "have been", "have gone"], 0],
+   ["She ___ here since nine o'clock.", ["has been working", "is working", "worked"], 0],
+   ["They got married ten years ___.", ["ago", "for", "since"], 0],
+   ["I ___ this word. What does it mean?", ["don't understand", "am not understanding", "haven't been understanding"], 0],
+   ["How long ___ you known each other?", ["have", "did", "are"], 0],
+   ["He's tired because he ___ all day.", ["has been driving", "drove", "has driven"], 0],
+   ["I've lived here ___ 2010.", ["since", "for", "ago"], 0],
+   ["___ you ever eaten octopus?", ["Have", "Did", "Are"], 0],
+   ["She ___ three emails this morning.", ["has written", "has been writing", "is writing"], 0]]},
+  {"t": "2. Completa con el tiempo correcto", "i": "Pasado simple, present perfect o present perfect continuo.", "tipo": "escribe", "it": [
+   ["I ___ (know) Ana since we were at school.", ["have known", "'ve known"]],
+   ["We ___ (meet) at a concert in 2001.", ["met"]],
+   ["It ___ (rain) for three days. Will it ever stop?", ["has been raining", "'s been raining"]],
+   ["I ___ (lose) my keys. Can you help me look for them?", ["have lost", "'ve lost"]],
+   ["When ___ you ___ (start) working here?", ["did you start"]],
+   ["He ___ (not / call) me since last week.", ["hasn't called", "has not called"]]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["I've finished my homework yesterday.", 1, "I finished my homework yesterday."],
+   ["She's been learning the piano since she was six.", 0, "Correcta."],
+   ["We know each other for twenty years.", 1, "We've known each other for twenty years."],
+   ["My parents have gone to Italy. They come back on Sunday.", 0, "Correcta."],
+   ["How long ago have you moved here?", 1, "How long ago did you move here?"],
+   ["This car belongs to my sister.", 0, "Correcta."]]}
+ ],
+ "escritura": {"tarea": "Día 3: escribe un párrafo de 8-10 frases para presentarte en un curso o un club: cuánto tiempo llevas haciendo lo que haces (for, since), lo que has hecho en tu vida (experiencias), cuándo empezaste algunas cosas (ago) y en qué andas últimamente (present perfect continuo). Léelo en voz alta.", "ejemplo": "I've lived in Madrid since 1995, and I've worked in the same company for twenty years. I started reading history books a long time ago. I've visited Rome three times. Lately I've been learning English with an app..."}
+}

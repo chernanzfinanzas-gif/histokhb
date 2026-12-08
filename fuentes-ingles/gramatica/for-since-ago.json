@@ -1,0 +1,64 @@
+{
+ "id": "for-since-ago",
+ "nivel": "B1",
+ "titulo": "For, since y ago",
+ "sub": "for ten years · since 2015 · ten years ago",
+ "intro": "Tres palabras pequeñas que los hispanohablantes confundimos mucho, porque en castellano las tres se dicen a menudo con «hace» o «desde». <b>For</b> mide cuánto dura algo, <b>since</b> marca cuándo empezó, y <b>ago</b> sitúa algo terminado en el pasado. Además, cada una pide su tiempo verbal. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {"h": "For: cuánto tiempo",
+   "html": "<p><b>For</b> va con una <b>duración</b>: <i>for ten minutes, for two weeks, for years, for a long time, for ages</i>. Responde a la pregunta <i>How long…?</i></p><ul class=\"ej\" data-voz><li><span class=\"en\">I've lived in Madrid <b class=\"v\">for</b> twenty years.</span> <span class=\"es\">Vivo en Madrid desde hace veinte años.</span></li><li><span class=\"en\">We waited <b class=\"v\">for</b> an hour.</span> <span class=\"es\">Esperamos una hora.</span></li><li><span class=\"en\">She'll be in Rome <b class=\"v\">for</b> a week.</span></li></ul><p>Fíjate: <i>for</i> sirve con cualquier tiempo, presente perfecto, pasado o futuro. Lo que cambia es el sentido: <i>I've lived here for 20 years</i> (y sigo aquí) frente a <i>I lived there for 20 years</i> (ya no vivo allí).</p>"},
+  {"h": "Since: desde cuándo",
+   "html": "<p><b>Since</b> va con el <b>punto de partida</b>: una fecha, una hora, un momento o un acontecimiento: <i>since 2010, since Monday, since nine o'clock, since I was a child, since the war</i>.</p><ul class=\"ej\" data-voz><li><span class=\"en\">I've lived in Madrid <b class=\"v\">since</b> 2005.</span> <span class=\"es\">Vivo en Madrid desde 2005.</span></li><li><span class=\"en\">It's been raining <b class=\"v\">since</b> this morning.</span></li><li><span class=\"en\">We've known each other <b class=\"v\">since</b> we were at school.</span></li></ul><p>Con <i>since</i>, el verbo principal va casi siempre en <b>presente perfecto</b> (o en su forma continua), porque une el pasado con el ahora. Es el error más típico del español: <s>I live here since 2005</s> es incorrecto, aunque en castellano digamos «vivo aquí desde 2005».</p><div class=\"tabla\"><table><tr><th>for + duración</th><th>since + punto de partida</th></tr><tr><td>for three days</td><td>since Monday</td></tr><tr><td>for six months</td><td>since June</td></tr><tr><td>for 400 years</td><td>since 1625</td></tr><tr><td>for a long time</td><td>since I was born</td></tr></table></div>"},
+  {"h": "Ago: hace (y ya terminó)",
+   "html": "<p><b>Ago</b> significa «hace» en el sentido de un momento <b>terminado</b> del pasado, y va <b>detrás</b> de la cantidad: <i>two days ago, a week ago, a long time ago, 500 years ago</i>. Siempre con <b>pasado simple</b>, nunca con presente perfecto:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I moved to Madrid twenty years <b class=\"v\">ago</b>.</span> <span class=\"es\">Me mudé a Madrid hace veinte años.</span></li><li><span class=\"en\">The Romans arrived in Hispania more than 2,000 years <b class=\"v\">ago</b>.</span></li><li><span class=\"en\">How long <b class=\"v\">ago</b> did you start learning English?</span></li></ul><p>Compara las tres formas de decir lo mismo:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I started working here five years <b class=\"v\">ago</b>.</span></li><li><span class=\"en\">I've worked here <b class=\"v\">for</b> five years.</span></li><li><span class=\"en\">I've worked here <b class=\"v\">since</b> 2021.</span></li></ul>"},
+  {"h": "How long…? y algunas expresiones útiles",
+   "html": "<p>Para preguntar por la duración hasta ahora se usa <b>How long have you…?</b>, y la respuesta lleva <i>for</i> o <i>since</i>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">How long have you had this car? — For about ten years. / Since 2016.</span></li></ul><p>Otras construcciones muy frecuentes:</p><ul class=\"ej\" data-voz><li><span class=\"en\">It's ten years <b class=\"v\">since</b> I last saw her.</span> <span class=\"es\">Hace diez años que no la veo.</span></li><li><span class=\"en\">I haven't seen her <b class=\"v\">for</b> ten years.</span> <span class=\"es\">Lo mismo, con <i>for</i>.</span></li><li><span class=\"en\"><b class=\"v\">Ever since</b> that day, he has never driven again.</span> <span class=\"es\">Desde aquel día…</span></li></ul><div class=\"nota\">En inglés americano se oye a veces <i>for</i> omitido (<i>I've been here three years</i>), pero al escribir es mejor ponerlo. Y nunca se dice <s>since three years</s>: tres años es una duración, así que va con <i>for</i>.</div>"}
+ ],
+ "cuidado": [
+  ["I live in Madrid since 2005.", "I've lived in Madrid since 2005.", "Con <i>since</i>, presente perfecto."],
+  ["I've worked here since three years.", "I've worked here for three years.", "Una duración va con <i>for</i>."],
+  ["I've moved here two years ago.", "I moved here two years ago.", "Con <i>ago</i>, pasado simple."],
+  ["Ago two years I was in Paris.", "Two years ago I was in Paris.", "<i>Ago</i> va detrás."],
+  ["How long are you living here?", "How long have you lived / been living here?", "La duración hasta ahora pide presente perfecto."]
+ ],
+ "ejercicios": [
+  {"t": "1. For, since o ago", "i": "Elige la palabra que falta.", "tipo": "elige", "it": [
+   ["I've had this phone ___ two years.", ["for", "since", "ago"], 0],
+   ["She's been here ___ eight o'clock.", ["since", "for", "ago"], 0],
+   ["We met ten years ___.", ["ago", "for", "since"], 0],
+   ["They've been married ___ 1998.", ["since", "for", "ago"], 0],
+   ["I haven't eaten ___ yesterday.", ["since", "for", "ago"], 0],
+   ["He lived in Japan ___ a long time.", ["for", "since", "ago"], 0],
+   ["The museum opened 200 years ___.", ["ago", "since", "for"], 0],
+   ["I've known her ___ we were children.", ["since", "for", "ago"], 0]]},
+  {"t": "2. Escribe la frase con el tiempo correcto", "i": "Usa presente perfecto o pasado simple según la palabra.", "tipo": "escribe", "it": [
+   ["I ___ (know) him since 2010.", ["have known", "'ve known"]],
+   ["She ___ (start) the course three weeks ago.", ["started"]],
+   ["We ___ (be) friends for twenty years.", ["have been", "'ve been"]],
+   ["They ___ (move) to Bilbao a month ago.", ["moved"]],
+   ["He ___ (not / smoke) since last summer.", ["hasn't smoked", "has not smoked"]]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["I'm working here since March.", 1, "I've been working here since March."],
+   ["The cathedral was built 800 years ago.", 0, "Correcta."],
+   ["We've lived in this flat for 2015.", 1, "We've lived in this flat since 2015."],
+   ["It's two years since I last went to the dentist.", 0, "Correcta."],
+   ["I have finished school five years ago.", 1, "I finished school five years ago."]]}
+ ],
+ "historia": {
+  "titulo": "The mountain that has been feeding the world",
+  "epoca": "Edad Moderna",
+  "ficha": "mod1-10",
+  "texto": [
+   "High in the Andes, in today's Bolivia, there is a reddish mountain almost 4,800 metres high. Its name is Cerro Rico, the Rich Hill. Almost five hundred years ago, in 1545, an Indigenous man called Diego Huallpa discovered silver there, and the Spanish founded the city of Potosí at the foot of the mountain.",
+   "For the next hundred years, Potosí was one of the richest places on Earth. By the early 1600s it had well over 100,000 inhabitants and was one of the biggest cities in the Americas. Silver from Potosí travelled to Spain in the treasure fleets and across the Pacific to China in the Manila galleons. In Spanish, people still say that something «vale un Potosí» when it is worth a fortune. Cervantes used the expression in Don Quixote.",
+   "But the silver had a terrible price. Thousands of Indigenous men were forced to work in the mines under a system called the mita. They spent days underground, breathing dust and mercury, and many of them died.",
+   "People have dug tunnels in the Cerro Rico since the sixteenth century, and miners are still working there today. Since 1987 the city has been a World Heritage Site. Engineers have warned for years that the mountain is full of holes and that its top has sunk. The mountain has fed the world with silver for almost five centuries, and it is still not empty."
+  ],
+  "preguntas": [
+   ["When was silver discovered in the Cerro Rico?", ["In 1545", "In 1610", "In 1987"], 0],
+   ["What does «vale un Potosí» mean?", ["It is worth a fortune", "It is very far away", "It is very high"], 0],
+   ["How long have people been digging in the mountain?", ["Since the sixteenth century", "For ten years", "Since 1987"], 0]
+  ]
+ },
+ "escritura": {"tarea": "Día 3: escribe 8 frases sobre ti con for, since y ago: dónde vives y desde cuándo, cuánto tiempo llevas en tu trabajo o con una afición, cuándo empezaste a aprender inglés, cuánto hace que no ves a alguien. Léelas en voz alta.", "ejemplo": "I've lived in Madrid since 1995. I started learning English two years ago. I've played the guitar for ten years, but I haven't played for months..."}
+}

@@ -1,0 +1,64 @@
+{
+ "id": "verbos-estado",
+ "nivel": "B1",
+ "titulo": "Verbos de estado y de acción",
+ "sub": "I know · I'm thinking · I think",
+ "intro": "Algunos verbos hablan de <b>acciones</b> (correr, escribir, comer) y otros de <b>estados</b>: lo que sabes, piensas, sientes, posees o percibes. Los verbos de estado normalmente no se usan en formas continuas, aunque en castellano digamos «estoy queriendo» o «estaba sabiendo». Y algunos cambian de significado según se usen como estado o como acción. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {"h": "Los grupos de verbos de estado",
+   "html": "<div class=\"tabla\"><table><tr><th>Grupo</th><th>Verbos</th></tr><tr><td>Mente y opinión</td><td>know, believe, understand, remember, forget, mean, realise, suppose, agree, doubt</td></tr><tr><td>Gustos y deseos</td><td>like, love, hate, prefer, want, need, wish</td></tr><tr><td>Posesión y relación</td><td>have (poseer), own, belong, contain, include, consist of</td></tr><tr><td>Sentidos</td><td>see, hear, smell, taste</td></tr><tr><td>Otros</td><td>seem, look like, cost, weigh, matter, depend, deserve</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">don't understand</b> this sentence.</span> <span class=\"es\">No estoy entendiendo esta frase.</span></li><li><span class=\"en\">This house <b class=\"v\">belongs</b> to my uncle.</span></li><li><span class=\"en\">It <b class=\"v\">depends</b> on the weather.</span></li><li><span class=\"en\">Do you <b class=\"v\">remember</b> his name?</span></li></ul>"},
+  {"h": "Por qué no van en -ing",
+   "html": "<p>Las formas continuas presentan algo como una actividad en marcha, que empieza y acaba. Un estado, en cambio, simplemente <b>es</b>: no «se está sabiendo» algo, se sabe. Por eso, aunque hablemos de ahora mismo, se usa el tiempo simple:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">need</b> help right now.</span> <span class=\"es\">(no <s>I'm needing</s>)</span></li><li><span class=\"en\">She <b class=\"v\">didn't believe</b> me.</span> <span class=\"es\">No me creía.</span></li><li><span class=\"en\">We<b class=\"v\">'ve known</b> each other for ages.</span> <span class=\"es\">(no <s>We've been knowing</s>)</span></li></ul><p>Con los sentidos se usa mucho <b>can</b>: <i>I <b>can see</b> the sea from here. Can you <b>hear</b> that noise?</i></p>"},
+  {"h": "Verbos con dos caras",
+   "html": "<p>Algunos verbos son de estado con un significado y de acción con otro. Con el significado de acción sí admiten <i>-ing</i>:</p><div class=\"tabla\"><table><tr><th>Verbo</th><th>Estado</th><th>Acción</th></tr><tr><td>think</td><td><i>I <b>think</b> you're right.</i> (opinar)</td><td><i>I'm <b>thinking</b> about the trip.</i> (pensar en, darle vueltas)</td></tr><tr><td>have</td><td><i>She <b>has</b> two cars.</i> (poseer)</td><td><i>She's <b>having</b> lunch.</i> (comer, tomar)</td></tr><tr><td>see</td><td><i>I <b>see</b> what you mean.</i> (entender)</td><td><i>I'm <b>seeing</b> the doctor tomorrow.</i> (tener cita)</td></tr><tr><td>taste</td><td><i>This soup <b>tastes</b> great.</i> (saber a)</td><td><i>He's <b>tasting</b> the soup.</i> (probar)</td></tr><tr><td>look</td><td><i>You <b>look</b> tired.</i> (parecer)</td><td><i>What are you <b>looking</b> at?</i> (mirar)</td></tr><tr><td>be</td><td><i>He <b>is</b> rude.</i> (es así)</td><td><i>He's <b>being</b> rude.</i> (se está comportando así ahora)</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">What <b class=\"v\">do</b> you <b class=\"v\">think</b> of the film? — I <b class=\"v\">think</b> it's brilliant.</span></li><li><span class=\"en\">Be quiet, I<b class=\"v\">'m thinking</b>.</span></li></ul>"},
+  {"h": "Casos que se oyen en la calle",
+   "html": "<p>En el inglés hablado a veces se rompe la regla para dar un matiz de algo temporal o creciente:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I<b class=\"v\">'m loving</b> this weather!</span> <span class=\"es\">¡Me está encantando este tiempo! (muy coloquial)</span></li><li><span class=\"en\">More and more people <b class=\"v\">are wanting</b> to work from home.</span> <span class=\"es\">(un cambio en marcha)</span></li></ul><div class=\"nota\">Son usos coloquiales y conscientes. Mientras aprendes, la regla segura es: con verbos de estado, tiempos simples. El famoso <i>I'm lovin' it</i> de un anuncio funciona precisamente porque suena raro.</div>"}
+ ],
+ "cuidado": [
+  ["I'm not understanding you.", "I don't understand you.", "<i>Understand</i> es de estado."],
+  ["This book is belonging to me.", "This book belongs to me.", "<i>Belong</i>: posesión, sin <i>-ing</i>."],
+  ["I'm thinking you're right.", "I think you're right.", "Opinión: <i>think</i> simple."],
+  ["She's having a car.", "She has a car.", "<i>Have</i> = poseer: simple."],
+  ["Are you hearing that noise?", "Can you hear that noise?", "Con los sentidos, mejor <i>can</i>."]
+ ],
+ "ejercicios": [
+  {"t": "1. Elige la forma correcta", "i": "¿Estado o acción?", "tipo": "elige", "it": [
+   ["I ___ what you mean.", ["know", "am knowing"], 0],
+   ["She ___ a shower at the moment.", ["is having", "has"], 0],
+   ["This bag ___ to Laura.", ["belongs", "is belonging"], 0],
+   ["Quiet! I ___ about the answer.", ["'m thinking", "think"], 0],
+   ["How much ___ this jacket ___?", ["does … cost", "is … costing"], 0],
+   ["We ___ the doctor at five tomorrow.", ["are seeing", "see"], 0],
+   ["I ___ you're wrong about that.", ["think", "am thinking"], 0],
+   ["The soup ___ delicious.", ["tastes", "is tasting"], 0]]},
+  {"t": "2. Completa con el verbo en la forma correcta", "i": "Presente simple o continuo.", "tipo": "escribe", "it": [
+   ["Sorry, I ___ (not / remember) your name.", ["don't remember", "do not remember"]],
+   ["Look! The chef ___ (taste) the sauce.", ["is tasting", "'s tasting"]],
+   ["My brother ___ (own) three bikes.", ["owns"]],
+   ["Why ___ you ___ (look) at me like that?", ["are you looking"]],
+   ["It ___ (seem) that nobody is at home.", ["seems"]]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["I'm needing a holiday.", 1, "I need a holiday."],
+   ["He's being very silly today.", 0, "Correcta: se está comportando así."],
+   ["Do you believe in ghosts?", 0, "Correcta."],
+   ["They are owning a restaurant.", 1, "They own a restaurant."],
+   ["I've been knowing her since school.", 1, "I've known her since school."]]}
+ ],
+ "historia": {
+  "titulo": "What Galileo knew",
+  "epoca": "Edad Moderna",
+  "ficha": "mod2-15",
+  "texto": [
+   "In 1609 Galileo Galilei, a professor in Padua, heard that a Dutch lens maker had made a tube that made distant things look closer. Galileo didn't have one, but he understood how it worked, and in a few weeks he built his own telescope. Then he pointed it at the sky.",
+   "What he saw surprised him. The Moon wasn't smooth: it had mountains and craters. Jupiter had four small moons that went round it. Venus had phases, like the Moon. Galileo believed that all this proved something that the Polish astronomer Copernicus had suggested in 1543: the Earth isn't the centre of the universe; it moves around the Sun.",
+   "Many people didn't agree. Most scholars thought that the Earth stood still, and the Church considered that idea part of the faith. In 1616 Galileo was told not to defend Copernicus. For years he was careful, but he didn't change his mind. In 1632 he published a book, the Dialogue, in which a character who believed in the old ideas seemed rather foolish.",
+   "In 1633 the Inquisition put him on trial in Rome. He was nearly seventy. He had to say publicly that he was wrong, and he spent the rest of his life under house arrest near Florence. A famous story says that he whispered «And yet it moves». Nobody knows if he really said it, but everybody knows that he was right."
+  ],
+  "preguntas": [
+   ["What did Galileo see on the Moon?", ["Mountains and craters", "Four small moons", "Nothing, it was smooth"], 0],
+   ["What did Galileo believe?", ["That the Earth moves around the Sun", "That the Earth stands still", "That the Moon is flat"], 0],
+   ["What happened to him after the trial?", ["He lived under house arrest", "He became a professor in Rome", "He went to Poland"], 0]
+  ]
+ },
+ "escritura": {"tarea": "Día 3: escribe 8 frases sobre tus opiniones y gustos y sobre lo que estás haciendo estos días. Usa al menos cinco verbos de estado (think, believe, prefer, need, belong…) y dos verbos con dos caras (think, have, see) en sus dos sentidos. Léelo en voz alta.", "ejemplo": "I think history is fascinating. I prefer old films to new ones. These days I'm thinking about a trip to Japan. I don't have much time, but I'm having lunch with a friend tomorrow..."}
+}

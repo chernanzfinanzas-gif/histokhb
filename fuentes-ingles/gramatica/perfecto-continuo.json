@@ -1,0 +1,61 @@
+{
+ "id": "perfecto-continuo",
+ "nivel": "B1",
+ "titulo": "El present perfect continuo",
+ "sub": "I've been waiting for an hour",
+ "intro": "El <i>present perfect continuous</i> habla de una actividad que <b>empezó en el pasado y sigue ahora</b>, o que acaba de terminar y todavía se notan sus efectos. Es el «llevo una hora esperando» o el «he estado corriendo» del castellano. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {"h": "La forma: have / has been + -ing",
+   "html": "<div class=\"tabla\"><table><tr><th></th><th>Afirmativa</th><th>Negativa</th><th>Pregunta</th></tr><tr><td>I / you / we / they</td><td>I<b>'ve been working</b></td><td>I <b>haven't been working</b></td><td><b>Have</b> you <b>been working</b>?</td></tr><tr><td>he / she / it</td><td>she<b>'s been working</b></td><td>she <b>hasn't been working</b></td><td><b>Has</b> she <b>been working</b>?</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">I<b class=\"v\">'ve been waiting</b> for you for an hour!</span> <span class=\"es\">¡Llevo una hora esperándote!</span></li><li><span class=\"en\">It<b class=\"v\">'s been raining</b> since Monday.</span> <span class=\"es\">Lleva lloviendo desde el lunes.</span></li><li><span class=\"en\">How long <b class=\"v\">have</b> you <b class=\"v\">been learning</b> English?</span></li></ul><p>Cuidado con la contracción <i>'s</i>: en <i>she's been</i> es <i>has</i>, no <i>is</i>.</p>"},
+  {"h": "Uso 1: algo que empezó y sigue",
+   "html": "<p>Con <i>for</i>, <i>since</i> y <i>How long…?</i>, para una actividad que dura hasta ahora. En castellano usamos mucho «llevar + gerundio» o «desde hace»:</p><ul class=\"ej\" data-voz><li><span class=\"en\">She<b class=\"v\">'s been living</b> in London for six years.</span> <span class=\"es\">Lleva seis años viviendo en Londres.</span></li><li><span class=\"en\">We<b class=\"v\">'ve been talking</b> about this since January.</span></li><li><span class=\"en\">How long <b class=\"v\">have</b> they <b class=\"v\">been building</b> that bridge?</span></li></ul>"},
+  {"h": "Uso 2: acaba de terminar y se nota",
+   "html": "<p>También se usa sin <i>for</i> ni <i>since</i> para una actividad reciente, a menudo ya terminada, cuando vemos sus <b>consecuencias</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">You're out of breath. <b class=\"v\">Have</b> you <b class=\"v\">been running</b>?</span> <span class=\"es\">¿Has estado corriendo?</span></li><li><span class=\"en\">The street is wet. It<b class=\"v\">'s been raining</b>.</span></li><li><span class=\"en\">Sorry about the mess. I<b class=\"v\">'ve been painting</b> the kitchen.</span></li></ul>"},
+  {"h": "¿Simple o continuo?",
+   "html": "<p>El <b>present perfect simple</b> (<i>I've done</i>) mira el <b>resultado</b>: lo que se ha terminado, cuántas cosas. El <b>continuo</b> (<i>I've been doing</i>) mira la <b>actividad</b>: cuánto tiempo, el esfuerzo.</p><ul class=\"ej\" data-voz><li><span class=\"en\">I<b class=\"v\">'ve read</b> three chapters.</span> <span class=\"es\">Resultado: tres capítulos.</span></li><li><span class=\"en\">I<b class=\"v\">'ve been reading</b> all afternoon.</span> <span class=\"es\">Actividad: toda la tarde.</span></li><li><span class=\"en\">She<b class=\"v\">'s written</b> two novels.</span></li><li><span class=\"en\">She<b class=\"v\">'s been writing</b> since she was twelve.</span></li></ul><p>Con <i>how many / how much</i> y con un número de cosas, el simple; con <i>how long</i>, el continuo es lo más natural. Y con los verbos de estado (<i>know, like, have, believe…</i>) solo vale el simple: <i>I've known her for years</i>, nunca <s>I've been knowing</s>.</p><div class=\"nota\">Algunos verbos de larga duración, como <i>live</i>, <i>work</i>, <i>teach</i> o <i>study</i>, admiten los dos casi sin diferencia: <i>I've lived / I've been living here for ten years</i>.</div>"}
+ ],
+ "cuidado": [
+  ["I'm waiting for an hour.", "I've been waiting for an hour.", "Lo que dura hasta ahora: present perfect continuo."],
+  ["I've been knowing him since 2010.", "I've known him since 2010.", "<i>Know</i> es de estado: solo simple."],
+  ["How many books have you been reading?", "How many books have you read?", "Con una cantidad, el simple."],
+  ["She has been work here for years.", "She has been working here for years.", "Después de <i>been</i>, <i>-ing</i>."],
+  ["It's raining since this morning.", "It's been raining since this morning.", "Con <i>since</i>, nunca presente continuo."]
+ ],
+ "ejercicios": [
+  {"t": "1. Forma el present perfect continuo", "i": "Escribe el verbo en la forma correcta.", "tipo": "escribe", "it": [
+   ["I ___ (study) English for three years.", ["have been studying", "'ve been studying"]],
+   ["She ___ (work) in this hospital since 2019.", ["has been working", "'s been working"]],
+   ["It ___ (snow) all night.", ["has been snowing", "'s been snowing"]],
+   ["How long ___ you ___ (wait)?", ["have you been waiting"]],
+   ["They ___ (not / sleep) well lately.", ["haven't been sleeping", "have not been sleeping"]]]},
+  {"t": "2. ¿Simple o continuo?", "i": "Elige la opción más natural.", "tipo": "elige", "it": [
+   ["I ___ this book three times.", ["have read", "have been reading"], 0],
+   ["Your eyes are red. ___ you ___?", ["Have … been crying", "Have … cried"], 0],
+   ["She ___ him since they were children.", ["has known", "has been knowing"], 0],
+   ["We ___ for the bus for twenty minutes.", ["have been waiting", "have waited"], 0],
+   ["How many emails ___ you ___ today?", ["have … sent", "have … been sending"], 0],
+   ["I'm tired. I ___ in the garden all morning.", ["have been working", "have worked"], 0]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["I've been living in Seville since 2018.", 0, "Correcta."],
+   ["He's been liking jazz for years.", 1, "He's liked jazz for years."],
+   ["We are learning Chinese for two years.", 1, "We've been learning Chinese for two years."],
+   ["The ground is wet. It's been raining.", 0, "Correcta."]]}
+ ],
+ "historia": {
+  "titulo": "Music that has been travelling for three centuries",
+  "epoca": "Edad Moderna",
+  "ficha": "mod3-15",
+  "texto": [
+   "Johann Sebastian Bach was born in Germany in 1685. He worked as an organist and a music teacher, and he wrote more than a thousand pieces: music for churches, for orchestras, for the harpsichord and for the organ. In 1721 he sent six concertos to a prince in Brandenburg. The prince probably never played them.",
+   "When Bach died in 1750, many people thought his music was old-fashioned. For almost eighty years it was played very little outside his family and a few musicians. Then, in 1829, a young composer called Felix Mendelssohn performed Bach's Saint Matthew Passion in Berlin, and the public fell in love with it again.",
+   "Since then, orchestras have been playing Bach all over the world. Pianists have been learning his preludes and fugues for generations, and his music has appeared in films, adverts and pop songs.",
+   "But Bach's music has also been travelling much further. In 1977 the United States sent two spacecraft, Voyager 1 and Voyager 2, on a long journey to the planets and beyond. Each one carries a golden record with sounds and music from Earth, and the first piece of music on it is from one of those Brandenburg concertos. The Voyagers have been flying through space for almost fifty years. They have reached interstellar space, and they are still carrying Bach."
+  ],
+  "preguntas": [
+   ["When did people start to love Bach's music again?", ["In 1829, after Mendelssohn's concert", "In 1750", "In 1977"], 0],
+   ["What have the Voyagers been doing since 1977?", ["Flying through space", "Playing concerts in Berlin", "Sending music to Earth"], 0],
+   ["What is the first music on the golden record?", ["A Brandenburg concerto", "A pop song", "The Saint Matthew Passion"], 0]
+  ]
+ },
+ "escritura": {"tarea": "Día 3: escribe 8 frases sobre lo que llevas tiempo haciendo y lo que has estado haciendo últimamente: una afición, un proyecto, un libro, algo que estés aprendiendo. Mezcla el present perfect simple (resultados) y el continuo (duración). Léelo en voz alta.", "ejemplo": "I've been learning English for two years and I've finished three courses. Lately I've been reading a history book about Japan. I've read half of it..."}
+}
