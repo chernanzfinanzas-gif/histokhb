@@ -5,59 +5,258 @@
  "sub": "I was working, they were sleeping",
  "intro": "El pasado continuo sirve para hablar de algo que <b>estaba pasando</b> en un momento del pasado: «estaba cenando», «estábamos viendo la tele». Es la foto de una acción a medias. Se forma con lo que ya sabes: <i>was / were</i> + verbo con <i>-ing</i>. Pulsa ▶ para oír cada ejemplo.",
  "apartados": [
-  {"h": "La forma: was / were + -ing",
-   "html": "<div class=\"tabla\"><table><tr><th></th><th>Afirmativa</th><th>Negativa</th><th>Pregunta</th></tr><tr><td>I / he / she / it</td><td>I <b>was working</b></td><td>I <b>wasn't working</b></td><td><b>Was</b> she <b>working</b>?</td></tr><tr><td>you / we / they</td><td>you <b>were working</b></td><td>you <b>weren't working</b></td><td><b>Were</b> they <b>working</b>?</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">At nine o'clock I <b class=\"v\">was having</b> breakfast.</span> <span class=\"es\">A las nueve estaba desayunando.</span></li><li><span class=\"en\">The children <b class=\"v\">were playing</b> in the park.</span></li><li><span class=\"en\">It <b class=\"v\">wasn't raining</b>.</span></li><li><span class=\"en\">What <b class=\"v\">were</b> you <b class=\"v\">doing</b> last night at ten? — I <b class=\"v\">was reading</b>.</span></li></ul><p>La <i>-ing</i> se escribe igual que en el presente continuo: <i>make → making, swim → swimming, study → studying</i>.</p>"},
-  {"h": "Una acción en marcha en un momento concreto",
-   "html": "<p>El uso básico es decir qué estaba pasando <b>en un momento</b> del pasado. La acción había empezado antes y siguió después:</p><ul class=\"ej\" data-voz><li><span class=\"en\">At midnight we <b class=\"v\">were still talking</b>.</span> <span class=\"es\">A medianoche todavía estábamos hablando.</span></li><li><span class=\"en\">This time last year I <b class=\"v\">was living</b> in Lisbon.</span> <span class=\"es\">El año pasado por estas fechas vivía en Lisboa.</span></li></ul><p>Compara con el pasado simple, que cuenta la acción entera, de principio a fin:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">read</b> a book yesterday.</span> <span class=\"es\">Leí un libro (lo terminé).</span></li><li><span class=\"en\">I <b class=\"v\">was reading</b> a book at ten.</span> <span class=\"es\">Estaba leyendo un libro (a medias).</span></li></ul>"},
-  {"h": "Dos acciones a la vez: while",
-   "html": "<p>Con <b>while</b> («mientras») contamos dos cosas que estaban pasando al mismo tiempo. Las dos van en pasado continuo:</p><ul class=\"ej\" data-voz><li><span class=\"en\">While I <b class=\"v\">was cooking</b>, my brother <b class=\"v\">was setting</b> the table.</span></li><li><span class=\"en\">She <b class=\"v\">was listening</b> to music while she <b class=\"v\">was studying</b>.</span></li></ul><p>Es muy útil para describir una escena al empezar un relato, como en una película: lo que hacía cada uno cuando la historia empieza.</p><ul class=\"ej\" data-voz><li><span class=\"en\">It was a cold morning. The sun <b class=\"v\">was rising</b>, the birds <b class=\"v\">were singing</b> and the village <b class=\"v\">was sleeping</b>.</span></li></ul>"},
-  {"h": "Verbos que no van en -ing",
-   "html": "<p>Igual que en presente, los verbos de estado no suelen ir en forma continua, aunque en castellano usemos «estaba»: <i>know, want, like, need, believe, understand, have</i> (cuando significa «tener»).</p><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">didn't know</b> the answer.</span> <span class=\"es\">No sabía la respuesta.</span> <span class=\"es\">(no <s>I wasn't knowing</s>)</span></li><li><span class=\"en\">She <b class=\"v\">wanted</b> a coffee.</span> <span class=\"es\">Quería un café.</span></li></ul><div class=\"nota\">Ojo con el «imperfecto» castellano: «vivía», «trabajaba», «jugaba» no siempre son pasado continuo. Si es una costumbre repetida, en inglés suele ir en pasado simple: <i>When I was a child, I <b>played</b> in the street every day.</i> El continuo es para lo que estaba en marcha en un momento.</div>"}
+  {
+   "h": "La forma: was / were + -ing",
+   "html": "<div class=\"tabla\"><table><tr><th></th><th>Afirmativa</th><th>Negativa</th><th>Pregunta</th></tr><tr><td>I / he / she / it</td><td>I <b>was working</b></td><td>I <b>wasn't working</b></td><td><b>Was</b> she <b>working</b>?</td></tr><tr><td>you / we / they</td><td>you <b>were working</b></td><td>you <b>weren't working</b></td><td><b>Were</b> they <b>working</b>?</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">At nine o'clock I <b class=\"v\">was having</b> breakfast.</span> <span class=\"es\">A las nueve estaba desayunando.</span></li><li><span class=\"en\">The children <b class=\"v\">were playing</b> in the park.</span></li><li><span class=\"en\">It <b class=\"v\">wasn't raining</b>.</span></li><li><span class=\"en\">What <b class=\"v\">were</b> you <b class=\"v\">doing</b> last night at ten? — I <b class=\"v\">was reading</b>.</span></li></ul><p>La <i>-ing</i> se escribe igual que en el presente continuo: <i>make → making, swim → swimming, study → studying</i>.</p>"
+  },
+  {
+   "h": "Una acción en marcha en un momento concreto",
+   "html": "<p>El uso básico es decir qué estaba pasando <b>en un momento</b> del pasado. La acción había empezado antes y siguió después:</p><ul class=\"ej\" data-voz><li><span class=\"en\">At midnight we <b class=\"v\">were still talking</b>.</span> <span class=\"es\">A medianoche todavía estábamos hablando.</span></li><li><span class=\"en\">This time last year I <b class=\"v\">was living</b> in Lisbon.</span> <span class=\"es\">El año pasado por estas fechas vivía en Lisboa.</span></li></ul><p>Compara con el pasado simple, que cuenta la acción entera, de principio a fin:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">read</b> a book yesterday.</span> <span class=\"es\">Leí un libro (lo terminé).</span></li><li><span class=\"en\">I <b class=\"v\">was reading</b> a book at ten.</span> <span class=\"es\">Estaba leyendo un libro (a medias).</span></li></ul>"
+  },
+  {
+   "h": "Dos acciones a la vez: while",
+   "html": "<p>Con <b>while</b> («mientras») contamos dos cosas que estaban pasando al mismo tiempo. Las dos van en pasado continuo:</p><ul class=\"ej\" data-voz><li><span class=\"en\">While I <b class=\"v\">was cooking</b>, my brother <b class=\"v\">was setting</b> the table.</span></li><li><span class=\"en\">She <b class=\"v\">was listening</b> to music while she <b class=\"v\">was studying</b>.</span></li></ul><p>Es muy útil para describir una escena al empezar un relato, como en una película: lo que hacía cada uno cuando la historia empieza.</p><ul class=\"ej\" data-voz><li><span class=\"en\">It was a cold morning. The sun <b class=\"v\">was rising</b>, the birds <b class=\"v\">were singing</b> and the village <b class=\"v\">was sleeping</b>.</span></li></ul>"
+  },
+  {
+   "h": "Verbos que no van en -ing",
+   "html": "<p>Igual que en presente, los verbos de estado no suelen ir en forma continua, aunque en castellano usemos «estaba»: <i>know, want, like, need, believe, understand, have</i> (cuando significa «tener»).</p><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">didn't know</b> the answer.</span> <span class=\"es\">No sabía la respuesta.</span> <span class=\"es\">(no <s>I wasn't knowing</s>)</span></li><li><span class=\"en\">She <b class=\"v\">wanted</b> a coffee.</span> <span class=\"es\">Quería un café.</span></li></ul><div class=\"nota\">Ojo con el «imperfecto» castellano: «vivía», «trabajaba», «jugaba» no siempre son pasado continuo. Si es una costumbre repetida, en inglés suele ir en pasado simple: <i>When I was a child, I <b>played</b> in the street every day.</i> El continuo es para lo que estaba en marcha en un momento.</div>"
+  }
  ],
  "cuidado": [
-  ["I was know the answer.", "I knew the answer.", "<i>Know</i> no va en continuo."],
-  ["They was watching TV.", "They were watching TV.", "<i>They</i> va con <i>were</i>."],
-  ["What you were doing?", "What were you doing?", "En la pregunta, <i>were</i> va delante del sujeto."],
-  ["At 8 I was have dinner.", "At 8 I was having dinner.", "Después de <i>was</i>, el verbo con <i>-ing</i>."],
-  ["When I was young I was playing tennis every Sunday.", "When I was young I played tennis every Sunday.", "Una costumbre: pasado simple."]
+  [
+   "I was know the answer.",
+   "I knew the answer.",
+   "<i>Know</i> no va en continuo."
+  ],
+  [
+   "They was watching TV.",
+   "They were watching TV.",
+   "<i>They</i> va con <i>were</i>."
+  ],
+  [
+   "What you were doing?",
+   "What were you doing?",
+   "En la pregunta, <i>were</i> va delante del sujeto."
+  ],
+  [
+   "At 8 I was have dinner.",
+   "At 8 I was having dinner.",
+   "Después de <i>was</i>, el verbo con <i>-ing</i>."
+  ],
+  [
+   "When I was young I was playing tennis every Sunday.",
+   "When I was young I played tennis every Sunday.",
+   "Una costumbre: pasado simple."
+  ]
  ],
  "ejercicios": [
-  {"t": "1. Was o were + -ing", "i": "Completa con el pasado continuo.", "tipo": "escribe", "it": [
-   ["At 7 o'clock I ___ (have) a shower.", ["was having"]],
-   ["The students ___ (wait) for the bus.", ["were waiting"]],
-   ["It ___ (snow) when we left.", ["was snowing"]],
-   ["We ___ (not / sleep). We were talking.", ["weren't sleeping", "were not sleeping"]],
-   ["___ you ___ (work) yesterday at five?", ["were you working"]],
-   ["My father ___ (drive) to Burgos.", ["was driving"]]]},
-  {"t": "2. Elige la forma correcta", "i": "¿Pasado simple o continuo?", "tipo": "elige", "it": [
-   ["At ten last night I ___ a film.", ["was watching", "watched", "am watching"], 0],
-   ["I ___ the whole book last weekend.", ["read", "was reading", "were reading"], 0],
-   ["While she ___, he was cleaning.", ["was cooking", "cooked", "cooks"], 0],
-   ["I ___ what to do.", ["didn't know", "wasn't knowing", "wasn't know"], 0],
-   ["When I was a child, I ___ to school on foot every day.", ["went", "was going", "were going"], 0],
-   ["What ___ at 6 a.m.?", ["were you doing", "did you doing", "you were doing"], 0]]},
-  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
-   ["We were living in Seville in 2010.", 0, "Correcta."],
-   ["She were reading a magazine.", 1, "She was reading a magazine."],
-   ["I was wanting a new phone.", 1, "I wanted a new phone."],
-   ["While I was walking, it started to rain.", 0, "Correcta (lo verás a fondo en la próxima unidad)."],
-   ["What was you doing?", 1, "What were you doing?"]]}
+  {
+   "t": "1. Was o were + -ing",
+   "i": "Completa con el pasado continuo.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "At 7 o'clock I ___ (have) a shower.",
+     [
+      "was having"
+     ]
+    ],
+    [
+     "The students ___ (wait) for the bus.",
+     [
+      "were waiting"
+     ]
+    ],
+    [
+     "It ___ (snow) when we left.",
+     [
+      "was snowing"
+     ]
+    ],
+    [
+     "We ___ (not / sleep). We were talking.",
+     [
+      "weren't sleeping",
+      "were not sleeping"
+     ]
+    ],
+    [
+     "___ you ___ (work) yesterday at five?",
+     [
+      "were you working"
+     ]
+    ],
+    [
+     "My father ___ (drive) to Burgos.",
+     [
+      "was driving"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "2. Elige la forma correcta",
+   "i": "¿Pasado simple o continuo?",
+   "tipo": "elige",
+   "it": [
+    [
+     "At ten last night I ___ a film.",
+     [
+      "was watching",
+      "watched",
+      "am watching"
+     ],
+     0
+    ],
+    [
+     "I ___ the whole book last weekend.",
+     [
+      "read",
+      "was reading",
+      "were reading"
+     ],
+     0
+    ],
+    [
+     "While she ___, he was cleaning.",
+     [
+      "was cooking",
+      "cooked",
+      "cooks"
+     ],
+     0
+    ],
+    [
+     "I ___ what to do.",
+     [
+      "didn't know",
+      "wasn't knowing",
+      "wasn't know"
+     ],
+     0
+    ],
+    [
+     "When I was a child, I ___ to school on foot every day.",
+     [
+      "went",
+      "was going",
+      "were going"
+     ],
+     0
+    ],
+    [
+     "What ___ at 6 a.m.?",
+     [
+      "were you doing",
+      "did you doing",
+      "you were doing"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "We were living in Seville in 2010.",
+     0,
+     "Correcta."
+    ],
+    [
+     "She were reading a magazine.",
+     1,
+     "She was reading a magazine."
+    ],
+    [
+     "I was wanting a new phone.",
+     1,
+     "I wanted a new phone."
+    ],
+    [
+     "While I was walking, it started to rain.",
+     0,
+     "Correcta (lo verás a fondo en la próxima unidad)."
+    ],
+    [
+     "What was you doing?",
+     1,
+     "What were you doing?"
+    ]
+   ]
+  }
  ],
  "historia": {
-  "titulo": "Where were you on the night of the Moon?",
-  "epoca": "Edad Contemporánea",
-  "ficha": "con4-15",
+  "titulo": "Altamira: The Cave Nobody Believed",
+  "epoca": "Prehistoria · historia de un descubrimiento",
+  "ficha": "des-altamira",
+  "lam": "img/laminas/des-altamira.webp",
   "texto": [
-   "On 20 July 1969 the whole world was watching the same thing. A small spaceship called Eagle was flying down to the Moon. Inside, two American astronauts, Neil Armstrong and Buzz Aldrin, were looking at the grey ground through a tiny window. A third astronaut, Michael Collins, was waiting for them above, in the ship Columbia.",
-   "On Earth, millions of families were sitting in front of their televisions. In Spain it was very late at night, but nobody was sleeping. Grandparents, parents and children were waiting together, in houses and in bars.",
-   "A few hours after the landing, Armstrong opened the door and climbed down a small ladder. A camera was filming him, and about six hundred million people were watching the black and white images. When his foot touched the ground, he said: \"That's one small step for man, one giant leap for mankind.\"",
-   "Ask an older person in your family: \"What were you doing that night?\" Many of them still remember exactly where they were."
+   "Altamira is a cave near Santillana del Mar, in the north of Spain.",
+   "Around 1868, a hunter was looking for his dog among some rocks.",
+   "He moved the stones and found the entrance to a cave.",
+   "In the summer of 1879, Marcelino Sanz de Sautuola was digging there.",
+   "His daughter María was eight years old.",
+   "While her father was digging, she walked into a small, low room.",
+   "She looked up and saw big red and black animals on the ceiling.",
+   "They were bison, painted thousands of years ago.",
+   "In 1880 Sautuola wrote a small book about the paintings.",
+   "But the experts did not believe him.",
+   "They said that the paintings were too good and too fresh.",
+   "Sautuola died in 1888, and years later the experts turned out to be wrong."
   ],
+  "audio": "audio/en-altamira-easy.mp3",
+  "s": 78,
+  "t": [
+   0.0,
+   8.2,
+   16.43,
+   22.23,
+   30.82,
+   35.61,
+   42.42,
+   49.09,
+   54.37,
+   61.34,
+   65.73,
+   71.39
+  ],
+  "voz": "Despina",
+  "acento": "American",
   "preguntas": [
-   ["What was Michael Collins doing?", ["He was waiting in the ship Columbia", "He was walking on the Moon", "He was watching TV in Spain"], 0],
-   ["What were many families in Spain doing that night?", ["They were watching television", "They were sleeping", "They were working"], 0],
-   ["How many people were watching the images?", ["About six hundred million", "About six million", "About six thousand"], 0]
+   [
+    "What was the hunter looking for around 1868?",
+    [
+     "His dog",
+     "A cave",
+     "Bison"
+    ],
+    0
+   ],
+   [
+    "What was María doing when she saw the paintings?",
+    [
+     "She was walking into a small room",
+     "She was digging with her father",
+     "She was writing a book"
+    ],
+    0
+   ],
+   [
+    "Why didn't the experts believe Sautuola?",
+    [
+     "The paintings were too good and too fresh",
+     "The cave was too small",
+     "María was too young"
+    ],
+    0
+   ]
   ]
  },
- "escritura": {"tarea": "Día 3: elige un momento que recuerdes bien (una noticia importante, una nevada, un gol) y escribe 6 frases sobre qué estabas haciendo tú, qué hacía tu familia y qué pasaba a tu alrededor. Usa el pasado continuo y while. Léelo en voz alta.", "ejemplo": "On the night of the final, I was sitting on the sofa with my friends. My mother was making dinner while my father was shouting at the TV..."}
+ "escritura": {
+  "tarea": "Día 3: elige un momento que recuerdes bien (una noticia importante, una nevada, un gol) y escribe 6 frases sobre qué estabas haciendo tú, qué hacía tu familia y qué pasaba a tu alrededor. Usa el pasado continuo y while. Léelo en voz alta.",
+  "ejemplo": "On the night of the final, I was sitting on the sofa with my friends. My mother was making dinner while my father was shouting at the TV..."
+ }
 }

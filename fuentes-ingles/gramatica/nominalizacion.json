@@ -5,65 +5,267 @@
  "sub": "They discovered the cave → The discovery of the cave",
  "intro": "Abre cualquier libro de historia en inglés y verás frases como <i>The discovery of the paintings led to a heated debate</i>. Ahí casi no hay verbos: las acciones se han convertido en <b>sustantivos</b> (<i>discovery, debate</i>). Eso es la nominalización, y es la marca del inglés académico. Permite condensar mucha información, enlazar ideas y sonar objetivo. En C1 no se trata de entenderla, que ya lo haces, sino de usarla bien al escribir. Pulsa ▶ para oír cada ejemplo.",
  "apartados": [
-  {"h": "De verbo a sustantivo",
-   "html": "<p>La operación básica es convertir un verbo (o un adjetivo) en un sustantivo y reorganizar la frase alrededor de él:</p><ul class=\"ej\" data-voz><li><span class=\"en\">The Romans <b class=\"v\">conquered</b> Hispania slowly.</span></li><li><span class=\"en\">The Roman <b class=\"v\">conquest</b> of Hispania was slow.</span></li><li><span class=\"en\">People <b class=\"v\">migrated</b> to the cities, and the countryside <b class=\"v\">became empty</b>.</span></li><li><span class=\"en\">The <b class=\"v\">migration</b> to the cities led to the <b class=\"v\">depopulation</b> of the countryside.</span></li></ul><div class=\"tabla\"><table><tr><th>Terminación</th><th>Ejemplos</th></tr><tr><td>-tion / -sion</td><td>expand → expansion, decide → decision, revolt → revolution</td></tr><tr><td>-ment</td><td>develop → development, settle → settlement</td></tr><tr><td>-ance / -ence</td><td>resist → resistance, depend → dependence</td></tr><tr><td>-al / -ure</td><td>arrive → arrival, refuse → refusal, fail → failure</td></tr><tr><td>-ity / -ness</td><td>stable → stability, weak → weakness</td></tr><tr><td>sin cambio</td><td>decline, collapse, rise, fall, change, increase</td></tr></table></div>"},
-  {"h": "Por qué se usa: condensar y conectar",
-   "html": "<p>La nominalización hace tres cosas que en un texto de historia son esenciales:</p><ul><li><b>Condensa</b>: una frase entera cabe en un sintagma. <i>When the Visigoths arrived</i> → <i>the arrival of the Visigoths</i>.</li><li><b>Conecta</b>: lo que era una acción se convierte en el sujeto de la siguiente idea, y el texto avanza como una cadena: <i>In 711 Muslim armies crossed the Strait. <b>This invasion</b> ended Visigothic rule within a few years.</i></li><li><b>Distancia</b>: quita protagonismo a las personas y lo pone en los procesos, lo que suena más objetivo: <i>Taxes were raised → <b>The rise in taxes</b> caused unrest.</i></li></ul><ul class=\"ej\" data-voz><li><span class=\"en\">The <b class=\"v\">collapse</b> of trade and the <b class=\"v\">spread</b> of disease contributed to the <b class=\"v\">decline</b> of the Western Empire.</span></li></ul>"},
-  {"h": "Las preposiciones que la acompañan",
-   "html": "<p>Al nominalizar, el sujeto y el objeto del verbo pasan a ir con preposiciones, y aquí está la mitad de los errores:</p><ul class=\"ej\" data-voz><li><span class=\"en\">the <b class=\"v\">invasion of</b> Britain <b class=\"v\">by</b> the Normans</span></li><li><span class=\"en\">the Normans' <b class=\"v\">invasion of</b> Britain</span></li><li><span class=\"en\">an <b class=\"v\">increase in</b> population · a <b class=\"v\">decline in</b> trade</span></li><li><span class=\"en\">the <b class=\"v\">reason for</b> the war · the <b class=\"v\">cause of</b> the war</span></li><li><span class=\"en\">his <b class=\"v\">opposition to</b> the king · their <b class=\"v\">belief in</b> magic</span></li><li><span class=\"en\">the <b class=\"v\">effect of</b> the plague <b class=\"v\">on</b> wages</span></li></ul><p>Con cifras y cambios, <i>in</i> (<i>a rise in prices</i>); con la causa, <i>of</i> (<i>the cause of</i>) pero <i>reason for</i>; con el que actúa, <i>by</i>.</p>"},
-  {"h": "Sin pasarse",
-   "html": "<p>Un texto con demasiadas nominalizaciones se vuelve pesado y oscuro. Compara:</p><ul class=\"ej\" data-voz><li><span class=\"en\">The implementation of the reorganisation of the administration resulted in an improvement in the collection of taxes.</span></li><li><span class=\"en\">When the administration was reorganised, taxes were collected more efficiently.</span></li></ul><p>La segunda es mejor. La regla práctica: nominaliza para <b>resumir lo que ya has dicho</b> y enlazarlo con lo siguiente (<i>This expansion…, The resulting crisis…</i>) o para hablar de <b>procesos</b>; usa verbos cuando cuentes acciones concretas de personas concretas.</p><div class=\"nota\">El castellano académico también nominaliza mucho («la llegada de», «el declive de»), así que la técnica te resultará natural. La dificultad está en las preposiciones y en conocer el sustantivo correcto: <i>arrival</i>, no <s>arrivement</s>; <i>failure</i>, no <s>failment</s>.</div>"}
+  {
+   "h": "De verbo a sustantivo",
+   "html": "<p>La operación básica es convertir un verbo (o un adjetivo) en un sustantivo y reorganizar la frase alrededor de él:</p><ul class=\"ej\" data-voz><li><span class=\"en\">The Romans <b class=\"v\">conquered</b> Hispania slowly.</span></li><li><span class=\"en\">The Roman <b class=\"v\">conquest</b> of Hispania was slow.</span></li><li><span class=\"en\">People <b class=\"v\">migrated</b> to the cities, and the countryside <b class=\"v\">became empty</b>.</span></li><li><span class=\"en\">The <b class=\"v\">migration</b> to the cities led to the <b class=\"v\">depopulation</b> of the countryside.</span></li></ul><div class=\"tabla\"><table><tr><th>Terminación</th><th>Ejemplos</th></tr><tr><td>-tion / -sion</td><td>expand → expansion, decide → decision, revolt → revolution</td></tr><tr><td>-ment</td><td>develop → development, settle → settlement</td></tr><tr><td>-ance / -ence</td><td>resist → resistance, depend → dependence</td></tr><tr><td>-al / -ure</td><td>arrive → arrival, refuse → refusal, fail → failure</td></tr><tr><td>-ity / -ness</td><td>stable → stability, weak → weakness</td></tr><tr><td>sin cambio</td><td>decline, collapse, rise, fall, change, increase</td></tr></table></div>"
+  },
+  {
+   "h": "Por qué se usa: condensar y conectar",
+   "html": "<p>La nominalización hace tres cosas que en un texto de historia son esenciales:</p><ul><li><b>Condensa</b>: una frase entera cabe en un sintagma. <i>When the Visigoths arrived</i> → <i>the arrival of the Visigoths</i>.</li><li><b>Conecta</b>: lo que era una acción se convierte en el sujeto de la siguiente idea, y el texto avanza como una cadena: <i>In 711 Muslim armies crossed the Strait. <b>This invasion</b> ended Visigothic rule within a few years.</i></li><li><b>Distancia</b>: quita protagonismo a las personas y lo pone en los procesos, lo que suena más objetivo: <i>Taxes were raised → <b>The rise in taxes</b> caused unrest.</i></li></ul><ul class=\"ej\" data-voz><li><span class=\"en\">The <b class=\"v\">collapse</b> of trade and the <b class=\"v\">spread</b> of disease contributed to the <b class=\"v\">decline</b> of the Western Empire.</span></li></ul>"
+  },
+  {
+   "h": "Las preposiciones que la acompañan",
+   "html": "<p>Al nominalizar, el sujeto y el objeto del verbo pasan a ir con preposiciones, y aquí está la mitad de los errores:</p><ul class=\"ej\" data-voz><li><span class=\"en\">the <b class=\"v\">invasion of</b> Britain <b class=\"v\">by</b> the Normans</span></li><li><span class=\"en\">the Normans' <b class=\"v\">invasion of</b> Britain</span></li><li><span class=\"en\">an <b class=\"v\">increase in</b> population · a <b class=\"v\">decline in</b> trade</span></li><li><span class=\"en\">the <b class=\"v\">reason for</b> the war · the <b class=\"v\">cause of</b> the war</span></li><li><span class=\"en\">his <b class=\"v\">opposition to</b> the king · their <b class=\"v\">belief in</b> magic</span></li><li><span class=\"en\">the <b class=\"v\">effect of</b> the plague <b class=\"v\">on</b> wages</span></li></ul><p>Con cifras y cambios, <i>in</i> (<i>a rise in prices</i>); con la causa, <i>of</i> (<i>the cause of</i>) pero <i>reason for</i>; con el que actúa, <i>by</i>.</p>"
+  },
+  {
+   "h": "Sin pasarse",
+   "html": "<p>Un texto con demasiadas nominalizaciones se vuelve pesado y oscuro. Compara:</p><ul class=\"ej\" data-voz><li><span class=\"en\">The implementation of the reorganisation of the administration resulted in an improvement in the collection of taxes.</span></li><li><span class=\"en\">When the administration was reorganised, taxes were collected more efficiently.</span></li></ul><p>La segunda es mejor. La regla práctica: nominaliza para <b>resumir lo que ya has dicho</b> y enlazarlo con lo siguiente (<i>This expansion…, The resulting crisis…</i>) o para hablar de <b>procesos</b>; usa verbos cuando cuentes acciones concretas de personas concretas.</p><div class=\"nota\">El castellano académico también nominaliza mucho («la llegada de», «el declive de»), así que la técnica te resultará natural. La dificultad está en las preposiciones y en conocer el sustantivo correcto: <i>arrival</i>, no <s>arrivement</s>; <i>failure</i>, no <s>failment</s>.</div>"
+  }
  ],
  "cuidado": [
-  ["The arrivement of the Romans changed everything.", "The arrival of the Romans changed everything.", "El sustantivo de <i>arrive</i> es <i>arrival</i>."],
-  ["There was an increase of the population.", "There was an increase in the population.", "Cambios en cifras: <i>increase in</i>."],
-  ["The reason of the war was religion.", "The reason for the war was religion.", "<i>Reason for</i>, pero <i>cause of</i>."],
-  ["The conquest of Granada from the Catholic Monarchs.", "The conquest of Granada by the Catholic Monarchs.", "Quien actúa va con <i>by</i>."],
-  ["His oppose to the king was famous.", "His opposition to the king was famous.", "Hace falta el sustantivo: <i>opposition</i>."]
+  [
+   "The arrivement of the Romans changed everything.",
+   "The arrival of the Romans changed everything.",
+   "El sustantivo de <i>arrive</i> es <i>arrival</i>."
+  ],
+  [
+   "There was an increase of the population.",
+   "There was an increase in the population.",
+   "Cambios en cifras: <i>increase in</i>."
+  ],
+  [
+   "The reason of the war was religion.",
+   "The reason for the war was religion.",
+   "<i>Reason for</i>, pero <i>cause of</i>."
+  ],
+  [
+   "The conquest of Granada from the Catholic Monarchs.",
+   "The conquest of Granada by the Catholic Monarchs.",
+   "Quien actúa va con <i>by</i>."
+  ],
+  [
+   "His oppose to the king was famous.",
+   "His opposition to the king was famous.",
+   "Hace falta el sustantivo: <i>opposition</i>."
+  ]
  ],
  "ejercicios": [
-  {"t": "1. Escribe el sustantivo", "i": "Forma el sustantivo del verbo o adjetivo.", "tipo": "escribe", "it": [
-   ["expand → the ___ of the empire", ["expansion"]],
-   ["discover → the ___ of America", ["discovery"]],
-   ["settle → a Roman ___", ["settlement"]],
-   ["resist → the ___ of the Numantines", ["resistance"]],
-   ["fail → the ___ of the Armada", ["failure"]],
-   ["stable → political ___", ["stability"]],
-   ["survive → the ___ of the language", ["survival"]]]},
-  {"t": "2. Elige la preposición", "i": "Cada sustantivo pide la suya.", "tipo": "elige", "it": [
-   ["a sharp rise ___ prices", ["in", "of", "on"], 0],
-   ["the main reason ___ the revolt", ["for", "of", "to"], 0],
-   ["the impact of the plague ___ the economy", ["on", "in", "for"], 0],
-   ["the invasion of England ___ William", ["by", "from", "of"], 0],
-   ["their opposition ___ the new taxes", ["to", "against of", "for"], 0],
-   ["the cause ___ the fire", ["of", "for", "in"], 0]]},
-  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
-   ["The fall of Constantinople in 1453 shocked Europe.", 0, "Correcta."],
-   ["There was a big decrease of the number of farmers.", 1, "There was a big decrease in the number of farmers."],
-   ["The construction of the aqueduct took decades.", 0, "Correcta."],
-   ["The decide of the king surprised everyone.", 1, "The decision of the king / The king's decision surprised everyone."],
-   ["Their belief in a life after death shaped their tombs.", 0, "Correcta."]]},
-  {"t": "4. Reescribe con un sustantivo", "i": "Escribe la palabra que falta para nominalizar la idea.", "tipo": "escribe", "it": [
-   ["The Visigoths arrived. → The ___ of the Visigoths", ["arrival"]],
-   ["Trade declined. → The ___ of trade / A ___ in trade", ["decline"]],
-   ["The city was destroyed. → The ___ of the city", ["destruction"]],
-   ["People believed in witches. → The ___ in witches", ["belief"]]]}
+  {
+   "t": "1. Escribe el sustantivo",
+   "i": "Forma el sustantivo del verbo o adjetivo.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "expand → the ___ of the empire",
+     [
+      "expansion"
+     ]
+    ],
+    [
+     "discover → the ___ of America",
+     [
+      "discovery"
+     ]
+    ],
+    [
+     "settle → a Roman ___",
+     [
+      "settlement"
+     ]
+    ],
+    [
+     "resist → the ___ of the Numantines",
+     [
+      "resistance"
+     ]
+    ],
+    [
+     "fail → the ___ of the Armada",
+     [
+      "failure"
+     ]
+    ],
+    [
+     "stable → political ___",
+     [
+      "stability"
+     ]
+    ],
+    [
+     "survive → the ___ of the language",
+     [
+      "survival"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "2. Elige la preposición",
+   "i": "Cada sustantivo pide la suya.",
+   "tipo": "elige",
+   "it": [
+    [
+     "a sharp rise ___ prices",
+     [
+      "in",
+      "of",
+      "on"
+     ],
+     0
+    ],
+    [
+     "the main reason ___ the revolt",
+     [
+      "for",
+      "of",
+      "to"
+     ],
+     0
+    ],
+    [
+     "the impact of the plague ___ the economy",
+     [
+      "on",
+      "in",
+      "for"
+     ],
+     0
+    ],
+    [
+     "the invasion of England ___ William",
+     [
+      "by",
+      "from",
+      "of"
+     ],
+     0
+    ],
+    [
+     "their opposition ___ the new taxes",
+     [
+      "to",
+      "against of",
+      "for"
+     ],
+     0
+    ],
+    [
+     "the cause ___ the fire",
+     [
+      "of",
+      "for",
+      "in"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "The fall of Constantinople in 1453 shocked Europe.",
+     0,
+     "Correcta."
+    ],
+    [
+     "There was a big decrease of the number of farmers.",
+     1,
+     "There was a big decrease in the number of farmers."
+    ],
+    [
+     "The construction of the aqueduct took decades.",
+     0,
+     "Correcta."
+    ],
+    [
+     "The decide of the king surprised everyone.",
+     1,
+     "The decision of the king / The king's decision surprised everyone."
+    ],
+    [
+     "Their belief in a life after death shaped their tombs.",
+     0,
+     "Correcta."
+    ]
+   ]
+  },
+  {
+   "t": "4. Reescribe con un sustantivo",
+   "i": "Escribe la palabra que falta para nominalizar la idea.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "The Visigoths arrived. → The ___ of the Visigoths",
+     [
+      "arrival"
+     ]
+    ],
+    [
+     "Trade declined. → The ___ of trade / A ___ in trade",
+     [
+      "decline"
+     ]
+    ],
+    [
+     "The city was destroyed. → The ___ of the city",
+     [
+      "destruction"
+     ]
+    ],
+    [
+     "People believed in witches. → The ___ in witches",
+     [
+      "belief"
+     ]
+    ]
+   ]
+  }
  ],
  "historia": {
-  "titulo": "The rejection and recognition of Altamira",
-  "epoca": "Prehistoria · historia de un descubrimiento",
-  "ficha": "paleolitico-13",
+  "titulo": "The puppy that someone cared for",
+  "epoca": "Prehistoria · lo que cuentan los huesos",
+  "ficha": "paleolitico-21",
   "texto": [
-   "The discovery of the painted ceiling of Altamira, in Cantabria, is one of the most famous episodes in the history of archaeology. In 1879 Marcelino Sanz de Sautuola, a local landowner with an interest in prehistory, was digging in the floor of a cave on his estate. His eight-year-old daughter María, wandering further in with a lamp, looked up and saw a herd of bison painted in red and black.",
-   "Sautuola's conviction that the paintings were prehistoric was not shared by the experts. Their rejection of his theory was almost unanimous. At the International Congress of Prehistoric Anthropology in Lisbon in 1880, the leading specialists dismissed the images. The freshness of the colours, the skill of the drawing and the absence of soot on the ceiling all seemed incompatible with the supposed primitiveness of Ice Age people. Some suggested that the paintings were a recent forgery; suspicion fell on a French painter who had stayed with the family.",
-   "Sautuola died in 1888 without seeing the vindication of his ideas. Only the discovery of similar engravings and paintings in French caves in the 1890s, some of them covered by ancient deposits that could not have been faked, led to a reassessment. In 1902 Émile Cartailhac, one of the most influential critics, published an article with a remarkable title: «Mea culpa d'un sceptique», a sceptic's confession.",
-   "Today the dating of Altamira's art places most of the bison at around fifteen thousand years old, while some red signs may be much older. The recognition of the cave came in 1985, with its inclusion on the World Heritage List. The story remains a classic lesson in the dangers of rejecting evidence because it contradicts our expectations."
+   "In 1914, quarry workers in Oberkassel, a suburb of Bonn in Germany, made an unexpected discovery: a grave containing the skeletons of a man and a woman, together with objects of bone and antler and the remains of a canid. At the time, the identification of the animal attracted little attention, and for decades it was stored in a museum as a wolf.",
+   "Only later did a closer examination of the bones lead to its reclassification as a domestic dog. Radiocarbon dating placed the burial at around 14,200 years ago, which made it one of the oldest undisputed dogs in the world. Its presence in a human grave was already remarkable. The real surprise, however, came with a new analysis published in 2018.",
+   "A team of researchers led by the veterinarian Luc Janssens studied the animal's teeth. The lines in the enamel and the condition of the gums pointed to an infection with canine distemper, a disease that is often fatal, during the puppy's first months of life. The pattern suggested several episodes of serious illness, and yet the dog survived them, dying at the age of about seven months.",
+   "The researchers' interpretation was striking. The survival of such a sick puppy would have required intensive care for weeks: warmth, water, food and cleaning. A young dog that ill would have been of no practical use as a guard or a hunting companion. Its care, therefore, suggests an emotional bond between people and dogs. If the reading is correct, the burial is evidence not only of the domestication of the dog, but of something older and harder to measure: affection."
   ],
   "preguntas": [
-   ["Who first saw the painted ceiling, according to the story?", ["Sautuola's daughter María", "Émile Cartailhac", "A French painter"], 0],
-   ["Why did the experts reject the paintings?", ["Their quality seemed too high for Ice Age people", "They were found in Portugal", "Sautuola refused to show them"], 0],
-   ["What led to the reassessment of Altamira?", ["Discoveries of similar art in French caves", "A new dating method in 1880", "A confession by Sautuola"], 0]
+   [
+    "How was the animal classified at first?",
+    [
+     "As a wolf",
+     "As a domestic dog",
+     "As a fox"
+    ],
+    0
+   ],
+   [
+    "What did the 2018 analysis of the teeth reveal?",
+    [
+     "The puppy had survived a serious disease",
+     "The dog was very old",
+     "The dog had been killed by humans"
+    ],
+    0
+   ],
+   [
+    "What do the researchers think the puppy's care shows?",
+    [
+     "An emotional bond between people and dogs",
+     "That dogs were used for hunting",
+     "That the man was a veterinarian"
+    ],
+    0
+   ]
   ]
  },
- "escritura": {"tarea": "Día 3: escribe un párrafo de 120-150 palabras sobre un acontecimiento histórico que conozcas bien (por ejemplo, la llegada de los romanos o la peste negra), con estilo de libro de historia: usa al menos seis nominalizaciones y enlaza las frases con this + sustantivo (this expansion, this crisis…). Después léelo en voz alta y comprueba que no suena demasiado pesado.", "ejemplo": "The arrival of the Black Death in 1348 caused the deaths of perhaps a third of Europe's population. This catastrophe led to a shortage of labour, and the resulting rise in wages..."}
+ "escritura": {
+  "tarea": "Día 3: escribe un párrafo de 120-150 palabras sobre un acontecimiento histórico que conozcas bien (por ejemplo, la llegada de los romanos o la peste negra), con estilo de libro de historia: usa al menos seis nominalizaciones y enlaza las frases con this + sustantivo (this expansion, this crisis…). Después léelo en voz alta y comprueba que no suena demasiado pesado.",
+  "ejemplo": "The arrival of the Black Death in 1348 caused the deaths of perhaps a third of Europe's population. This catastrophe led to a shortage of labour, and the resulting rise in wages..."
+ }
 }

@@ -234,69 +234,69 @@
   }
  ],
  "historia": {
-  "titulo": "What did Darwin see?",
+  "titulo": "Garbo: The Spy Who Fooled Hitler",
   "epoca": "Edad Contemporánea",
-  "ficha": "con1-14",
+  "ficha": "des-garbo",
+  "lam": "img/laminas/des-garbo.webp",
   "texto": [
-   "In December 1831 a small ship called the Beagle left Plymouth, in England. On board there was a young man of twenty-two, Charles Darwin. Did he want to be a scientist? Not exactly. His father wanted him to be a doctor, but Darwin didn't like blood, so he studied to be a priest. What he really loved was collecting insects and rocks.",
-   "The trip didn't last two years, as planned. It lasted five. Darwin went to Brazil, Argentina, Chile and Peru. He collected thousands of plants, animals and fossils, and he wrote everything in his notebooks.",
-   "In 1835 the Beagle arrived at the Galápagos Islands, in the Pacific. What did Darwin notice there? The birds and the giant tortoises were a little different on each island. Why did that happen? Darwin didn't have an answer yet.",
-   "Back in England, he thought about it for more than twenty years. In 1859 he published On the Origin of Species, and he explained his idea: living things change slowly, over many generations. Many people didn't accept it at first. Today it is the base of modern biology."
+   "Juan Pujol was born in Barcelona in 1912.",
+   "He didn't like Hitler, and he wanted to stop him.",
+   "In 1941 he went to the British embassy in Madrid and offered to be a spy.",
+   "The British didn't want him.",
+   "So he became a spy for the Germans, but he was really against them.",
+   "The Germans sent him to Britain, but he didn't go there.",
+   "He lived in Lisbon and he made up his reports with a tourist guide and a map.",
+   "He didn't speak English, but the Germans believed him.",
+   "Later the British took him to London and called him Garbo.",
+   "In June 1944 he told the Germans a big lie about the Allied invasion.",
+   "Hitler believed him and gave him a medal, and the British King gave him a medal too."
   ],
+  "audio": "audio/en-garbo-easy.mp3",
+  "s": 91,
+  "t": [
+   0.0,
+   9.3,
+   16.76,
+   28.05,
+   33.19,
+   41.8,
+   48.89,
+   58.05,
+   64.59,
+   71.88,
+   81.52
+  ],
+  "voz": "Charon",
+  "acento": "American",
   "preguntas": [
    [
-    "What did Darwin's father want?",
+    "Where did Juan Pujol live when he wrote his reports?",
     [
-     "He wanted him to be a doctor",
-     "He wanted him to be a sailor",
-     "He wanted him to be a scientist"
+     "In Lisbon",
+     "In London",
+     "In Barcelona"
     ],
     0
    ],
    [
-    "How long did the trip last?",
+    "How did he make up his reports?",
     [
-     "Five years",
-     "Two years",
-     "Six months"
+     "With a tourist guide and a map",
+     "With help from the Germans",
+     "With English newspapers"
     ],
     0
    ],
    [
-    "What did Darwin notice in the Galápagos?",
+    "What did he do in June 1944?",
     [
-     "The animals were different on each island",
-     "There were no birds",
-     "The islands were very cold"
+     "He told the Germans a big lie",
+     "He went to Berlin",
+     "He stopped being a spy"
     ],
     0
    ]
-  ],
-  "audio": "audio/en-u-preguntas-did.mp3",
-  "s": 90,
-  "t": [
-   0.0,
-   6.01,
-   12.33,
-   14.23,
-   16.8,
-   25.37,
-   30.03,
-   33.51,
-   35.74,
-   38.82,
-   49.07,
-   55.38,
-   57.72,
-   63.08,
-   64.86,
-   67.86,
-   71.98,
-   84.01,
-   86.82
-  ],
-  "voz": "Sadaltager",
-  "acento": "British"
+  ]
  },
  "escritura": {
   "tarea": "Día 3 en pareja (o solo, en voz alta): escribe 8 preguntas con did para hacerle a alguien sobre su último viaje (Where did you go? Who did you go with? What did you eat?...). Después contesta tú mismo a las 8 con frases completas, alguna en negativa.",

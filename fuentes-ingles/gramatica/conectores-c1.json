@@ -5,58 +5,229 @@
  "sub": "Los conectores del inglés escrito",
  "intro": "En B1 y B2 usas <i>but, although, so, because</i>. En C1 necesitas los conectores del inglés escrito formal, los que estructuran un argumento: contrastar dos ideas, conceder un punto, sacar una conclusión. Lo difícil no es su significado, sino su <b>gramática</b>: unos unen dos partes de una frase, otros van al principio de una frase nueva, y su puntuación es distinta. Pulsa ▶ para oír cada ejemplo.",
  "apartados": [
-  {"h": "Contraste: whereas y while",
-   "html": "<p><b>Whereas</b> y <b>while</b> comparan dos hechos que se oponen, dentro de una misma frase (como «mientras que»):</p><ul class=\"ej\" data-voz><li><span class=\"en\">Neanderthals lived in Europe, <b class=\"v\">whereas</b> early Homo sapiens lived in Africa.</span></li><li><span class=\"en\"><b class=\"v\">While</b> the north remained Christian, the south became part of al-Andalus.</span></li></ul><p>Van con coma y unen dos oraciones. No confundas <i>whereas</i> con <i>however</i>: <i>however</i> empieza una frase nueva.</p>"},
-  {"h": "Concesión: nevertheless, nonetheless, even so, albeit",
-   "html": "<p>Sirven para decir «aun así», «sin embargo»: admites algo y sigues adelante. <b>Nevertheless</b>, <b>nonetheless</b> y <b>even so</b> van normalmente al <b>principio de una frase nueva</b>, o después de punto y coma, con coma detrás:</p><ul class=\"ej\" data-voz><li><span class=\"en\">The sample is small. <b class=\"v\">Nevertheless</b>, the results are significant.</span></li><li><span class=\"en\">The army was exhausted; <b class=\"v\">nonetheless</b>, it continued the march.</span></li></ul><p><b>Albeit</b> («aunque», «si bien») es más formal y va delante de un adjetivo o una expresión corta, nunca de una oración completa:</p><ul class=\"ej\" data-voz><li><span class=\"en\">The reform was a success, <b class=\"v\">albeit</b> a limited one.</span></li><li><span class=\"en\">The theory was accepted, <b class=\"v\">albeit</b> slowly.</span></li></ul><div class=\"nota\">El error más frecuente: usar <i>nevertheless</i> o <i>however</i> como si fueran <i>but</i>, con una coma entre dos oraciones: <s>The sample is small, nevertheless the results are clear.</s> Necesitas punto, punto y coma o <i>but</i>.</div>"},
-  {"h": "Consecuencia: hence, thus, therefore, consequently",
-   "html": "<p>Todos expresan «por tanto», pero no se usan igual:</p><div class=\"tabla\"><table><tr><th>Conector</th><th>Uso</th><th>Ejemplo</th></tr><tr><td><b>therefore</b></td><td>El más neutro. Principio de frase o en medio.</td><td><i>The tools are older; therefore, the site is older.</i></td></tr><tr><td><b>consequently / as a result</b></td><td>Una consecuencia práctica, un efecto.</td><td><i>The harvest failed. Consequently, prices rose.</i></td></tr><tr><td><b>thus</b></td><td>Muy formal. También «de este modo, así».</td><td><i>The river changed course, thus isolating the city.</i></td></tr><tr><td><b>hence</b></td><td>Muy formal, a menudo sin verbo detrás: «de ahí».</td><td><i>The fossils are 850,000 years old, hence the excitement.</i></td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">The bones showed cut marks; <b class=\"v\">hence</b> the theory of cannibalism.</span></li><li><span class=\"en\">The dates overlap, <b class=\"v\">thus</b> suggesting that the two groups met.</span></li></ul><p>Fíjate en las dos construcciones que no tienen equivalente directo en castellano: <i>hence</i> + sustantivo («de ahí el…»), y <i>thus</i> + <i>-ing</i> («con lo que…»).</p>"},
-  {"h": "Añadir y precisar: moreover, furthermore, in fact, namely",
-   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">The site is very old. <b class=\"v\">Moreover</b>, it is extremely well preserved.</span> <span class=\"es\">Además (refuerza el argumento).</span></li><li><span class=\"en\">Two species lived there, <b class=\"v\">namely</b> Homo antecessor and Homo heidelbergensis.</span> <span class=\"es\">A saber, en concreto.</span></li><li><span class=\"en\">The cave was not a home. <b class=\"v\">In fact</b>, it may have been a burial place.</span> <span class=\"es\">De hecho (corrige o refuerza).</span></li></ul><div class=\"nota\">En la escritura académica, cambia de conector para no repetir: <i>however, nevertheless, even so</i> para conceder; <i>therefore, consequently, thus</i> para concluir. Pero no los amontones: uno por frase como mucho.</div>"}
+  {
+   "h": "Contraste: whereas y while",
+   "html": "<p><b>Whereas</b> y <b>while</b> comparan dos hechos que se oponen, dentro de una misma frase (como «mientras que»):</p><ul class=\"ej\" data-voz><li><span class=\"en\">Neanderthals lived in Europe, <b class=\"v\">whereas</b> early Homo sapiens lived in Africa.</span></li><li><span class=\"en\"><b class=\"v\">While</b> the north remained Christian, the south became part of al-Andalus.</span></li></ul><p>Van con coma y unen dos oraciones. No confundas <i>whereas</i> con <i>however</i>: <i>however</i> empieza una frase nueva.</p>"
+  },
+  {
+   "h": "Concesión: nevertheless, nonetheless, even so, albeit",
+   "html": "<p>Sirven para decir «aun así», «sin embargo»: admites algo y sigues adelante. <b>Nevertheless</b>, <b>nonetheless</b> y <b>even so</b> van normalmente al <b>principio de una frase nueva</b>, o después de punto y coma, con coma detrás:</p><ul class=\"ej\" data-voz><li><span class=\"en\">The sample is small. <b class=\"v\">Nevertheless</b>, the results are significant.</span></li><li><span class=\"en\">The army was exhausted; <b class=\"v\">nonetheless</b>, it continued the march.</span></li></ul><p><b>Albeit</b> («aunque», «si bien») es más formal y va delante de un adjetivo o una expresión corta, nunca de una oración completa:</p><ul class=\"ej\" data-voz><li><span class=\"en\">The reform was a success, <b class=\"v\">albeit</b> a limited one.</span></li><li><span class=\"en\">The theory was accepted, <b class=\"v\">albeit</b> slowly.</span></li></ul><div class=\"nota\">El error más frecuente: usar <i>nevertheless</i> o <i>however</i> como si fueran <i>but</i>, con una coma entre dos oraciones: <s>The sample is small, nevertheless the results are clear.</s> Necesitas punto, punto y coma o <i>but</i>.</div>"
+  },
+  {
+   "h": "Consecuencia: hence, thus, therefore, consequently",
+   "html": "<p>Todos expresan «por tanto», pero no se usan igual:</p><div class=\"tabla\"><table><tr><th>Conector</th><th>Uso</th><th>Ejemplo</th></tr><tr><td><b>therefore</b></td><td>El más neutro. Principio de frase o en medio.</td><td><i>The tools are older; therefore, the site is older.</i></td></tr><tr><td><b>consequently / as a result</b></td><td>Una consecuencia práctica, un efecto.</td><td><i>The harvest failed. Consequently, prices rose.</i></td></tr><tr><td><b>thus</b></td><td>Muy formal. También «de este modo, así».</td><td><i>The river changed course, thus isolating the city.</i></td></tr><tr><td><b>hence</b></td><td>Muy formal, a menudo sin verbo detrás: «de ahí».</td><td><i>The fossils are 850,000 years old, hence the excitement.</i></td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">The bones showed cut marks; <b class=\"v\">hence</b> the theory of cannibalism.</span></li><li><span class=\"en\">The dates overlap, <b class=\"v\">thus</b> suggesting that the two groups met.</span></li></ul><p>Fíjate en las dos construcciones que no tienen equivalente directo en castellano: <i>hence</i> + sustantivo («de ahí el…»), y <i>thus</i> + <i>-ing</i> («con lo que…»).</p>"
+  },
+  {
+   "h": "Añadir y precisar: moreover, furthermore, in fact, namely",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">The site is very old. <b class=\"v\">Moreover</b>, it is extremely well preserved.</span> <span class=\"es\">Además (refuerza el argumento).</span></li><li><span class=\"en\">Two species lived there, <b class=\"v\">namely</b> Homo antecessor and Homo heidelbergensis.</span> <span class=\"es\">A saber, en concreto.</span></li><li><span class=\"en\">The cave was not a home. <b class=\"v\">In fact</b>, it may have been a burial place.</span> <span class=\"es\">De hecho (corrige o refuerza).</span></li></ul><div class=\"nota\">En la escritura académica, cambia de conector para no repetir: <i>however, nevertheless, even so</i> para conceder; <i>therefore, consequently, thus</i> para concluir. Pero no los amontones: uno por frase como mucho.</div>"
+  }
  ],
  "cuidado": [
-  ["The site is old, nevertheless it is well preserved.", "The site is old. Nevertheless, it is well preserved.", "<i>Nevertheless</i> empieza frase nueva (o va tras punto y coma)."],
-  ["Albeit it was small, the army won.", "Although it was small, the army won.", "<i>Albeit</i> no va delante de una oración."],
-  ["Whereas, the results were clear.", "However, the results were clear.", "<i>Whereas</i> une dos oraciones en la misma frase."],
-  ["Hence, that the theory changed.", "Hence the change in the theory.", "<i>Hence</i> va seguido de un sustantivo o de una oración, sin <i>that</i>."]
+  [
+   "The site is old, nevertheless it is well preserved.",
+   "The site is old. Nevertheless, it is well preserved.",
+   "<i>Nevertheless</i> empieza frase nueva (o va tras punto y coma)."
+  ],
+  [
+   "Albeit it was small, the army won.",
+   "Although it was small, the army won.",
+   "<i>Albeit</i> no va delante de una oración."
+  ],
+  [
+   "Whereas, the results were clear.",
+   "However, the results were clear.",
+   "<i>Whereas</i> une dos oraciones en la misma frase."
+  ],
+  [
+   "Hence, that the theory changed.",
+   "Hence the change in the theory.",
+   "<i>Hence</i> va seguido de un sustantivo o de una oración, sin <i>that</i>."
+  ]
  ],
  "ejercicios": [
-  {"t": "1. Elige el conector", "i": "Atiende al significado y a la gramática.", "tipo": "elige", "it": [
-   ["Neanderthals had larger brains, ___ sapiens had more complex tools.", ["whereas", "nevertheless", "hence"], 0],
-   ["The evidence is limited. ___, it is very important.", ["Nevertheless", "Whereas", "Albeit"], 0],
-   ["The method was effective, ___ expensive.", ["albeit", "whereas", "therefore"], 0],
-   ["The bones were burnt; ___ the idea that they were cooked.", ["hence", "whereas", "albeit"], 0],
-   ["The river flooded the valley, ___ destroying the crops.", ["thus", "whereas", "albeit"], 0],
-   ["Two sites are especially rich, ___ Gran Dolina and the Sima de los Huesos.", ["namely", "hence", "albeit"], 0],
-   ["The harvest failed. ___, many people emigrated.", ["Consequently", "Whereas", "Albeit"], 0]]},
-  {"t": "2. ¿Está bien o mal?", "i": "Fíjate también en la puntuación.", "tipo": "bienmal", "it": [
-   ["The site is famous, however it is small.", 1, "The site is famous; however, it is small. / The site is famous, but it is small."],
-   ["The empire was large; nonetheless, it collapsed quickly.", 0, "Correcta."],
-   ["The king was popular in the south, whereas the north hated him.", 0, "Correcta."],
-   ["Albeit the war ended, the conflict continued.", 1, "Although the war ended, the conflict continued."],
-   ["The tools are identical, hence the theory of contact.", 0, "Correcta."],
-   ["Furthermore, but the dates are uncertain.", 1, "Furthermore, the dates are uncertain."]]},
-  {"t": "3. Escribe el conector", "i": "Una palabra en cada hueco.", "tipo": "escribe", "it": [
-   ["The excavation was difficult. ___, the team found over 7,000 fossils. (sin embargo, formal)", ["Nevertheless", "Nonetheless"]],
-   ["The fossils are very old, ___ the scientific interest. (de ahí)", ["hence"]],
-   ["One cave was used for living, ___ the other was used for the dead. (mientras que)", ["whereas", "while"]],
-   ["The result was a victory, ___ a costly one. (si bien)", ["albeit"]]]}
+  {
+   "t": "1. Elige el conector",
+   "i": "Atiende al significado y a la gramática.",
+   "tipo": "elige",
+   "it": [
+    [
+     "Neanderthals had larger brains, ___ sapiens had more complex tools.",
+     [
+      "whereas",
+      "nevertheless",
+      "hence"
+     ],
+     0
+    ],
+    [
+     "The evidence is limited. ___, it is very important.",
+     [
+      "Nevertheless",
+      "Whereas",
+      "Albeit"
+     ],
+     0
+    ],
+    [
+     "The method was effective, ___ expensive.",
+     [
+      "albeit",
+      "whereas",
+      "therefore"
+     ],
+     0
+    ],
+    [
+     "The bones were burnt; ___ the idea that they were cooked.",
+     [
+      "hence",
+      "whereas",
+      "albeit"
+     ],
+     0
+    ],
+    [
+     "The river flooded the valley, ___ destroying the crops.",
+     [
+      "thus",
+      "whereas",
+      "albeit"
+     ],
+     0
+    ],
+    [
+     "Two sites are especially rich, ___ Gran Dolina and the Sima de los Huesos.",
+     [
+      "namely",
+      "hence",
+      "albeit"
+     ],
+     0
+    ],
+    [
+     "The harvest failed. ___, many people emigrated.",
+     [
+      "Consequently",
+      "Whereas",
+      "Albeit"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. ¿Está bien o mal?",
+   "i": "Fíjate también en la puntuación.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "The site is famous, however it is small.",
+     1,
+     "The site is famous; however, it is small. / The site is famous, but it is small."
+    ],
+    [
+     "The empire was large; nonetheless, it collapsed quickly.",
+     0,
+     "Correcta."
+    ],
+    [
+     "The king was popular in the south, whereas the north hated him.",
+     0,
+     "Correcta."
+    ],
+    [
+     "Albeit the war ended, the conflict continued.",
+     1,
+     "Although the war ended, the conflict continued."
+    ],
+    [
+     "The tools are identical, hence the theory of contact.",
+     0,
+     "Correcta."
+    ],
+    [
+     "Furthermore, but the dates are uncertain.",
+     1,
+     "Furthermore, the dates are uncertain."
+    ]
+   ]
+  },
+  {
+   "t": "3. Escribe el conector",
+   "i": "Una palabra en cada hueco.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "The excavation was difficult. ___, the team found over 7,000 fossils. (sin embargo, formal)",
+     [
+      "Nevertheless",
+      "Nonetheless"
+     ]
+    ],
+    [
+     "The fossils are very old, ___ the scientific interest. (de ahí)",
+     [
+      "hence"
+     ]
+    ],
+    [
+     "One cave was used for living, ___ the other was used for the dead. (mientras que)",
+     [
+      "whereas",
+      "while"
+     ]
+    ],
+    [
+     "The result was a victory, ___ a costly one. (si bien)",
+     [
+      "albeit"
+     ]
+    ]
+   ]
+  }
  ],
  "historia": {
-  "titulo": "Reading the bones of Atapuerca",
+  "titulo": "A temple, a village, or both?",
   "epoca": "Prehistoria · un debate científico",
-  "ficha": "paleolitico-6",
+  "ficha": "neolitico-1",
   "texto": [
-   "The Sierra de Atapuerca, near Burgos, is a low limestone hill full of caves. At the end of the nineteenth century a trench was cut through it for a mining railway, thus exposing several sites that had been filled with sediment for hundreds of thousands of years. Systematic excavation, however, did not begin until 1978. Since then, its discoveries have transformed our understanding of human evolution in Europe; hence its inclusion on the World Heritage List in 2000.",
-   "Two sites illustrate the range of the evidence. In the Sima de los Huesos, the «Pit of Bones», researchers have recovered more than seven thousand human fossils belonging to at least twenty-eight individuals, dated to around 430,000 years ago. They appear to be early relatives of the Neanderthals. Whereas most sites yield a few teeth or fragments, this one preserves entire skulls. Nevertheless, a basic question remains open: how did so many bodies end up at the bottom of a shaft? Some researchers argue that they were deliberately placed there, which would imply a very early form of funerary behaviour; others consider accidental falls or other natural processes more plausible.",
-   "In 1994, at Gran Dolina, the team found remains around 850,000 years old, older than any human fossils then known in Western Europe. They were assigned to a new species, Homo antecessor. Several bones show cut marks identical to those on butchered animals, and they were thus interpreted as evidence of cannibalism, albeit for reasons that are still debated. Some think it was a response to scarcity; the regularity of the pattern, however, has led others to propose a more systematic practice.",
-   "Atapuerca shows how prehistory is actually written: with evidence that is extraordinary, yet incomplete, and with interpretations that compete. The fossils do not speak for themselves; consequently, the arguments built around them must be stated, and connected, with great care."
+   "On a hill in south-eastern Turkey, near the city of Şanlıurfa, stands one of the most extraordinary sites of prehistory: Göbekli Tepe. Its circular enclosures, built around 11,000 years ago, contain huge T-shaped stone pillars, some over five metres tall, carved with foxes, boars, snakes and vultures. They were raised before the invention of pottery and, apparently, before the first fully agricultural villages; hence the excitement they caused.",
+   "The German archaeologist Klaus Schmidt, who directed the excavations from the mid-1990s, proposed a bold interpretation. In his view, the site was a ritual centre built by hunter-gatherers who gathered there for ceremonies but did not live there. He summed up the idea in a famous phrase: first came the temple, then the city. Thus, religion rather than farming would have been the driving force behind the first great communal projects.",
+   "After Schmidt's death in 2014, however, a new team led by Lee Clare reopened the question. Whereas earlier work had concentrated on the monumental enclosures, the new excavations explored the areas around them, and they found houses, hearths, thousands of grinding stones and a large cistern cut into the rock to collect rainwater. Consequently, many researchers now believe that people did live at Göbekli Tepe, and that the enclosures were part of a settlement rather than an isolated sanctuary.",
+   "Nevertheless, the debate is far from closed. Some scholars see the site as the last stand of hunter-gatherers resisting change, while others think its inhabitants were already cultivating wild cereals. Both sides accept the same evidence, albeit with different readings. The case shows that an excavation rarely ends a discussion; more often, it simply moves it to a new and better-informed level."
   ],
   "preguntas": [
-   ["How were several sites exposed?", ["By a trench cut for a mining railway", "By an earthquake", "By the 1978 excavation"], 0],
-   ["What is still debated about the Sima de los Huesos?", ["How the bodies ended up in the shaft", "How old the fossils are", "Where Atapuerca is"], 0],
-   ["Why was Homo antecessor linked to cannibalism?", ["Some bones show cut marks like butchered animals", "Its teeth were very large", "It lived in the Pit of Bones"], 0]
+   [
+    "What did Klaus Schmidt think Göbekli Tepe was?",
+    [
+     "A ritual centre where nobody lived",
+     "A farming village",
+     "A royal palace"
+    ],
+    0
+   ],
+   [
+    "What did the new team find after 2014?",
+    [
+     "Houses, hearths, grinding stones and a cistern",
+     "Only more pillars",
+     "The tombs of the builders"
+    ],
+    0
+   ],
+   [
+    "What is the situation of the debate today?",
+    [
+     "It is still open",
+     "Schmidt has been proved right",
+     "Nobody is interested any more"
+    ],
+    0
+   ]
   ]
  },
- "escritura": {"tarea": "Día 3: escribe un párrafo de 150 palabras que compare dos interpretaciones de un hecho histórico (por ejemplo, por qué cayó el Imperio romano, o por qué se pintaron las cuevas). Usa whereas para contrastarlas, nevertheless o albeit para conceder, y hence, thus o consequently para concluir. Léelo en voz alta.", "ejemplo": "Some historians stress internal decline, whereas others emphasise external pressure. The first view explains the economic crisis; nevertheless, it struggles to account for the speed of the collapse. Consequently..."}
+ "escritura": {
+  "tarea": "Día 3: escribe un párrafo de 150 palabras que compare dos interpretaciones de un hecho histórico (por ejemplo, por qué cayó el Imperio romano, o por qué se pintaron las cuevas). Usa whereas para contrastarlas, nevertheless o albeit para conceder, y hence, thus o consequently para concluir. Léelo en voz alta.",
+  "ejemplo": "Some historians stress internal decline, whereas others emphasise external pressure. The first view explains the economic crisis; nevertheless, it struggles to account for the speed of the collapse. Consequently..."
+ }
 }
