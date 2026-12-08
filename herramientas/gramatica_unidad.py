@@ -44,7 +44,7 @@ for f in sys.argv[1:]:
                 f'<h3 style="font:600 22px var(--f-tit);margin:0 0 8px">{html.escape(H["titulo"])}</h3>'
                 + ''.join('<p class="hp">' + ' '.join(f'<span class="hf">{html.escape(f)}</span>' for f in FR(x)) + '</p>' for x in H['texto'])
                 + f'<div class="pie-ex"><button type="button" class="btn sec" id="oirH">▶ Escuchar la historia</button>'
-                f'<a class="btn sec" style="text-decoration:none" href="../../../#/f/{H["ficha"]}">Leer más en castellano ›</a></div>'
+                f'<a class="btn sec" style="text-decoration:none" href="../../../#/{"d" if H["ficha"].startswith("des-") else "f"}/{H["ficha"]}">Leer más en castellano ›</a></div>'
                 f'<h3 style="font:600 17px var(--f-tit);margin:16px 0 4px">Comprueba que lo has entendido</h3><div id="hq"></div></section>'
                 f'<script>(function(){{const Q={pq};const c=document.getElementById("hq");'
                 f'c.innerHTML=Q.map((q,i)=>`<div class="it"><span class="n">${{i+1}}</span><div class="fr">${{q[0]}}<br><span class="hop">${{q[1].map((o,j)=>`<button type="button" data-hq="${{i}}" data-o="${{j}}">${{o}}</button>`).join("")}}</span></div></div>`).join("");'

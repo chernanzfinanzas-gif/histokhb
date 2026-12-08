@@ -1,0 +1,42 @@
+{
+ "id": "repaso-c1-1",
+ "nivel": "C1",
+ "titulo": "Repaso: escribir como un historiador",
+ "sub": "nominalización, hedging, conectores y frases de participio",
+ "intro": "Fin del bloque. Las cuatro herramientas de este bloque no son reglas sueltas: juntas forman el estilo del inglés académico. La nominalización condensa, el hedging mide la seguridad, los conectores construyen el argumento y las frases de participio dan fluidez. En este repaso las practicas mezcladas y, sobre todo, en un texto propio.",
+ "apartados": [
+  {"h": "Las cuatro herramientas",
+   "html": "<div class=\"tabla\"><table><tr><th>Herramienta</th><th>Para qué</th><th>Ejemplo</th></tr><tr><td><b>Nominalización</b></td><td>Condensar y enlazar ideas</td><td><i>The arrival of the plague led to…</i></td></tr><tr><td><b>Hedging</b></td><td>Medir la seguridad</td><td><i>The fire is thought to have started…</i></td></tr><tr><td><b>Conectores formales</b></td><td>Estructurar el argumento</td><td><i>Whereas…, Nevertheless,…, hence…</i></td></tr><tr><td><b>Frases de participio</b></td><td>Fluidez y concisión</td><td><i>Having crossed the Strait, the army…</i></td></tr></table></div>"},
+  {"h": "Un párrafo, antes y después",
+   "html": "<p>Mira cómo cambia un texto sencillo al aplicar las cuatro herramientas:</p><ul class=\"ej\" data-voz><li><span class=\"en\">The Romans conquered Hispania. It took them two hundred years. The people resisted a lot. So the conquest was slow. But in the end the peninsula became very Roman.</span></li><li><span class=\"en\">The Roman conquest of Hispania lasted some two hundred years. Facing fierce local resistance, the legions advanced slowly; nevertheless, the peninsula appears to have become one of the most thoroughly Romanised regions of the empire, hence the Latin roots of its languages.</span></li></ul><p>El segundo no es mejor por ser más largo, sino porque relaciona las ideas, matiza lo que no es seguro y saca una conclusión.</p>"},
+  {"h": "Lista de comprobación para tus textos",
+   "html": "<ul><li>¿He nominalizado para resumir y enlazar, sin volver el texto oscuro?</li><li>¿He matizado lo que es interpretación, y dicho claramente lo que está establecido?</li><li>¿Cada <i>nevertheless</i> o <i>however</i> empieza frase o va tras punto y coma?</li><li>¿Cada frase de participio tiene el sujeto correcto detrás de la coma?</li><li>¿He variado los conectores sin amontonarlos?</li></ul>"}
+ ],
+ "cuidado": [
+  ["The increase of taxes caused a revolt.", "The increase in taxes caused a revolt.", "<i>Increase in</i>."],
+  ["The tomb is believed that it belonged to a king.", "The tomb is believed to have belonged to a king.", "<i>be believed to have</i> + participio."],
+  ["The army was tired, nevertheless it attacked.", "The army was tired; nevertheless, it attacked.", "Punto y coma o punto delante de <i>nevertheless</i>."],
+  ["Having arrived in Rome, the city impressed him.", "Having arrived in Rome, he was impressed by the city.", "El sujeto de la principal es quien llegó."]
+ ],
+ "ejercicios": [
+  {"t": "1. Elige la opción correcta", "i": "Mezclamos todo el bloque.", "tipo": "elige", "it": [
+   ["The ___ of Granada in 1492 ended the Reconquista.", ["fall", "falling", "fell"], 0],
+   ["The king ___ to have died of fever.", ["is thought", "thinks", "is thinking"], 0],
+   ["The north was rainy, ___ the south was dry.", ["whereas", "nevertheless", "hence"], 0],
+   ["___ the documents, the historian changed her mind.", ["Having read", "Read", "To have read"], 0],
+   ["The evidence is scarce. ___, the theory is convincing.", ["Nonetheless", "Whereas", "Albeit"], 0],
+   ["There was a sharp decline ___ trade.", ["in", "of", "at"], 0],
+   ["The city may ___ abandoned after the flood.", ["have been", "be been", "had been"], 0],
+   ["The walls are Roman, ___ the name of the town.", ["hence", "whereas", "albeit"], 0],
+   ["___ in 1584, El Escorial took 21 years to build.", ["Completed", "Completing", "Having completing"], 0],
+   ["It was a victory, ___ a costly one.", ["albeit", "although", "whereas"], 0]]},
+  {"t": "2. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["The destruction of the library is said to have been accidental.", 0, "Correcta."],
+   ["Sailing west, the coast of America appeared.", 1, "Sailing west, they saw the coast of America."],
+   ["The reason of the crisis was the war.", 1, "The reason for the crisis was the war."],
+   ["The sources disagree; however, the date seems clear.", 0, "Correcta."],
+   ["The castle might have been built by the Templars.", 0, "Correcta."],
+   ["Albeit the army was small, it won.", 1, "Although the army was small, it won."]]}
+ ],
+ "escritura": {"tarea": "Día 3, el examen del bloque: escribe un texto de 200-250 palabras, con estilo de artículo de historia, sobre un tema que te guste (un yacimiento, una batalla, un invento). Usa la lista de comprobación de esta unidad: al menos cuatro nominalizaciones, tres recursos de hedging, cuatro conectores formales y tres frases de participio. Léelo en voz alta y grábate para escucharte.", "ejemplo": "Discovered by chance in 1940, the cave of Lascaux contains some of the finest examples of Palaeolithic art. Its paintings are thought to be around 17,000 years old. Whereas earlier scholars saw them as hunting magic, more recent interpretations..."}
+}
