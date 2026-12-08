@@ -1,0 +1,60 @@
+{
+ "id": "futuro-perfecto",
+ "nivel": "B2",
+ "titulo": "El futuro perfecto",
+ "sub": "By 2030 I will have retired",
+ "intro": "El futuro perfecto mira las cosas desde un punto del futuro hacia atrás: lo que <b>ya habrá pasado</b> cuando llegue ese momento. «Para el viernes habré terminado». Tiene también su forma continua, para medir cuánto tiempo <b>llevará</b> pasando algo. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {"h": "La forma: will have + participio",
+   "html": "<div class=\"tabla\"><table><tr><th>Afirmativa</th><th>Negativa</th><th>Pregunta</th></tr><tr><td>I <b>will have finished</b> (I'll have finished)</td><td>I <b>won't have finished</b></td><td><b>Will</b> you <b>have finished</b>?</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">By Friday I<b class=\"v\">'ll have finished</b> the report.</span> <span class=\"es\">Para el viernes habré terminado el informe.</span></li><li><span class=\"en\">By the time you arrive, we <b class=\"v\">will have eaten</b>.</span> <span class=\"es\">Cuando llegues, ya habremos comido.</span></li><li><span class=\"en\">They <b class=\"v\">won't have finished</b> the bridge before 2028.</span></li><li><span class=\"en\"><b class=\"v\">Will</b> you <b class=\"v\">have read</b> the book by Monday?</span></li></ul><p>El participio es el mismo del present perfect: <i>finished, eaten, gone, written</i>.</p>"},
+  {"h": "By y by the time: la fecha límite",
+   "html": "<p>El futuro perfecto casi siempre va con una <b>fecha límite</b>: <i>by</i> + momento («para», «antes de», «como muy tarde») o <i>by the time</i> + frase («para cuando»).</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">By</b> 2040, the population <b class=\"v\">will have grown</b> by ten percent.</span></li><li><span class=\"en\"><b class=\"v\">By the time</b> the guests arrive, I<b class=\"v\">'ll have cleaned</b> the house.</span></li></ul><div class=\"nota\">Detrás de <i>by the time</i>, <i>when</i>, <i>before</i> o <i>after</i> el verbo va en <b>presente</b>, no en futuro, aunque hable del futuro: <i>by the time you <b>arrive</b></i>, no <s>by the time you will arrive</s>. Es la misma regla que en castellano con «cuando llegues».</div>"},
+  {"h": "El futuro perfecto continuo",
+   "html": "<p><b>Will have been</b> + <i>-ing</i> mide cuánto tiempo llevará algo en marcha en un momento del futuro. Muy útil con aniversarios:</p><ul class=\"ej\" data-voz><li><span class=\"en\">Next June I<b class=\"v\">'ll have been working</b> here for twenty years.</span> <span class=\"es\">El junio que viene hará veinte años que trabajo aquí.</span></li><li><span class=\"en\">By the end of the trip we<b class=\"v\">'ll have been travelling</b> for three months.</span></li></ul><p>La diferencia con el simple es la de siempre: el <b>simple</b> cuenta resultados (<i>By June I'll have read twenty books</i>), el <b>continuo</b> mide duración (<i>By June I'll have been reading this book for a year</i>).</p>"},
+  {"h": "Para hacer suposiciones",
+   "html": "<p>Como en castellano («ya habrá llegado»), <i>will have</i> sirve también para suponer algo sobre el pasado o el presente:</p><ul class=\"ej\" data-voz><li><span class=\"en\">It's eight o'clock. The train <b class=\"v\">will have left</b> by now.</span> <span class=\"es\">El tren ya habrá salido.</span></li><li><span class=\"en\">Don't call her now. She<b class=\"v\">'ll have gone</b> to bed.</span></li></ul><p>Y para hablar de lo que se habrá conseguido, muchas veces se prefiere <i>be going to have</i> o <i>should have</i> si hay menos seguridad: <i>We should have finished by six</i> («deberíamos haber terminado para las seis»).</p>"}
+ ],
+ "cuidado": [
+  ["By the time you will arrive, we will have left.", "By the time you arrive, we will have left.", "Detrás de <i>by the time</i>, presente."],
+  ["Until Friday I will have finished.", "By Friday I will have finished.", "Fecha límite: <i>by</i>, no <i>until</i>."],
+  ["In 2030 I will have been retired.", "By 2030 I will have retired.", "Lo terminado: <i>will have</i> + participio."],
+  ["Next year I will be working here for ten years.", "Next year I will have been working here for ten years.", "Para medir la duración hasta un punto futuro: futuro perfecto continuo."]
+ ],
+ "ejercicios": [
+  {"t": "1. Forma el futuro perfecto", "i": "Escribe will have + participio.", "tipo": "escribe", "it": [
+   ["By next month, they ___ (build) the new school.", ["will have built", "'ll have built"]],
+   ["I ___ (finish) dinner by eight.", ["will have finished", "'ll have finished"]],
+   ["By 2050, scientists ___ (discover) new medicines.", ["will have discovered"]],
+   ["She ___ (not / arrive) by then.", ["won't have arrived", "will not have arrived"]],
+   ["___ you ___ (read) it by tomorrow?", ["will you have read"]]]},
+  {"t": "2. Elige la forma correcta", "i": "Simple, continuo o presente tras by the time.", "tipo": "elige", "it": [
+   ["By the time you ___, the film will have started.", ["arrive", "will arrive", "arrived"], 0],
+   ["In May we ___ married for 25 years.", ["will have been", "will be being", "are"], 0],
+   ["By Christmas she ___ three marathons.", ["will have run", "will have been running", "will run"], 0],
+   ["Next month I ___ Japanese for a year.", ["will have been studying", "will have studied", "study"], 0],
+   ["It's late. They ___ home by now.", ["will have gone", "will go", "go"], 0],
+   ["The work must be ready ___ Monday.", ["by", "until", "since"], 0]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["By 2030, I will have paid off my mortgage.", 0, "Correcta."],
+   ["When you will come, I will have finished.", 1, "When you come, I will have finished."],
+   ["Next year we will have been living here for a decade.", 0, "Correcta."],
+   ["Until the end of the year he will have saved enough money.", 1, "By the end of the year he will have saved enough money."]]}
+ ],
+ "historia": {
+  "titulo": "The star with long hair",
+  "epoca": "Edad Media",
+  "ficha": "med3-2",
+  "texto": [
+   "In the spring of 1066, people all over Europe looked up and saw a strange light in the sky: a star with a long, shining tail. In England, the new king, Harold, had been crowned only a few months before, and many people thought the star was a sign of disaster. They were right, at least for Harold. In October, William, Duke of Normandy, crossed the Channel, defeated him at the Battle of Hastings, and became king. The Bayeux Tapestry, which tells the story of the conquest, shows the star, with a group of men pointing at it in fear.",
+   "Nobody knew then that the same comet had been visiting the Earth for thousands of years. In 1705, the English astronomer Edmond Halley studied old records and realised that the comets of 1531, 1607 and 1682 were the same object, which came back about every seventy-six years. He predicted that it would return in 1758. Halley died in 1742, so he never saw it, but on Christmas night of 1758 the comet appeared, and it has carried his name ever since.",
+   "Halley's Comet last visited us in 1986, when a European spacecraft called Giotto flew close to its nucleus. It was named after the Italian painter Giotto, who probably saw the comet in 1301 and painted it as the Star of Bethlehem.",
+   "The comet will come back in 2061. By then, it will have returned thirteen times since the Bayeux Tapestry was made, and astronomers will have been waiting for it for seventy-five years. Many of the people reading this will have grown old, but some children who are learning English today will see it."
+  ],
+  "preguntas": [
+   ["What did many English people think the comet of 1066 meant?", ["A disaster", "A good harvest", "A new king's victory"], 0],
+   ["What did Halley predict?", ["That the comet would return in 1758", "That William would win at Hastings", "That the comet would never return"], 0],
+   ["How many times will the comet have returned since 1066 by 2061?", ["Thirteen", "Seventy-six", "Three"], 0]
+  ]
+ },
+ "escritura": {"tarea": "Día 3: imagina tu vida dentro de diez años. Escribe 8-10 frases sobre lo que habrás hecho para entonces (futuro perfecto), cuánto tiempo llevarás haciendo algunas cosas (futuro perfecto continuo) y lo que todavía no habrá pasado. Usa by y by the time. Léelo en voz alta.", "ejemplo": "By 2036 I will have retired, and I will have travelled to Japan at least twice. By then I'll have been learning English for twelve years. By the time my grandchildren are teenagers..."}
+}

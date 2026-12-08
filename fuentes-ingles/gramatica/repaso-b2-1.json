@@ -1,0 +1,49 @@
+{
+ "id": "repaso-b2-1",
+ "nivel": "B2",
+ "titulo": "Repaso: tiempos perfectos y continuos",
+ "sub": "present, past y future perfect, simples y continuos",
+ "intro": "Fin del bloque. Esta unidad no trae teoría nueva: pone juntos los seis tiempos «perfectos», que son en realidad la misma idea vista desde tres puntos (ahora, un momento del pasado, un momento del futuro), cada uno en forma simple y continua. Si los ves como un sistema, dejan de ser seis cosas que memorizar.",
+ "apartados": [
+  {"h": "Un solo sistema, tres puntos de vista",
+   "html": "<div class=\"tabla\"><table><tr><th>Mirando desde…</th><th>Simple (resultado)</th><th>Continuo (duración)</th></tr><tr><td><b>ahora</b></td><td>I <b>have finished</b></td><td>I <b>have been working</b> for hours</td></tr><tr><td><b>un momento pasado</b></td><td>I <b>had finished</b> by then</td><td>I <b>had been working</b> for hours</td></tr><tr><td><b>un momento futuro</b></td><td>I <b>will have finished</b> by then</td><td>I <b>will have been working</b> for hours</td></tr></table></div><p>Todos dicen lo mismo: algo que va <b>desde antes</b> hasta un punto de referencia. Lo único que cambia es dónde está ese punto.</p>"},
+  {"h": "Las preguntas que te tienes que hacer",
+   "html": "<ul><li><b>¿Cuál es mi punto de referencia?</b> Ahora → <i>have</i>; un momento del pasado → <i>had</i>; uno del futuro → <i>will have</i>.</li><li><b>¿Me importa el resultado o la duración?</b> Resultado, cantidad, algo terminado → simple. Cuánto tiempo, actividad, huellas visibles → continuo.</li><li><b>¿Es un verbo de estado?</b> Entonces, simple siempre: <i>had known, will have owned</i>.</li><li><b>¿Hay una fecha terminada o <i>ago</i>?</b> Entonces no es perfecto: pasado simple.</li></ul>"},
+  {"h": "Palabras que acompañan",
+   "html": "<div class=\"tabla\"><table><tr><th>Palabra</th><th>Suele ir con</th><th>Ejemplo</th></tr><tr><td>for / since</td><td>cualquier perfecto</td><td><i>She had lived there since 1990.</i></td></tr><tr><td>by / by the time</td><td>past y future perfect</td><td><i>By 2030 we'll have moved.</i></td></tr><tr><td>already / yet / just</td><td>present y past perfect</td><td><i>The film had already started.</i></td></tr><tr><td>before / after / when</td><td>past perfect</td><td><i>After she had eaten, she left.</i></td></tr></table></div>"}
+ ],
+ "cuidado": [
+  ["When I arrived, she has already left.", "When I arrived, she had already left.", "Punto de referencia en el pasado: <i>had</i>."],
+  ["By the time we will get there, it will have closed.", "By the time we get there, it will have closed.", "Detrás de <i>by the time</i>, presente."],
+  ["I had been knowing him for years.", "I had known him for years.", "Verbo de estado: simple."],
+  ["I have seen her last week.", "I saw her last week.", "Fecha terminada: pasado simple."]
+ ],
+ "ejercicios": [
+  {"t": "1. Elige la forma correcta", "i": "Primero busca el punto de referencia.", "tipo": "elige", "it": [
+   ["I ___ here for ten years now.", ["have been working", "had been working", "will have been working"], 0],
+   ["When the police arrived, the thief ___.", ["had escaped", "has escaped", "will have escaped"], 0],
+   ["By 2040, the city ___ a new metro line.", ["will have built", "has built", "had built"], 0],
+   ["She was tired because she ___ all night.", ["had been studying", "has been studying", "will have been studying"], 0],
+   ["How many countries ___ you ___?", ["have … visited", "have … been visiting", "had … been visiting"], 0],
+   ["In July we ___ together for twenty years.", ["will have been", "have been", "had been"], 0],
+   ["I ___ her since 1995.", ["have known", "have been knowing", "know"], 0],
+   ["By the time the film ended, everyone ___ asleep.", ["had fallen", "has fallen", "will have fallen"], 0],
+   ["We ___ to Lisbon in 2018.", ["went", "have gone", "had been going"], 0],
+   ["The ground is wet. It ___.", ["has been raining", "had been raining", "will have been raining"], 0]]},
+  {"t": "2. Completa con el tiempo correcto", "i": "Escribe el verbo en uno de los seis perfectos o en pasado simple.", "tipo": "escribe", "it": [
+   ["By next summer I ___ (finish) my degree.", ["will have finished", "'ll have finished"]],
+   ["Before he became a writer, he ___ (work) as a teacher for years.", ["had been working", "had worked", "'d been working", "'d worked"]],
+   ["I ___ (lose) my wallet. Have you seen it?", ["have lost", "'ve lost"]],
+   ["They ___ (wait) for two hours when the doctor finally came.", ["had been waiting", "'d been waiting"]],
+   ["Columbus ___ (reach) America in 1492.", ["reached"]],
+   ["By 2050, people ___ (live) on Mars for years, some say.", ["will have been living", "will have lived"]]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["By the time I got to the station, the train had left.", 0, "Correcta."],
+   ["I've been reading three books this month.", 1, "I've read three books this month."],
+   ["Next year she'll have been teaching for thirty years.", 0, "Correcta."],
+   ["He has died in 1990.", 1, "He died in 1990."],
+   ["They had owned the house since 1970 when they sold it.", 0, "Correcta."],
+   ["Before you will leave, I will have cooked dinner.", 1, "Before you leave, I will have cooked dinner."]]}
+ ],
+ "escritura": {"tarea": "Día 3: escribe tres párrafos cortos sobre una misma cosa de tu vida (tu trabajo, tu casa, una afición) vista desde tres momentos: qué habías hecho ya hace diez años (past perfect), qué has hecho hasta hoy (present perfect) y qué habrás hecho dentro de diez años (future perfect). Usa al menos una forma continua en cada párrafo. Léelo en voz alta.", "ejemplo": "Ten years ago I had already been working at the bank for fifteen years... Now I've been learning English for two years and I've finished three courses... By 2036 I will have retired..."}
+}

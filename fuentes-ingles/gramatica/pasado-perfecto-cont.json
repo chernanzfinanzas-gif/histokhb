@@ -1,0 +1,60 @@
+{
+ "id": "pasado-perfecto-cont",
+ "nivel": "B2",
+ "titulo": "El past perfect continuo",
+ "sub": "They had been waiting for hours",
+ "intro": "El <i>past perfect continuous</i> es al pasado lo que el present perfect continuo es al presente: habla de una actividad que <b>llevaba un tiempo en marcha</b> antes de un momento del pasado. «Llevaban horas esperando cuando llegó el tren». Es el tiempo de las causas y los antecedentes en un relato. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {"h": "La forma: had been + -ing",
+   "html": "<p>Es igual para todas las personas: <b>had been</b> + verbo en <i>-ing</i>. Se contrae casi siempre: <i>I'd been, she'd been</i>.</p><div class=\"tabla\"><table><tr><th>Afirmativa</th><th>Negativa</th><th>Pregunta</th></tr><tr><td>She<b>'d been working</b></td><td>She <b>hadn't been working</b></td><td><b>Had</b> she <b>been working</b>?</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">We<b class=\"v\">'d been walking</b> for hours when we finally saw the village.</span> <span class=\"es\">Llevábamos horas andando cuando por fin vimos el pueblo.</span></li><li><span class=\"en\">How long <b class=\"v\">had</b> they <b class=\"v\">been living</b> there before the war?</span></li><li><span class=\"en\">She <b class=\"v\">hadn't been sleeping</b> well, so she went to the doctor.</span></li></ul><div class=\"nota\">Cuidado: <i>she'd</i> puede ser <i>she had</i> o <i>she would</i>. Si detrás viene <i>been + -ing</i>, es <i>had</i>.</div>"},
+  {"h": "Uso 1: cuánto duraba algo hasta un momento del pasado",
+   "html": "<p>Se usa con <i>for</i>, <i>since</i> y <i>how long</i> para medir una actividad que llegó hasta un punto del pasado, donde se interrumpió o siguió:</p><ul class=\"ej\" data-voz><li><span class=\"en\">When I met her, she <b class=\"v\">had been teaching</b> for twenty years.</span></li><li><span class=\"en\">The workers <b class=\"v\">had been digging</b> since dawn when they found the coins.</span></li></ul><p>Compara las tres «capas» del tiempo:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I<b class=\"v\">'ve been waiting</b> for an hour. (hasta ahora)</span></li><li><span class=\"en\">I<b class=\"v\">'d been waiting</b> for an hour when she arrived. (hasta un momento del pasado)</span></li><li><span class=\"en\">I <b class=\"v\">was waiting</b> when she arrived. (en marcha, sin medir cuánto)</span></li></ul>"},
+  {"h": "Uso 2: la causa de lo que se veía después",
+   "html": "<p>Explica una situación del pasado por una actividad anterior, a menudo con sus huellas visibles:</p><ul class=\"ej\" data-voz><li><span class=\"en\">His eyes were red. He<b class=\"v\">'d been crying</b>.</span></li><li><span class=\"en\">The ground was wet because it <b class=\"v\">had been raining</b> all night.</span></li><li><span class=\"en\">She was exhausted: she<b class=\"v\">'d been travelling</b> for two days.</span></li></ul><p>Es la versión en pasado de <i>You're out of breath. Have you been running?</i>, que viste en B1.</p>"},
+  {"h": "¿Past perfect simple o continuo?",
+   "html": "<p>La diferencia es la misma que en el presente. El <b>simple</b> (<i>had done</i>) se fija en lo terminado y en el resultado; el <b>continuo</b> (<i>had been doing</i>) en la duración y la actividad:</p><ul class=\"ej\" data-voz><li><span class=\"en\">By noon she <b class=\"v\">had written</b> four letters.</span> <span class=\"es\">Resultado: cuatro cartas.</span></li><li><span class=\"en\">She <b class=\"v\">had been writing</b> all morning.</span> <span class=\"es\">Actividad: toda la mañana.</span></li><li><span class=\"en\">When I arrived, they <b class=\"v\">had painted</b> the door. (ya estaba pintada)</span></li><li><span class=\"en\">When I arrived, they <b class=\"v\">had been painting</b> the door. (olía a pintura; quizá no habían terminado)</span></li></ul><p>Y como siempre, los verbos de estado van en simple: <i>I <b>had known</b> him for years</i>, no <s>I had been knowing</s>.</p><div class=\"nota\">En los relatos, no abuses de él: basta con usarlo una vez para situar el antecedente y seguir en pasado simple. <i>They had been sailing for weeks. One morning, a sailor saw land.</i></div>"}
+ ],
+ "cuidado": [
+  ["We have been waiting for hours when the train came.", "We had been waiting for hours when the train came.", "Antes de un momento del pasado: <i>had been</i>."],
+  ["I had been knowing her since childhood.", "I had known her since childhood.", "<i>Know</i>: solo simple."],
+  ["She had been wrote three books by 1990.", "She had written three books by 1990.", "Una cantidad: past perfect simple."],
+  ["He was tired because he had been work all day.", "He was tired because he had been working all day.", "Después de <i>been</i>, <i>-ing</i>."]
+ ],
+ "ejercicios": [
+  {"t": "1. Forma el past perfect continuo", "i": "Escribe el verbo en la forma correcta.", "tipo": "escribe", "it": [
+   ["When the doctor arrived, the patient ___ (wait) for two hours.", ["had been waiting", "'d been waiting"]],
+   ["They were wet because they ___ (swim).", ["had been swimming", "'d been swimming"]],
+   ["How long ___ you ___ (study) before the exam?", ["had you been studying"]],
+   ["She ___ (not / feel) well for weeks.", ["hadn't been feeling", "had not been feeling"]],
+   ["The town ___ (grow) for centuries before the plague arrived.", ["had been growing", "'d been growing"]]]},
+  {"t": "2. ¿Simple o continuo?", "i": "Elige la opción más natural.", "tipo": "elige", "it": [
+   ["By 1600, Spain ___ three bankruptcies.", ["had suffered", "had been suffering"], 0],
+   ["His hands were black. He ___ the car.", ["had been repairing", "had repaired"], 0],
+   ["I ___ him for ten years when he moved to Chile.", ["had known", "had been knowing"], 0],
+   ["We ___ for an hour when the bus finally came.", ["had been waiting", "had waited"], 0],
+   ["She ___ all the exercises before the class started.", ["had finished", "had been finishing"], 0],
+   ["When I saw them, they looked happy: they ___.", ["had been dancing", "danced"], 0]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["The streets were white. It had been snowing all night.", 0, "Correcta."],
+   ["I had been reading five books that summer.", 1, "I had read five books that summer."],
+   ["They'd been living in Lima for years before they came to Spain.", 0, "Correcta."],
+   ["She was tired because she has been running.", 1, "She was tired because she had been running."]]}
+ ],
+ "historia": {
+  "titulo": "The city that was still repairing",
+  "epoca": "Edad Antigua",
+  "ficha": "ant5-9",
+  "texto": [
+   "In the year 62 a strong earthquake shook the Bay of Naples. In Pompeii, a busy Roman town of perhaps eleven thousand people, temples, houses and the water system were badly damaged. Nobody imagined that the earthquake was a warning. The mountain that rose above the town, Vesuvius, had been sleeping for so long that people didn't even think of it as a volcano. Farmers had been growing vines on its green slopes for generations.",
+   "Seventeen years later, the people of Pompeii had been rebuilding their town all that time, and the work wasn't finished. Archaeologists have found walls that builders had been plastering, paint pots that decorators had been using, and a temple that workers had been restoring. In the days before the eruption the ground had been shaking with small earthquakes, but people were used to them, and life went on as usual.",
+   "In the year 79, Vesuvius exploded. For hours, ash and pumice fell on the town. Many people escaped, but those who stayed died when clouds of burning gas came down the mountain. Across the bay, a young man called Pliny watched the disaster, and he later described it in two famous letters. His uncle, Pliny the Elder, who had been commanding the Roman fleet nearby, died while he was trying to rescue people.",
+   "The town disappeared under several metres of ash and was forgotten. In 1748 the king of Naples, Charles of Bourbon, ordered excavations there. Years later he became king of Spain as Charles III. The work has been going on ever since, and Pompeii still shows us a Roman town on the last day of its life."
+  ],
+  "preguntas": [
+   ["What had the people of Pompeii been doing since the earthquake of 62?", ["Rebuilding their town", "Leaving the town", "Building a new temple to Vesuvius"], 0],
+   ["Why didn't people fear Vesuvius?", ["It had been sleeping for a very long time", "It was very small", "It was far away"], 0],
+   ["Who started the excavations in 1748?", ["Charles of Bourbon, later Charles III of Spain", "Pliny the Younger", "The Roman fleet"], 0]
+  ]
+ },
+ "escritura": {"tarea": "Día 3: cuenta en 8-10 frases un día en que llegaste a un sitio y te encontraste algo inesperado. Explica lo que había estado pasando antes de que llegaras (past perfect continuo), lo que ya había pasado (past perfect simple) y lo que hiciste tú (pasado simple). Léelo en voz alta.", "ejemplo": "When I got home, the kitchen was full of smoke. My son had been cooking pizza and he had forgotten it in the oven. He'd been playing video games for two hours..."}
+}
