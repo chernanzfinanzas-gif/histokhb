@@ -1,0 +1,61 @@
+{
+ "id": "pasado-simple-continuo",
+ "nivel": "A2",
+ "titulo": "Pasado simple o pasado continuo",
+ "sub": "I was walking when it started to rain",
+ "intro": "Ya conoces los dos pasados. Ahora los juntamos, porque en los relatos casi siempre van juntos: uno pinta el fondo de la escena (lo que <b>estaba pasando</b>) y el otro cuenta lo que <b>pasó</b> de repente. Es la forma natural de contar una historia en inglés. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {"h": "El fondo y la acción: when",
+   "html": "<p>La acción larga, la que estaba en marcha, va en <b>pasado continuo</b>. La acción corta, la que la interrumpe, va en <b>pasado simple</b>. Casi siempre se unen con <b>when</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">was having</b> a shower when the phone <b class=\"v\">rang</b>.</span> <span class=\"es\">Me estaba duchando cuando sonó el teléfono.</span></li><li><span class=\"en\">We <b class=\"v\">were driving</b> to Valencia when the car <b class=\"v\">broke</b> down.</span></li><li><span class=\"en\">When I <b class=\"v\">arrived</b>, they <b class=\"v\">were eating</b>.</span></li></ul><div class=\"nota\">Piensa en una línea larga (el continuo) y una flecha que la corta (el simple). El orden de las dos partes de la frase puede cambiar; lo que no cambia es qué tiempo lleva cada una.</div>"},
+  {"h": "While y when",
+   "html": "<p><b>While</b> («mientras») va delante de la acción larga, en continuo. <b>When</b> («cuando») suele ir delante de la corta, en simple:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">While</b> I was walking home, I saw an old friend.</span></li><li><span class=\"en\">I was walking home <b class=\"v\">when</b> I saw an old friend.</span></li></ul><p>Las dos frases cuentan lo mismo. También se puede decir <i>when I was walking home</i>, con <i>when</i> delante del continuo; lo que suena mal es <s>while I saw</s>, porque «ver» a alguien es un instante.</p>"},
+  {"h": "Una cosa tras otra, o una dentro de otra",
+   "html": "<p>Fíjate en la diferencia entre estas dos frases:</p><ul class=\"ej\" data-voz><li><span class=\"en\">When the teacher <b class=\"v\">came</b> in, the students <b class=\"v\">stopped</b> talking.</span> <span class=\"es\">Primero entró, y después se callaron.</span></li><li><span class=\"en\">When the teacher <b class=\"v\">came</b> in, the students <b class=\"v\">were talking</b>.</span> <span class=\"es\">Estaban hablando cuando entró.</span></li></ul><p>Con dos pasados simples, las acciones van <b>una después de otra</b>. Con un continuo, una acción <b>ya estaba en marcha</b> cuando llegó la otra.</p>"},
+  {"h": "Cómo se cuenta una historia",
+   "html": "<p>Los buenos relatos en inglés empiezan pintando la escena en continuo y después avanzan en simple:</p><ul class=\"ej\" data-voz><li><span class=\"en\">It <b class=\"v\">was raining</b> and the streets <b class=\"v\">were</b> empty. I <b class=\"v\">was waiting</b> for the last bus. Suddenly, a black car <b class=\"v\">stopped</b> in front of me and a man <b class=\"v\">got</b> out.</span></li></ul><p>Palabras que ayudan: <i>suddenly</i> (de repente), <i>then</i> (entonces), <i>after that</i> (después), <i>in the end</i> (al final).</p>"}
+ ],
+ "cuidado": [
+  ["When I was arriving, they had dinner.", "When I arrived, they were having dinner.", "La llegada es corta (simple); la cena, larga (continuo)."],
+  ["While I saw him, he was crossing the street.", "When I saw him, he was crossing the street.", "<i>While</i> va con la acción larga."],
+  ["I was cooking when I was cutting my finger.", "I was cooking when I cut my finger.", "Cortarse es un instante: pasado simple."],
+  ["Suddenly the lights were going out.", "Suddenly the lights went out.", "<i>Suddenly</i>: algo que pasa de golpe."]
+ ],
+ "ejercicios": [
+  {"t": "1. Elige la forma correcta", "i": "¿Cuál es la acción larga y cuál la corta?", "tipo": "elige", "it": [
+   ["I ___ TV when the lights went out.", ["was watching", "watched", "watch"], 0],
+   ["She was running when she ___.", ["fell", "was falling", "falls"], 0],
+   ["When the bus arrived, we ___ in the rain.", ["were waiting", "waited", "wait"], 0],
+   ["While they ___ in Paris, they met a famous actor.", ["were staying", "stayed", "stay"], 0],
+   ["When I opened the door, the cat ___ out.", ["ran", "was running", "runs"], 0],
+   ["What ___ when the accident happened?", ["were you doing", "did you do", "you were doing"], 0]]},
+  {"t": "2. Completa la historia", "i": "Escribe el verbo en pasado simple o continuo.", "tipo": "escribe", "it": [
+   ["It ___ (snow) and the children were playing outside.", ["was snowing"]],
+   ["My grandfather ___ (read) the newspaper by the fire.", ["was reading"]],
+   ["Suddenly someone ___ (knock) at the door.", ["knocked"]],
+   ["My grandfather ___ (open) it.", ["opened"]],
+   ["A young man ___ (stand) there with a letter.", ["was standing"]],
+   ["He ___ (give) my grandfather the letter and left.", ["gave"]]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["I was sleeping when the alarm rang.", 0, "Correcta."],
+   ["While I walked to work, I was seeing an accident.", 1, "While I was walking to work, I saw an accident."],
+   ["When she called, I was having lunch.", 0, "Correcta."],
+   ["We were playing football when it was starting to rain.", 1, "We were playing football when it started to rain."]]}
+ ],
+ "historia": {
+  "titulo": "The mould on the plate",
+  "epoca": "Edad Contemporánea",
+  "ficha": "con3-16",
+  "texto": [
+   "In the summer of 1928, Alexander Fleming, a Scottish doctor, was working in a small laboratory at St Mary's Hospital in London. He was studying bacteria, the tiny living things that cause many illnesses. His laboratory was famous for being very untidy.",
+   "In August he went on holiday with his family. While he was away, some glass dishes with bacteria were sitting on his table, forgotten.",
+   "When he came back in September, he started to clean his table. He was looking at the old dishes when he noticed something strange. In one of them a blue-green mould was growing, and all around the mould the bacteria were dead.",
+   "Fleming called this substance penicillin. Years later, while the Second World War was destroying Europe, other scientists, Howard Florey and Ernst Chain, found a way to make it in large quantities. Penicillin saved millions of lives, and in 1945 the three men won the Nobel Prize."
+  ],
+  "preguntas": [
+   ["Where was Fleming working in 1928?", ["At a hospital in London", "At a university in Scotland", "In a factory"], 0],
+   ["What did Fleming notice when he came back?", ["Bacteria were dead around a mould", "His laboratory was clean", "Someone had stolen the dishes"], 0],
+   ["Who found a way to make a lot of penicillin?", ["Florey and Chain", "Fleming's family", "Nobody"], 0]
+  ]
+ },
+ "escritura": {"tarea": "Día 3: cuenta en 6-8 frases algo inesperado que te pasó. Empieza pintando la escena con el pasado continuo (qué tiempo hacía, qué estabas haciendo) y sigue con lo que pasó, en pasado simple, usando when, while y suddenly. Léelo en voz alta.", "ejemplo": "It was a Sunday morning and I was walking in the Retiro. The sun was shining and people were running. Suddenly a dog jumped on me and..."}
+}

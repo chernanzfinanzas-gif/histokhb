@@ -1,0 +1,49 @@
+{
+ "id": "repaso-a2-1",
+ "nivel": "A2",
+ "titulo": "Repaso: contar el pasado",
+ "sub": "was / were, pasado simple y pasado continuo",
+ "intro": "Fin del bloque del pasado. Esta unidad no trae teoría nueva: reúne lo esencial de las seis anteriores y te pone a prueba con ejercicios mezclados, como cuando cuentas algo en la vida real. Si fallas algo, vuelve a la unidad de ese tema.",
+ "apartados": [
+  {"h": "Los pasados de un vistazo",
+   "html": "<div class=\"tabla\"><table><tr><th>Forma</th><th>Para qué</th><th>Ejemplo</th></tr><tr><td><b>was / were</b></td><td>Ser y estar en pasado; había (there was / were)</td><td><i>It was cold. There were many people.</i></td></tr><tr><td><b>Pasado simple</b>: worked, went</td><td>Acciones terminadas; una tras otra; costumbres del pasado</td><td><i>We went to Rome in 2019.</i></td></tr><tr><td><b>Pasado continuo</b>: was / were + -ing</td><td>Lo que estaba en marcha en un momento; el fondo de una escena</td><td><i>At ten I was sleeping.</i></td></tr></table></div>"},
+  {"h": "Negativas y preguntas",
+   "html": "<div class=\"tabla\"><table><tr><th>Forma</th><th>Negativa</th><th>Pregunta</th></tr><tr><td>was / were</td><td>She <b>wasn't</b> at home.</td><td><b>Was</b> she at home?</td></tr><tr><td>Pasado simple</td><td>She <b>didn't go</b>.</td><td><b>Did</b> she <b>go</b>?</td></tr><tr><td>Pasado continuo</td><td>She <b>wasn't working</b>.</td><td><b>Was</b> she <b>working</b>?</td></tr></table></div><div class=\"nota\">La regla de oro: <i>did</i> solo aparece con el pasado simple, y cuando aparece, el verbo vuelve a su forma básica (<i>didn't go</i>, nunca <s>didn't went</s>).</div>"},
+  {"h": "Las cinco trampas del bloque",
+   "html": "<ul><li>«Nacer» es <i>to be born</i>: <i>I was born in 1980.</i></li><li>Los irregulares hay que aprenderlos: <i>went, saw, bought, thought, made…</i></li><li>Con <i>did</i> y <i>didn't</i>, verbo básico: <i>Did you see it?</i></li><li>La acción larga en continuo, la corta en simple: <i>I was cooking when he called.</i></li><li>Los verbos de estado no van en continuo: <i>I didn't know</i>, no <s>I wasn't knowing</s>.</li></ul>"}
+ ],
+ "cuidado": [
+  ["I didn't went to the party.", "I didn't go to the party.", "Con <i>didn't</i>, verbo básico."],
+  ["Where you were born?", "Where were you born?", "En la pregunta, <i>were</i> delante del sujeto."],
+  ["When I arrived, they had a party.", "When I arrived, they were having a party.", "La fiesta ya estaba en marcha."],
+  ["There was a lot of tourists.", "There were a lot of tourists.", "Plural: <i>there were</i>."]
+ ],
+ "ejercicios": [
+  {"t": "1. Elige la forma correcta", "i": "Mezclamos todo el bloque.", "tipo": "elige", "it": [
+   ["Cervantes ___ born in Alcalá de Henares.", ["was", "did", "were"], 0],
+   ["We ___ to Granada last summer.", ["went", "were going", "go"], 0],
+   ["___ you see the match yesterday?", ["Did", "Were", "Was"], 0],
+   ["At 9 p.m. I ___ dinner.", ["was having", "had having", "did have"], 0],
+   ["She ___ the answer.", ["didn't know", "wasn't knowing", "didn't knew"], 0],
+   ["There ___ two churches in the village.", ["were", "was", "did"], 0],
+   ["I was walking home when I ___ a strange noise.", ["heard", "was hearing", "hear"], 0],
+   ["The Romans ___ this bridge.", ["built", "builded", "were building"], 0],
+   ["Why ___ you late?", ["were", "did", "was"], 0],
+   ["Who ___ Don Quixote?", ["wrote", "did write", "was writing"], 0]]},
+  {"t": "2. Completa la historia", "i": "Escribe el verbo en el pasado que toque.", "tipo": "escribe", "it": [
+   ["Last Saturday we ___ (be) in the mountains.", ["were"]],
+   ["We ___ (walk) along a river when it started to snow.", ["were walking"]],
+   ["We ___ (not / have) warm clothes.", ["didn't have", "did not have"]],
+   ["So we ___ (go) back to the car.", ["went"]],
+   ["On the way, we ___ (see) a group of deer.", ["saw"]],
+   ["___ you ___ (take) any photos? — Yes, lots!", ["did you take"]]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["My grandfather was born in Cuba.", 0, "Correcta."],
+   ["Did you saw my keys?", 1, "Did you see my keys?"],
+   ["While I was reading, the cat was sleeping on my legs.", 0, "Correcta."],
+   ["I was knowing him for years.", 1, "I knew him for years."],
+   ["When the film finished, we went home.", 0, "Correcta."],
+   ["They was very happy.", 1, "They were very happy."]]}
+ ],
+ "escritura": {"tarea": "Día 3: cuenta en 8 frases el mejor viaje de tu vida: dónde fuiste y cuándo (pasado simple), cómo era el lugar (was / were, there was / were), y un momento especial en que pasó algo mientras hacíais otra cosa (pasado continuo + simple). Léelo en voz alta.", "ejemplo": "In 2015 I went to Iceland with my wife. It was cold and there were volcanoes everywhere. One night we were driving to the hotel when we saw the northern lights..."}
+}
