@@ -1,0 +1,255 @@
+{
+ "id": "used-to",
+ "nivel": "B1",
+ "titulo": "Used to: costumbres del pasado",
+ "sub": "The galleon used to leave in July",
+ "intro": "<b>Used to</b> + verbo cuenta lo que se hacía habitualmente en el pasado, o lo que era verdad entonces, y <b>ya no</b>. Es el «solía» o el imperfecto castellano de costumbre: «el galeón salía en julio», «yo fumaba». Es muy útil en historia para describir cómo eran las cosas en una época. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "La forma: igual para todas las personas",
+   "html": "<div class=\"tabla\"><table><tr><th>Afirmativa</th><th>Negativa</th><th>Pregunta</th></tr><tr><td>I / she / they <b>used to</b> work</td><td>I <b>didn't use to</b> work</td><td><b>Did</b> you <b>use to</b> work?</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">The galleon <b class=\"v\">used to</b> leave Manila in July.</span> <span class=\"es\">El galeón solía salir de Manila en julio.</span></li><li><span class=\"en\">I <b class=\"v\">used to</b> live in Valencia.</span> <span class=\"es\">Antes vivía en Valencia (ya no).</span></li><li><span class=\"en\">She <b class=\"v\">didn't use to</b> like coffee.</span></li><li><span class=\"en\"><b class=\"v\">Did</b> people <b class=\"v\">use to</b> travel by sea?</span></li></ul><p>Fíjate: en negativa y pregunta, con <i>did</i>, se escribe <b>use to</b>, sin <i>-d</i>. Al hablar suena igual («iustu»), pero al escribir se nota.</p>"
+  },
+  {
+   "h": "Costumbres y estados que ya no existen",
+   "html": "<p>Sirve para dos cosas: <b>acciones repetidas</b> y <b>situaciones</b> del pasado que han cambiado:</p><ul class=\"ej\" data-voz><li><span class=\"en\">We <b class=\"v\">used to</b> spend every summer in Galicia.</span> <span class=\"es\">Acción repetida.</span></li><li><span class=\"en\">There <b class=\"v\">used to</b> be a cinema in this street.</span> <span class=\"es\">Situación: aquí había un cine.</span></li><li><span class=\"en\">Madrid <b class=\"v\">used to</b> be much smaller.</span></li><li><span class=\"en\">People <b class=\"v\">used to</b> die of smallpox.</span></li></ul><p>No se usa para algo que pasó una sola vez, ni para decir cuántas veces o cuánto tiempo: <i>I went to Rome <b>three times</b></i>, no <s>I used to go to Rome three times</s>; <i>I lived there <b>for ten years</b></i>, mejor que <i>used to live</i>.</p>"
+  },
+  {
+   "h": "Used to, would y el pasado simple",
+   "html": "<p>Para costumbres repetidas también vale <b>would</b>, muy típico en relatos y recuerdos. Pero <i>would</i> solo sirve para <b>acciones</b>, no para estados:</p><ul class=\"ej\" data-voz><li><span class=\"en\">Every Sunday my grandfather <b class=\"v\">would</b> take us to the river.</span> <span class=\"es\">Acción: vale.</span></li><li><span class=\"en\">My grandfather <b class=\"v\">used to</b> have a beard.</span> <span class=\"es\">Estado: solo <i>used to</i> (no <s>would have a beard</s>).</span></li></ul><p>El pasado simple también puede expresar costumbre si el contexto lo deja claro: <i>When I was young, I <b>played</b> football every day.</i> <i>Used to</i> añade la idea de que eso <b>se acabó</b>.</p>"
+  },
+  {
+   "h": "No lo confundas con be used to",
+   "html": "<p><b>Be used to</b> + sustantivo o <i>-ing</i> significa «estar acostumbrado», y es otra cosa:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">used to</b> get up at six.</span> <span class=\"es\">Antes me levantaba a las seis.</span></li><li><span class=\"en\">I<b class=\"v\">'m used to</b> getting up at six.</span> <span class=\"es\">Estoy acostumbrado a levantarme a las seis.</span></li><li><span class=\"en\">She<b class=\"v\">'s getting used to</b> the cold.</span> <span class=\"es\">Se está acostumbrando al frío.</span></li></ul><div class=\"nota\">Para el presente no existe <s>I use to</s>. Para costumbres de ahora usa <i>usually</i>: <i>I usually get up at seven.</i></div>"
+  }
+ ],
+ "cuidado": [
+  [
+   "I use to go to the gym.",
+   "I usually go to the gym.",
+   "<i>Use to</i> no existe en presente."
+  ],
+  [
+   "Did you used to live here?",
+   "Did you use to live here?",
+   "Con <i>did</i>, sin <i>-d</i>."
+  ],
+  [
+   "I used to go to Paris three times.",
+   "I went to Paris three times.",
+   "Con un número de veces, pasado simple."
+  ],
+  [
+   "My father would have a red car.",
+   "My father used to have a red car.",
+   "Estados: solo <i>used to</i>."
+  ],
+  [
+   "I'm used to get up early.",
+   "I'm used to getting up early.",
+   "Tras <i>be used to</i>, <i>-ing</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Completa con used to",
+   "i": "Afirmativa, negativa o pregunta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "There ___ (be) a market in this square.",
+     [
+      "used to be"
+     ]
+    ],
+    [
+     "I ___ (not / like) vegetables when I was a child.",
+     [
+      "didn't use to like",
+      "did not use to like"
+     ]
+    ],
+    [
+     "___ you ___ (play) any sport at school?",
+     [
+      "did you use to play"
+     ]
+    ],
+    [
+     "People ___ (travel) by horse.",
+     [
+      "used to travel"
+     ]
+    ],
+    [
+     "She ___ (not / live) in Spain.",
+     [
+      "didn't use to live",
+      "did not use to live"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "2. Elige la forma correcta",
+   "i": "Used to, would, pasado simple o be used to.",
+   "tipo": "elige",
+   "it": [
+    [
+     "When I was young, I ___ a lot of comics.",
+     [
+      "used to read",
+      "use to read",
+      "am used to read"
+     ],
+     0
+    ],
+    [
+     "We went to Lisbon ___ last year.",
+     [
+      "twice",
+      "used to twice",
+      "would twice"
+     ],
+     0
+    ],
+    [
+     "My grandmother ___ long hair.",
+     [
+      "used to have",
+      "would have",
+      "was used to have"
+     ],
+     0
+    ],
+    [
+     "After ten years in Norway, he's ___ the cold.",
+     [
+      "used to",
+      "use to",
+      "used"
+     ],
+     0
+    ],
+    [
+     "Every summer we ___ swim in the river.",
+     [
+      "would",
+      "were used to",
+      "use to"
+     ],
+     0
+    ],
+    [
+     "I ___ get up early these days.",
+     [
+      "usually",
+      "use to",
+      "used to"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "Did your father use to work in a factory?",
+     0,
+     "Correcta."
+    ],
+    [
+     "I used to visit my aunt every Sunday.",
+     0,
+     "Correcta."
+    ],
+    [
+     "She didn't used to drive.",
+     1,
+     "She didn't use to drive."
+    ],
+    [
+     "I'm not used to work at night.",
+     1,
+     "I'm not used to working at night."
+    ],
+    [
+     "We used to live in Bilbao for twenty years.",
+     1,
+     "We lived in Bilbao for twenty years."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases sobre cómo era tu barrio, tu pueblo o tu vida cuando eras niño y qué ha cambiado. Usa used to, didn't use to y alguna vez would para acciones repetidas. Léelo en voz alta.",
+  "ejemplo": "When I was a child, there used to be a small cinema near my house. We would go there every Saturday. Children didn't use to have phones..."
+ },
+ "historia": {
+  "titulo": "The Manila Galleon: Silk for Silver",
+  "epoca": "Edad Moderna",
+  "ficha": "des-galeon-manila",
+  "lam": "img/laminas/des-galeon-manila.webp",
+  "texto": [
+   "Between 1565 and 1815, the Manila Galleon linked the Philippines with Mexico across the Pacific Ocean.",
+   "Most galleons were built in Cavite, on Manila Bay, from tropical woods that resisted worms and cannonballs better than European oak.",
+   "Thousands of Filipinos were forced to cut the trees and drag them to the coast.",
+   "The officers were usually Spanish, but most of the sailors were Filipinos, who were paid less.",
+   "Towards Mexico, the ship used to carry Chinese silk, blue and white porcelain, spices and folding screens.",
+   "On the way back, it used to carry chests of silver pesos.",
+   "The galleon used to leave Manila at the end of June or in July, and then it sailed for months without seeing land.",
+   "The water went bad, the food filled with worms, and scurvy appeared.",
+   "When the sailors saw floating seaweed, they knew that the coast of America was near, and they celebrated.",
+   "Dozens of galleons were lost, and pieces of Chinese porcelain still wash up there.",
+   "The arrival of the galleon used to turn Acapulco, a small and hot port, into a great fair."
+  ],
+  "audio": "audio/en-manila-medium.mp3",
+  "s": 79,
+  "t": [
+   0.0,
+   10.88,
+   21.29,
+   27.31,
+   34.07,
+   42.23,
+   46.85,
+   54.52,
+   59.66,
+   66.79,
+   72.15
+  ],
+  "voz": "Sadaltager",
+  "acento": "British",
+  "preguntas": [
+   [
+    "What did the galleon use to carry to Mexico?",
+    [
+     "Chinese silk, porcelain and spices",
+     "Silver pesos",
+     "Soldiers"
+    ],
+    0
+   ],
+   [
+    "When did the galleon use to leave Manila?",
+    [
+     "At the end of June or in July",
+     "In December",
+     "In March"
+    ],
+    0
+   ],
+   [
+    "How did sailors know that America was near?",
+    [
+     "They saw floating seaweed",
+     "They saw birds",
+     "The water changed colour"
+    ],
+    0
+   ]
+  ]
+ }
+}

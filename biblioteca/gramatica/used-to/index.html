@@ -1,0 +1,157 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><title>Used to: costumbres del pasado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<style>
+/* Layout: página de libro de gramática — explicación a la izquierda, ejercicios a la derecha (apilado en móvil) */
+:root{
+ --bg:#f6f3ec; --papel:#fffdf8; --tinta:#1f2a37; --suave:#5b6573; --linea:#e2dccd;
+ --acento:#1d6b72; --acento-s:#e3f0ef; --oro:#a5781b; --ok:#2f7d46; --ok-s:#e4f2e7; --mal:#b2412f; --mal-s:#f8e6e2;
+ --f-tit:"Fredoka",system-ui,sans-serif; --f-txt:"Nunito",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+ --bg:#141a21; --papel:#1b232c; --tinta:#e8e4da; --suave:#a3acb7; --linea:#2f3a46;
+ --acento:#5fb7bd; --acento-s:#1f3437; --oro:#d9ae55; --ok:#6cc487; --ok-s:#1d3324; --mal:#ee8a76; --mal-s:#3a221d; color-scheme:dark}}
+:root[data-theme="dark"]{
+ --bg:#141a21; --papel:#1b232c; --tinta:#e8e4da; --suave:#a3acb7; --linea:#2f3a46;
+ --acento:#5fb7bd; --acento-s:#1f3437; --oro:#d9ae55; --ok:#6cc487; --ok-s:#1d3324; --mal:#ee8a76; --mal-s:#3a221d; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--tinta);font:16px/1.6 var(--f-txt);padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.cab{max-width:1180px;margin:0 auto 18px}
+.cab .eti{font:600 12px var(--f-tit);letter-spacing:.14em;text-transform:uppercase;color:var(--acento)}
+.cab h1{font:600 clamp(26px,4vw,38px)/1.15 var(--f-tit);margin:4px 0 6px;text-wrap:balance}
+.cab p{margin:0;color:var(--suave);max-width:70ch}
+.libro{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:start}
+@media(max-width:900px){.libro{grid-template-columns:1fr}}
+.pag{background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:22px clamp(16px,3vw,30px);min-width:0}
+.pag>h2{font:600 15px var(--f-tit);letter-spacing:.12em;text-transform:uppercase;color:var(--oro);margin:0 0 6px}
+.ap{display:grid;grid-template-columns:34px 1fr;gap:4px 12px;padding:16px 0;border-top:1px solid var(--linea)}
+.ap:first-of-type{border-top:0}
+.ap .l{font:600 22px/1.1 var(--f-tit);color:var(--acento)}
+.ap>div{min-width:0}
+.ap h3{font:600 18px/1.3 var(--f-tit);margin:0 0 6px}
+.ap p{margin:0 0 8px}
+ul.ej{list-style:none;padding:0;margin:6px 0 10px;display:grid;gap:4px}
+ul.ej li{display:flex;gap:8px;align-items:baseline}
+ul.ej li .en{font-style:italic}
+ul.ej li .es{color:var(--suave);font-size:14px}
+.oir{flex:none;border:0;background:var(--acento-s);color:var(--acento);width:26px;height:26px;border-radius:50%;cursor:pointer;font-size:12px;line-height:26px;padding:0}
+.oir:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
+b.v{color:var(--acento)}
+.tabla{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;font-size:15px;width:100%;min-width:420px}
+th,td{border:1px solid var(--linea);padding:6px 9px;text-align:left;vertical-align:top}
+th{background:var(--acento-s);font-weight:700}
+.nota{background:var(--acento-s);border-radius:6px;padding:10px 12px;margin:8px 0;font-size:15px}
+.cuidado{margin-top:6px;border:1.5px solid var(--mal);border-radius:6px;padding:14px 16px}
+.cuidado h3{font:600 18px var(--f-tit);color:var(--mal);margin:0 0 8px}
+.cuidado ol{margin:0;padding-left:20px;display:grid;gap:8px}
+.cuidado s{color:var(--mal)}
+.cuidado .bien{color:var(--ok);font-weight:700}
+/* ejercicios */
+.ex{padding:16px 0;border-top:1px solid var(--linea)}
+.ex:first-of-type{border-top:0;padding-top:4px}
+.ex h3{font:600 18px/1.3 var(--f-tit);margin:0 0 4px}
+.ex .ins{color:var(--suave);font-size:15px;margin:0 0 10px}
+.it{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;padding:5px 0}
+.it .n{font:600 14px var(--f-tit);color:var(--suave);width:20px;flex:none}
+.it .fr{flex:1;min-width:0}
+.op{display:inline-flex;gap:6px;flex-wrap:wrap;margin:4px 0 0}
+.op button{font:inherit;font-size:15px;border:1px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:16px;padding:3px 12px;cursor:pointer}
+.op button.si{background:var(--ok-s);border-color:var(--ok);color:var(--ok)}
+.op button.no{background:var(--mal-s);border-color:var(--mal);color:var(--mal)}
+input.h{font:inherit;font-size:15px;border:0;border-bottom:1.5px solid var(--suave);background:transparent;color:var(--tinta);padding:0 4px;width:10em;max-width:100%}
+input.h.ancho{width:14em}
+input.h.si{border-color:var(--ok);color:var(--ok);font-weight:700}
+input.h.no{border-color:var(--mal);color:var(--mal)}
+.sol{display:block;font-size:14px;color:var(--ok);margin-top:2px}
+.pie-ex{display:flex;gap:10px;align-items:center;margin-top:10px;flex-wrap:wrap}
+.btn{font:600 14px var(--f-tit);border:0;border-radius:18px;padding:7px 16px;cursor:pointer;background:var(--acento);color:var(--papel)}
+.btn.sec{background:transparent;color:var(--acento);border:1.5px solid var(--acento)}
+.res{font:600 15px var(--f-tit);color:var(--suave)}
+.marca{font:600 13px var(--f-tit);margin-left:4px}
+.total{margin-top:14px;padding:12px 14px;border-radius:6px;background:var(--acento-s);font:600 16px var(--f-tit);font-variant-numeric:tabular-nums}
+.fin{max-width:1180px;margin:18px auto 0;color:var(--suave);font-size:14px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.hist{grid-column:1/-1}.hist .hp{max-width:70ch;font-size:17px}.hist img{max-height:340px;object-fit:cover}.hop{display:inline-flex;gap:6px;flex-wrap:wrap;margin:4px 0 0}.hop button{font:inherit;font-size:15px;border:1px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:16px;padding:3px 12px;cursor:pointer}.hop button.si{background:var(--ok-s);border-color:var(--ok);color:var(--ok)}.hop button.no{background:var(--mal-s);border-color:var(--mal);color:var(--mal)}</style></head><body><p style="max-width:1180px;margin:0 auto 10px"><a href="../../../#/ingles/gramatica" style="color:var(--acento);font-weight:700;text-decoration:none">‹ Clases de gramática</a></p>
+
+<header class="cab">
+ <div class="eti">Inglés con historia · Gramática · Nivel B1 · Umbral · Unidad 52</div>
+ <h1>Used to: costumbres del pasado <span style="font-weight:500;color:var(--suave)">(The galleon used to leave in July)</span></h1>
+ <p><b>Used to</b> + verbo cuenta lo que se hacía habitualmente en el pasado, o lo que era verdad entonces, y <b>ya no</b>. Es el «solía» o el imperfecto castellano de costumbre: «el galeón salía en julio», «yo fumaba». Es muy útil en historia para describir cómo eran las cosas en una época. Pulsa ▶ para oír cada ejemplo.</p>
+</header>
+
+<main class="libro">
+<section class="pag hist" aria-label="Historia"><h2>Historia · Edad Moderna</h2><img src="../../../img/laminas/des-galeon-manila.webp" alt="" style="width:100%;border-radius:6px;margin:6px 0 10px"><h3 style="font:600 22px var(--f-tit);margin:0 0 8px">The Manila Galleon: Silk for Silver</h3><p class="hp"><span class="hf">Between 1565 and 1815, the Manila Galleon linked the Philippines with Mexico across the Pacific Ocean.</span></p><p class="hp"><span class="hf">Most galleons were built in Cavite, on Manila Bay, from tropical woods that resisted worms and cannonballs better than European oak.</span></p><p class="hp"><span class="hf">Thousands of Filipinos were forced to cut the trees and drag them to the coast.</span></p><p class="hp"><span class="hf">The officers were usually Spanish, but most of the sailors were Filipinos, who were paid less.</span></p><p class="hp"><span class="hf">Towards Mexico, the ship used to carry Chinese silk, blue and white porcelain, spices and folding screens.</span></p><p class="hp"><span class="hf">On the way back, it used to carry chests of silver pesos.</span></p><p class="hp"><span class="hf">The galleon used to leave Manila at the end of June or in July, and then it sailed for months without seeing land.</span></p><p class="hp"><span class="hf">The water went bad, the food filled with worms, and scurvy appeared.</span></p><p class="hp"><span class="hf">When the sailors saw floating seaweed, they knew that the coast of America was near, and they celebrated.</span></p><p class="hp"><span class="hf">Dozens of galleons were lost, and pieces of Chinese porcelain still wash up there.</span></p><p class="hp"><span class="hf">The arrival of the galleon used to turn Acapulco, a small and hot port, into a great fair.</span></p><div class="pie-ex"><button type="button" class="btn sec" id="oirH">▶ Escuchar la historia</button><a class="btn sec" style="text-decoration:none" href="../../../#/d/des-galeon-manila">Leer más en castellano ›</a></div><h3 style="font:600 17px var(--f-tit);margin:16px 0 4px">Comprueba que lo has entendido</h3><div id="hq"></div></section><script>(function(){const Q=[["What did the galleon use to carry to Mexico?", ["Chinese silk, porcelain and spices", "Silver pesos", "Soldiers"], 0], ["When did the galleon use to leave Manila?", ["At the end of June or in July", "In December", "In March"], 0], ["How did sailors know that America was near?", ["They saw floating seaweed", "They saw birds", "The water changed colour"], 0]];const c=document.getElementById("hq");c.innerHTML=Q.map((q,i)=>`<div class="it"><span class="n">${i+1}</span><div class="fr">${q[0]}<br><span class="hop">${q[1].map((o,j)=>`<button type="button" data-hq="${i}" data-o="${j}">${o}</button>`).join("")}</span></div></div>`).join("");c.querySelectorAll("button").forEach(b=>b.onclick=()=>{b.parentNode.querySelectorAll("button").forEach(z=>z.className="");b.className=(+b.dataset.o===Q[+b.dataset.hq][2])?"si":"no"});const A=new Audio("../../../audio/en-manila-medium.mp3"),B=document.getElementById("oirH"),T=[0.0, 10.88, 21.29, 27.31, 34.07, 42.23, 46.85, 54.52, 59.66, 66.79, 72.15],S=[...document.querySelectorAll(".hf")];A.preload="none";const pinta=()=>{let k=-1;T.forEach((x,i)=>{if(A.currentTime>=x)k=i});S.forEach((e,i)=>e.style.background=(i===k&&!A.paused)?"var(--marca,#f6e3a1)":"")};A.ontimeupdate=pinta;A.onpause=pinta;B.onclick=()=>{if(A.paused){A.play();B.textContent="⏸ Pausa"}else{A.pause();B.textContent="▶ Escuchar la historia"}};A.onended=()=>{B.textContent="▶ Escuchar la historia";pinta()}})()</script>
+<section class="pag" aria-label="Explicación">
+ <h2>Explicación</h2>
+
+ <div class="ap"><span class="l">A</span><div>
+  <h3>La forma: igual para todas las personas</h3>
+  <div class="tabla"><table><tr><th>Afirmativa</th><th>Negativa</th><th>Pregunta</th></tr><tr><td>I / she / they <b>used to</b> work</td><td>I <b>didn't use to</b> work</td><td><b>Did</b> you <b>use to</b> work?</td></tr></table></div><ul class="ej" data-voz><li><span class="en">The galleon <b class="v">used to</b> leave Manila in July.</span> <span class="es">El galeón solía salir de Manila en julio.</span></li><li><span class="en">I <b class="v">used to</b> live in Valencia.</span> <span class="es">Antes vivía en Valencia (ya no).</span></li><li><span class="en">She <b class="v">didn't use to</b> like coffee.</span></li><li><span class="en"><b class="v">Did</b> people <b class="v">use to</b> travel by sea?</span></li></ul><p>Fíjate: en negativa y pregunta, con <i>did</i>, se escribe <b>use to</b>, sin <i>-d</i>. Al hablar suena igual («iustu»), pero al escribir se nota.</p>
+ </div></div>
+
+ <div class="ap"><span class="l">B</span><div>
+  <h3>Costumbres y estados que ya no existen</h3>
+  <p>Sirve para dos cosas: <b>acciones repetidas</b> y <b>situaciones</b> del pasado que han cambiado:</p><ul class="ej" data-voz><li><span class="en">We <b class="v">used to</b> spend every summer in Galicia.</span> <span class="es">Acción repetida.</span></li><li><span class="en">There <b class="v">used to</b> be a cinema in this street.</span> <span class="es">Situación: aquí había un cine.</span></li><li><span class="en">Madrid <b class="v">used to</b> be much smaller.</span></li><li><span class="en">People <b class="v">used to</b> die of smallpox.</span></li></ul><p>No se usa para algo que pasó una sola vez, ni para decir cuántas veces o cuánto tiempo: <i>I went to Rome <b>three times</b></i>, no <s>I used to go to Rome three times</s>; <i>I lived there <b>for ten years</b></i>, mejor que <i>used to live</i>.</p>
+ </div></div>
+
+ <div class="ap"><span class="l">C</span><div>
+  <h3>Used to, would y el pasado simple</h3>
+  <p>Para costumbres repetidas también vale <b>would</b>, muy típico en relatos y recuerdos. Pero <i>would</i> solo sirve para <b>acciones</b>, no para estados:</p><ul class="ej" data-voz><li><span class="en">Every Sunday my grandfather <b class="v">would</b> take us to the river.</span> <span class="es">Acción: vale.</span></li><li><span class="en">My grandfather <b class="v">used to</b> have a beard.</span> <span class="es">Estado: solo <i>used to</i> (no <s>would have a beard</s>).</span></li></ul><p>El pasado simple también puede expresar costumbre si el contexto lo deja claro: <i>When I was young, I <b>played</b> football every day.</i> <i>Used to</i> añade la idea de que eso <b>se acabó</b>.</p>
+ </div></div>
+
+ <div class="ap"><span class="l">D</span><div>
+  <h3>No lo confundas con be used to</h3>
+  <p><b>Be used to</b> + sustantivo o <i>-ing</i> significa «estar acostumbrado», y es otra cosa:</p><ul class="ej" data-voz><li><span class="en">I <b class="v">used to</b> get up at six.</span> <span class="es">Antes me levantaba a las seis.</span></li><li><span class="en">I<b class="v">'m used to</b> getting up at six.</span> <span class="es">Estoy acostumbrado a levantarme a las seis.</span></li><li><span class="en">She<b class="v">'s getting used to</b> the cold.</span> <span class="es">Se está acostumbrando al frío.</span></li></ul><div class="nota">Para el presente no existe <s>I use to</s>. Para costumbres de ahora usa <i>usually</i>: <i>I usually get up at seven.</i></div>
+ </div></div>
+
+ <div class="cuidado">
+  <h3>¡Cuidado! Errores típicos de hispanohablantes</h3>
+  <ol>
+   <li><s>I use to go to the gym.</s> → <span class="bien">I usually go to the gym.</span> <i>Use to</i> no existe en presente.</li>
+   <li><s>Did you used to live here?</s> → <span class="bien">Did you use to live here?</span> Con <i>did</i>, sin <i>-d</i>.</li>
+   <li><s>I used to go to Paris three times.</s> → <span class="bien">I went to Paris three times.</span> Con un número de veces, pasado simple.</li>
+   <li><s>My father would have a red car.</s> → <span class="bien">My father used to have a red car.</span> Estados: solo <i>used to</i>.</li>
+   <li><s>I&#x27;m used to get up early.</s> → <span class="bien">I&#x27;m used to getting up early.</span> Tras <i>be used to</i>, <i>-ing</i>.</li>
+  </ol>
+ </div>
+</section>
+
+<section class="pag" aria-label="Ejercicios" id="ejercicios">
+ <h2>Ejercicios</h2>
+ <div id="exs"></div>
+ <div class="total" id="total">Llevas 0 de 16 respuestas correctas.</div>
+</section>
+<section class="pag" aria-label="Escribe y habla"><h2>Día 3 · Escribe y habla</h2><p>Día 3: escribe 8 frases sobre cómo era tu barrio, tu pueblo o tu vida cuando eras niño y qué ha cambiado. Usa used to, didn't use to y alguna vez would para acciones repetidas. Léelo en voz alta.</p><p style="color:var(--suave)"><b>Para empezar:</b> <i>When I was a child, there used to be a small cinema near my house. We would go there every Saturday. Children didn&#x27;t use to have phones...</i></p><textarea rows="7" style="width:100%;box-sizing:border-box;font:inherit;padding:8px" placeholder="Write here…"></textarea></section>
+</main>
+<p class="fin">Los ejemplos suenan con la voz inglesa de tu navegador.</p>
+
+<script>
+const EX=[{"t": "1. Completa con used to", "i": "Afirmativa, negativa o pregunta.", "tipo": "escribe", "it": [["There ___ (be) a market in this square.", ["used to be"]], ["I ___ (not / like) vegetables when I was a child.", ["didn't use to like", "did not use to like"]], ["___ you ___ (play) any sport at school?", ["did you use to play"]], ["People ___ (travel) by horse.", ["used to travel"]], ["She ___ (not / live) in Spain.", ["didn't use to live", "did not use to live"]]]}, {"t": "2. Elige la forma correcta", "i": "Used to, would, pasado simple o be used to.", "tipo": "elige", "it": [["When I was young, I ___ a lot of comics.", ["used to read", "use to read", "am used to read"], 0], ["We went to Lisbon ___ last year.", ["twice", "used to twice", "would twice"], 0], ["My grandmother ___ long hair.", ["used to have", "would have", "was used to have"], 0], ["After ten years in Norway, he's ___ the cold.", ["used to", "use to", "used"], 0], ["Every summer we ___ swim in the river.", ["would", "were used to", "use to"], 0], ["I ___ get up early these days.", ["usually", "use to", "used to"], 0]]}, {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [["Did your father use to work in a factory?", 0, "Correcta."], ["I used to visit my aunt every Sunday.", 0, "Correcta."], ["She didn't used to drive.", 1, "She didn't use to drive."], ["I'm not used to work at night.", 1, "I'm not used to working at night."], ["We used to live in Bilbao for twenty years.", 1, "We lived in Bilbao for twenty years."]]}];
+const $=s=>document.querySelector(s),norm=s=>s.toLowerCase().replace(/[’`]/g,"'").replace(/[.?!,]/g,'').replace(/\s+/g,' ').trim();
+let bien={};const total=()=>{$('#total').textContent='Llevas '+Object.values(bien).filter(Boolean).length+' de 16 respuestas correctas.'};
+function hablar(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=.9;const v=speechSynthesis.getVoices().find(v=>/^en-GB/.test(v.lang))||speechSynthesis.getVoices().find(v=>/^en/.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
+document.querySelectorAll('[data-voz] li').forEach(li=>{const b=document.createElement('button');b.className='oir';b.textContent='▶';b.setAttribute('aria-label','Escuchar');const t=li.querySelector('.en').textContent;b.onclick=()=>hablar(t);li.prepend(b)});
+let h='';EX.forEach((e,ei)=>{h+=`<div class="ex"><h3>${e.t}</h3><p class="ins">${e.i}</p>`;
+ e.it.forEach((x,ii)=>{const id=ei+'-'+ii;h+=`<div class="it" id="it${id}"><span class="n">${ii+1}</span><div class="fr">`;
+  if(e.tipo==='elige'){h+=x[0].replace('___','<b>___</b>')+'<br><span class="op">'+x[1].map((o,oi)=>`<button type="button" data-id="${id}" data-o="${oi}">${o}</button>`).join('')+'</span>'}
+  else if(e.tipo==='escribe'){const largo=x[2]?' ancho':'';h+=x[0].replace(/___( [a-z']+){0,2} ___|___/,`<input class="h${largo}" id="in${id}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="respuesta">`).replace(/ \(([a-z]+)\)/,' <span class="es">($1)</span>')}
+  else{h+=`<i>${x[0]}</i><br><span class="op"><button type="button" data-id="${id}" data-o="0">Bien</button><button type="button" data-id="${id}" data-o="1">Mal</button></span>`}
+  h+=`<span class="sol" id="so${id}" hidden></span></div></div>`});
+ h+=e.tipo==='escribe'?`<div class="pie-ex"><button type="button" class="btn" data-comp="${ei}">Comprobar</button><button type="button" class="btn sec" data-ver="${ei}">Ver soluciones</button></div>`:'';h+='</div>'});
+$('#exs').innerHTML=h;
+document.querySelectorAll('.op button').forEach(b=>b.onclick=()=>{const [ei,ii]=b.dataset.id.split('-').map(Number),e=EX[ei],x=e.it[ii],ok=e.tipo==='elige'?x[2]:x[1],o=+b.dataset.o;
+ b.parentNode.querySelectorAll('button').forEach(z=>z.className='');const id=b.dataset.id;
+ if(o===ok){b.className='si';bien[id]=true}else{b.className='no';bien[id]=false}
+ if(e.tipo==='bienmal'){const s=$('#so'+id);s.hidden=false;s.textContent=(o===ok?'✓ ':'✗ ')+(x[1]?'Mal. Lo correcto: '+x[2]:'Bien: es correcta.')}
+ else if(o!==ok){const s=$('#so'+id);s.hidden=false;s.textContent='Es «'+x[1][ok]+'».'}else $('#so'+id).hidden=true;total()});
+function comp(ei,ver){EX[ei].it.forEach((x,ii)=>{const id=ei+'-'+ii,inp=$('#in'+id),v=norm(inp.value);
+ // en las frases con dos huecos el alumno escribe la parte central (p. ej. «have never read» o «did you visit»)
+ const ok=x[1].some(a=>{const n=norm(a);return v===n||v===n.replace(/^(have|has|did) you /,'$1 you ')});
+ if(ver){inp.value=x[1][0];inp.className=inp.className.replace(/ ?(si|no)/g,'')+' si';bien[id]=bien[id]||false;$('#so'+id).hidden=true;return}
+ if(!v){inp.className=inp.className.replace(/ ?(si|no)/g,'');return}
+ inp.className=inp.className.replace(/ ?(si|no)/g,'')+(ok?' si':' no');bien[id]=ok;const s=$('#so'+id);s.hidden=ok;if(!ok)s.textContent='Es «'+x[1][0]+'».'});total()}
+document.querySelectorAll('[data-comp]').forEach(b=>b.onclick=()=>comp(+b.dataset.comp,false));
+document.querySelectorAll('[data-ver]').forEach(b=>b.onclick=()=>comp(+b.dataset.ver,true));
+</script>
+</body></html>

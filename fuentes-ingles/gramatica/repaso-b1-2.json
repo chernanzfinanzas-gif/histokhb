@@ -1,0 +1,47 @@
+{
+ "id": "repaso-b1-2",
+ "nivel": "B1",
+ "titulo": "Repaso: otros pasados y futuros",
+ "sub": "used to, could / would, past perfect, was going to, los futuros",
+ "intro": "Fin del bloque. Esta unidad no trae teoría nueva: reúne lo esencial de las seis anteriores y te pone a prueba con ejercicios mezclados. El reto de este bloque es elegir, en cada caso, la forma que expresa exactamente lo que quieres decir sobre el tiempo. Si fallas algo, vuelve a la unidad de ese tema.",
+ "apartados": [
+  {"h": "El pasado, en cuatro matices",
+   "html": "<div class=\"tabla\"><table><tr><th>Forma</th><th>Para qué</th><th>Ejemplo</th></tr><tr><td><b>used to / would</b></td><td>Costumbres que ya no existen</td><td><i>We used to live in Cádiz.</i></td></tr><tr><td><b>could / was able to</b></td><td>Lo que se podía / se consiguió</td><td><i>He could swim. He was able to escape.</i></td></tr><tr><td><b>had + participio</b></td><td>Lo que ya había pasado antes</td><td><i>The train had left.</i></td></tr><tr><td><b>was going to / would</b></td><td>Planes y futuro vistos desde el pasado</td><td><i>I was going to call, but…</i></td></tr></table></div>"},
+  {"h": "El futuro, en cuatro formas",
+   "html": "<div class=\"tabla\"><table><tr><th>Forma</th><th>Para qué</th><th>Ejemplo</th></tr><tr><td><b>will</b></td><td>Decisión del momento, promesa, predicción</td><td><i>I'll help you.</i></td></tr><tr><td><b>going to</b></td><td>Plan decidido, lo que se ve venir</td><td><i>It's going to rain.</i></td></tr><tr><td><b>presente continuo</b></td><td>Cita o plan organizado</td><td><i>I'm meeting Ana at six.</i></td></tr><tr><td><b>presente simple</b></td><td>Horarios; tras when, as soon as, until…</td><td><i>The bus leaves at 8. Call me when you arrive.</i></td></tr></table></div>"},
+  {"h": "Las cinco trampas del bloque",
+   "html": "<ul><li><i>Did you <b>use</b> to…?</i>, sin <i>-d</i> con <i>did</i>.</li><li><i>Would</i> no sirve para estados: <i>He used to have a beard</i>.</li><li>Algo conseguido una vez: <i>was able to</i>, no <i>could</i>.</li><li>Lo anterior en el pasado: <i>had + participio</i>.</li><li>Tras <i>when, as soon as, until</i>: presente, nunca <i>will</i>.</li></ul>"}
+ ],
+ "cuidado": [
+  ["I'll tell you when I will know.", "I'll tell you when I know.", "Tras <i>when</i>, presente."],
+  ["Did you used to play?", "Did you use to play?", "Con <i>did</i>, <i>use</i>."],
+  ["When I arrived, everybody already left.", "When I arrived, everybody had already left.", "Lo anterior: past perfect."],
+  ["She said she will come.", "She said she would come.", "Futuro desde el pasado: <i>would</i>."]
+ ],
+ "ejercicios": [
+  {"t": "1. Elige la forma correcta", "i": "Mezclamos todo el bloque.", "tipo": "elige", "it": [
+   ["There ___ a castle on that hill.", ["used to be", "would be", "use to be"], 0],
+   ["When I got home, my wife ___ dinner.", ["had already made", "already made", "has already made"], 0],
+   ["I ___ call you, but my phone died.", ["was going to", "will", "used to"], 0],
+   ["— It's hot in here. — I ___ open the window.", ["'ll", "'m going to", "'m opening"], 0],
+   ["I'll text you as soon as the film ___.", ["finishes", "will finish", "finished"], 0],
+   ["She ___ speak four languages when she was ten.", ["could", "was able", "would"], 0],
+   ["We ___ to Rome on Friday. The flight is booked.", ["'re flying", "'ll fly", "fly"], 0],
+   ["He promised he ___ come back.", ["would", "will", "is going"], 0],
+   ["The boat sank, but we ___ swim to the shore.", ["were able to", "could", "would"], 0],
+   ["The concert ___ at nine.", ["starts", "will starting", "is going start"], 0]]},
+  {"t": "2. Completa con la forma correcta", "i": "Escribe el verbo.", "tipo": "escribe", "it": [
+   ["I ___ (not / use to) like fish, but now I love it.", ["didn't use to like", "did not use to like"]],
+   ["By the time the doctor came, the fever ___ (go) down.", ["had gone"]],
+   ["Wait until the light ___ (turn) green.", ["turns"]],
+   ["Look at those clouds! It ___ (snow).", ["is going to snow", "'s going to snow"]],
+   ["I knew the exam ___ (be) difficult.", ["would be"]]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["My grandfather would have a big moustache.", 1, "My grandfather used to have a big moustache."],
+   ["We were going to buy the house, but the price went up.", 0, "Correcta."],
+   ["I'm seeing the dentist tomorrow at ten.", 0, "Correcta."],
+   ["Before you will go, give me the keys.", 1, "Before you go, give me the keys."],
+   ["She had never flown before that trip.", 0, "Correcta."]]}
+ ],
+ "escritura": {"tarea": "Día 3: escribe un texto de 10-12 frases en dos partes. Primero, cómo era tu vida hace veinte años (used to, would, could) y un plan que tenías entonces y no se cumplió (was going to). Después, tus planes para el próximo año (going to, presente continuo, will) con alguna frase con when o as soon as. Léelo en voz alta.", "ejemplo": "Twenty years ago I used to work in a bank. I would take the train every morning. I was going to move to London, but I met my wife. Next year I'm going to retire. As soon as I retire, I'll..."}
+}

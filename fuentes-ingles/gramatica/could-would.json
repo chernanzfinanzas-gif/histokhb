@@ -1,0 +1,254 @@
+{
+ "id": "could-would",
+ "nivel": "B1",
+ "titulo": "Could y would para hablar del pasado",
+ "sub": "The vaccine could not travel · They would carry it alive",
+ "intro": "<b>Could</b> es el pasado de <i>can</i>: lo que se podía, se sabía o se conseguía hacer. <b>Would</b> mira hacia el futuro desde el pasado: lo que <i>iba a</i> pasar, lo que alguien prometió o planeó. Son imprescindibles para contar una historia, como la de la expedición de la vacuna. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Could: capacidad y posibilidad en el pasado",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">My grandfather <b class=\"v\">could</b> speak three languages.</span> <span class=\"es\">Sabía hablar tres idiomas.</span></li><li><span class=\"en\">The vaccine <b class=\"v\">could not</b> travel.</span> <span class=\"es\">La vacuna no podía viajar.</span></li><li><span class=\"en\">From the tower you <b class=\"v\">could</b> see the sea.</span> <span class=\"es\">Se veía el mar.</span></li><li><span class=\"en\"><b class=\"v\">Could</b> you read when you were five?</span></li></ul><p>Va con el verbo en su forma básica, igual para todas las personas: <i>she could, they couldn't</i>.</p>"
+  },
+  {
+   "h": "Could o was able to",
+   "html": "<p>Para una capacidad general, <i>could</i>. Pero para decir que alguien <b>consiguió</b> hacer algo en una ocasión concreta, se usa <b>was / were able to</b> o <b>managed to</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">She <b class=\"v\">could</b> swim very well. (en general)</span></li><li><span class=\"en\">The ship sank, but everybody <b class=\"v\">was able to</b> reach the shore. (lo consiguieron esa vez)</span></li><li><span class=\"en\">After three days, they <b class=\"v\">managed to</b> cross the mountains.</span></li></ul><p>En negativa no hay problema: <i>couldn't</i> vale para las dos cosas: <i>We <b>couldn't</b> find the hotel.</i></p>"
+  },
+  {
+   "h": "Would: el futuro visto desde el pasado",
+   "html": "<p>Cuando contamos lo que alguien pensaba, decía o planeaba sobre el futuro, <i>will</i> se convierte en <b>would</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">Balmis said: «We <b class=\"v\">will</b> carry it alive.» → Balmis said they <b class=\"v\">would</b> carry it alive.</span></li><li><span class=\"en\">I knew the trip <b class=\"v\">would</b> be difficult.</span> <span class=\"es\">Sabía que el viaje sería difícil.</span></li><li><span class=\"en\">Nobody imagined that the city <b class=\"v\">would</b> become the capital.</span></li></ul><p>En los relatos de historia es muy frecuente para anticipar: <i>The boy, who was only three, <b>would</b> later become…</i> («llegaría a ser»).</p>"
+  },
+  {
+   "h": "Would para costumbres y negativas a hacer algo",
+   "html": "<p>Ya lo viste en <i>used to</i>: <b>would</b> también cuenta acciones repetidas del pasado:</p><ul class=\"ej\" data-voz><li><span class=\"en\">Every evening the sailors <b class=\"v\">would</b> sing on deck.</span></li></ul><p>Y <b>wouldn't</b> expresa que alguien <b>se negaba</b> a hacer algo, o que una cosa no funcionaba:</p><ul class=\"ej\" data-voz><li><span class=\"en\">The king <b class=\"v\">wouldn't</b> listen.</span> <span class=\"es\">El rey no quería escuchar.</span></li><li><span class=\"en\">The door <b class=\"v\">wouldn't</b> open.</span> <span class=\"es\">La puerta no había manera de abrirla.</span></li></ul>"
+  }
+ ],
+ "cuidado": [
+  [
+   "He could to swim.",
+   "He could swim.",
+   "Tras <i>could</i>, sin <i>to</i>."
+  ],
+  [
+   "The ship sank but we could reach the shore.",
+   "The ship sank but we were able to reach the shore.",
+   "Algo conseguido una vez: <i>was / were able to</i>."
+  ],
+  [
+   "She said she will come.",
+   "She said she would come.",
+   "Futuro desde el pasado: <i>would</i>."
+  ],
+  [
+   "I knew it will be hard.",
+   "I knew it would be hard.",
+   "Igual: <i>would</i>."
+  ],
+  [
+   "She coulds speak French.",
+   "She could speak French.",
+   "<i>Could</i> no cambia."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Could, couldn't, was able to",
+   "i": "Elige la opción correcta.",
+   "tipo": "elige",
+   "it": [
+    [
+     "When I was eight, I ___ ride a bike.",
+     [
+      "could",
+      "was able to",
+      "would"
+     ],
+     0
+    ],
+    [
+     "The fire spread fast, but everybody ___ escape.",
+     [
+      "was able to",
+      "could",
+      "would"
+     ],
+     0
+    ],
+    [
+     "We ___ find a taxi, so we walked.",
+     [
+      "couldn't",
+      "wouldn't",
+      "weren't able"
+     ],
+     0
+    ],
+    [
+     "Before the telescope, people ___ see Jupiter's moons.",
+     [
+      "couldn't",
+      "wouldn't",
+      "weren't"
+     ],
+     0
+    ],
+    [
+     "After hours of work, they ___ open the box.",
+     [
+      "managed to",
+      "could",
+      "would"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Will o would",
+   "i": "Mira si la frase está en pasado.",
+   "tipo": "elige",
+   "it": [
+    [
+     "She said she ___ phone me later.",
+     [
+      "would",
+      "will"
+     ],
+     0
+    ],
+    [
+     "I think it ___ rain tomorrow.",
+     [
+      "will",
+      "would"
+     ],
+     0
+    ],
+    [
+     "Columbus believed he ___ reach Asia.",
+     [
+      "would",
+      "will"
+     ],
+     0
+    ],
+    [
+     "Nobody knew that the war ___ last six years.",
+     [
+      "would",
+      "will"
+     ],
+     0
+    ],
+    [
+     "He promised he ___ never do it again.",
+     [
+      "would",
+      "will"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "My grandmother could cook amazing paella.",
+     0,
+     "Correcta."
+    ],
+    [
+     "The doctor told us the baby will arrive in May.",
+     1,
+     "The doctor told us the baby would arrive in May."
+    ],
+    [
+     "The car wouldn't start this morning.",
+     0,
+     "Correcta."
+    ],
+    [
+     "They could to see the mountains.",
+     1,
+     "They could see the mountains."
+    ],
+    [
+     "Every winter my father would light the fire at six.",
+     0,
+     "Correcta."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases sobre tu infancia: qué sabías y qué no sabías hacer (could, couldn't), algo difícil que conseguiste una vez (was able to, managed to) y qué pensabas entonces que serías de mayor (would). Léelo en voz alta.",
+  "ejemplo": "When I was six, I could read but I couldn't swim. One summer I managed to swim across the river. I thought I would be a pilot..."
+ },
+ "historia": {
+  "titulo": "The Children Who Carried the Vaccine",
+  "epoca": "Edad Contemporánea",
+  "ficha": "des-balmis",
+  "lam": "img/laminas/des-balmis.webp",
+  "texto": [
+   "In 1796 an English country doctor, Edward Jenner, proved that cowpox protected people against smallpox.",
+   "The word vaccine comes from the Latin word for cow, and that is no accident.",
+   "Spain gave its first vaccinations four years later, in a small town in the Pyrenees.",
+   "But the vaccine itself could not travel, and that was the problem nobody could solve.",
+   "The fluid taken from the blisters lost its power within days, and nothing could be kept cold.",
+   "Every attempt to carry it to America, two months away by sea, had failed.",
+   "Then Francisco Javier de Balmis, a military surgeon from Alicante, proposed something very different.",
+   "Instead of carrying the fluid, they would carry it alive, inside the bodies of children.",
+   "They would be vaccinated two at a time, in a chain, all the way across the Atlantic.",
+   "The King approved the plan, and on 30 November 1803 a ship left La Coruña.",
+   "There were twenty-two children on board, and none of them had ever had smallpox."
+  ],
+  "audio": "audio/en-balmis-medium.mp3",
+  "s": 81,
+  "t": [
+   0.0,
+   11.47,
+   18.66,
+   26.18,
+   33.11,
+   40.56,
+   46.82,
+   55.28,
+   62.34,
+   68.95,
+   76.27
+  ],
+  "voz": "Iapetus",
+  "acento": "British",
+  "preguntas": [
+   [
+    "What was the problem with the vaccine?",
+    [
+     "It could not travel; it lost its power within days",
+     "It was too expensive",
+     "Nobody wanted it"
+    ],
+    0
+   ],
+   [
+    "How would Balmis carry the vaccine?",
+    [
+     "Alive, inside the bodies of children",
+     "In glass bottles with ice",
+     "In letters"
+    ],
+    0
+   ],
+   [
+    "How many children were on board?",
+    [
+     "Twenty-two",
+     "Two",
+     "Two hundred"
+    ],
+    0
+   ]
+  ]
+ }
+}

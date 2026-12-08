@@ -1,0 +1,62 @@
+{
+ "id": "futuro-oraciones-tiempo",
+ "nivel": "B1",
+ "titulo": "El futuro con when, as soon as, until",
+ "sub": "As soon as we reach the coast, we'll turn east",
+ "intro": "En castellano decimos «cuando <b>llegues</b>», con subjuntivo. En inglés, después de <b>when, as soon as, until, before, after, while</b> e <b>if</b>, el verbo va en <b>presente</b>, aunque hablemos del futuro: <i>when you <b>arrive</b></i>, nunca <s>when you will arrive</s>. Es uno de los errores más típicos de los hispanohablantes, y esta unidad está dedicada a evitarlo. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {"h": "La regla: futuro + conjunción + presente",
+   "html": "<p>La oración principal lleva el futuro (<i>will, going to</i>, imperativo…); la de tiempo, el presente:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I<b class=\"v\">'ll</b> call you <b class=\"v\">when</b> I <b class=\"v\">arrive</b>.</span> <span class=\"es\">Te llamaré cuando llegue.</span></li><li><span class=\"en\"><b class=\"v\">As soon as</b> the rain <b class=\"v\">stops</b>, we<b class=\"v\">'ll</b> go out.</span> <span class=\"es\">En cuanto pare de llover…</span></li><li><span class=\"en\">Wait here <b class=\"v\">until</b> I <b class=\"v\">come</b> back.</span> <span class=\"es\">Espera aquí hasta que vuelva.</span></li><li><span class=\"en\">Have breakfast <b class=\"v\">before</b> you <b class=\"v\">leave</b>.</span></li></ul><p>El orden de las dos partes puede cambiar; si la de tiempo va primero, se pone coma.</p>"},
+  {"h": "Las conjunciones de tiempo",
+   "html": "<div class=\"tabla\"><table><tr><th>Conjunción</th><th>Significa</th><th>Ejemplo</th></tr><tr><td>when</td><td>cuando</td><td><i>When I retire, I'll travel.</i></td></tr><tr><td>as soon as</td><td>en cuanto</td><td><i>As soon as I know, I'll tell you.</i></td></tr><tr><td>until / till</td><td>hasta que</td><td><i>I'll wait until you finish.</i></td></tr><tr><td>before / after</td><td>antes de que / después de que</td><td><i>After you eat, you can go.</i></td></tr><tr><td>while</td><td>mientras</td><td><i>I'll cook while you clean.</i></td></tr><tr><td>once</td><td>una vez que</td><td><i>Once you start, you can't stop.</i></td></tr><tr><td>by the time</td><td>para cuando</td><td><i>By the time you arrive, we'll be ready.</i></td></tr></table></div>"},
+  {"h": "Presente perfecto para lo que debe terminar antes",
+   "html": "<p>Si quieres subrayar que una acción tiene que <b>haber terminado</b> antes de la otra, usa el presente perfecto (nunca el futuro perfecto):</p><ul class=\"ej\" data-voz><li><span class=\"en\">I'll give you the book <b class=\"v\">when</b> I<b class=\"v\">'ve finished</b> it.</span> <span class=\"es\">Cuando lo haya terminado.</span></li><li><span class=\"en\">You can go out <b class=\"v\">after</b> you<b class=\"v\">'ve done</b> your homework.</span></li></ul>"},
+  {"h": "Ojo: when en preguntas y con if",
+   "html": "<p>La regla vale para <i>when</i> como conjunción de tiempo. En una <b>pregunta</b> (<i>¿cuándo?</i>) o detrás de un verbo como <i>know</i> o <i>ask</i>, <i>when</i> sí lleva futuro:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">When will</b> you finish?</span> <span class=\"es\">Pregunta: futuro.</span></li><li><span class=\"en\">I don't know <b class=\"v\">when</b> he <b class=\"v\">will</b> arrive.</span> <span class=\"es\">No sé cuándo llegará.</span></li><li><span class=\"en\">Tell me <b class=\"v\">when</b> he <b class=\"v\">arrives</b>.</span> <span class=\"es\">Avísame cuando llegue.</span></li></ul><p>Lo mismo pasa con <b>if</b> en las condicionales, que verás a fondo en el bloque siguiente: <i>If it <b>rains</b>, we<b>'ll</b> stay at home</i>, nunca <s>if it will rain</s>.</p>"}
+ ],
+ "cuidado": [
+  ["I'll call you when I will arrive.", "I'll call you when I arrive.", "Tras <i>when</i>, presente."],
+  ["As soon as you will know, tell me.", "As soon as you know, tell me.", "Tras <i>as soon as</i>, presente."],
+  ["Wait until I will finish.", "Wait until I finish.", "Tras <i>until</i>, presente."],
+  ["I'll lend it to you when I will have read it.", "I'll lend it to you when I've read it.", "Lo terminado: presente perfecto."],
+  ["I don't know when does the train leave.", "I don't know when the train leaves.", "Pregunta indirecta: orden normal."]
+ ],
+ "ejercicios": [
+  {"t": "1. Presente o futuro", "i": "Elige la forma correcta.", "tipo": "elige", "it": [
+   ["I'll phone you as soon as I ___ home.", ["get", "will get", "got"], 0],
+   ["When she ___ , we'll have dinner.", ["arrives", "will arrive", "arrived"], 0],
+   ["Don't go out until the rain ___.", ["stops", "will stop", "stop"], 0],
+   ["When ___ you finish the project?", ["will", "do", "are"], 0],
+   ["I'll lend you my bike after I ___ it.", ["'ve repaired", "'ll have repaired", "repair it"], 0],
+   ["I'm not sure when she ___ back.", ["will come", "comes", "come"], 0]]},
+  {"t": "2. Completa con el verbo", "i": "Escribe la forma correcta.", "tipo": "escribe", "it": [
+   ["Before you ___ (leave), close the windows.", ["leave"]],
+   ["We'll start the meeting as soon as everybody ___ (be) here.", ["is"]],
+   ["I ___ (send) you a postcard when I'm in Rome.", ["will send", "'ll send"]],
+   ["Once you ___ (try) it, you'll love it.", ["try"]],
+   ["By the time we ___ (get) there, the shop will be closed.", ["get"]]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["I'll wait here until you will come back.", 1, "I'll wait here until you come back."],
+   ["When I retire, I'm going to live by the sea.", 0, "Correcta."],
+   ["As soon as I'll finish, I'll call you.", 1, "As soon as I finish, I'll call you."],
+   ["Do you know when the next train will leave?", 0, "Correcta: pregunta indirecta."],
+   ["After you've read the letter, burn it.", 0, "Correcta."]]}
+ ],
+ "historia": {
+  "titulo": "As soon as we find the wind",
+  "epoca": "Edad Moderna",
+  "ficha": "mod2-14",
+  "texto": [
+   "In 1565 the Spanish had reached the Philippines, but they had a terrible problem: nobody knew how to sail back to Mexico. Every ship that had tried to cross the Pacific eastwards had failed, beaten by contrary winds. Andrés de Urdaneta, an Augustinian friar who had been an experienced sailor before he became a priest, believed he knew the answer. The winds that blew from the east near the equator would not change, he thought, but further north there would be winds that blew towards America.",
+   "Imagine him on board the galleon San Pedro, in Cebu, on 1 June 1565, explaining the plan to the young captain, Felipe de Salcedo. «As soon as we leave the islands, we will sail north-east. We won't turn east until we reach the latitude of Japan, or even further north. When we find the westerly winds, they will carry us across the ocean. We will keep sailing east until we see the coast of America. Then we will follow the coast south until we reach Acapulco.»",
+   "It was a long and terrible voyage. The galleon climbed north to almost forty degrees, found the wind, and crossed the ocean. Food and water ran short, and several men died of scurvy. On 18 September the lookouts finally saw land, the coast of California. On 8 October 1565, after 129 days at sea, the San Pedro entered the port of Acapulco.",
+   "Urdaneta's route, the tornaviaje, would be used for 250 years. Every year, as soon as the galleon arrived in Acapulco, merchants would rush to buy its silks and porcelain. And when it went back to Manila, it would carry Mexican silver. The Pacific had become a road."
+  ],
+  "preguntas": [
+   ["What was the problem in 1565?", ["Nobody knew how to sail back to Mexico", "Nobody knew where the Philippines were", "The galleons were too small"], 0],
+   ["Where did Urdaneta plan to find the right wind?", ["Further north, near the latitude of Japan", "Near the equator", "In the Indian Ocean"], 0],
+   ["How long did the voyage last?", ["129 days", "Two weeks", "Two years"], 0]
+  ]
+ },
+ "escritura": {"tarea": "Día 3: escribe las instrucciones para alguien que va a cuidar tu casa (o tu mascota) una semana. Usa al menos seis frases con when, as soon as, until, before, after y once, con el verbo en presente. Léelo en voz alta.", "ejemplo": "When you arrive, open the windows. As soon as the cat sees you, it will ask for food. Don't give it more until it finishes its bowl. Before you leave, check the gas..."}
+}
