@@ -1,0 +1,59 @@
+{
+ "id": "this-that",
+ "nivel": "A1",
+ "titulo": "This, that, these, those",
+ "sub": "this T-shirt · those factories",
+ "intro": "Los demostrativos señalan cosas. El inglés tiene solo dos distancias, no tres como el castellano: <b>this / these</b> para lo que está cerca («este, esta, estos, estas») y <b>that / those</b> para lo que está lejos («ese» y «aquel», sus femeninos y sus plurales). Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {"h": "Cerca y lejos, singular y plural",
+   "html": "<div class=\"tabla\"><table><tr><th></th><th>Singular</th><th>Plural</th></tr><tr><td>Cerca</td><td><b>this</b> (este, esta)</td><td><b>these</b> (estos, estas)</td></tr><tr><td>Lejos</td><td><b>that</b> (ese, aquel…)</td><td><b>those</b> (esos, aquellos…)</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">This</b> T-shirt is from Bangladesh.</span></li><li><span class=\"en\"><b class=\"v\">These</b> shoes are new.</span></li><li><span class=\"en\">Look at <b class=\"v\">that</b> building!</span></li><li><span class=\"en\"><b class=\"v\">Those</b> mountains are the Pyrenees.</span></li></ul><p>No cambian con masculino o femenino: <i>this man, this woman</i>.</p>"},
+  {"h": "Pronunciación: this / these",
+   "html": "<p>Ojo con la vocal: <b>this</b> tiene una «i» corta, y <b>these</b>, una «i» larga. Si las pronuncias igual, no se sabe si hablas de uno o de varios:</p><ul class=\"ej\" data-voz><li><span class=\"en\">this · these · this book · these books</span></li></ul>"},
+  {"h": "Solos, sin nombre detrás",
+   "html": "<p>También se usan solos, como pronombres:</p><ul class=\"ej\" data-voz><li><span class=\"en\">What's <b class=\"v\">this</b>?</span> <span class=\"es\">¿Qué es esto?</span></li><li><span class=\"en\">I don't like <b class=\"v\">that</b>.</span> <span class=\"es\">No me gusta eso.</span></li><li><span class=\"en\"><b class=\"v\">This</b> is my friend Ana.</span> <span class=\"es\">Para presentar a alguien.</span></li><li><span class=\"en\">Hello, <b class=\"v\">this</b> is Carlos.</span> <span class=\"es\">Al teléfono: «soy Carlos».</span></li></ul><p>Con <i>one / ones</i> evitamos repetir el nombre: <i>I like this jacket, but I prefer <b>that one</b>.</i></p>"},
+  {"h": "En el tiempo",
+   "html": "<p><b>This</b> también se usa para el tiempo presente o próximo, y <b>that</b> para un momento pasado o lejano:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">this</b> morning · <b class=\"v\">this</b> week · <b class=\"v\">this</b> year</span> <span class=\"es\">esta mañana, esta semana…</span></li><li><span class=\"en\">In 1990 I lived in Paris. <b class=\"v\">In those days</b> I was a student.</span> <span class=\"es\">En aquella época.</span></li><li><span class=\"en\"><b class=\"v\">That</b> day was the best day of my life.</span></li></ul>"}
+ ],
+ "cuidado": [
+  ["This shoes are new.", "These shoes are new.", "Plural cerca: <i>these</i>."],
+  ["Those car is mine.", "That car is mine.", "Singular lejos: <i>that</i>."],
+  ["I like this ones.", "I like these ones. / I like these.", "Plural: <i>these</i>."],
+  ["This morning I go to work. (hablando de ayer)", "That morning I went to work.", "Un momento pasado: <i>that</i>."]
+ ],
+ "ejercicios": [
+  {"t": "1. This, that, these o those", "i": "Mira si es cerca o lejos, uno o varios.", "tipo": "elige", "it": [
+   ["(en tu mano) ___ phone is new.", ["This", "That", "These"], 0],
+   ["(al otro lado de la calle) Look at ___ houses!", ["those", "these", "that"], 0],
+   ["(en tus pies) ___ shoes are comfortable.", ["These", "Those", "This"], 0],
+   ["(en el cielo) What's ___ light?", ["that", "these", "those"], 0],
+   ["(al teléfono) Hello, ___ is Marta.", ["this", "these", "those"], 0],
+   ["In the 1980s… In ___ days we didn't have mobile phones.", ["those", "these", "this"], 0]]},
+  {"t": "2. Pon en plural", "i": "Escribe la frase en plural (solo la palabra que falta).", "tipo": "escribe", "it": [
+   ["this book → ___ books", ["these"]],
+   ["that city → ___ cities", ["those"]],
+   ["this child → these ___", ["children"]],
+   ["that woman → those ___", ["women"]]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["These are my friends, Luis and Pablo.", 0, "Correcta."],
+   ["This flowers are beautiful.", 1, "These flowers are beautiful."],
+   ["I don't want this one, I want that one.", 0, "Correcta."],
+   ["Those mountain is very high.", 1, "That mountain is very high."]]}
+ ],
+ "historia": {
+  "titulo": "The journey of this T-shirt",
+  "epoca": "Actualidad",
+  "ficha": "con5-0",
+  "texto": [
+   "Look at this label. This T-shirt says «Made in Bangladesh». Bangladesh is a country in Asia, more than eight thousand kilometres from Spain. How does a T-shirt travel so far?",
+   "The cotton for this T-shirt probably comes from India or the United States. In a factory in Bangladesh, workers cut it and sew it. Many of these workers are young women. They work long hours, and their salaries are low. After China, Bangladesh is one of the biggest exporters of clothes in the world.",
+   "Then the T-shirts go into big metal boxes, called containers, and those containers go on enormous ships. The ships cross the Indian Ocean, go through the Suez Canal and arrive in Europe a few weeks later.",
+   "This is globalisation: things, money and people moving around the world. It makes clothes cheap for us, and it gives jobs to millions of people in poor countries. But it also has a cost. So next time you buy a T-shirt, look at the label and think about that long journey."
+  ],
+  "preguntas": [
+   ["Where was this T-shirt made?", ["In Bangladesh", "In Spain", "In the United States"], 0],
+   ["Who are many of the workers?", ["Young women", "Old men", "Children from Spain"], 0],
+   ["How do the T-shirts travel to Europe?", ["In containers on enormous ships", "By plane", "By train"], 0]
+  ]
+ },
+ "escritura": {"tarea": "Día 3: mira cinco cosas de tu casa (ropa, aparatos, muebles) y escribe de dónde son y cómo son, usando this, that, these y those según estén cerca o lejos. Léelo en voz alta.", "ejemplo": "This phone is from China. These jeans are from Morocco. That lamp over there is very old; it was my grandmother's. Those books on the shelf..."}
+}

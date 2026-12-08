@@ -6432,27 +6432,27 @@
    "t": "El presente continuo: lo que pasa ahora",
    "r": "the doctor is waiting"
   },
-  "articulos": {
+  "articulos": {"u": "2030-01-01", 
    "n": "easy",
    "t": "Artículos: a, an, the y sin artículo",
    "r": "a doctor, an idea, the King, people"
   },
-  "plurales": {
+  "plurales": {"u": "2030-01-01", 
    "n": "easy",
    "t": "Plurales y plurales irregulares",
    "r": "children, people, men, women"
   },
-  "pronombres": {
+  "pronombres": {"u": "2030-01-01", 
    "n": "easy",
    "t": "Pronombres y posesivos",
    "r": "he / him / his; they / them / their"
   },
-  "this-that": {
+  "this-that": {"u": "2030-01-01", 
    "n": "easy",
    "t": "This, that, these, those",
    "r": "this ship, those children"
   },
-  "genitivo": {
+  "genitivo": {"u": "2030-01-01", 
    "n": "easy",
    "t": "El genitivo 's",
    "r": "Jenner's discovery, the King's ship"
@@ -6479,7 +6479,7 @@
    "r": "they were sailing when…",
    "ex": "Cuenta lo que estaba pasando en un momento del pasado: <b>was / were + -ing</b>. <i>The girl was playing in the cave</i> (estaba jugando). Muchas veces va junto a otra acción corta en pasado simple que la interrumpe: <i>while she was playing, she saw the bisons</i>."
   },
-  "there-was": {
+  "there-was": {"u": "2030-01-01", 
    "n": "easy",
    "t": "There is / there was (hay, había)",
    "r": "there were twenty-two children",

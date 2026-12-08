@@ -1,0 +1,45 @@
+{
+ "id": "repaso-a1-2",
+ "nivel": "A1",
+ "titulo": "Repaso: personas y cosas",
+ "sub": "artículos, plurales, pronombres, this / that, 's, there is",
+ "intro": "Fin del segundo bloque. Esta unidad no trae teoría nueva: junta lo esencial de las seis anteriores, que son las piezas para nombrar personas y cosas, y te pone a prueba con ejercicios mezclados. Si fallas algo, vuelve a la unidad de ese tema.",
+ "apartados": [
+  {"h": "Las piezas del bloque",
+   "html": "<div class=\"tabla\"><table><tr><th>Pieza</th><th>Recuerda</th><th>Ejemplo</th></tr><tr><td>a / an / the</td><td>Sin artículo para hablar en general</td><td><i>I like dogs. The dog in the garden is mine.</i></td></tr><tr><td>Plurales</td><td>-s, -es, -ies e irregulares</td><td><i>cities, children, people</i></td></tr><tr><td>Pronombres</td><td>I / me / my / mine; his ≠ her</td><td><i>Ana and her brother</i></td></tr><tr><td>this / that</td><td>Cerca / lejos; these / those en plural</td><td><i>these shoes, that house</i></td></tr><tr><td>'s</td><td>De personas: dueño + 's</td><td><i>my sister's car</i></td></tr><tr><td>there is / are</td><td>«Hay»; there was / were, «había»</td><td><i>There were many people.</i></td></tr></table></div>"},
+  {"h": "Las cinco trampas del bloque",
+   "html": "<ul><li>Profesiones con artículo: <i>She's <b>a</b> doctor.</i></li><li>Hablar en general, sin artículo: <i>Life is short. I love music.</i></li><li><i>People</i> es plural: <i>people <b>are</b></i>.</li><li>«Su» de ella es <i>her</i>; de él, <i>his</i>; de una cosa, <i>its</i>.</li><li>«Hay» no es <i>have</i>: <i>there is / there are</i>.</li></ul>"}
+ ],
+ "cuidado": [
+  ["My sister is nurse.", "My sister is a nurse.", "Profesión: <i>a</i>."],
+  ["The people is friendly.", "People are friendly.", "<i>People</i> es plural y, en general, sin artículo."],
+  ["Carmen and his husband.", "Carmen and her husband.", "Dueña femenina: <i>her</i>."],
+  ["In my town have a castle.", "In my town there is a castle.", "«Hay»: <i>there is</i>."]
+ ],
+ "ejercicios": [
+  {"t": "1. Elige la opción correcta", "i": "Mezclamos todo el bloque.", "tipo": "elige", "it": [
+   ["He's ___ architect.", ["an", "a", "the"], 0],
+   ["I don't like ___ coffee.", ["—", "the", "a"], 0],
+   ["The ___ are playing in the park.", ["children", "childs", "childrens"], 0],
+   ["Elena lives with ___ grandmother.", ["her", "his", "she"], 0],
+   ["___ shoes are too small for me.", ["These", "This", "That"], 0],
+   ["This is my ___ car.", ["brother's", "brother", "brothers"], 0],
+   ["___ a lot of tourists in summer.", ["There are", "There is", "Have"], 0],
+   ["Is this phone ___?", ["yours", "your", "you"], 0],
+   ["There ___ a cinema here in 1990.", ["was", "were", "are"], 0],
+   ["Can you help ___?", ["us", "we", "our"], 0]]},
+  {"t": "2. Completa", "i": "Escribe la palabra que falta.", "tipo": "escribe", "it": [
+   ["two ___ (woman)", ["women"]],
+   ["my ___ (parents) house", ["parents'"]],
+   ["___ (hay) any questions?", ["are there"]],
+   ["The cat is eating ___ food. (su)", ["its"]],
+   ["three ___ (box)", ["boxes"]]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["The life is beautiful.", 1, "Life is beautiful."],
+   ["Those mountains are the Pyrenees.", 0, "Correcta."],
+   ["The news are good.", 1, "The news is good."],
+   ["This is my friends' house.", 0, "Correcta (la casa de mis amigos)."],
+   ["There were two thousand people at the match.", 0, "Correcta."]]}
+ ],
+ "escritura": {"tarea": "Día 3: escribe 10 frases para presentar a tu familia y tu casa a un amigo extranjero: quién es quién (genitivo y posesivos), qué hacen (profesiones con a / an), qué hay en tu casa (there is / are) y qué te gusta en general (sin artículo). Léelo en voz alta.", "ejemplo": "This is my family. My wife is a teacher and my son is an engineer. My son's girlfriend is from Italy. In our flat there are three bedrooms. We love books and music..."}
+}

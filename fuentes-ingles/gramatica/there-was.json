@@ -1,0 +1,241 @@
+{
+ "id": "there-was",
+ "nivel": "A1",
+ "titulo": "There is / there was (hay, había)",
+ "sub": "there is a cave · there were many bones",
+ "intro": "Para decir que algo existe en un lugar, el castellano usa «hay» y «había», que no cambian. El inglés usa <b>there is</b> con singular y <b>there are</b> con plural; y en pasado, <b>there was</b> y <b>there were</b>. Es una de las estructuras más útiles para describir un sitio. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "There is y there are: hay",
+   "html": "<div class=\"tabla\"><table><tr><th></th><th>Afirmativa</th><th>Negativa</th><th>Pregunta</th></tr><tr><td>Singular</td><td><b>There is</b> (there's) a park.</td><td>There <b>isn't</b> a park.</td><td><b>Is there</b> a park?</td></tr><tr><td>Plural</td><td><b>There are</b> two parks.</td><td>There <b>aren't</b> any parks.</td><td><b>Are there</b> any parks?</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">There's</b> a bank near my house.</span> <span class=\"es\">Hay un banco cerca de mi casa.</span></li><li><span class=\"en\"><b class=\"v\">There are</b> many museums in Madrid.</span></li><li><span class=\"en\"><b class=\"v\">Is there</b> a pharmacy near here? — Yes, <b class=\"v\">there is</b>.</span></li></ul>"
+  },
+  {
+   "h": "There was y there were: había, hubo",
+   "html": "<p>En pasado, igual: <b>was</b> con singular y <b>were</b> con plural:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">There was</b> a cave in the hill.</span> <span class=\"es\">Había una cueva en la colina.</span></li><li><span class=\"en\"><b class=\"v\">There were</b> thousands of bones.</span> <span class=\"es\">Había miles de huesos.</span></li><li><span class=\"en\"><b class=\"v\">There wasn't</b> any water.</span></li><li><span class=\"en\"><b class=\"v\">Were there</b> many people at the concert?</span></li></ul><p>«Hubo un accidente» también es <i>there was an accident</i>.</p>"
+  },
+  {
+   "h": "Some, any, a lot of, how many",
+   "html": "<p>Con <i>there are</i> se usan mucho estas palabras:</p><ul class=\"ej\" data-voz><li><span class=\"en\">There are <b class=\"v\">some</b> chairs in the garden.</span> <span class=\"es\">Afirmativa: <i>some</i>.</span></li><li><span class=\"en\">There aren't <b class=\"v\">any</b> shops in the village.</span> <span class=\"es\">Negativa: <i>any</i>.</span></li><li><span class=\"en\">Are there <b class=\"v\">any</b> questions?</span> <span class=\"es\">Pregunta: <i>any</i>.</span></li><li><span class=\"en\"><b class=\"v\">How many</b> people are there in your family?</span></li></ul>"
+  },
+  {
+   "h": "No lo confundas con it is",
+   "html": "<p><i>There is</i> dice que algo <b>existe</b>; <i>it is</i> dice cómo <b>es</b> algo que ya conocemos:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">There's</b> a restaurant in the square. <b class=\"v\">It's</b> very good.</span> <span class=\"es\">Hay un restaurante. Es muy bueno.</span></li></ul><div class=\"nota\">El error típico es traducir «hay» con <i>have</i> o con <i>it has</i>: <s>In my city have a cathedral</s> → <i>In my city <b>there is</b> a cathedral.</i></div>"
+  }
+ ],
+ "cuidado": [
+  [
+   "In my street have two shops.",
+   "In my street there are two shops.",
+   "«Hay»: <i>there is / there are</i>."
+  ],
+  [
+   "There is many people.",
+   "There are many people.",
+   "Plural: <i>there are</i>."
+  ],
+  [
+   "There was three caves.",
+   "There were three caves.",
+   "Plural en pasado: <i>there were</i>."
+  ],
+  [
+   "Is a bank near here?",
+   "Is there a bank near here?",
+   "La pregunta lleva <i>there</i>."
+  ],
+  [
+   "There aren't some shops.",
+   "There aren't any shops.",
+   "Negativa: <i>any</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Is, are, was o were",
+   "i": "Completa con there + verbo.",
+   "tipo": "elige",
+   "it": [
+    [
+     "There ___ a castle on the hill.",
+     [
+      "is",
+      "are",
+      "were"
+     ],
+     0
+    ],
+    [
+     "There ___ two cats in the garden.",
+     [
+      "are",
+      "is",
+      "was"
+     ],
+     0
+    ],
+    [
+     "In 1900, there ___ no cars in my village.",
+     [
+      "were",
+      "was",
+      "are"
+     ],
+     0
+    ],
+    [
+     "There ___ a big storm last night.",
+     [
+      "was",
+      "were",
+      "is"
+     ],
+     0
+    ],
+    [
+     "___ there any milk in the fridge?",
+     [
+      "Is",
+      "Are",
+      "Were"
+     ],
+     0
+    ],
+    [
+     "How many students ___ there in your class?",
+     [
+      "are",
+      "is",
+      "was"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe there is, there are, there was o there were.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "___ a good film on TV tonight.",
+     [
+      "there is",
+      "there's"
+     ]
+    ],
+    [
+     "___ many people at the party yesterday.",
+     [
+      "there were"
+     ]
+    ],
+    [
+     "___ three bedrooms in my flat.",
+     [
+      "there are"
+     ]
+    ],
+    [
+     "___ an earthquake in Lisbon in 1755.",
+     [
+      "there was"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "There are some apples on the table.",
+     0,
+     "Correcta."
+    ],
+    [
+     "In the museum have many paintings.",
+     1,
+     "In the museum there are many paintings."
+    ],
+    [
+     "Was there a lot of traffic?",
+     0,
+     "Correcta."
+    ],
+    [
+     "There was two hundred people.",
+     1,
+     "There were two hundred people."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: describe tu pueblo o tu barrio en 8 frases: qué hay ahora (there is / there are) y qué había cuando eras niño (there was / there were). Léelo en voz alta.",
+  "ejemplo": "In my neighbourhood there is a big park and there are two supermarkets. When I was a child, there wasn't a park; there was a field with horses..."
+ },
+ "historia": {
+  "titulo": "Atapuerca: The Trench That Changed History",
+  "epoca": "Prehistoria · historia de un descubrimiento",
+  "ficha": "des-atapuerca",
+  "lam": "img/laminas/des-atapuerca.webp",
+  "texto": [
+   "Atapuerca is a group of small hills near Burgos, in the north of Spain.",
+   "In 1896 there was a plan to build a railway through the hills.",
+   "The workers cut a deep trench in the rock, and they found caves full of earth.",
+   "The train soon stopped, but the trench stayed open.",
+   "In 1976 a young engineer found a human jaw among many bear bones.",
+   "In 1978 Emiliano Aguirre started to dig there with a small team of students.",
+   "There were thousands of bones in a deep pit, the Pit of the Bones.",
+   "In 1994 the team found human bones more than 780,000 years old.",
+   "At that time, they were the oldest humans ever found in Western Europe.",
+   "Today Atapuerca is a World Heritage Site, and every summer there are hundreds of people digging there."
+  ],
+  "audio": "audio/en-atapuerca-easy.mp3",
+  "s": 72,
+  "t": [
+   0.0,
+   7.74,
+   14.86,
+   22.4,
+   27.63,
+   36.07,
+   44.45,
+   50.03,
+   58.61,
+   64.44
+  ],
+  "voz": "Achird",
+  "acento": "British",
+  "preguntas": [
+   [
+    "What was the plan in 1896?",
+    [
+     "To build a railway through the hills",
+     "To build a museum",
+     "To dig for gold"
+    ],
+    0
+   ],
+   [
+    "What was in the Pit of the Bones?",
+    [
+     "Thousands of bones",
+     "A train",
+     "A small village"
+    ],
+    0
+   ],
+   [
+    "How old were the human bones found in 1994?",
+    [
+     "More than 780,000 years old",
+     "About 100 years old",
+     "About 7,800 years old"
+    ],
+    0
+   ]
+  ]
+ }
+}
