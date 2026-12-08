@@ -6496,12 +6496,12 @@
    "t": "Can y could: poder",
    "r": "the vaccine could not travel"
   },
-  "must-have-to": {
+  "must-have-to": {"u": "2030-01-01", 
    "n": "easy",
    "t": "Must y have to: obligación",
    "r": "they had to keep it alive"
   },
-  "futuro-will-going": {
+  "futuro-will-going": {"u": "2030-01-01", 
    "n": "easy",
    "t": "Will y going to para el futuro",
    "r": "it will work / they are going to sail"
@@ -6600,7 +6600,7 @@
    "t": "El verbo to be en presente",
    "r": "he is a doctor, they are children"
   },
-  "presente-perfecto": {
+  "presente-perfecto": {"u": "2030-01-01", 
    "n": "medium",
    "t": "El presente perfecto (have + participio)",
    "r": "has changed, have found"

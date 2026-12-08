@@ -1,0 +1,157 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><title>Just, already, yet y still</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<style>
+/* Layout: página de libro de gramática — explicación a la izquierda, ejercicios a la derecha (apilado en móvil) */
+:root{
+ --bg:#f6f3ec; --papel:#fffdf8; --tinta:#1f2a37; --suave:#5b6573; --linea:#e2dccd;
+ --acento:#1d6b72; --acento-s:#e3f0ef; --oro:#a5781b; --ok:#2f7d46; --ok-s:#e4f2e7; --mal:#b2412f; --mal-s:#f8e6e2;
+ --f-tit:"Fredoka",system-ui,sans-serif; --f-txt:"Nunito",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+ --bg:#141a21; --papel:#1b232c; --tinta:#e8e4da; --suave:#a3acb7; --linea:#2f3a46;
+ --acento:#5fb7bd; --acento-s:#1f3437; --oro:#d9ae55; --ok:#6cc487; --ok-s:#1d3324; --mal:#ee8a76; --mal-s:#3a221d; color-scheme:dark}}
+:root[data-theme="dark"]{
+ --bg:#141a21; --papel:#1b232c; --tinta:#e8e4da; --suave:#a3acb7; --linea:#2f3a46;
+ --acento:#5fb7bd; --acento-s:#1f3437; --oro:#d9ae55; --ok:#6cc487; --ok-s:#1d3324; --mal:#ee8a76; --mal-s:#3a221d; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--tinta);font:16px/1.6 var(--f-txt);padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.cab{max-width:1180px;margin:0 auto 18px}
+.cab .eti{font:600 12px var(--f-tit);letter-spacing:.14em;text-transform:uppercase;color:var(--acento)}
+.cab h1{font:600 clamp(26px,4vw,38px)/1.15 var(--f-tit);margin:4px 0 6px;text-wrap:balance}
+.cab p{margin:0;color:var(--suave);max-width:70ch}
+.libro{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:start}
+@media(max-width:900px){.libro{grid-template-columns:1fr}}
+.pag{background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:22px clamp(16px,3vw,30px);min-width:0}
+.pag>h2{font:600 15px var(--f-tit);letter-spacing:.12em;text-transform:uppercase;color:var(--oro);margin:0 0 6px}
+.ap{display:grid;grid-template-columns:34px 1fr;gap:4px 12px;padding:16px 0;border-top:1px solid var(--linea)}
+.ap:first-of-type{border-top:0}
+.ap .l{font:600 22px/1.1 var(--f-tit);color:var(--acento)}
+.ap>div{min-width:0}
+.ap h3{font:600 18px/1.3 var(--f-tit);margin:0 0 6px}
+.ap p{margin:0 0 8px}
+ul.ej{list-style:none;padding:0;margin:6px 0 10px;display:grid;gap:4px}
+ul.ej li{display:flex;gap:8px;align-items:baseline}
+ul.ej li .en{font-style:italic}
+ul.ej li .es{color:var(--suave);font-size:14px}
+.oir{flex:none;border:0;background:var(--acento-s);color:var(--acento);width:26px;height:26px;border-radius:50%;cursor:pointer;font-size:12px;line-height:26px;padding:0}
+.oir:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
+b.v{color:var(--acento)}
+.tabla{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;font-size:15px;width:100%;min-width:420px}
+th,td{border:1px solid var(--linea);padding:6px 9px;text-align:left;vertical-align:top}
+th{background:var(--acento-s);font-weight:700}
+.nota{background:var(--acento-s);border-radius:6px;padding:10px 12px;margin:8px 0;font-size:15px}
+.cuidado{margin-top:6px;border:1.5px solid var(--mal);border-radius:6px;padding:14px 16px}
+.cuidado h3{font:600 18px var(--f-tit);color:var(--mal);margin:0 0 8px}
+.cuidado ol{margin:0;padding-left:20px;display:grid;gap:8px}
+.cuidado s{color:var(--mal)}
+.cuidado .bien{color:var(--ok);font-weight:700}
+/* ejercicios */
+.ex{padding:16px 0;border-top:1px solid var(--linea)}
+.ex:first-of-type{border-top:0;padding-top:4px}
+.ex h3{font:600 18px/1.3 var(--f-tit);margin:0 0 4px}
+.ex .ins{color:var(--suave);font-size:15px;margin:0 0 10px}
+.it{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;padding:5px 0}
+.it .n{font:600 14px var(--f-tit);color:var(--suave);width:20px;flex:none}
+.it .fr{flex:1;min-width:0}
+.op{display:inline-flex;gap:6px;flex-wrap:wrap;margin:4px 0 0}
+.op button{font:inherit;font-size:15px;border:1px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:16px;padding:3px 12px;cursor:pointer}
+.op button.si{background:var(--ok-s);border-color:var(--ok);color:var(--ok)}
+.op button.no{background:var(--mal-s);border-color:var(--mal);color:var(--mal)}
+input.h{font:inherit;font-size:15px;border:0;border-bottom:1.5px solid var(--suave);background:transparent;color:var(--tinta);padding:0 4px;width:10em;max-width:100%}
+input.h.ancho{width:14em}
+input.h.si{border-color:var(--ok);color:var(--ok);font-weight:700}
+input.h.no{border-color:var(--mal);color:var(--mal)}
+.sol{display:block;font-size:14px;color:var(--ok);margin-top:2px}
+.pie-ex{display:flex;gap:10px;align-items:center;margin-top:10px;flex-wrap:wrap}
+.btn{font:600 14px var(--f-tit);border:0;border-radius:18px;padding:7px 16px;cursor:pointer;background:var(--acento);color:var(--papel)}
+.btn.sec{background:transparent;color:var(--acento);border:1.5px solid var(--acento)}
+.res{font:600 15px var(--f-tit);color:var(--suave)}
+.marca{font:600 13px var(--f-tit);margin-left:4px}
+.total{margin-top:14px;padding:12px 14px;border-radius:6px;background:var(--acento-s);font:600 16px var(--f-tit);font-variant-numeric:tabular-nums}
+.fin{max-width:1180px;margin:18px auto 0;color:var(--suave);font-size:14px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.hist{grid-column:1/-1}.hist .hp{max-width:70ch;font-size:17px}.hist img{max-height:340px;object-fit:cover}.hop{display:inline-flex;gap:6px;flex-wrap:wrap;margin:4px 0 0}.hop button{font:inherit;font-size:15px;border:1px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:16px;padding:3px 12px;cursor:pointer}.hop button.si{background:var(--ok-s);border-color:var(--ok);color:var(--ok)}.hop button.no{background:var(--mal-s);border-color:var(--mal);color:var(--mal)}</style></head><body><p style="max-width:1180px;margin:0 auto 10px"><a href="../../../#/ingles/gramatica" style="color:var(--acento);font-weight:700;text-decoration:none">‹ Clases de gramática</a></p>
+
+<header class="cab">
+ <div class="eti">Inglés con historia · Gramática · Nivel A2 · Plataforma · Unidad 35</div>
+ <h1>Just, already, yet y still <span style="font-weight:500;color:var(--suave)">(It has just opened · Have you finished yet?)</span></h1>
+ <p>Cuatro palabras pequeñas que acompañan mucho al presente perfecto y que en castellano se dicen con «acabar de», «ya», «todavía» y «aún». Lo difícil es su <b>posición</b> en la frase y saber cuál va en preguntas y negativas. Pulsa ▶ para oír cada ejemplo.</p>
+</header>
+
+<main class="libro">
+<section class="pag hist" aria-label="Historia"><h2>Historia · Edad Contemporánea</h2><img src="../../../img/laminas/con2-2.webp" alt="" style="width:100%;border-radius:6px;margin:6px 0 10px"><h3 style="font:600 22px var(--f-tit);margin:0 0 8px">The canal has just opened</h3><p class="hp"><span class="hf">Panama, 15 August 1914.</span> <span class="hf">Imagine a reporter writing this news. «A steamship called the Ancon has just crossed from the Atlantic to the Pacific Ocean through the new Panama Canal.</span> <span class="hf">Ships no longer need to sail around South America.</span> <span class="hf">The journey from New York to San Francisco has just become thousands of kilometres shorter.»</span></p><p class="hp"><span class="hf">«This canal has a long and sad story.</span> <span class="hf">The French started to dig it in 1881, but they failed.</span> <span class="hf">Thousands of workers died of yellow fever and malaria.</span> <span class="hf">The United States took over the work in 1904.</span> <span class="hf">Doctors have already destroyed most of the mosquitoes that carried those diseases, and the workers have finished the giant locks that lift the ships over the mountains.»</span></p><p class="hp"><span class="hf">«Has the world noticed?</span> <span class="hf">Not yet.</span> <span class="hf">Nobody is celebrating today.</span> <span class="hf">The great opening party hasn&#x27;t happened yet, because two weeks ago a terrible war started in Europe, and the newspapers are full of it.»</span></p><p class="hp"><span class="hf">More than a hundred years later, the Panama Canal is still one of the most important waterways in the world.</span> <span class="hf">Every year, thousands of ships still pass through it, carrying goods between the two oceans.</span></p><div class="pie-ex"><button type="button" class="btn sec" id="oirH">▶ Escuchar la historia</button><a class="btn sec" style="text-decoration:none" href="../../../#/f/con2-2">Leer más en castellano ›</a></div><h3 style="font:600 17px var(--f-tit);margin:16px 0 4px">Comprueba que lo has entendido</h3><div id="hq"></div></section><script>(function(){const Q=[["What has the Ancon just done?", ["It has crossed from the Atlantic to the Pacific", "It has sunk in the canal", "It has arrived in Europe"], 0], ["Why did the French fail?", ["Thousands of workers died of diseases", "They didn't have money", "The Americans stopped them"], 0], ["Why is nobody celebrating?", ["A war has started in Europe", "The canal is closed", "It is raining"], 0]];const c=document.getElementById("hq");c.innerHTML=Q.map((q,i)=>`<div class="it"><span class="n">${i+1}</span><div class="fr">${q[0]}<br><span class="hop">${q[1].map((o,j)=>`<button type="button" data-hq="${i}" data-o="${j}">${o}</button>`).join("")}</span></div></div>`).join("");c.querySelectorAll("button").forEach(b=>b.onclick=()=>{b.parentNode.querySelectorAll("button").forEach(z=>z.className="");b.className=(+b.dataset.o===Q[+b.dataset.hq][2])?"si":"no"});document.getElementById("oirH").onclick=()=>{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance([...document.querySelectorAll(".hp")].map(p=>p.textContent).join(" "));u.lang="en-GB";u.rate=.9;speechSynthesis.speak(u)}catch(e){}}})()</script>
+<section class="pag" aria-label="Explicación">
+ <h2>Explicación</h2>
+
+ <div class="ap"><span class="l">A</span><div>
+  <h3>Just: acabar de</h3>
+  <p><b>Just</b> va entre <i>have</i> y el participio, y significa que algo ha pasado hace muy poco:</p><ul class="ej" data-voz><li><span class="en">The train <b class="v">has just</b> left.</span> <span class="es">El tren acaba de salir.</span></li><li><span class="en">I<b class="v">'ve just</b> had lunch.</span> <span class="es">Acabo de comer.</span></li><li><span class="en">She<b class="v">'s just</b> called.</span></li></ul><div class="nota">«Acabo de…» no se dice <s>I finish of…</s>: se dice <i>I've <b>just</b>…</i>.</div>
+ </div></div>
+
+ <div class="ap"><span class="l">B</span><div>
+  <h3>Already: ya (antes de lo esperado)</h3>
+  <p><b>Already</b> va también entre <i>have</i> y el participio, en frases afirmativas:</p><ul class="ej" data-voz><li><span class="en">I<b class="v">'ve already</b> seen this film.</span> <span class="es">Ya he visto esta película.</span></li><li><span class="en">They<b class="v">'ve already</b> finished. That was quick!</span></li></ul><p>En preguntas expresa sorpresa: <i>Have you <b>already</b> finished?</i> (¿Ya has terminado? ¡Qué rápido!)</p>
+ </div></div>
+
+ <div class="ap"><span class="l">C</span><div>
+  <h3>Yet: ya (en preguntas) y todavía (en negativas)</h3>
+  <p><b>Yet</b> va al <b>final</b> de la frase, solo en preguntas y negativas:</p><ul class="ej" data-voz><li><span class="en">Have you finished <b class="v">yet</b>?</span> <span class="es">¿Has terminado ya?</span></li><li><span class="en">I haven't finished <b class="v">yet</b>.</span> <span class="es">Todavía no he terminado.</span></li><li><span class="en">Has the bus arrived <b class="v">yet</b>? — No, not <b class="v">yet</b>.</span></li></ul><p>Fíjate: en castellano «ya» sirve para las dos cosas; en inglés, <i>already</i> en afirmativas y <i>yet</i> en preguntas normales.</p>
+ </div></div>
+
+ <div class="ap"><span class="l">D</span><div>
+  <h3>Still: todavía (sigue igual)</h3>
+  <p><b>Still</b> dice que algo continúa, que no ha cambiado. Va delante del verbo principal (pero detrás de <i>be</i>) y se usa con muchos tiempos:</p><ul class="ej" data-voz><li><span class="en">I <b class="v">still</b> live with my parents.</span> <span class="es">Todavía vivo con mis padres.</span></li><li><span class="en">It's <b class="v">still</b> raining.</span></li><li><span class="en">She <b class="v">still</b> hasn't called.</span> <span class="es">Sigue sin llamar (y me impaciento).</span></li></ul><p>Compara: <i>She hasn't called <b>yet</b></i> (aún no ha llamado, neutro) y <i>She <b>still</b> hasn't called</i> (sigue sin llamar, con más impaciencia).</p>
+ </div></div>
+
+ <div class="cuidado">
+  <h3>¡Cuidado! Errores típicos de hispanohablantes</h3>
+  <ol>
+   <li><s>I have finished yet.</s> → <span class="bien">I have already finished.</span> En afirmativa, <i>already</i>.</li>
+   <li><s>Have you yet finished?</s> → <span class="bien">Have you finished yet?</span> <i>Yet</i> al final.</li>
+   <li><s>I just have arrived.</s> → <span class="bien">I have just arrived.</span> <i>Just</i> entre <i>have</i> y el participio.</li>
+   <li><s>I finish of eating.</s> → <span class="bien">I&#x27;ve just eaten.</span> «Acabar de»: <i>have just</i>.</li>
+   <li><s>I live still in Madrid.</s> → <span class="bien">I still live in Madrid.</span> <i>Still</i> delante del verbo.</li>
+  </ol>
+ </div>
+</section>
+
+<section class="pag" aria-label="Ejercicios" id="ejercicios">
+ <h2>Ejercicios</h2>
+ <div id="exs"></div>
+ <div class="total" id="total">Llevas 0 de 14 respuestas correctas.</div>
+</section>
+<section class="pag" aria-label="Escribe y habla"><h2>Día 3 · Escribe y habla</h2><p>Día 3: escribe una lista de 8 frases sobre las tareas de esta semana: lo que ya has hecho (already), lo que acabas de hacer (just), lo que todavía no has hecho (yet) y lo que sigue igual (still). Léelo en voz alta.</p><p style="color:var(--suave)"><b>Para empezar:</b> <i>I&#x27;ve already done the shopping. I&#x27;ve just called my mother. I haven&#x27;t cleaned the car yet. I still haven&#x27;t answered my brother&#x27;s email...</i></p><textarea rows="7" style="width:100%;box-sizing:border-box;font:inherit;padding:8px" placeholder="Write here…"></textarea></section>
+</main>
+<p class="fin">Los ejemplos suenan con la voz inglesa de tu navegador.</p>
+
+<script>
+const EX=[{"t": "1. Just, already, yet o still", "i": "Elige la palabra correcta.", "tipo": "elige", "it": [["Have you done your homework ___?", ["yet", "already", "just"], 0], ["I've ___ seen that film. Let's watch another.", ["already", "yet", "still"], 0], ["The plane has ___ landed. Look, the passengers are coming out.", ["just", "yet", "still"], 0], ["She hasn't replied ___.", ["yet", "already", "just"], 0], ["Is it ___ raining?", ["still", "yet", "already"], 0], ["We ___ haven't found a flat. It's so difficult!", ["still", "yet", "already"], 0]]}, {"t": "2. Ordena la frase", "i": "Escribe la palabra que va en el hueco.", "tipo": "escribe", "it": [["I have ___ (just) seen Marta. → I have ___ seen Marta.", ["just"]], ["Has the film started? (yet) → Has the film started ___?", ["yet"]], ["They have left. (already) → They have ___ left.", ["already"]], ["He works in the same bank. (still) → He ___ works in the same bank.", ["still"]]]}, {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [["I haven't decided yet.", 0, "Correcta."], ["Have you already eaten? That was fast!", 0, "Correcta."], ["She has yet arrived.", 1, "She has already arrived. / She hasn't arrived yet."], ["We have just finished dinner.", 0, "Correcta."]]}];
+const $=s=>document.querySelector(s),norm=s=>s.toLowerCase().replace(/[’`]/g,"'").replace(/[.?!,]/g,'').replace(/\s+/g,' ').trim();
+let bien={};const total=()=>{$('#total').textContent='Llevas '+Object.values(bien).filter(Boolean).length+' de 14 respuestas correctas.'};
+function hablar(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=.9;const v=speechSynthesis.getVoices().find(v=>/^en-GB/.test(v.lang))||speechSynthesis.getVoices().find(v=>/^en/.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
+document.querySelectorAll('[data-voz] li').forEach(li=>{const b=document.createElement('button');b.className='oir';b.textContent='▶';b.setAttribute('aria-label','Escuchar');const t=li.querySelector('.en').textContent;b.onclick=()=>hablar(t);li.prepend(b)});
+let h='';EX.forEach((e,ei)=>{h+=`<div class="ex"><h3>${e.t}</h3><p class="ins">${e.i}</p>`;
+ e.it.forEach((x,ii)=>{const id=ei+'-'+ii;h+=`<div class="it" id="it${id}"><span class="n">${ii+1}</span><div class="fr">`;
+  if(e.tipo==='elige'){h+=x[0].replace('___','<b>___</b>')+'<br><span class="op">'+x[1].map((o,oi)=>`<button type="button" data-id="${id}" data-o="${oi}">${o}</button>`).join('')+'</span>'}
+  else if(e.tipo==='escribe'){const largo=x[2]?' ancho':'';h+=x[0].replace(/___( [a-z']+){0,2} ___|___/,`<input class="h${largo}" id="in${id}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="respuesta">`).replace(/ \(([a-z]+)\)/,' <span class="es">($1)</span>')}
+  else{h+=`<i>${x[0]}</i><br><span class="op"><button type="button" data-id="${id}" data-o="0">Bien</button><button type="button" data-id="${id}" data-o="1">Mal</button></span>`}
+  h+=`<span class="sol" id="so${id}" hidden></span></div></div>`});
+ h+=e.tipo==='escribe'?`<div class="pie-ex"><button type="button" class="btn" data-comp="${ei}">Comprobar</button><button type="button" class="btn sec" data-ver="${ei}">Ver soluciones</button></div>`:'';h+='</div>'});
+$('#exs').innerHTML=h;
+document.querySelectorAll('.op button').forEach(b=>b.onclick=()=>{const [ei,ii]=b.dataset.id.split('-').map(Number),e=EX[ei],x=e.it[ii],ok=e.tipo==='elige'?x[2]:x[1],o=+b.dataset.o;
+ b.parentNode.querySelectorAll('button').forEach(z=>z.className='');const id=b.dataset.id;
+ if(o===ok){b.className='si';bien[id]=true}else{b.className='no';bien[id]=false}
+ if(e.tipo==='bienmal'){const s=$('#so'+id);s.hidden=false;s.textContent=(o===ok?'✓ ':'✗ ')+(x[1]?'Mal. Lo correcto: '+x[2]:'Bien: es correcta.')}
+ else if(o!==ok){const s=$('#so'+id);s.hidden=false;s.textContent='Es «'+x[1][ok]+'».'}else $('#so'+id).hidden=true;total()});
+function comp(ei,ver){EX[ei].it.forEach((x,ii)=>{const id=ei+'-'+ii,inp=$('#in'+id),v=norm(inp.value);
+ // en las frases con dos huecos el alumno escribe la parte central (p. ej. «have never read» o «did you visit»)
+ const ok=x[1].some(a=>{const n=norm(a);return v===n||v===n.replace(/^(have|has|did) you /,'$1 you ')});
+ if(ver){inp.value=x[1][0];inp.className=inp.className.replace(/ ?(si|no)/g,'')+' si';bien[id]=bien[id]||false;$('#so'+id).hidden=true;return}
+ if(!v){inp.className=inp.className.replace(/ ?(si|no)/g,'');return}
+ inp.className=inp.className.replace(/ ?(si|no)/g,'')+(ok?' si':' no');bien[id]=ok;const s=$('#so'+id);s.hidden=ok;if(!ok)s.textContent='Es «'+x[1][0]+'».'});total()}
+document.querySelectorAll('[data-comp]').forEach(b=>b.onclick=()=>comp(+b.dataset.comp,false));
+document.querySelectorAll('[data-ver]').forEach(b=>b.onclick=()=>comp(+b.dataset.ver,true));
+</script>
+</body></html>

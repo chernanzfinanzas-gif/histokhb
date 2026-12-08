@@ -1,0 +1,62 @@
+{
+ "id": "presente-perfecto",
+ "nivel": "A2",
+ "titulo": "El presente perfecto (have + participio)",
+ "sub": "I have visited Rome · Have you ever…?",
+ "intro": "El presente perfecto une el pasado con el presente. Habla de cosas que han pasado <b>alguna vez</b> en la vida, de cambios cuyo resultado vemos ahora y de situaciones que empezaron antes y siguen. Se parece al «he visitado» del castellano, pero no se usa igual: en inglés, si dices <b>cuándo</b>, ya no vale. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {"h": "La forma: have / has + participio",
+   "html": "<div class=\"tabla\"><table><tr><th></th><th>Afirmativa</th><th>Negativa</th><th>Pregunta</th></tr><tr><td>I / you / we / they</td><td>I<b>'ve visited</b></td><td>I <b>haven't visited</b></td><td><b>Have</b> you <b>visited</b>?</td></tr><tr><td>he / she / it</td><td>she<b>'s visited</b></td><td>she <b>hasn't visited</b></td><td><b>Has</b> she <b>visited</b>?</td></tr></table></div><p>El participio de los verbos regulares es igual que el pasado (<i>visited, worked</i>). Los irregulares tienen una tercera forma: <i>go → went → <b>gone</b>, see → saw → <b>seen</b>, be → was → <b>been</b>, eat → ate → <b>eaten</b>, write → wrote → <b>written</b></i>.</p><ul class=\"ej\" data-voz><li><span class=\"en\">I<b class=\"v\">'ve seen</b> that film three times.</span></li><li><span class=\"en\">She <b class=\"v\">has written</b> two books.</span></li></ul>"},
+  {"h": "Experiencias: ever y never",
+   "html": "<p>Para lo que ha pasado <b>alguna vez</b> en la vida, sin decir cuándo:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Have</b> you <b class=\"v\">ever been</b> to Japan?</span> <span class=\"es\">¿Has estado alguna vez en Japón?</span></li><li><span class=\"en\">I<b class=\"v\">'ve never eaten</b> octopus.</span></li><li><span class=\"en\">She<b class=\"v\">'s visited</b> twenty countries.</span></li></ul><div class=\"nota\"><b>Been</b> y <b>gone</b>: <i>She's <b>been</b> to Paris</i> (fue y volvió) frente a <i>She's <b>gone</b> to Paris</i> (se ha ido y está allí ahora).</div>"},
+  {"h": "Cambios con resultado ahora",
+   "html": "<p>Para un cambio que se nota en el presente:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I<b class=\"v\">'ve lost</b> my keys.</span> <span class=\"es\">(y ahora no las tengo)</span></li><li><span class=\"en\">The town <b class=\"v\">has changed</b> a lot.</span></li><li><span class=\"en\">Prices <b class=\"v\">have gone</b> up.</span></li></ul><p>Y con <i>for</i> y <i>since</i>, para algo que empezó en el pasado y sigue: <i>I<b>'ve lived</b> here since 2010.</i> (Lo verás a fondo en B1.)</p>"},
+  {"h": "Presente perfecto o pasado simple",
+   "html": "<p>La regla más importante: si dices <b>cuándo</b> (una fecha, <i>yesterday, last year, in 1990, ago</i>), se usa el <b>pasado simple</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I<b class=\"v\">'ve been</b> to Rome.</span> <span class=\"es\">Sin fecha: presente perfecto.</span></li><li><span class=\"en\">I <b class=\"v\">went</b> to Rome <b class=\"v\">in 2019</b>.</span> <span class=\"es\">Con fecha: pasado simple.</span></li><li><span class=\"en\">Have you seen the new film? — Yes, I <b class=\"v\">saw</b> it <b class=\"v\">last week</b>.</span></li></ul><p>En castellano decimos a menudo «esta mañana he ido…» o, en muchas zonas, «ayer he visto…»; en inglés, con <i>yesterday</i>, nunca: <s>I have seen him yesterday</s>.</p>"}
+ ],
+ "cuidado": [
+  ["I have seen him yesterday.", "I saw him yesterday.", "Con <i>yesterday</i>, pasado simple."],
+  ["Have you ever went to London?", "Have you ever been to London?", "Participio: <i>been</i>."],
+  ["She have finished.", "She has finished.", "He, she, it: <i>has</i>."],
+  ["I never have eaten sushi.", "I have never eaten sushi.", "<i>Never</i> entre <i>have</i> y el participio."],
+  ["He's been to Paris. He's there now.", "He's gone to Paris. He's there now.", "Si sigue allí: <i>gone</i>."]
+ ],
+ "ejercicios": [
+  {"t": "1. Escribe el participio", "i": "Regulares e irregulares.", "tipo": "escribe", "it": [
+   ["visit → I have ___", ["visited"]],
+   ["see → she has ___", ["seen"]],
+   ["go → they have ___", ["gone"]],
+   ["eat → we have ___", ["eaten"]],
+   ["write → he has ___", ["written"]],
+   ["be → I have ___", ["been"]]]},
+  {"t": "2. ¿Presente perfecto o pasado simple?", "i": "Fíjate si hay una fecha.", "tipo": "elige", "it": [
+   ["I ___ to Mexico twice.", ["have been", "went", "was"], 0],
+   ["We ___ to Mexico in 2018.", ["went", "have been", "have gone"], 0],
+   ["___ you ever ___ a camel?", ["Have … ridden", "Did … ride", "Have … rode"], 0],
+   ["She ___ her phone. She can't call you.", ["has lost", "lost yesterday", "loses"], 0],
+   ["They ___ married ten years ago.", ["got", "have got", "have been"], 0],
+   ["I ___ never ___ snow.", ["have … seen", "did … see", "have … saw"], 0]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["Have you ever eaten paella?", 0, "Correcta."],
+   ["I have bought this car in 2015.", 1, "I bought this car in 2015."],
+   ["My parents have gone to the beach. They're back on Sunday.", 0, "Correcta."],
+   ["She has wrote a letter.", 1, "She has written a letter."]]}
+ ],
+ "historia": {
+  "titulo": "Women have voted since…",
+  "epoca": "Edad Contemporánea",
+  "ficha": "con3-18",
+  "texto": [
+   "Today, in almost every country in the world, women can vote. But this is quite new. For most of history, only men chose their governments, and many people thought that this was normal.",
+   "The first country where women voted in national elections was New Zealand, in 1893. Thousands of women signed long petitions, and the Parliament finally said yes. Since then, women in almost every country have won the same right, but often after long fights.",
+   "In Britain, the suffragettes organised marches, broke windows and went to prison. British women got the vote in 1918, but only if they were over thirty; they have voted on equal terms with men since 1928. In Spain, Clara Campoamor defended women's vote in Parliament in 1931, and Spanish women first voted in 1933.",
+   "Some countries have changed very recently. Women in Saudi Arabia voted for the first time in local elections in 2015. Have you ever thought about it? Your grandmother or great-grandmother was probably born in a world where women couldn't vote."
+  ],
+  "preguntas": [
+   ["Which was the first country where women voted?", ["New Zealand", "Britain", "Spain"], 0],
+   ["Who defended women's vote in the Spanish Parliament?", ["Clara Campoamor", "A suffragette from London", "The King"], 0],
+   ["When did women in Saudi Arabia first vote?", ["In 2015", "In 1893", "In 1933"], 0]
+  ]
+ },
+ "escritura": {"tarea": "Día 3: escribe 8 frases sobre tus experiencias: lugares donde has estado, cosas que has hecho y cosas que no has hecho nunca. Añade dos frases en pasado simple con la fecha de alguna de ellas. Léelo en voz alta.", "ejemplo": "I've been to Italy three times. I've never been to Asia. I've eaten sushi, but I've never tried snails. I went to Rome in 2019 and I loved it..."}
+}
