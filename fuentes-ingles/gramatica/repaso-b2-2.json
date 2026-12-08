@@ -1,0 +1,48 @@
+{
+ "id": "repaso-b2-2",
+ "nivel": "B2",
+ "titulo": "Repaso: hipótesis y deseos",
+ "sub": "condicionales, unless / in case, wish, would rather",
+ "intro": "Fin del bloque. Todo lo de estas cinco unidades gira en torno a una idea: hablar de lo que <b>no es real</b>, de lo que podría haber sido o de lo que nos gustaría. Y casi siempre con el mismo truco: el verbo da un paso atrás en el tiempo. Esta unidad lo reúne y te pone a prueba con ejercicios mezclados.",
+ "apartados": [
+  {"h": "El paso atrás en el tiempo",
+   "html": "<div class=\"tabla\"><table><tr><th>Lo que expresas</th><th>Sobre el presente</th><th>Sobre el pasado</th></tr><tr><td>Hipótesis (if)</td><td>If I <b>had</b> time, I'd go.</td><td>If I <b>had had</b> time, I'd have gone.</td></tr><tr><td>Deseo (wish, if only)</td><td>I wish I <b>knew</b>.</td><td>I wish I <b>had known</b>.</td></tr><tr><td>Preferencia sobre otro</td><td>I'd rather you <b>stayed</b>.</td><td>I'd rather you <b>hadn't told</b> him.</td></tr><tr><td>Ya es hora</td><td>It's time we <b>left</b>.</td><td>—</td></tr></table></div>"},
+  {"h": "Mezclar pasado y presente",
+   "html": "<ul><li>Pasado → presente: <i>If I <b>had studied</b> law, I <b>would be</b> a lawyer now.</i></li><li>Presente → pasado: <i>If I <b>spoke</b> Italian, I <b>would have understood</b> him.</i></li></ul><p>Y recuerda las otras conjunciones: <i>unless</i> (= if not), <i>in case</i> (por si acaso), <i>as long as / provided that</i> (siempre que), todas con presente cuando hablan del futuro.</p>"},
+  {"h": "Las cinco trampas del bloque",
+   "html": "<ul><li>Nunca <i>would</i> en la parte del <i>if</i>: <i>If I <b>had</b> known</i>, no <s>if I would have known</s>.</li><li><i>Unless</i> ya es negativo: <i>unless you hurry</i>.</li><li><i>In case</i> + presente: <i>in case it rains</i>.</li><li><i>Wish</i> para lo irreal; <i>hope</i> para el futuro posible.</li><li><i>Would rather</i> y <i>had better</i>, sin <i>to</i>.</li></ul>"}
+ ],
+ "cuidado": [
+  ["If he would have come, we would have won.", "If he had come, we would have won.", "En la parte del <i>if</i>, <i>had</i>."],
+  ["I wish I know the answer.", "I wish I knew the answer.", "Presente irreal: pasado."],
+  ["Unless you don't call, I'll wait.", "Unless you call, I'll wait. / If you don't call, I'll wait.", "<i>Unless</i> no lleva otra negación."],
+  ["You'd better to hurry.", "You'd better hurry.", "Sin <i>to</i>."]
+ ],
+ "ejercicios": [
+  {"t": "1. Elige la forma correcta", "i": "Mezclamos todo el bloque.", "tipo": "elige", "it": [
+   ["If we had left earlier, we ___ the train.", ["would have caught", "would catch", "had caught"], 0],
+   ["If I had accepted that job, I ___ in New York now.", ["would live", "would have lived", "lived"], 0],
+   ["I'll take a book ___ the journey is boring.", ["in case", "unless", "otherwise"], 0],
+   ["We won't finish ___ we work faster.", ["unless", "in case", "as long as"], 0],
+   ["I wish I ___ to the concert last night.", ["had gone", "went", "would go"], 0],
+   ["I wish you ___ stop complaining!", ["would", "will", "had"], 0],
+   ["I'd rather ___ at home.", ["stay", "to stay", "staying"], 0],
+   ["It's time we ___ the truth.", ["told", "tell", "will tell"], 0],
+   ["You'd better ___ touch that.", ["not", "don't", "not to"], 0],
+   ["___ I known, I would have called you.", ["Had", "If", "Would"], 0]]},
+  {"t": "2. Completa", "i": "Escribe la forma correcta.", "tipo": "escribe", "it": [
+   ["If she ___ (not / miss) the bus, she wouldn't be late now.", ["hadn't missed", "had not missed"]],
+   ["I wish I ___ (can) play the piano.", ["could"]],
+   ["You can borrow it as long as you ___ (return) it tomorrow.", ["return"]],
+   ["I'd rather you ___ (not / tell) anyone.", ["didn't tell", "did not tell"]],
+   ["If only I ___ (listen) to my grandmother!", ["had listened", "'d listened"]]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["If I were you, I wouldn't sign it.", 0, "Correcta."],
+   ["I hope you will have a great time.", 0, "Correcta."],
+   ["Take a coat in case it will be cold.", 1, "Take a coat in case it's cold."],
+   ["If I had known you were ill, I would have visited you.", 0, "Correcta."],
+   ["It's time you go to bed.", 1, "It's time you went to bed."],
+   ["I wish I didn't eat so much yesterday.", 1, "I wish I hadn't eaten so much yesterday."]]}
+ ],
+ "escritura": {"tarea": "Día 3: escribe un texto de 150-180 palabras titulado «Si pudiera volver atrás». Cuenta una decisión importante de tu vida, qué habría pasado si hubieras elegido otra cosa (tercer condicional y mixtos), qué lamentas o no lamentas (wish, if only) y qué prefieres de tu vida actual (I'd rather). Léelo en voz alta.", "ejemplo": "If I could go back to 1990, I'm not sure I would change much. If I had accepted the job in Barcelona, I would probably live by the sea now, but I wouldn't have met..."}
+}

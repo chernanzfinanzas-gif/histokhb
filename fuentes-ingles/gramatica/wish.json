@@ -1,0 +1,59 @@
+{
+ "id": "wish",
+ "nivel": "B2",
+ "titulo": "Wish e if only",
+ "sub": "I wish I had known · If only it would stop",
+ "intro": "<b>Wish</b> e <b>if only</b> expresan deseos sobre cosas que no son como queremos: el presente que nos gustaría cambiar, el pasado que lamentamos o lo que nos molesta que otros hagan. El truco está en que el verbo que sigue va siempre «un paso atrás» en el tiempo. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {"h": "Deseos sobre el presente: wish + pasado",
+   "html": "<p>Para desear que el presente fuera distinto, <b>wish</b> + pasado simple (o continuo):</p><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">wish</b> I <b class=\"v\">had</b> more time.</span> <span class=\"es\">Ojalá tuviera más tiempo.</span></li><li><span class=\"en\">I <b class=\"v\">wish</b> I <b class=\"v\">spoke</b> Arabic.</span></li><li><span class=\"en\">She <b class=\"v\">wishes</b> she <b class=\"v\">were</b> taller.</span></li><li><span class=\"en\">I <b class=\"v\">wish</b> I <b class=\"v\">wasn't working</b> today.</span></li></ul><p>Con <i>be</i>, en registro cuidado se usa <b>were</b> para todas las personas: <i>I wish I were…, I wish it were…</i>. En el habla se oye también <i>was</i>.</p>"},
+  {"h": "Lamentos sobre el pasado: wish + had + participio",
+   "html": "<p>Para lamentar algo que pasó, o que no pasó, <b>wish</b> + past perfect:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">wish</b> I <b class=\"v\">had studied</b> harder.</span> <span class=\"es\">Ojalá hubiera estudiado más.</span></li><li><span class=\"en\">He <b class=\"v\">wishes</b> he <b class=\"v\">hadn't sold</b> the house.</span></li><li><span class=\"en\">Don't you <b class=\"v\">wish</b> you <b class=\"v\">had been</b> there?</span></li></ul>"},
+  {"h": "Quejas sobre los demás: wish + would",
+   "html": "<p><b>Wish</b> + <b>would</b> expresa irritación o deseo de que alguien (o algo) cambie su comportamiento:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">wish</b> you <b class=\"v\">would</b> stop interrupting me.</span> <span class=\"es\">A ver si dejas de interrumpirme.</span></li><li><span class=\"en\">I <b class=\"v\">wish</b> it <b class=\"v\">would</b> stop raining.</span></li></ul><p>No se usa con uno mismo: <s>I wish I would…</s>. Para uno mismo, <i>I wish I could…</i>: <i>I wish I <b>could</b> come with you.</i></p>"},
+  {"h": "If only: más fuerte",
+   "html": "<p><b>If only</b> funciona igual que <i>wish</i>, con los mismos tiempos, pero con más emoción, como «¡ojalá!» o «¡si al menos…!»:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">If only</b> I <b class=\"v\">knew</b> the answer!</span></li><li><span class=\"en\"><b class=\"v\">If only</b> we <b class=\"v\">had left</b> earlier!</span></li><li><span class=\"en\"><b class=\"v\">If only</b> he <b class=\"v\">would</b> listen!</span></li></ul><div class=\"nota\">Para deseos normales sobre el futuro no se usa <i>wish</i>, sino <b>hope</b>: <i>I <b>hope</b> you pass the exam</i> (espero que apruebes), no <s>I wish you pass</s>. <i>Wish</i> sí aparece en fórmulas fijas: <i>I wish you a happy birthday.</i></div>"}
+ ],
+ "cuidado": [
+  ["I wish I have more money.", "I wish I had more money.", "Presente: <i>wish</i> + pasado."],
+  ["I wish I didn't say that.", "I wish I hadn't said that.", "Pasado: <i>wish</i> + <i>had</i> + participio."],
+  ["I wish I would be taller.", "I wish I were taller.", "Con uno mismo, no <i>would</i>."],
+  ["I wish you pass the exam.", "I hope you pass the exam.", "Deseo para el futuro: <i>hope</i>."]
+ ],
+ "ejercicios": [
+  {"t": "1. Elige la forma correcta", "i": "¿Presente, pasado o queja?", "tipo": "elige", "it": [
+   ["I wish I ___ how to swim.", ["knew", "know", "had known"], 0],
+   ["I wish I ___ that email yesterday. It was a mistake.", ["hadn't sent", "didn't send", "wouldn't send"], 0],
+   ["I wish my neighbours ___ so much noise.", ["wouldn't make", "don't make", "hadn't made"], 0],
+   ["If only I ___ a car! I could drive you home.", ["had", "would have", "have"], 0],
+   ["I ___ you have a great holiday.", ["hope", "wish", "would"], 0],
+   ["I wish I ___ come to the party, but I'm working.", ["could", "would", "can"], 0]]},
+  {"t": "2. Completa", "i": "Escribe el verbo en la forma correcta.", "tipo": "escribe", "it": [
+   ["It's so cold. I wish it ___ (be) summer.", ["were", "was"]],
+   ["I failed. I wish I ___ (study) more.", ["had studied", "'d studied"]],
+   ["I wish you ___ (stop) shouting!", ["would stop"]],
+   ["If only we ___ (not / lose) the map!", ["hadn't lost", "had not lost"]]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["I wish I had listened to my parents.", 0, "Correcta."],
+   ["I wish I can speak Chinese.", 1, "I wish I could speak Chinese."],
+   ["She wishes she lived by the sea.", 0, "Correcta."],
+   ["I wish I would have a bigger house.", 1, "I wish I had a bigger house."]]}
+ ],
+ "historia": {
+  "titulo": "The last sigh",
+  "epoca": "Edad Media",
+  "ficha": "med5-3",
+  "texto": [
+   "On 2 January 1492, Muhammad XII, the last Nasrid sultan of Granada, whom the Christians called Boabdil, handed over the keys of the city to Ferdinand and Isabella. For almost eight centuries there had been Muslim rulers in the peninsula; now the last of their kingdoms was gone. The capitulations promised that the Muslims of Granada would keep their religion, their laws and their property.",
+   "Boabdil's reign had been a story of divided loyalties. He had rebelled against his own father, he had been captured by the Christians in 1483 and released after promising to become their vassal, and for years he had fought against his uncle, El Zagal, as much as against Castile. Many historians think that if the Nasrids had stayed united, the war would have lasted much longer.",
+   "According to a famous legend, as Boabdil rode south towards the Alpujarras, he stopped on a mountain pass, turned to look at the Alhambra for the last time, and wept. His mother, Aixa, is supposed to have said: «You weep like a woman for what you could not defend like a man.» The pass is still called the Suspiro del Moro, the Moor's Sigh. The story was written down decades later, and nobody knows if it really happened.",
+   "Whether it is true or not, the legend has lasted because it expresses a feeling everybody understands: regret. Boabdil surely wished he had made different decisions; perhaps he wished he were still in his palace. And the Muslims of Granada would soon wish the promises had been kept. Within ten years, they were forced to choose between conversion and exile."
+  ],
+  "preguntas": [
+   ["What did Boabdil do on 2 January 1492?", ["He handed over the keys of Granada", "He conquered Córdoba", "He became king of Castile"], 0],
+   ["What do many historians think about the Nasrids?", ["The war would have lasted longer if they had stayed united", "They never fought each other", "They won the war"], 0],
+   ["Is the story of the Moor's Sigh certainly true?", ["No, it was written decades later and nobody knows", "Yes, Boabdil wrote it himself", "Yes, Isabella saw it"], 0]
+  ]
+ },
+ "escritura": {"tarea": "Día 3: escribe 8-10 frases sobre deseos y lamentos: tres cosas de tu vida actual que te gustaría que fueran distintas (wish + pasado), tres cosas del pasado que cambiarías (wish + had) y dos cosas que te molestan de otros (wish + would). Usa también if only. Léelo en voz alta.", "ejemplo": "I wish I had more free time. I wish I lived closer to the mountains. I wish I had learnt English when I was young. If only I hadn't sold my old guitar! I wish people would stop..."}
+}

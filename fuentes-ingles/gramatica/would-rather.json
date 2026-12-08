@@ -1,0 +1,60 @@
+{
+ "id": "would-rather",
+ "nivel": "B2",
+ "titulo": "Would rather, had better, it's time",
+ "sub": "I'd rather stay · You'd better go · It's time we left",
+ "intro": "Tres expresiones muy frecuentes que tienen una gramática particular: <b>would rather</b> (preferir), <b>had better</b> (más vale que) e <b>it's time</b> (ya es hora de). Las tres engañan: parecen pasado pero hablan del presente o del futuro, y no llevan <i>to</i> donde esperarías. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {"h": "Would rather: preferencias",
+   "html": "<p><b>Would rather</b> (contraído <i>'d rather</i>) + verbo sin <i>to</i>: «preferiría».</p><ul class=\"ej\" data-voz><li><span class=\"en\">I<b class=\"v\">'d rather</b> stay at home tonight.</span> <span class=\"es\">Prefiero quedarme en casa.</span></li><li><span class=\"en\">I<b class=\"v\">'d rather</b> walk <b class=\"v\">than</b> take the bus.</span></li><li><span class=\"en\"><b class=\"v\">Would</b> you <b class=\"v\">rather</b> have tea or coffee?</span></li><li><span class=\"en\">I<b class=\"v\">'d rather not</b> talk about it.</span> <span class=\"es\">Negativa: <i>rather not</i>.</span></li></ul><p>Compara con <i>prefer</i>, que sí lleva <i>to</i>: <i>I prefer <b>to</b> walk / I'd rather walk</i>.</p>"},
+  {"h": "Would rather + otra persona",
+   "html": "<p>Cuando prefieres que <b>otra persona</b> haga algo, el verbo que sigue va en <b>pasado</b>, aunque hables del presente o futuro:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I<b class=\"v\">'d rather</b> you <b class=\"v\">came</b> tomorrow.</span> <span class=\"es\">Preferiría que vinieras mañana.</span></li><li><span class=\"en\">She<b class=\"v\">'d rather</b> we <b class=\"v\">didn't</b> tell anybody.</span></li></ul><p>Es la misma lógica que <i>I wish you came</i>: deseo irreal → un paso atrás en el tiempo.</p>"},
+  {"h": "Had better: consejos fuertes y advertencias",
+   "html": "<p><b>Had better</b> (<i>'d better</i>) + verbo sin <i>to</i>: «más vale que», «será mejor que». Es más fuerte que <i>should</i>: si no lo haces, habrá un problema. Aunque lleva <i>had</i>, habla del presente o del futuro:</p><ul class=\"ej\" data-voz><li><span class=\"en\">You<b class=\"v\">'d better</b> hurry, or you'll miss the train.</span></li><li><span class=\"en\">We<b class=\"v\">'d better not</b> make any noise.</span> <span class=\"es\">Negativa: <i>better not</i>.</span></li></ul><p>Nunca <s>you had better to go</s> ni <s>you would better</s>.</p>"},
+  {"h": "It's time: ya es hora",
+   "html": "<p>Dos construcciones:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">It's time to</b> go.</span> <span class=\"es\">Es hora de irse (neutro).</span></li><li><span class=\"en\"><b class=\"v\">It's time</b> we <b class=\"v\">went</b>.</span> <span class=\"es\">Ya es hora de que nos vayamos (y deberíamos haberlo hecho antes).</span></li><li><span class=\"en\"><b class=\"v\">It's high time</b> you <b class=\"v\">found</b> a job.</span> <span class=\"es\">Ya va siendo hora…</span></li></ul><p>Con sujeto, otra vez el verbo en <b>pasado</b> con sentido presente: <i>it's time we went</i>, no <s>it's time we go</s>.</p>"}
+ ],
+ "cuidado": [
+  ["I'd rather to stay here.", "I'd rather stay here.", "Sin <i>to</i>."],
+  ["I'd rather you come tomorrow.", "I'd rather you came tomorrow.", "Con otra persona, pasado."],
+  ["You had better to see a doctor.", "You'd better see a doctor.", "<i>Had better</i> sin <i>to</i>."],
+  ["You'd better don't go.", "You'd better not go.", "Negativa: <i>better not</i>."],
+  ["It's time we go home.", "It's time we went home.", "Con sujeto, pasado."]
+ ],
+ "ejercicios": [
+  {"t": "1. Elige la forma correcta", "i": "Fíjate en el to y en el tiempo.", "tipo": "elige", "it": [
+   ["I'd rather ___ by train.", ["travel", "to travel", "travelled"], 0],
+   ["I'd rather you ___ smoke here.", ["didn't", "don't", "not"], 0],
+   ["You'd better ___ late again.", ["not be", "don't be", "not to be"], 0],
+   ["It's time the children ___ to bed.", ["went", "go", "will go"], 0],
+   ["I prefer ___ alone.", ["to work", "work", "worked"], 0],
+   ["It's time ___ leave.", ["to", "we", "for"], 0]]},
+  {"t": "2. Completa", "i": "Escribe la palabra o palabras que faltan.", "tipo": "escribe", "it": [
+   ["It's cold. You'd ___ take a coat.", ["better"]],
+   ["— Pizza or pasta? — I'd ___ have pasta.", ["rather"]],
+   ["It's high time you ___ (start) studying.", ["started"]],
+   ["I'd rather ___ (not / say) anything.", ["not say"]]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["We'd better leave now.", 0, "Correcta."],
+   ["I'd rather you told me the truth.", 0, "Correcta."],
+   ["It's time you go to bed.", 1, "It's time you went to bed."],
+   ["He would rather to read than watch TV.", 1, "He would rather read than watch TV."]]}
+ ],
+ "historia": {
+  "titulo": "The emperor who would rather retire",
+  "epoca": "Edad Media",
+  "ficha": "med1-0",
+  "texto": [
+   "By the fifth century, the Western Roman Empire was only a shadow of what it had been. Its armies were made up largely of Germanic soldiers, and the real power belonged to their generals. Emperors came and went quickly, often placed on the throne by those same generals and removed when they were no longer useful.",
+   "In 475 a general called Orestes made his own son, a teenager named Romulus, emperor in Ravenna. People called him Augustulus, the little Augustus. The boy never really ruled. Then the Germanic soldiers of the army demanded land in Italy, as their allies had received in other provinces. Orestes refused, and the soldiers chose another leader, Odoacer, who had been an officer in the imperial guard.",
+   "In 476 Odoacer defeated and killed Orestes and captured the young emperor. He could have killed Romulus too, but he decided that he had better not. According to the sources, he sent the boy to live in a villa near Naples with a generous pension. And Odoacer did something surprising: he would rather be king of Italy than emperor. He sent the imperial insignia, the purple robes and the crown, to the emperor in Constantinople, as if to say that it was time the West had no emperor of its own.",
+   "Many history books say that the Roman Empire ended in 476, but few people at the time noticed a great change. The senate still met, Roman law still applied, and the Eastern Empire would last almost another thousand years. The date became symbolic much later, when historians decided that it was time to mark the beginning of the Middle Ages."
+  ],
+  "preguntas": [
+   ["Who held the real power in the Western Empire in the fifth century?", ["The army generals", "The senate", "The Pope"], 0],
+   ["What did Odoacer do with Romulus Augustulus?", ["He sent him to a villa near Naples with a pension", "He killed him", "He made him a general"], 0],
+   ["What did Odoacer send to Constantinople?", ["The imperial insignia", "Romulus", "An army"], 0]
+  ]
+ },
+ "escritura": {"tarea": "Día 3: escribe un diálogo de 10-12 líneas entre dos personas que organizan un fin de semana. Una tiene preferencias claras (I'd rather…, I'd rather you…), la otra da consejos y avisos (you'd better…, we'd better not…), y al final una de las dos dice que ya es hora de decidir (it's time we…). Léelo en voz alta con otra persona si puedes.", "ejemplo": "— Shall we go to the mountains on Saturday? — I'd rather go to the beach. — We'd better check the weather first. — I'd rather you didn't invite your brother this time... — It's time we decided!"}
+}
