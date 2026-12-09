@@ -80,6 +80,27 @@ BOTONES = ('<button class="bpag" onclick="R.letra(-1)" aria-label="Letra más pe
            '<button class="bpag" onclick="R.letra(1)" aria-label="Letra más grande">A+</button>'
            '<button class="bpag" id="bModo" onclick="R.modo()" aria-label="Cambiar modo de lectura">≡<span class=bt> Seguido</span></button>')
 
+def edicion(p, slug, c):
+    gru = slug.startswith('bitacora-'); num = slug.split('-')[1]
+    her = ('almirante-' if gru else 'bitacora-') + num
+    p = re.sub(r'<!--ED-INI-->.*?<!--ED-FIN-->', '', p, flags=re.S)
+    p = re.sub(r'(<span>(?:GRUMETE|ALMIRANTE)) · (?:PARA (?:NIÑOS|ADULTOS) · )?', lambda m: m.group(1) + (' · PARA NIÑOS · ' if gru else ' · PARA ADULTOS · '), p, count=1)
+    p = re.sub(r'(<title>Bitácora del (?:Grumete|Almirante) nº \d+)(?: \(para (?:niños|adultos)\))?', lambda m: m.group(1) + (' (para niños)' if gru else ' (para adultos)'), p, count=1)
+    if gru:
+        txt = '<b>Edición para niños</b>'
+        if os.path.isdir(os.path.join(os.path.dirname(c), her)): txt += f' · La misma historia, contada más a fondo para adultos, en <a href="../{her}/">Bitácora del Almirante ›</a>'
+        col = '#1f6f8b'
+    else:
+        txt = '<b>Edición para adultos</b>'
+        if os.path.isdir(os.path.join(os.path.dirname(c), her)): txt += f' · La misma historia, para los más jóvenes y con Ammo, en <a href="../{her}/">Bitácora del Grumete ›</a>'
+        col = '#8a6a1f'
+    band = (f'<!--ED-INI--><style>.edic{{margin:14px auto 4px;max-width:620px;padding:10px 14px;border-radius:10px;border:2px solid {col};color:{col};'
+            f'background:#fff;text-align:center;font-size:15px;line-height:1.45;break-inside:avoid}}.edic b{{text-transform:uppercase;letter-spacing:.06em}}'
+            f'.edic a{{color:{col};font-weight:700}}</style><p class="edic">{txt}</p><!--ED-FIN-->')
+    i = p.find('</header>', p.find('class="port"'))
+    assert i > 0, slug + ': no encuentro la portada'
+    return p[:i + 9] + band + p[i + 9:]
+
 for c in sys.argv[1:]:
     c = c.rstrip('/'); slug = os.path.basename(c); f = os.path.join(c, 'index.html')
     p = open(f, encoding='utf-8').read()
@@ -92,6 +113,8 @@ for c in sys.argv[1:]:
         assert p.count('<main>') == 1 and p.count('</main>') == 1, slug + ': no encuentro <main>'
         p = p.replace('<main>', '<main id="lector"><div class="hojas" id="hojas">').replace('</main>', '</div></main>')
     p = p.replace('>‹ Biblioteca</a>', '>‹<span class="bt"> Biblioteca</span></a>', 1)
+    # Edición (niños / adultos), bien visible: barra, título y franja bajo la portada (decisión de Carlos, 9-dic-2026)
+    p = edicion(p, slug, c)
     m = re.search(r'<span class="desc">', p); assert m, slug + ': no encuentro la zona de descargas'
     p = p[:m.end()] + BOTONES + p[m.end():]
     i = p.rindex('</body>') if '</body>' in p else len(p)
