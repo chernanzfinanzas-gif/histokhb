@@ -1,0 +1,206 @@
+{
+ "id": "condicional-mixto",
+ "nivel": "B2",
+ "titulo": "Condicionales mixtos",
+ "sub": "If it had happened…, we would still…",
+ "intro": "A veces el pasado y el presente se cruzan: algo que pasó (o no pasó) hace tiempo tiene consecuencias <b>hoy</b>, o algo que es verdad hoy explica lo que pasó. Para eso se mezclan el segundo y el tercer condicional. Son los condicionales favoritos de quien se pregunta cómo sería el mundo si la historia hubiera ido de otra manera. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Pasado → presente",
+   "html": "<p>La condición es pasada (tercer condicional) y el resultado es <b>presente</b> (segundo condicional):</p><div class=\"tabla\"><table><tr><th>Condición</th><th>Resultado ahora</th></tr><tr><td>If + <b>had</b> + participio</td><td><b>would</b> + verbo</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">If I <b class=\"v\">had studied</b> medicine, I <b class=\"v\">would be</b> a doctor now.</span> <span class=\"es\">Si hubiera estudiado medicina, ahora sería médico.</span></li><li><span class=\"en\">If the Romans <b class=\"v\">hadn't conquered</b> Hispania, we <b class=\"v\">wouldn't speak</b> a Latin language.</span></li><li><span class=\"en\">If you <b class=\"v\">had taken</b> the map, we <b class=\"v\">wouldn't be</b> lost.</span></li></ul><p>Palabras como <i>now, today, still</i> ayudan a ver que el resultado es presente.</p>"
+  },
+  {
+   "h": "Presente → pasado",
+   "html": "<p>Al revés: una situación <b>permanente</b> o presente (segundo condicional) explica algo que pasó o no pasó:</p><div class=\"tabla\"><table><tr><th>Condición permanente</th><th>Resultado en el pasado</th></tr><tr><td>If + pasado simple</td><td><b>would have</b> + participio</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">If I <b class=\"v\">spoke</b> German, I <b class=\"v\">would have understood</b> the guide.</span> <span class=\"es\">Si hablara alemán (pero no lo hablo), habría entendido al guía.</span></li><li><span class=\"en\">If he <b class=\"v\">weren't</b> so shy, he <b class=\"v\">would have asked</b> her to dance.</span></li></ul>"
+  },
+  {
+   "h": "Cómo pensarlo",
+   "html": "<p>Mira cada mitad por separado y pregúntate: ¿esto se refiere al pasado o a algo que es verdad siempre / ahora?</p><ul><li>Pasado → <i>had + participio</i> (en la condición) o <i>would have + participio</i> (en el resultado).</li><li>Ahora o siempre → pasado simple (en la condición) o <i>would</i> + verbo (en el resultado).</li></ul><ul class=\"ej\" data-voz><li><span class=\"en\">If she <b class=\"v\">had accepted</b> the job in London (pasado), she <b class=\"v\">would live</b> there now (ahora).</span></li><li><span class=\"en\">If I <b class=\"v\">were</b> taller (siempre), I <b class=\"v\">would have joined</b> the basketball team (pasado).</span></li></ul>"
+  },
+  {
+   "h": "Historia contrafactual",
+   "html": "<p>Los historiadores usan mucho estas construcciones, con prudencia, para medir la importancia de un acontecimiento:</p><ul class=\"ej\" data-voz><li><span class=\"en\">If Columbus <b class=\"v\">had not reached</b> America, potatoes and tomatoes <b class=\"v\">would</b> not <b class=\"v\">be</b> part of Spanish food.</span></li><li><span class=\"en\">Had the printing press not been invented, far fewer people <b class=\"v\">would</b> read today.</span></li></ul><div class=\"nota\">La historia contrafactual (lo que habría pasado si…) es un juego útil para pensar, pero nadie puede comprobarla. Por eso suele ir matizada: <i>might be, would probably have</i>.</div>"
+  }
+ ],
+ "cuidado": [
+  [
+   "If I had took that job, I would be rich now.",
+   "If I had taken that job, I would be rich now.",
+   "Participio: <i>taken</i>."
+  ],
+  [
+   "If I had studied medicine, I would have been a doctor now.",
+   "If I had studied medicine, I would be a doctor now.",
+   "Con <i>now</i>, el resultado va en presente: <i>would be</i>."
+  ],
+  [
+   "If I would speak French, I would have understood.",
+   "If I spoke French, I would have understood.",
+   "En la parte del <i>if</i>, nunca <i>would</i>."
+  ],
+  [
+   "If she wasn't so tired, she would come to the party yesterday.",
+   "If she weren't so tired, she would have come to the party yesterday.",
+   "Fiesta de ayer: <i>would have come</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma correcta",
+   "i": "¿Pasado o presente en cada mitad?",
+   "tipo": "elige",
+   "it": [
+    [
+     "If I had saved more money, I ___ rich now.",
+     [
+      "would be",
+      "would have been",
+      "had been"
+     ],
+     0
+    ],
+    [
+     "If he spoke English, he ___ the job last year.",
+     [
+      "would have got",
+      "would get",
+      "got"
+     ],
+     0
+    ],
+    [
+     "If we hadn't missed the flight, we ___ in Rome now.",
+     [
+      "would be",
+      "would have been",
+      "were"
+     ],
+     0
+    ],
+    [
+     "If she ___ so stubborn, she would have listened.",
+     [
+      "weren't",
+      "hadn't been being",
+      "wouldn't be"
+     ],
+     0
+    ],
+    [
+     "If I ___ the train, I wouldn't be late now.",
+     [
+      "had caught",
+      "caught",
+      "would catch"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe la forma que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "If you had listened to me, we ___ (not / be) in this mess now.",
+     [
+      "wouldn't be",
+      "would not be"
+     ]
+    ],
+    [
+     "If I ___ (know) how to drive, I would have taken you to the airport.",
+     [
+      "knew"
+     ]
+    ],
+    [
+     "If they hadn't sold the house, they ___ (live) by the sea now.",
+     [
+      "would live",
+      "would be living"
+     ]
+    ],
+    [
+     "If he ___ (not / break) his leg, he would be playing today.",
+     [
+      "hadn't broken",
+      "had not broken"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "If I had taken the job, I would be living in Paris now.",
+     0,
+     "Correcta."
+    ],
+    [
+     "If I were you, I would have said no.",
+     0,
+     "Correcta: un consejo sobre algo pasado."
+    ],
+    [
+     "If she had married him, she would have been unhappy now.",
+     1,
+     "If she had married him, she would be unhappy now."
+    ],
+    [
+     "If I would have more time, I would have finished.",
+     1,
+     "If I had more time, I would have finished. / If I had had more time…"
+    ]
+   ]
+  }
+ ],
+ "historia": {
+  "titulo": "If Tariq had lost",
+  "epoca": "Edad Media",
+  "ficha": "med2-2",
+  "texto": [
+   "In the spring of 711, a Berber commander called Tariq ibn Ziyad crossed the strait from North Africa with an army of a few thousand men. The rock where he landed still carries his name: Jabal Tariq, the Mountain of Tariq, Gibraltar. In the summer, the Visigothic king Roderic marched south to meet him, and near the river Guadalete his army was defeated. Roderic disappeared, probably killed in the battle. Within a few years, most of the peninsula was under Muslim rule.",
+   "Historians often ask what would have happened if Roderic had won. The question cannot be answered with certainty, but it shows how much of our present was decided in a single summer. If the Muslim armies had been stopped in 711, the peninsula would probably look very different today.",
+   "Spanish, for example, would not be the language we know. It contains around four thousand words of Arabic origin: aceite, azúcar, almohada, alcalde, ojalá, and most of the words that begin with al-. If al-Andalus had never existed, we would say these things in other ways. Many of our fruits and techniques arrived with the new rulers too: the orange, the aubergine, rice in Valencia, and the irrigation channels that still water the gardens of Murcia and Granada.",
+   "Our cities would look different as well. If Córdoba had not become the capital of an emirate and later a caliphate, there would be no Mezquita, and Granada would have no Alhambra. Of course, history is not a laboratory, and nobody can repeat the experiment. But when we eat an orange or say «ojalá», we are living with the consequences of a battle that took place more than thirteen centuries ago."
+  ],
+  "preguntas": [
+   [
+    "Where does the name Gibraltar come from?",
+    [
+     "From Jabal Tariq, the Mountain of Tariq",
+     "From a Visigothic king",
+     "From a Roman city"
+    ],
+    0
+   ],
+   [
+    "About how many Spanish words come from Arabic?",
+    [
+     "Around four thousand",
+     "About forty",
+     "Half of all words"
+    ],
+    0
+   ],
+   [
+    "What would Córdoba probably not have today if history had been different?",
+    [
+     "The Mezquita",
+     "A river",
+     "A cathedral"
+    ],
+    0
+   ]
+  ]
+ },
+ "escritura": {
+  "tarea": "Día 3: escribe un párrafo de 120-150 palabras de historia contrafactual: elige un acontecimiento (la llegada de Colón, la imprenta, la invención del coche) y explica cómo sería el mundo hoy si no hubiera ocurrido, con al menos cuatro condicionales mixtos y algún matiz (probably, might). Léelo en voz alta.",
+  "ejemplo": "If the car had never been invented, our cities would look very different today. Most people would probably live closer to their work, and..."
+ }
+}

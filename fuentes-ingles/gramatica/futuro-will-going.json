@@ -1,0 +1,60 @@
+{
+ "id": "futuro-will-going",
+ "nivel": "A2",
+ "titulo": "Will y going to para el futuro",
+ "sub": "It will rain · I'm going to visit my aunt",
+ "intro": "El inglés tiene dos formas principales para hablar del futuro: <b>will</b> y <b>be going to</b>. Muchas veces las dos valen, pero no siempre: <i>going to</i> es para lo que ya has <b>decidido</b> o lo que <b>se ve venir</b>; <i>will</i>, para lo que decides <b>en el momento</b>, lo que prometes y lo que crees que pasará. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {"h": "Will: la forma",
+   "html": "<p><b>Will</b> + verbo, igual para todos. Se contrae en <b>'ll</b> y la negativa es <b>won't</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I<b class=\"v\">'ll</b> help you.</span></li><li><span class=\"en\">It <b class=\"v\">won't</b> be easy.</span></li><li><span class=\"en\"><b class=\"v\">Will</b> you come to the party?</span></li></ul>"},
+  {"h": "Going to: la forma",
+   "html": "<p><b>Am / is / are + going to</b> + verbo:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I<b class=\"v\">'m going to</b> visit my aunt on Sunday.</span></li><li><span class=\"en\">She <b class=\"v\">isn't going to</b> study medicine.</span></li><li><span class=\"en\"><b class=\"v\">Are</b> you <b class=\"v\">going to</b> buy that car?</span></li></ul><p>Al hablar, <i>going to</i> suena muchas veces «gonna»: <i>I'm gonna call her</i>. No lo escribas así en un texto formal.</p>"},
+  {"h": "Cuándo usar cada una",
+   "html": "<div class=\"tabla\"><table><tr><th>Situación</th><th>Forma</th><th>Ejemplo</th></tr><tr><td>Plan o decisión ya tomada</td><td>going to</td><td><i>We're going to paint the kitchen.</i></td></tr><tr><td>Lo que se ve venir (hay pruebas)</td><td>going to</td><td><i>Look at those clouds. It's going to rain.</i></td></tr><tr><td>Decisión en el momento de hablar</td><td>will</td><td><i>The phone's ringing. I'll answer it.</i></td></tr><tr><td>Promesa u ofrecimiento</td><td>will</td><td><i>I'll call you tomorrow, I promise.</i></td></tr><tr><td>Opinión o predicción</td><td>will</td><td><i>I think you'll love Granada.</i></td></tr></table></div><p>Con <i>I think, I'm sure, probably, maybe</i> se usa casi siempre <i>will</i>.</p>"},
+  {"h": "Will en preguntas para pedir",
+   "html": "<p><b>Will you…?</b> sirve para pedir algo, y <b>Shall I…?</b> para ofrecerse:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Will</b> you close the window, please?</span></li><li><span class=\"en\"><b class=\"v\">Shall</b> I carry your bag?</span> <span class=\"es\">¿Te llevo la bolsa?</span></li></ul><div class=\"nota\">Detrás de <i>will</i> nunca va <i>to</i>: <i>I will go</i>, no <s>I will to go</s>. Y detrás de <i>going to</i>, siempre el verbo en su forma básica: <i>going to buy</i>, no <s>going to bought</s>.</div>"}
+ ],
+ "cuidado": [
+  ["I will to call you.", "I will call you.", "Tras <i>will</i>, sin <i>to</i>."],
+  ["Look at the sky! It will rain.", "Look at the sky! It's going to rain.", "Se ve venir: <i>going to</i>."],
+  ["— There's no bread. — I'm going to buy some.", "— There's no bread. — I'll buy some.", "Decisión en el momento: <i>will</i>."],
+  ["She going to study law.", "She's going to study law.", "Falta <i>is</i>."],
+  ["I think it is going to be fine probably.", "I think it will probably be fine.", "Opinión con <i>I think</i>: <i>will</i>."]
+ ],
+ "ejercicios": [
+  {"t": "1. Will o going to", "i": "Piensa si ya estaba decidido.", "tipo": "elige", "it": [
+   ["— I'm thirsty. — I ___ get you some water.", ["'ll", "'m going to", "going to"], 0],
+   ["We ___ move to Valencia next year. We've bought a flat.", ["'re going to", "'ll", "will to"], 0],
+   ["Be careful! You ___ fall!", ["'re going to", "will", "won't"], 0],
+   ["I think Spain ___ win the match.", ["will", "is going", "going to"], 0],
+   ["I promise I ___ be late again.", ["won't", "'m not going", "don't"], 0],
+   ["___ I open the window for you?", ["Shall", "Will", "Am"], 0]]},
+  {"t": "2. Completa", "i": "Escribe la forma correcta.", "tipo": "escribe", "it": [
+   ["She ___ (have) a baby in March. She's very happy.", ["is going to have", "'s going to have"]],
+   ["Don't worry, I ___ (help) you with the boxes.", ["will help", "'ll help"]],
+   ["They ___ (not / come) to the wedding. They told me yesterday.", ["aren't going to come", "are not going to come"]],
+   ["I'm sure you ___ (pass) the exam.", ["will pass", "'ll pass"]]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["I'm going to start a new job in January.", 0, "Correcta."],
+   ["It's very cloudy. I think it's going to snow.", 0, "Correcta."],
+   ["Wait, I'm going to help you with that bag!", 1, "Wait, I'll help you with that bag!"],
+   ["We will to travel to Japan next year.", 1, "We will travel / We're going to travel to Japan next year."]]}
+ ],
+ "historia": {
+  "titulo": "The year 2000, seen from 1900",
+  "epoca": "Edad Contemporánea",
+  "ficha": "con2-0",
+  "texto": [
+   "Around 1900, a group of French artists drew a series of pictures called «En l'an 2000», In the Year 2000. They imagined life a hundred years in the future. The world was changing fast: there were trains, electric lights, telephones and the first cars. What will come next? they asked.",
+   "In their pictures, people will fly with wings on their backs. Firemen will fly too, to rescue people from burning houses. Policemen will patrol the sky on flying machines. Buses pulled by whales will travel under the sea, and people will play games on the bottom of the ocean.",
+   "In one picture, children are going to learn without reading. The teacher puts books into a machine, and the information goes through wires directly into the students' heads. In another one, a robot is going to cut a man's hair while he sits and relaxes.",
+   "Some of these ideas were wrong, but others were not so far from reality. We don't fly with wings, but millions of people fly in planes every day. And today, many people think that machines will teach us, drive our cars and cut our hair very soon. What do you think the world will be like in the year 2100?"
+  ],
+  "preguntas": [
+   ["What did the French artists imagine?", ["Life in the year 2000", "Life in ancient Rome", "Life in the year 1800"], 0],
+   ["How are children going to learn in one picture?", ["Information goes through wires into their heads", "They read many books", "They travel around the world"], 0],
+   ["Which idea is close to reality today?", ["Millions of people fly every day", "Whales pull buses", "Firemen have wings"], 0]
+  ]
+ },
+ "escritura": {"tarea": "Día 3: escribe 8 frases sobre el futuro: tus planes para el año que viene (going to) y tus predicciones sobre cómo será el mundo en 2050 (will, won't, I think…). Léelo en voz alta.", "ejemplo": "Next year I'm going to learn to swim. My son is going to finish university. In 2050, I think cars will drive themselves and people won't need..."}
+}

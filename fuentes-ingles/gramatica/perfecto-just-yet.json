@@ -1,0 +1,60 @@
+{
+ "id": "perfecto-just-yet",
+ "nivel": "A2",
+ "titulo": "Just, already, yet y still",
+ "sub": "It has just opened · Have you finished yet?",
+ "intro": "Cuatro palabras pequeñas que acompañan mucho al presente perfecto y que en castellano se dicen con «acabar de», «ya», «todavía» y «aún». Lo difícil es su <b>posición</b> en la frase y saber cuál va en preguntas y negativas. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {"h": "Just: acabar de",
+   "html": "<p><b>Just</b> va entre <i>have</i> y el participio, y significa que algo ha pasado hace muy poco:</p><ul class=\"ej\" data-voz><li><span class=\"en\">The train <b class=\"v\">has just</b> left.</span> <span class=\"es\">El tren acaba de salir.</span></li><li><span class=\"en\">I<b class=\"v\">'ve just</b> had lunch.</span> <span class=\"es\">Acabo de comer.</span></li><li><span class=\"en\">She<b class=\"v\">'s just</b> called.</span></li></ul><div class=\"nota\">«Acabo de…» no se dice <s>I finish of…</s>: se dice <i>I've <b>just</b>…</i>.</div>"},
+  {"h": "Already: ya (antes de lo esperado)",
+   "html": "<p><b>Already</b> va también entre <i>have</i> y el participio, en frases afirmativas:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I<b class=\"v\">'ve already</b> seen this film.</span> <span class=\"es\">Ya he visto esta película.</span></li><li><span class=\"en\">They<b class=\"v\">'ve already</b> finished. That was quick!</span></li></ul><p>En preguntas expresa sorpresa: <i>Have you <b>already</b> finished?</i> (¿Ya has terminado? ¡Qué rápido!)</p>"},
+  {"h": "Yet: ya (en preguntas) y todavía (en negativas)",
+   "html": "<p><b>Yet</b> va al <b>final</b> de la frase, solo en preguntas y negativas:</p><ul class=\"ej\" data-voz><li><span class=\"en\">Have you finished <b class=\"v\">yet</b>?</span> <span class=\"es\">¿Has terminado ya?</span></li><li><span class=\"en\">I haven't finished <b class=\"v\">yet</b>.</span> <span class=\"es\">Todavía no he terminado.</span></li><li><span class=\"en\">Has the bus arrived <b class=\"v\">yet</b>? — No, not <b class=\"v\">yet</b>.</span></li></ul><p>Fíjate: en castellano «ya» sirve para las dos cosas; en inglés, <i>already</i> en afirmativas y <i>yet</i> en preguntas normales.</p>"},
+  {"h": "Still: todavía (sigue igual)",
+   "html": "<p><b>Still</b> dice que algo continúa, que no ha cambiado. Va delante del verbo principal (pero detrás de <i>be</i>) y se usa con muchos tiempos:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">still</b> live with my parents.</span> <span class=\"es\">Todavía vivo con mis padres.</span></li><li><span class=\"en\">It's <b class=\"v\">still</b> raining.</span></li><li><span class=\"en\">She <b class=\"v\">still</b> hasn't called.</span> <span class=\"es\">Sigue sin llamar (y me impaciento).</span></li></ul><p>Compara: <i>She hasn't called <b>yet</b></i> (aún no ha llamado, neutro) y <i>She <b>still</b> hasn't called</i> (sigue sin llamar, con más impaciencia).</p>"}
+ ],
+ "cuidado": [
+  ["I have finished yet.", "I have already finished.", "En afirmativa, <i>already</i>."],
+  ["Have you yet finished?", "Have you finished yet?", "<i>Yet</i> al final."],
+  ["I just have arrived.", "I have just arrived.", "<i>Just</i> entre <i>have</i> y el participio."],
+  ["I finish of eating.", "I've just eaten.", "«Acabar de»: <i>have just</i>."],
+  ["I live still in Madrid.", "I still live in Madrid.", "<i>Still</i> delante del verbo."]
+ ],
+ "ejercicios": [
+  {"t": "1. Just, already, yet o still", "i": "Elige la palabra correcta.", "tipo": "elige", "it": [
+   ["Have you done your homework ___?", ["yet", "already", "just"], 0],
+   ["I've ___ seen that film. Let's watch another.", ["already", "yet", "still"], 0],
+   ["The plane has ___ landed. Look, the passengers are coming out.", ["just", "yet", "still"], 0],
+   ["She hasn't replied ___.", ["yet", "already", "just"], 0],
+   ["Is it ___ raining?", ["still", "yet", "already"], 0],
+   ["We ___ haven't found a flat. It's so difficult!", ["still", "yet", "already"], 0]]},
+  {"t": "2. Ordena la frase", "i": "Escribe la palabra que va en el hueco.", "tipo": "escribe", "it": [
+   ["I have ___ (just) seen Marta. → I have ___ seen Marta.", ["just"]],
+   ["Has the film started? (yet) → Has the film started ___?", ["yet"]],
+   ["They have left. (already) → They have ___ left.", ["already"]],
+   ["He works in the same bank. (still) → He ___ works in the same bank.", ["still"]]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["I haven't decided yet.", 0, "Correcta."],
+   ["Have you already eaten? That was fast!", 0, "Correcta."],
+   ["She has yet arrived.", 1, "She has already arrived. / She hasn't arrived yet."],
+   ["We have just finished dinner.", 0, "Correcta."]]}
+ ],
+ "historia": {
+  "titulo": "The canal has just opened",
+  "epoca": "Edad Contemporánea",
+  "ficha": "con2-2",
+  "texto": [
+   "Panama, 15 August 1914. Imagine a reporter writing this news. «A steamship called the Ancon has just crossed from the Atlantic to the Pacific Ocean through the new Panama Canal. Ships no longer need to sail around South America. The journey from New York to San Francisco has just become thousands of kilometres shorter.»",
+   "«This canal has a long and sad story. The French started to dig it in 1881, but they failed. Thousands of workers died of yellow fever and malaria. The United States took over the work in 1904. Doctors have already destroyed most of the mosquitoes that carried those diseases, and the workers have finished the giant locks that lift the ships over the mountains.»",
+   "«Has the world noticed? Not yet. Nobody is celebrating today. The great opening party hasn't happened yet, because two weeks ago a terrible war started in Europe, and the newspapers are full of it.»",
+   "More than a hundred years later, the Panama Canal is still one of the most important waterways in the world. Every year, thousands of ships still pass through it, carrying goods between the two oceans."
+  ],
+  "preguntas": [
+   ["What has the Ancon just done?", ["It has crossed from the Atlantic to the Pacific", "It has sunk in the canal", "It has arrived in Europe"], 0],
+   ["Why did the French fail?", ["Thousands of workers died of diseases", "They didn't have money", "The Americans stopped them"], 0],
+   ["Why is nobody celebrating?", ["A war has started in Europe", "The canal is closed", "It is raining"], 0]
+  ]
+ },
+ "escritura": {"tarea": "Día 3: escribe una lista de 8 frases sobre las tareas de esta semana: lo que ya has hecho (already), lo que acabas de hacer (just), lo que todavía no has hecho (yet) y lo que sigue igual (still). Léelo en voz alta.", "ejemplo": "I've already done the shopping. I've just called my mother. I haven't cleaned the car yet. I still haven't answered my brother's email..."}
+}

@@ -1,0 +1,45 @@
+{
+ "id": "repaso-a2-2",
+ "nivel": "A2",
+ "titulo": "Repaso: del pasado al presente y al futuro",
+ "sub": "presente perfecto, just / yet, will / going to, must / have to",
+ "intro": "Fin del bloque. Esta unidad no trae teoría nueva: reúne lo esencial de las cuatro anteriores y te pone a prueba con ejercicios mezclados. El reto de este bloque es elegir bien entre el pasado simple y el presente perfecto, entre will y going to, y no confundir mustn't con don't have to.",
+ "apartados": [
+  {"h": "Lo esencial de un vistazo",
+   "html": "<div class=\"tabla\"><table><tr><th>Forma</th><th>Para qué</th><th>Ejemplo</th></tr><tr><td><b>Presente perfecto</b></td><td>Experiencias y cambios, sin fecha</td><td><i>I've been to Rome.</i></td></tr><tr><td><b>Pasado simple</b></td><td>Con fecha o momento terminado</td><td><i>I went to Rome in 2019.</i></td></tr><tr><td><b>just / already / yet / still</b></td><td>Acabar de, ya, todavía</td><td><i>I've just arrived. Not yet.</i></td></tr><tr><td><b>going to</b></td><td>Planes y lo que se ve venir</td><td><i>I'm going to study.</i></td></tr><tr><td><b>will</b></td><td>Decisión del momento, promesa, opinión</td><td><i>I'll help you.</i></td></tr><tr><td><b>must / have to</b></td><td>Obligación</td><td><i>You must stop.</i></td></tr><tr><td><b>mustn't / don't have to</b></td><td>Prohibido / no hace falta</td><td><i>You mustn't smoke. You don't have to pay.</i></td></tr></table></div>"},
+  {"h": "Las cinco trampas del bloque",
+   "html": "<ul><li>Con fecha o <i>yesterday</i>, nunca presente perfecto: <i>I saw him yesterday</i>.</li><li><i>Yet</i> al final y solo en preguntas y negativas.</li><li>Decisión del momento: <i>I'll…</i>, no <i>I'm going to…</i>.</li><li><i>Mustn't</i> (prohibido) ≠ <i>don't have to</i> (no necesario).</li><li>Obligación en pasado: <i>had to</i>.</li></ul>"}
+ ],
+ "cuidado": [
+  ["I have visited Paris last year.", "I visited Paris last year.", "Con fecha: pasado simple."],
+  ["Have you finished already? (pregunta normal)", "Have you finished yet?", "Pregunta normal: <i>yet</i>."],
+  ["You mustn't pay; it's free.", "You don't have to pay; it's free.", "No necesario: <i>don't have to</i>."],
+  ["I must work late yesterday.", "I had to work late yesterday.", "Pasado: <i>had to</i>."]
+ ],
+ "ejercicios": [
+  {"t": "1. Elige la forma correcta", "i": "Mezclamos todo el bloque.", "tipo": "elige", "it": [
+   ["___ you ever been to Morocco?", ["Have", "Did", "Are"], 0],
+   ["I ___ my wallet last night.", ["lost", "have lost", "have lose"], 0],
+   ["She has ___ left. You can catch her if you run.", ["just", "yet", "still"], 0],
+   ["I haven't read the book ___.", ["yet", "already", "just"], 0],
+   ["— The phone is ringing. — I ___ get it.", ["'ll", "'m going to", "must"], 0],
+   ["We ___ buy a new car next month. We've chosen it.", ["'re going to", "'ll", "must"], 0],
+   ["You ___ use your phone during the exam.", ["mustn't", "don't have to", "haven't"], 0],
+   ["Tomorrow is a holiday. I ___ work.", ["don't have to", "mustn't", "haven't to"], 0],
+   ["When I was a child, I ___ wear a uniform at school.", ["had to", "must", "have to"], 0],
+   ["He ___ lives in the same house.", ["still", "yet", "already"], 0]]},
+  {"t": "2. Completa", "i": "Escribe la forma correcta.", "tipo": "escribe", "it": [
+   ["I ___ (never / see) the sea.", ["have never seen", "'ve never seen"]],
+   ["They ___ (get) married in 2010.", ["got"]],
+   ["Look at those clouds! It ___ (rain).", ["is going to rain", "'s going to rain"]],
+   ["My brother ___ (have to) get up at five every day.", ["has to"]],
+   ["Have you sent the email ___?", ["yet"]]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["I've already done my homework.", 0, "Correcta."],
+   ["Did you ever eat snails?", 1, "Have you ever eaten snails?"],
+   ["I think it will be a great party.", 0, "Correcta."],
+   ["You don't have to shout. I can hear you.", 0, "Correcta."],
+   ["She has been born in 1990.", 1, "She was born in 1990."]]}
+ ],
+ "escritura": {"tarea": "Día 3: escribe un correo de 10-12 frases a un amigo que no ves desde hace tiempo. Cuéntale qué has hecho últimamente (presente perfecto, just, already, yet), qué planes tienes (going to), qué crees que pasará (will) y qué obligaciones tienes ahora (have to). Léelo en voz alta.", "ejemplo": "Hi Tom! I've just finished a big project at work, and I've already booked my holidays. I haven't decided where to go yet. In summer I'm going to visit my sister in Ireland. I think you'll like..."}
+}

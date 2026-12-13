@@ -1,0 +1,64 @@
+{
+ "id": "plurales",
+ "nivel": "A1",
+ "titulo": "Plurales y plurales irregulares",
+ "sub": "books, boxes, countries · men, women, children",
+ "intro": "Casi todos los sustantivos ingleses forman el plural con <b>-s</b>, como en castellano. Hay unas pocas reglas de ortografía y un grupo de plurales irregulares muy frecuentes (<i>people, children, men, women</i>) que hay que aprender de memoria. Y hay que tener cuidado con las palabras que en inglés <b>no</b> tienen plural. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {"h": "La regla general y la ortografía",
+   "html": "<div class=\"tabla\"><table><tr><th>Si termina en…</th><th>Plural</th><th>Ejemplos</th></tr><tr><td>casi todos</td><td>+ <b>-s</b></td><td>book → book<b>s</b> · car → car<b>s</b></td></tr><tr><td>-s, -sh, -ch, -x, -z</td><td>+ <b>-es</b></td><td>bus → bus<b>es</b> · box → box<b>es</b> · church → church<b>es</b></td></tr><tr><td>consonante + y</td><td><b>-ies</b></td><td>country → countr<b>ies</b> · city → cit<b>ies</b></td></tr><tr><td>vocal + y</td><td>+ <b>-s</b></td><td>day → day<b>s</b> · boy → boy<b>s</b></td></tr><tr><td>-f / -fe</td><td>a menudo <b>-ves</b></td><td>knife → kni<b>ves</b> · wife → wi<b>ves</b> · leaf → lea<b>ves</b></td></tr><tr><td>algunas en -o</td><td>+ <b>-es</b></td><td>potato → potato<b>es</b> · tomato → tomato<b>es</b></td></tr></table></div><p>La <i>-es</i> añade una sílaba: <i>bus-es, box-es, church-es</i>.</p>"},
+  {"h": "Plurales irregulares",
+   "html": "<p>Son pocos, pero se usan muchísimo:</p><div class=\"tabla\"><table><tr><th>Singular</th><th>Plural</th></tr><tr><td>man · woman</td><td><b>men</b> · <b>women</b> («uimin»)</td></tr><tr><td>child</td><td><b>children</b></td></tr><tr><td>person</td><td><b>people</b></td></tr><tr><td>foot · tooth</td><td><b>feet</b> · <b>teeth</b></td></tr><tr><td>mouse</td><td><b>mice</b></td></tr><tr><td>sheep · fish</td><td><b>sheep</b> · <b>fish</b> (igual)</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">Three <b class=\"v\">women</b> and two <b class=\"v\">men</b>.</span></li><li><span class=\"en\">The <b class=\"v\">children</b> are in the park.</span></li><li><span class=\"en\">Many <b class=\"v\">people</b> live in cities.</span></li></ul>"},
+  {"h": "Palabras sin plural (incontables)",
+   "html": "<p>Algunas palabras que en castellano tienen plural, en inglés son <b>incontables</b>: no llevan <i>-s</i>, no van con <i>a / an</i> y el verbo va en singular:</p><ul class=\"ej\" data-voz><li><span class=\"en\">information · advice · news · furniture · money · bread · homework</span></li><li><span class=\"en\">The <b class=\"v\">news is</b> good.</span> <span class=\"es\">Las noticias son buenas.</span></li><li><span class=\"en\">Can you give me some <b class=\"v\">information</b>?</span> <span class=\"es\">(no <s>informations</s>)</span></li><li><span class=\"en\">a piece of advice</span> <span class=\"es\">un consejo</span></li></ul>"},
+  {"h": "Plurales que siempre son plurales",
+   "html": "<p>Al revés, algunas cosas formadas por dos partes son siempre plurales en inglés:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">My jeans are</b> new.</span> <span class=\"es\">Mis vaqueros son nuevos.</span></li><li><span class=\"en\">trousers · glasses · scissors · pyjamas</span></li><li><span class=\"en\">a pair of shoes · a pair of glasses</span></li></ul><p>Y <b>people</b> es plural: <i>people <b>are</b></i>, nunca <s>people is</s>.</p>"}
+ ],
+ "cuidado": [
+  ["The peoples are nice.", "The people are nice.", "<i>People</i> ya es plural."],
+  ["two childs", "two children", "Plural irregular."],
+  ["I need some informations.", "I need some information.", "Incontable: sin <i>-s</i>."],
+  ["The news are bad.", "The news is bad.", "<i>News</i> es singular."],
+  ["citys · boxs", "cities · boxes", "Ortografía del plural."]
+ ],
+ "ejercicios": [
+  {"t": "1. Escribe el plural", "i": "Cuidado con la ortografía y los irregulares.", "tipo": "escribe", "it": [
+   ["bus → two ___", ["buses"]],
+   ["city → three ___", ["cities"]],
+   ["child → two ___", ["children"]],
+   ["woman → four ___", ["women"]],
+   ["knife → six ___", ["knives"]],
+   ["tooth → many ___", ["teeth"]],
+   ["day → seven ___", ["days"]],
+   ["person → ten ___", ["people"]]]},
+  {"t": "2. Elige la forma correcta", "i": "¿Contable o incontable?", "tipo": "elige", "it": [
+   ["Can you give me some ___?", ["advice", "advices", "an advice"], 0],
+   ["The ___ in this street are old.", ["houses", "house", "housies"], 0],
+   ["The news ___ very interesting.", ["is", "are", "be"], 0],
+   ["My glasses ___ on the table.", ["are", "is", "be"], 0],
+   ["There are a lot of ___ in the shop.", ["people", "peoples", "persons people"], 0],
+   ["We need new ___ for the living room.", ["furniture", "furnitures", "a furniture"], 0]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["The children are in the garden.", 0, "Correcta."],
+   ["I have two foots.", 1, "I have two feet."],
+   ["Money is not everything.", 0, "Correcta."],
+   ["These trousers is very expensive.", 1, "These trousers are very expensive."]]}
+ ],
+ "historia": {
+  "titulo": "Fewer poor people",
+  "epoca": "Actualidad",
+  "ficha": "con5-3",
+  "texto": [
+   "Many people think that the world is getting worse. But some numbers tell a different story. Today, the world has more food, more schools and more doctors than ever before.",
+   "In 1990, more than one in three people in the world were very poor. They didn't have enough money for food, clothes or medicines. Today, it is less than one in ten. Hundreds of millions of families in countries like China, India and Vietnam now live better lives.",
+   "Children live longer too. Today, fewer babies die, because more women have doctors and nurses near their homes, and more children get vaccines. In most countries, girls and boys go to school, and many more women can read and write.",
+   "Of course, there are still big problems. Millions of men, women and children are still hungry, and wars destroy cities and lives. But the numbers show that change is possible."
+  ],
+  "preguntas": [
+   ["How many people were very poor in 1990?", ["More than one in three", "One in a hundred", "Nobody"], 0],
+   ["Why do fewer babies die today?", ["More women have doctors and nurses near their homes", "There are fewer babies", "Families are richer in every country"], 0],
+   ["What do the numbers show?", ["That change is possible", "That the world is worse", "That there are no problems"], 0]
+  ]
+ },
+ "escritura": {"tarea": "Día 3: describe tu familia o tu calle en 6-8 frases usando plurales: cuántas personas, niños, casas, tiendas, árboles o coches hay. Incluye al menos tres plurales irregulares. Léelo en voz alta.", "ejemplo": "In my family there are seven people: my wife, my two children, my parents and me. In my street there are three shops, many trees and a lot of cars..."}
+}

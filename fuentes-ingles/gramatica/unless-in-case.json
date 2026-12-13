@@ -1,0 +1,58 @@
+{
+ "id": "unless-in-case",
+ "nivel": "B2",
+ "titulo": "Unless, in case, provided that",
+ "sub": "We won't cross unless… · Take a rope in case…",
+ "intro": "Además de <i>if</i>, el inglés tiene otras conjunciones para poner condiciones, cada una con su matiz: <b>unless</b> («a menos que»), <b>in case</b> («por si»), <b>provided that</b> o <b>as long as</b> («siempre que»), <b>otherwise</b> («si no»). Lo más importante: igual que con <i>if</i>, detrás va el presente cuando hablamos del futuro. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {"h": "Unless: a menos que, si no",
+   "html": "<p><b>Unless</b> equivale a <i>if … not</i>. Por eso el verbo que lo sigue va en <b>afirmativa</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">We won't arrive in time <b class=\"v\">unless</b> we leave now.</span> <span class=\"es\">= if we don't leave now</span></li><li><span class=\"en\">I can't help you <b class=\"v\">unless</b> you tell me the truth.</span></li><li><span class=\"en\"><b class=\"v\">Unless</b> it rains, the match will go ahead.</span></li></ul><p>Error típico: <s>unless you don't tell me</s> (doble negación). Con <i>unless</i>, una sola negación basta.</p>"},
+  {"h": "In case: por si (acaso)",
+   "html": "<p><b>In case</b> no es una condición, sino una <b>precaución</b>: hago algo ahora por si después pasa otra cosa.</p><ul class=\"ej\" data-voz><li><span class=\"en\">Take an umbrella <b class=\"v\">in case</b> it rains.</span> <span class=\"es\">Llévate un paraguas por si llueve.</span></li><li><span class=\"en\">I'll write down the address <b class=\"v\">in case</b> I forget it.</span></li></ul><p>Compara: <i>I'll take an umbrella <b>if</b> it rains</i> (solo lo cojo si llueve) frente a <i>I'll take an umbrella <b>in case</b> it rains</i> (lo cojo ya, por si acaso). Y con sustantivo: <b>in case of</b>: <i>In case of fire, use the stairs.</i></p>"},
+  {"h": "Provided that, as long as, on condition that",
+   "html": "<p>Significan «siempre que», «con tal de que»: ponen una condición necesaria, a menudo como un trato:</p><ul class=\"ej\" data-voz><li><span class=\"en\">You can borrow the car <b class=\"v\">as long as</b> you bring it back tonight.</span></li><li><span class=\"en\">The army will advance <b class=\"v\">provided (that)</b> the weather is good.</span></li><li><span class=\"en\">They signed the peace <b class=\"v\">on condition that</b> the city kept its laws.</span></li></ul><p><i>As long as</i> es el más coloquial; <i>provided that</i> y <i>on condition that</i>, más formales.</p>"},
+  {"h": "Otherwise y or else",
+   "html": "<p>Para expresar la consecuencia de no cumplir algo, se pone la orden o el consejo primero y después <b>otherwise</b> («si no», «de lo contrario») u <b>or (else)</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">Hurry up, <b class=\"v\">otherwise</b> we'll miss the train.</span></li><li><span class=\"en\">Wear a coat, <b class=\"v\">or</b> you'll catch a cold.</span></li><li><span class=\"en\">We must cross the mountains before winter; <b class=\"v\">otherwise</b>, the passes will be closed.</span></li></ul>"}
+ ],
+ "cuidado": [
+  ["Unless you don't hurry, you'll be late.", "Unless you hurry, you'll be late.", "<i>Unless</i> ya es negativo."],
+  ["Take a jacket in case it will be cold.", "Take a jacket in case it's cold.", "Tras <i>in case</i>, presente."],
+  ["I'll take the umbrella in case of it rains.", "I'll take the umbrella in case it rains.", "<i>In case of</i> va con sustantivo."],
+  ["You can stay provided you will help.", "You can stay provided you help.", "Tras <i>provided</i>, presente."]
+ ],
+ "ejercicios": [
+  {"t": "1. Elige la conjunción", "i": "If, unless, in case, as long as, otherwise.", "tipo": "elige", "it": [
+   ["Take some money ___ you need a taxi.", ["in case", "unless", "otherwise"], 0],
+   ["I won't go ___ you come with me.", ["unless", "in case", "as long as"], 0],
+   ["You can use my laptop ___ you're careful with it.", ["as long as", "unless", "in case"], 0],
+   ["Leave now, ___ you'll be late.", ["otherwise", "unless", "in case"], 0],
+   ["___ of emergency, break the glass.", ["In case", "Unless", "As long as"], 0],
+   ["We'll have lunch outside ___ it's sunny.", ["if", "in case", "otherwise"], 0]]},
+  {"t": "2. Reescribe con unless", "i": "Escribe la palabra o palabras que faltan.", "tipo": "escribe", "it": [
+   ["If you don't study, you won't pass. → You won't pass ___ you study.", ["unless"]],
+   ["If it doesn't stop raining, we'll stay home. → We'll stay home unless it ___ raining.", ["stops"]],
+   ["If they don't pay, they can't enter. → They can't enter unless they ___.", ["pay"]]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["I'll give you my number in case you get lost.", 0, "Correcta."],
+   ["Unless you don't want to come, we'll go together.", 1, "Unless you want to come alone, we'll go together. / If you don't want to come…"],
+   ["You can go out as long as you're back by ten.", 0, "Correcta."],
+   ["Bring a map in case we will get lost.", 1, "Bring a map in case we get lost."]]}
+ ],
+ "historia": {
+  "titulo": "Unless we cross before winter",
+  "epoca": "Edad Antigua",
+  "ficha": "ant4-11",
+  "texto": [
+   "In the spring of 218 BC, the Carthaginian general Hannibal left Carthago Nova, today's Cartagena, with one of the most daring plans in ancient history. Rome controlled the sea, so he could not attack Italy by ship. Unless he found another way, the war would be fought in Hispania and Africa, on Rome's terms. His answer was to march by land: across the Ebro, the Pyrenees, southern Gaul and the Alps.",
+   "The army that set out was enormous: tens of thousands of soldiers, thousands of horses and thirty-seven war elephants. Hannibal knew the risks. The army could only cross the Alps provided that it reached them before the snow closed the passes; otherwise, it would be trapped for months. He also needed the support of the Gallic tribes, in case the Romans attacked him on the way.",
+   "The march was slower than planned. Crossing the river Rhône, the elephants had to be carried on rafts covered with earth so that they would not panic. When the army finally climbed into the Alps, it was already autumn. Mountain tribes attacked the columns from above, and snow covered the narrow paths. According to the ancient historian Livy, the soldiers had to break rocks to open a way for the animals.",
+   "Hannibal came down into Italy with perhaps half of the men he had started with, and very few elephants. But he had done what everyone thought impossible. For fifteen years he fought in Italy and won famous victories, such as Cannae in 216 BC, yet he never took Rome. In the end, the Romans followed his example: they attacked his home, and Carthage called him back to defend Africa."
+  ],
+  "preguntas": [
+   ["Why couldn't Hannibal attack Italy by ship?", ["Rome controlled the sea", "He had no ships at all", "The elephants could not sail"], 0],
+   ["What would happen unless he crossed the Alps before the snow?", ["The army would be trapped for months", "The elephants would escape", "Rome would surrender"], 0],
+   ["How did the elephants cross the Rhône?", ["On rafts covered with earth", "Swimming alone", "Over a stone bridge"], 0]
+  ]
+ },
+ "escritura": {"tarea": "Día 3: escribe las instrucciones para un viaje de montaña o una excursión con amigos: qué tenéis que llevar por si acaso (in case), qué no se hará a menos que… (unless), con qué condiciones (as long as, provided that) y qué pasará si no (otherwise). Al menos 8 frases. Léelo en voz alta.", "ejemplo": "We'll leave at seven unless it's raining. Bring an extra jumper in case it gets cold at the top. You can bring your dog as long as it stays on the lead. Don't forget water; otherwise..."}
+}

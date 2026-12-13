@@ -1,0 +1,230 @@
+{
+ "id": "pasado-perfecto",
+ "nivel": "B1",
+ "titulo": "El pasado perfecto (past perfect)",
+ "sub": "Every attempt had failed",
+ "intro": "El <i>past perfect</i> (<b>had + participio</b>) cuenta algo que <b>ya había pasado</b> antes de otro momento del pasado. Es el «había llegado», «había terminado» del castellano. En historia es fundamental: sirve para dar el contexto, lo que ya había ocurrido cuando empieza lo que contamos. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "La forma: had + participio",
+   "html": "<p>Igual para todas las personas. Se contrae a menudo: <i>I'd, she'd, they'd</i>.</p><div class=\"tabla\"><table><tr><th>Afirmativa</th><th>Negativa</th><th>Pregunta</th></tr><tr><td>She <b>had left</b></td><td>She <b>hadn't left</b></td><td><b>Had</b> she <b>left</b>?</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">When we arrived, the film <b class=\"v\">had</b> already <b class=\"v\">started</b>.</span> <span class=\"es\">Cuando llegamos, la película ya había empezado.</span></li><li><span class=\"en\">Every attempt to carry the vaccine to America <b class=\"v\">had failed</b>.</span></li><li><span class=\"en\">I <b class=\"v\">hadn't seen</b> the sea before.</span></li></ul>"
+  },
+  {
+   "h": "Dos pasados: ¿cuál fue antes?",
+   "html": "<p>Cuando cuentas dos cosas del pasado, el <b>pasado simple</b> va con el momento principal y el <b>past perfect</b> con lo que pasó <b>antes</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">When I got to the station, the train <b class=\"v\">had left</b>.</span> <span class=\"es\">Llegué y el tren ya no estaba.</span></li><li><span class=\"en\">When I got to the station, the train <b class=\"v\">left</b>.</span> <span class=\"es\">Llegué y entonces salió.</span></li></ul><p>Si el orden ya está claro (con <i>before</i>, <i>after</i>, o porque las cuentas en orden), el past perfect no es obligatorio: <i>After he <b>finished</b> / <b>had finished</b> dinner, he went out.</i></p>"
+  },
+  {
+   "h": "Already, never, just, by the time",
+   "html": "<p>Estas palabras acompañan mucho al past perfect:</p><ul class=\"ej\" data-voz><li><span class=\"en\">She <b class=\"v\">had already</b> left when I called.</span></li><li><span class=\"en\">They <b class=\"v\">had never</b> seen snow before.</span> <span class=\"es\">Nunca habían visto nieve.</span></li><li><span class=\"en\">The ship <b class=\"v\">had just</b> arrived.</span> <span class=\"es\">Acababa de llegar.</span></li><li><span class=\"en\"><b class=\"v\">By the time</b> help arrived, the fire <b class=\"v\">had destroyed</b> half the city.</span></li></ul><div class=\"nota\">«Acababa de» se dice <i>had just</i> + participio. Es la versión en pasado de <i>has just</i>: <i>He has just arrived</i> → <i>He had just arrived</i>.</div>"
+  },
+  {
+   "h": "Para dar el contexto en historia",
+   "html": "<p>Los textos de historia empiezan muchas veces con un past perfect que sitúa al lector:</p><ul class=\"ej\" data-voz><li><span class=\"en\">By 1800, smallpox <b class=\"v\">had killed</b> millions of people in America.</span></li><li><span class=\"en\">Columbus <b class=\"v\">had tried</b> to convince the king of Portugal before he went to Castile.</span></li></ul><p>Y en el estilo indirecto, el pasado simple se convierte en past perfect: <i>«I lost the map», he said</i> → <i>He said he <b>had lost</b> the map.</i></p>"
+  }
+ ],
+ "cuidado": [
+  [
+   "When I arrived, she already left.",
+   "When I arrived, she had already left.",
+   "Lo anterior: past perfect."
+  ],
+  [
+   "I had saw that film before.",
+   "I had seen that film before.",
+   "Participio: <i>seen</i>."
+  ],
+  [
+   "They have never been abroad before 1990.",
+   "They had never been abroad before 1990.",
+   "Antes de un momento pasado: <i>had</i>."
+  ],
+  [
+   "He said he has lost his keys.",
+   "He said he had lost his keys.",
+   "Estilo indirecto: <i>had lost</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Forma el past perfect",
+   "i": "Escribe had + participio.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "When we got there, the shop ___ (close).",
+     [
+      "had closed",
+      "'d closed"
+     ]
+    ],
+    [
+     "I ___ (never / eat) sushi before that trip.",
+     [
+      "had never eaten",
+      "'d never eaten"
+     ]
+    ],
+    [
+     "She was angry because he ___ (forget) her birthday.",
+     [
+      "had forgotten",
+      "'d forgotten"
+     ]
+    ],
+    [
+     "___ they ___ (finish) when you arrived?",
+     [
+      "had they finished"
+     ]
+    ],
+    [
+     "By 1600, the Spanish ___ (found) many cities in America.",
+     [
+      "had founded"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "2. ¿Pasado simple o past perfect?",
+   "i": "Piensa qué pasó antes.",
+   "tipo": "elige",
+   "it": [
+    [
+     "When I arrived, the guests ___ . The house was empty.",
+     [
+      "had left",
+      "left"
+     ],
+     0
+    ],
+    [
+     "When the alarm rang, everyone ___ the building.",
+     [
+      "left",
+      "had left"
+     ],
+     0
+    ],
+    [
+     "He didn't recognise me because I ___ a beard.",
+     [
+      "had grown",
+      "grew"
+     ],
+     0
+    ],
+    [
+     "We ___ dinner and then we went for a walk.",
+     [
+      "had",
+      "had had"
+     ],
+     0
+    ],
+    [
+     "It was his first flight. He ___ in a plane before.",
+     [
+      "had never been",
+      "never was"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "By the time the police arrived, the thieves had escaped.",
+     0,
+     "Correcta."
+    ],
+    [
+     "She told me she has finished the book.",
+     1,
+     "She told me she had finished the book."
+    ],
+    [
+     "I had just sat down when the phone rang.",
+     0,
+     "Correcta."
+    ],
+    [
+     "When we arrived, the concert already started.",
+     1,
+     "When we arrived, the concert had already started."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: cuenta en 8 frases un día en que llegaste tarde o te perdiste algo. Explica qué había pasado ya cuando llegaste (past perfect) y qué hiciste después (pasado simple). Usa already, just y by the time. Léelo en voz alta.",
+  "ejemplo": "Last year I went to a concert, but by the time I arrived, the band had already played three songs. I had left home late because..."
+ },
+ "historia": {
+  "titulo": "The Children Who Carried the Vaccine",
+  "epoca": "Edad Contemporánea",
+  "ficha": "des-balmis",
+  "lam": "img/laminas/des-balmis.webp",
+  "texto": [
+   "At the end of the eighteenth century smallpox was among the deadliest diseases on earth, reckoned to have killed hundreds of thousands of Europeans every year.",
+   "Those who survived were frequently left scarred for life or blind, and in the Americas the disease had been catastrophic since the sixteenth century.",
+   "Indigenous populations there had no inherited defences against it, and epidemics returned every few years to kill whoever had been born since the last one.",
+   "A partial remedy existed: variolation, which meant inoculating a healthy person with matter from a mild case in order to confer immunity.",
+   "It worked, but it killed a proportion of those who underwent it, and it could spread the disease to everyone around them.",
+   "Jenner's demonstration in 1796 changed everything except for one intractable obstacle: the fluid perished within days and could not be refrigerated.",
+   "Balmis, who had served in New Spain and had translated a French treatise on vaccination, proposed carrying the vaccine in living tissue instead.",
+   "Children who had never contracted smallpox would be vaccinated in pairs, in sequence, each pair's blisters maturing in nine or ten days to supply the next.",
+   "The ambition went well beyond mere delivery: local physicians were to be trained, and a standing vaccination board left in every city to keep the fluid alive indefinitely.",
+   "Twenty-two children, aged three to nine, sailed from La Coruña on 30 November 1803, and most of them came from its foundling hospital."
+  ],
+  "audio": "audio/en-balmis-hard.mp3",
+  "s": 97,
+  "t": [
+   0.0,
+   10.2,
+   20.08,
+   30.28,
+   40.0,
+   46.97,
+   58.01,
+   67.51,
+   77.41,
+   87.94
+  ],
+  "voz": "Iapetus",
+  "acento": "British",
+  "preguntas": [
+   [
+    "Why was variolation dangerous?",
+    [
+     "It killed some people and could spread the disease",
+     "It was too expensive",
+     "It didn't work"
+    ],
+    0
+   ],
+   [
+    "What had Balmis done before the expedition?",
+    [
+     "He had served in New Spain and translated a treatise on vaccination",
+     "He had discovered the vaccine",
+     "He had been a sailor"
+    ],
+    0
+   ],
+   [
+    "Where did most of the children come from?",
+    [
+     "The foundling hospital of La Coruña",
+     "Madrid",
+     "Mexico"
+    ],
+    0
+   ]
+  ]
+ }
+}

@@ -6432,27 +6432,27 @@
    "t": "El presente continuo: lo que pasa ahora",
    "r": "the doctor is waiting"
   },
-  "articulos": {
+  "articulos": {"u": "2030-01-01", 
    "n": "easy",
    "t": "Artículos: a, an, the y sin artículo",
    "r": "a doctor, an idea, the King, people"
   },
-  "plurales": {
+  "plurales": {"u": "2030-01-01", 
    "n": "easy",
    "t": "Plurales y plurales irregulares",
    "r": "children, people, men, women"
   },
-  "pronombres": {
+  "pronombres": {"u": "2030-01-01", 
    "n": "easy",
    "t": "Pronombres y posesivos",
    "r": "he / him / his; they / them / their"
   },
-  "this-that": {
+  "this-that": {"u": "2030-01-01", 
    "n": "easy",
    "t": "This, that, these, those",
    "r": "this ship, those children"
   },
-  "genitivo": {
+  "genitivo": {"u": "2030-01-01", 
    "n": "easy",
    "t": "El genitivo 's",
    "r": "Jenner's discovery, the King's ship"
@@ -6479,7 +6479,7 @@
    "r": "they were sailing when…",
    "ex": "Cuenta lo que estaba pasando en un momento del pasado: <b>was / were + -ing</b>. <i>The girl was playing in the cave</i> (estaba jugando). Muchas veces va junto a otra acción corta en pasado simple que la interrumpe: <i>while she was playing, she saw the bisons</i>."
   },
-  "there-was": {
+  "there-was": {"u": "2030-01-01", 
    "n": "easy",
    "t": "There is / there was (hay, había)",
    "r": "there were twenty-two children",
@@ -6496,12 +6496,12 @@
    "t": "Can y could: poder",
    "r": "the vaccine could not travel"
   },
-  "must-have-to": {
+  "must-have-to": {"u": "2030-01-01", 
    "n": "easy",
    "t": "Must y have to: obligación",
    "r": "they had to keep it alive"
   },
-  "futuro-will-going": {
+  "futuro-will-going": {"u": "2030-01-01", 
    "n": "easy",
    "t": "Will y going to para el futuro",
    "r": "it will work / they are going to sail"
@@ -6600,7 +6600,7 @@
    "t": "El verbo to be en presente",
    "r": "he is a doctor, they are children"
   },
-  "presente-perfecto": {
+  "presente-perfecto": {"u": "2030-01-01", 
    "n": "medium",
    "t": "El presente perfecto (have + participio)",
    "r": "has changed, have found"
@@ -6620,24 +6620,24 @@
    "t": "El presente perfecto continuo",
    "r": "they have been working for…"
   },
-  "could-would": {
+  "could-would": {"u": "2030-01-01", 
    "n": "medium",
    "t": "Could y would para hablar del pasado",
    "r": "could not travel / would carry",
    "ex": "<b>Could</b> es el pasado de <i>can</i>: lo que se podía o no se podía hacer. <b>Would</b> sirve para hablar del futuro visto desde el pasado, lo que <i>iba a</i> pasar según un plan. Los dos van seguidos del verbo sin <i>to</i>: <i>could travel</i>, <i>would carry</i>."
   },
-  "used-to": {
+  "used-to": {"u": "2030-01-01", 
    "n": "medium",
    "t": "Used to: costumbres del pasado",
    "r": "people used to die of smallpox",
    "ex": "<b>used to</b> + verbo cuenta lo que se hacía habitualmente en el pasado y ya no: <i>the galleon used to leave in July</i> (solía salir). Pregunta y negativa con <b>did</b> y sin la -d: <i>did it use to stop?</i>, <i>it didn't use to stop</i>. No confundir con <i>be used to</i>, estar acostumbrado."
   },
-  "was-going-to": {
+  "was-going-to": {"u": "2030-01-01", 
    "n": "medium",
    "t": "Was going to: planes en el pasado",
    "r": "they were going to sail…"
   },
-  "futuros": {
+  "futuros": {"u": "2030-01-01", 
    "n": "medium",
    "t": "Los tres futuros: will, going to y presente continuo",
    "r": "we leave tomorrow"
@@ -6758,7 +6758,7 @@
    "r": "the King said that…",
    "ex": "Para contar lo que alguien dijo, el verbo suele dar un paso atrás en el tiempo: <i>«It is old»</i> → <i>he said that it <b>was</b> old</i>. <i>«I found it»</i> → <i>she said that she <b>had found</b> it</i>. Con <b>say</b> no hace falta decir a quién; con <b>tell</b> sí: <i>he told them that…</i>"
   },
-  "pasado-perfecto": {
+  "pasado-perfecto": {"u": "2030-01-01", 
    "n": "hard",
    "t": "El pasado perfecto (past perfect)",
    "r": "had failed, had served",
@@ -6774,18 +6774,18 @@
    "t": "Futuro perfecto y futuro continuo",
    "r": "by then they will have arrived"
   },
-  "condicional-3": {
+  "condicional-3": {"u": "2030-01-01", 
    "n": "hard",
    "t": "El tercer condicional",
    "r": "if it had been sent…, it would have…",
    "ex": "Para imaginar un pasado distinto del que fue: <b>if + had + participio</b>, y en la otra parte <b>would have + participio</b>. <i>If the wind had changed, they would have escaped</i>: si el viento hubiera cambiado, habrían escapado. Es siempre algo que NO pasó."
   },
-  "condicional-mixto": {
+  "condicional-mixto": {"u": "2030-01-01", 
    "n": "hard",
    "t": "Condicionales mixtos",
    "r": "if he had not travelled, they would still…"
   },
-  "wish": {
+  "wish": {"u": "2030-01-01", 
    "n": "hard",
    "t": "Wish e if only",
    "r": "I wish I had known"
@@ -6854,7 +6854,7 @@
    "t": "La nominalización: el estilo de la historia",
    "r": "the delivery of the vaccine"
   },
-  "would-rather": {
+  "would-rather": {"u": "2030-01-01", 
    "n": "hard",
    "t": "Would rather, had better, it's time",
    "r": "it's time they left"

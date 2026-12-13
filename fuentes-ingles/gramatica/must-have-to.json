@@ -1,0 +1,219 @@
+{
+ "id": "must-have-to",
+ "nivel": "A2",
+ "titulo": "Must y have to: obligación",
+ "sub": "You must stop · We have to work · You don't have to come",
+ "intro": "Para decir que algo es obligatorio, el inglés tiene <b>must</b> y <b>have to</b>. Afirmativas, casi significan lo mismo. Pero en negativa son muy distintas: <b>mustn't</b> es «está prohibido» y <b>don't have to</b> es «no hace falta». Confundirlas cambia completamente el sentido. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Must y have to: tener que",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">You <b class=\"v\">must</b> wear a seat belt.</span></li><li><span class=\"en\">I <b class=\"v\">have to</b> get up at six tomorrow.</span></li><li><span class=\"en\">She <b class=\"v\">has to</b> work on Saturdays.</span></li></ul><p><b>Must</b> no cambia nunca (no tiene <i>-s</i> ni pasado) y va sin <i>to</i>. <b>Have to</b> funciona como un verbo normal: <i>has to</i>, <i>had to</i>, <i>do you have to…?</i>.</p><p>Matiz: <i>must</i> suele expresar una obligación que siente quien habla o una norma escrita; <i>have to</i>, una obligación que viene de fuera (el trabajo, las leyes, el horario).</p><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">must</b> call my mother. (lo siento yo)</span></li><li><span class=\"en\">I <b class=\"v\">have to</b> wear a uniform at work. (me lo exigen)</span></li></ul>"
+  },
+  {
+   "h": "Mustn't: está prohibido",
+   "html": "<p><b>Mustn't</b> (<i>must not</i>) significa que algo <b>no se puede hacer</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">You <b class=\"v\">mustn't</b> smoke here.</span> <span class=\"es\">Aquí no se puede fumar.</span></li><li><span class=\"en\">Children <b class=\"v\">mustn't</b> play near the machines.</span></li></ul><p>Se pronuncia «masnt», sin la primera <i>t</i>.</p>"
+  },
+  {
+   "h": "Don't have to: no hace falta",
+   "html": "<p><b>Don't / doesn't have to</b> significa que algo <b>no es necesario</b>, pero puedes hacerlo si quieres:</p><ul class=\"ej\" data-voz><li><span class=\"en\">You <b class=\"v\">don't have to</b> come. (no hace falta que vengas)</span></li><li><span class=\"en\">You <b class=\"v\">mustn't</b> come. (no puedes venir)</span></li><li><span class=\"en\">It's Sunday. I <b class=\"v\">don't have to</b> work.</span></li></ul><div class=\"tabla\"><table><tr><th>Forma</th><th>Significa</th></tr><tr><td>must / have to</td><td>es obligatorio</td></tr><tr><td>mustn't</td><td>está prohibido</td></tr><tr><td>don't have to</td><td>no es necesario</td></tr></table></div>"
+  },
+  {
+   "h": "En pasado y en preguntas",
+   "html": "<p><i>Must</i> no tiene pasado. Para la obligación en el pasado se usa <b>had to</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">Yesterday I <b class=\"v\">had to</b> wait two hours.</span></li><li><span class=\"en\">In 1900 children <b class=\"v\">had to</b> work in factories.</span></li><li><span class=\"en\"><b class=\"v\">Did</b> you <b class=\"v\">have to</b> pay?</span></li></ul><p>Y en preguntas, lo más normal es <b>do I have to…?</b>: <i>Do I have to bring anything?</i></p>"
+  }
+ ],
+ "cuidado": [
+  [
+   "You mustn't come if you don't want. (= no hace falta)",
+   "You don't have to come if you don't want.",
+   "«No hace falta»: <i>don't have to</i>."
+  ],
+  [
+   "She musts work.",
+   "She must work. / She has to work.",
+   "<i>Must</i> no lleva -s."
+  ],
+  [
+   "I must to go.",
+   "I must go.",
+   "Tras <i>must</i>, sin <i>to</i>."
+  ],
+  [
+   "Yesterday I must work late.",
+   "Yesterday I had to work late.",
+   "En pasado: <i>had to</i>."
+  ],
+  [
+   "Do I must pay?",
+   "Do I have to pay?",
+   "Pregunta: <i>do I have to</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma correcta",
+   "i": "Obligación, prohibición o no necesario.",
+   "tipo": "elige",
+   "it": [
+    [
+     "You ___ touch that cable. It's dangerous!",
+     [
+      "mustn't",
+      "don't have to",
+      "have to"
+     ],
+     0
+    ],
+    [
+     "It's Saturday. We ___ get up early.",
+     [
+      "don't have to",
+      "mustn't",
+      "must"
+     ],
+     0
+    ],
+    [
+     "In Spain you ___ drive on the right.",
+     [
+      "have to",
+      "don't have to",
+      "mustn't"
+     ],
+     0
+    ],
+    [
+     "She ___ wear glasses to read.",
+     [
+      "has to",
+      "have to",
+      "must to"
+     ],
+     0
+    ],
+    [
+     "Last year I ___ go to hospital.",
+     [
+      "had to",
+      "must",
+      "have to"
+     ],
+     0
+    ],
+    [
+     "___ we have to bring food?",
+     [
+      "Do",
+      "Must",
+      "Have"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe must, mustn't, have to, has to, don't have to o had to.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "In the library you ___ talk loudly. (prohibido)",
+     [
+      "mustn't",
+      "must not"
+     ]
+    ],
+    [
+     "My father ___ take a pill every morning.",
+     [
+      "has to"
+     ]
+    ],
+    [
+     "It's free. You ___ pay. (no hace falta)",
+     [
+      "don't have to",
+      "do not have to"
+     ]
+    ],
+    [
+     "The bus didn't come, so we ___ walk.",
+     [
+      "had to"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "You mustn't park here. It's for ambulances.",
+     0,
+     "Correcta."
+    ],
+    [
+     "He must to study more.",
+     1,
+     "He must study more."
+    ],
+    [
+     "You don't have to bring a present, but you can.",
+     0,
+     "Correcta."
+    ],
+    [
+     "We must stay at home yesterday.",
+     1,
+     "We had to stay at home yesterday."
+    ]
+   ]
+  }
+ ],
+ "historia": {
+  "titulo": "The rules of the factory",
+  "epoca": "Edad Contemporánea",
+  "ficha": "con1-9",
+  "texto": [
+   "Manchester, England, around 1830. The cotton factories are the biggest buildings in the city, and the noise of the machines never stops. Thousands of men, women and children work in them. On the wall of every factory there is a list of rules.",
+   "Workers must arrive at six o'clock in the morning. When the bell rings, the doors close, and anyone who is late has to pay a fine. Workers mustn't talk, sing or open the windows. They have to stay at their machines for twelve or fourteen hours. Children have to crawl under the moving machines to clean them and to tie broken threads. It is dangerous work, and many of them are injured.",
+   "Many people in Britain thought this was wrong. Doctors, priests and some factory owners wrote reports and spoke in Parliament. In 1833, Parliament passed a new law, the Factory Act. The new rules said: children under nine mustn't work in textile factories, and children between nine and thirteen mustn't work more than nine hours a day. They also have to go to school for two hours every day.",
+   "It was only a small change, and inspectors were few, but it was a beginning. Little by little, other laws followed: shorter days, safer machines and, many years later, free schools for all children."
+  ],
+  "preguntas": [
+   [
+    "What happened to workers who arrived late?",
+    [
+     "They had to pay a fine",
+     "They had to clean the machines",
+     "They went home"
+    ],
+    0
+   ],
+   [
+    "What did children have to do under the machines?",
+    [
+     "Clean them and tie broken threads",
+     "Sleep",
+     "Repair the windows"
+    ],
+    0
+   ],
+   [
+    "What did the Factory Act of 1833 say?",
+    [
+     "Children under nine mustn't work in textile factories",
+     "Everybody must work fourteen hours",
+     "Factories must close"
+    ],
+    0
+   ]
+  ]
+ },
+ "escritura": {
+  "tarea": "Día 3: escribe las normas de tu casa, tu trabajo o tu comunidad de vecinos en 8 frases: qué hay que hacer (must, have to), qué está prohibido (mustn't) y qué no hace falta hacer (don't have to). Añade una frase sobre una obligación que tenías de niño (had to). Léelo en voz alta.",
+  "ejemplo": "In my building, we must close the main door at night. We mustn't leave bikes in the hall. We don't have to clean the stairs because a company does it. When I was a child, I had to..."
+ }
+}

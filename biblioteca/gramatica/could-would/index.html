@@ -1,0 +1,157 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><title>Could y would para hablar del pasado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<style>
+/* Layout: página de libro de gramática — explicación a la izquierda, ejercicios a la derecha (apilado en móvil) */
+:root{
+ --bg:#f6f3ec; --papel:#fffdf8; --tinta:#1f2a37; --suave:#5b6573; --linea:#e2dccd;
+ --acento:#1d6b72; --acento-s:#e3f0ef; --oro:#a5781b; --ok:#2f7d46; --ok-s:#e4f2e7; --mal:#b2412f; --mal-s:#f8e6e2;
+ --f-tit:"Fredoka",system-ui,sans-serif; --f-txt:"Nunito",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+ --bg:#141a21; --papel:#1b232c; --tinta:#e8e4da; --suave:#a3acb7; --linea:#2f3a46;
+ --acento:#5fb7bd; --acento-s:#1f3437; --oro:#d9ae55; --ok:#6cc487; --ok-s:#1d3324; --mal:#ee8a76; --mal-s:#3a221d; color-scheme:dark}}
+:root[data-theme="dark"]{
+ --bg:#141a21; --papel:#1b232c; --tinta:#e8e4da; --suave:#a3acb7; --linea:#2f3a46;
+ --acento:#5fb7bd; --acento-s:#1f3437; --oro:#d9ae55; --ok:#6cc487; --ok-s:#1d3324; --mal:#ee8a76; --mal-s:#3a221d; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--tinta);font:16px/1.6 var(--f-txt);padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.cab{max-width:1180px;margin:0 auto 18px}
+.cab .eti{font:600 12px var(--f-tit);letter-spacing:.14em;text-transform:uppercase;color:var(--acento)}
+.cab h1{font:600 clamp(26px,4vw,38px)/1.15 var(--f-tit);margin:4px 0 6px;text-wrap:balance}
+.cab p{margin:0;color:var(--suave);max-width:70ch}
+.libro{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:start}
+@media(max-width:900px){.libro{grid-template-columns:1fr}}
+.pag{background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:22px clamp(16px,3vw,30px);min-width:0}
+.pag>h2{font:600 15px var(--f-tit);letter-spacing:.12em;text-transform:uppercase;color:var(--oro);margin:0 0 6px}
+.ap{display:grid;grid-template-columns:34px 1fr;gap:4px 12px;padding:16px 0;border-top:1px solid var(--linea)}
+.ap:first-of-type{border-top:0}
+.ap .l{font:600 22px/1.1 var(--f-tit);color:var(--acento)}
+.ap>div{min-width:0}
+.ap h3{font:600 18px/1.3 var(--f-tit);margin:0 0 6px}
+.ap p{margin:0 0 8px}
+ul.ej{list-style:none;padding:0;margin:6px 0 10px;display:grid;gap:4px}
+ul.ej li{display:flex;gap:8px;align-items:baseline}
+ul.ej li .en{font-style:italic}
+ul.ej li .es{color:var(--suave);font-size:14px}
+.oir{flex:none;border:0;background:var(--acento-s);color:var(--acento);width:26px;height:26px;border-radius:50%;cursor:pointer;font-size:12px;line-height:26px;padding:0}
+.oir:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
+b.v{color:var(--acento)}
+.tabla{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;font-size:15px;width:100%;min-width:420px}
+th,td{border:1px solid var(--linea);padding:6px 9px;text-align:left;vertical-align:top}
+th{background:var(--acento-s);font-weight:700}
+.nota{background:var(--acento-s);border-radius:6px;padding:10px 12px;margin:8px 0;font-size:15px}
+.cuidado{margin-top:6px;border:1.5px solid var(--mal);border-radius:6px;padding:14px 16px}
+.cuidado h3{font:600 18px var(--f-tit);color:var(--mal);margin:0 0 8px}
+.cuidado ol{margin:0;padding-left:20px;display:grid;gap:8px}
+.cuidado s{color:var(--mal)}
+.cuidado .bien{color:var(--ok);font-weight:700}
+/* ejercicios */
+.ex{padding:16px 0;border-top:1px solid var(--linea)}
+.ex:first-of-type{border-top:0;padding-top:4px}
+.ex h3{font:600 18px/1.3 var(--f-tit);margin:0 0 4px}
+.ex .ins{color:var(--suave);font-size:15px;margin:0 0 10px}
+.it{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;padding:5px 0}
+.it .n{font:600 14px var(--f-tit);color:var(--suave);width:20px;flex:none}
+.it .fr{flex:1;min-width:0}
+.op{display:inline-flex;gap:6px;flex-wrap:wrap;margin:4px 0 0}
+.op button{font:inherit;font-size:15px;border:1px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:16px;padding:3px 12px;cursor:pointer}
+.op button.si{background:var(--ok-s);border-color:var(--ok);color:var(--ok)}
+.op button.no{background:var(--mal-s);border-color:var(--mal);color:var(--mal)}
+input.h{font:inherit;font-size:15px;border:0;border-bottom:1.5px solid var(--suave);background:transparent;color:var(--tinta);padding:0 4px;width:10em;max-width:100%}
+input.h.ancho{width:14em}
+input.h.si{border-color:var(--ok);color:var(--ok);font-weight:700}
+input.h.no{border-color:var(--mal);color:var(--mal)}
+.sol{display:block;font-size:14px;color:var(--ok);margin-top:2px}
+.pie-ex{display:flex;gap:10px;align-items:center;margin-top:10px;flex-wrap:wrap}
+.btn{font:600 14px var(--f-tit);border:0;border-radius:18px;padding:7px 16px;cursor:pointer;background:var(--acento);color:var(--papel)}
+.btn.sec{background:transparent;color:var(--acento);border:1.5px solid var(--acento)}
+.res{font:600 15px var(--f-tit);color:var(--suave)}
+.marca{font:600 13px var(--f-tit);margin-left:4px}
+.total{margin-top:14px;padding:12px 14px;border-radius:6px;background:var(--acento-s);font:600 16px var(--f-tit);font-variant-numeric:tabular-nums}
+.fin{max-width:1180px;margin:18px auto 0;color:var(--suave);font-size:14px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.hist{grid-column:1/-1}.hist .hp{max-width:70ch;font-size:17px}.hist img{max-height:340px;object-fit:cover}.hop{display:inline-flex;gap:6px;flex-wrap:wrap;margin:4px 0 0}.hop button{font:inherit;font-size:15px;border:1px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:16px;padding:3px 12px;cursor:pointer}.hop button.si{background:var(--ok-s);border-color:var(--ok);color:var(--ok)}.hop button.no{background:var(--mal-s);border-color:var(--mal);color:var(--mal)}</style></head><body><p style="max-width:1180px;margin:0 auto 10px"><a href="../../../#/ingles/gramatica" style="color:var(--acento);font-weight:700;text-decoration:none">‹ Clases de gramática</a></p>
+
+<header class="cab">
+ <div class="eti">Inglés con historia · Gramática · Nivel B1 · Umbral · Unidad 53</div>
+ <h1>Could y would para hablar del pasado <span style="font-weight:500;color:var(--suave)">(The vaccine could not travel · They would carry it alive)</span></h1>
+ <p><b>Could</b> es el pasado de <i>can</i>: lo que se podía, se sabía o se conseguía hacer. <b>Would</b> mira hacia el futuro desde el pasado: lo que <i>iba a</i> pasar, lo que alguien prometió o planeó. Son imprescindibles para contar una historia, como la de la expedición de la vacuna. Pulsa ▶ para oír cada ejemplo.</p>
+</header>
+
+<main class="libro">
+<section class="pag hist" aria-label="Historia"><h2>Historia · Edad Contemporánea</h2><img src="../../../img/laminas/des-balmis.webp" alt="" style="width:100%;border-radius:6px;margin:6px 0 10px"><h3 style="font:600 22px var(--f-tit);margin:0 0 8px">The Children Who Carried the Vaccine</h3><p class="hp"><span class="hf">In 1796 an English country doctor, Edward Jenner, proved that cowpox protected people against smallpox.</span></p><p class="hp"><span class="hf">The word vaccine comes from the Latin word for cow, and that is no accident.</span></p><p class="hp"><span class="hf">Spain gave its first vaccinations four years later, in a small town in the Pyrenees.</span></p><p class="hp"><span class="hf">But the vaccine itself could not travel, and that was the problem nobody could solve.</span></p><p class="hp"><span class="hf">The fluid taken from the blisters lost its power within days, and nothing could be kept cold.</span></p><p class="hp"><span class="hf">Every attempt to carry it to America, two months away by sea, had failed.</span></p><p class="hp"><span class="hf">Then Francisco Javier de Balmis, a military surgeon from Alicante, proposed something very different.</span></p><p class="hp"><span class="hf">Instead of carrying the fluid, they would carry it alive, inside the bodies of children.</span></p><p class="hp"><span class="hf">They would be vaccinated two at a time, in a chain, all the way across the Atlantic.</span></p><p class="hp"><span class="hf">The King approved the plan, and on 30 November 1803 a ship left La Coruña.</span></p><p class="hp"><span class="hf">There were twenty-two children on board, and none of them had ever had smallpox.</span></p><div class="pie-ex"><button type="button" class="btn sec" id="oirH">▶ Escuchar la historia</button><a class="btn sec" style="text-decoration:none" href="../../../#/d/des-balmis">Leer más en castellano ›</a></div><h3 style="font:600 17px var(--f-tit);margin:16px 0 4px">Comprueba que lo has entendido</h3><div id="hq"></div></section><script>(function(){const Q=[["What was the problem with the vaccine?", ["It could not travel; it lost its power within days", "It was too expensive", "Nobody wanted it"], 0], ["How would Balmis carry the vaccine?", ["Alive, inside the bodies of children", "In glass bottles with ice", "In letters"], 0], ["How many children were on board?", ["Twenty-two", "Two", "Two hundred"], 0]];const c=document.getElementById("hq");c.innerHTML=Q.map((q,i)=>`<div class="it"><span class="n">${i+1}</span><div class="fr">${q[0]}<br><span class="hop">${q[1].map((o,j)=>`<button type="button" data-hq="${i}" data-o="${j}">${o}</button>`).join("")}</span></div></div>`).join("");c.querySelectorAll("button").forEach(b=>b.onclick=()=>{b.parentNode.querySelectorAll("button").forEach(z=>z.className="");b.className=(+b.dataset.o===Q[+b.dataset.hq][2])?"si":"no"});const A=new Audio("../../../audio/en-balmis-medium.mp3"),B=document.getElementById("oirH"),T=[0.0, 11.47, 18.66, 26.18, 33.11, 40.56, 46.82, 55.28, 62.34, 68.95, 76.27],S=[...document.querySelectorAll(".hf")];A.preload="none";const pinta=()=>{let k=-1;T.forEach((x,i)=>{if(A.currentTime>=x)k=i});S.forEach((e,i)=>e.style.background=(i===k&&!A.paused)?"var(--marca,#f6e3a1)":"")};A.ontimeupdate=pinta;A.onpause=pinta;B.onclick=()=>{if(A.paused){A.play();B.textContent="⏸ Pausa"}else{A.pause();B.textContent="▶ Escuchar la historia"}};A.onended=()=>{B.textContent="▶ Escuchar la historia";pinta()}})()</script>
+<section class="pag" aria-label="Explicación">
+ <h2>Explicación</h2>
+
+ <div class="ap"><span class="l">A</span><div>
+  <h3>Could: capacidad y posibilidad en el pasado</h3>
+  <ul class="ej" data-voz><li><span class="en">My grandfather <b class="v">could</b> speak three languages.</span> <span class="es">Sabía hablar tres idiomas.</span></li><li><span class="en">The vaccine <b class="v">could not</b> travel.</span> <span class="es">La vacuna no podía viajar.</span></li><li><span class="en">From the tower you <b class="v">could</b> see the sea.</span> <span class="es">Se veía el mar.</span></li><li><span class="en"><b class="v">Could</b> you read when you were five?</span></li></ul><p>Va con el verbo en su forma básica, igual para todas las personas: <i>she could, they couldn't</i>.</p>
+ </div></div>
+
+ <div class="ap"><span class="l">B</span><div>
+  <h3>Could o was able to</h3>
+  <p>Para una capacidad general, <i>could</i>. Pero para decir que alguien <b>consiguió</b> hacer algo en una ocasión concreta, se usa <b>was / were able to</b> o <b>managed to</b>:</p><ul class="ej" data-voz><li><span class="en">She <b class="v">could</b> swim very well. (en general)</span></li><li><span class="en">The ship sank, but everybody <b class="v">was able to</b> reach the shore. (lo consiguieron esa vez)</span></li><li><span class="en">After three days, they <b class="v">managed to</b> cross the mountains.</span></li></ul><p>En negativa no hay problema: <i>couldn't</i> vale para las dos cosas: <i>We <b>couldn't</b> find the hotel.</i></p>
+ </div></div>
+
+ <div class="ap"><span class="l">C</span><div>
+  <h3>Would: el futuro visto desde el pasado</h3>
+  <p>Cuando contamos lo que alguien pensaba, decía o planeaba sobre el futuro, <i>will</i> se convierte en <b>would</b>:</p><ul class="ej" data-voz><li><span class="en">Balmis said: «We <b class="v">will</b> carry it alive.» → Balmis said they <b class="v">would</b> carry it alive.</span></li><li><span class="en">I knew the trip <b class="v">would</b> be difficult.</span> <span class="es">Sabía que el viaje sería difícil.</span></li><li><span class="en">Nobody imagined that the city <b class="v">would</b> become the capital.</span></li></ul><p>En los relatos de historia es muy frecuente para anticipar: <i>The boy, who was only three, <b>would</b> later become…</i> («llegaría a ser»).</p>
+ </div></div>
+
+ <div class="ap"><span class="l">D</span><div>
+  <h3>Would para costumbres y negativas a hacer algo</h3>
+  <p>Ya lo viste en <i>used to</i>: <b>would</b> también cuenta acciones repetidas del pasado:</p><ul class="ej" data-voz><li><span class="en">Every evening the sailors <b class="v">would</b> sing on deck.</span></li></ul><p>Y <b>wouldn't</b> expresa que alguien <b>se negaba</b> a hacer algo, o que una cosa no funcionaba:</p><ul class="ej" data-voz><li><span class="en">The king <b class="v">wouldn't</b> listen.</span> <span class="es">El rey no quería escuchar.</span></li><li><span class="en">The door <b class="v">wouldn't</b> open.</span> <span class="es">La puerta no había manera de abrirla.</span></li></ul>
+ </div></div>
+
+ <div class="cuidado">
+  <h3>¡Cuidado! Errores típicos de hispanohablantes</h3>
+  <ol>
+   <li><s>He could to swim.</s> → <span class="bien">He could swim.</span> Tras <i>could</i>, sin <i>to</i>.</li>
+   <li><s>The ship sank but we could reach the shore.</s> → <span class="bien">The ship sank but we were able to reach the shore.</span> Algo conseguido una vez: <i>was / were able to</i>.</li>
+   <li><s>She said she will come.</s> → <span class="bien">She said she would come.</span> Futuro desde el pasado: <i>would</i>.</li>
+   <li><s>I knew it will be hard.</s> → <span class="bien">I knew it would be hard.</span> Igual: <i>would</i>.</li>
+   <li><s>She coulds speak French.</s> → <span class="bien">She could speak French.</span> <i>Could</i> no cambia.</li>
+  </ol>
+ </div>
+</section>
+
+<section class="pag" aria-label="Ejercicios" id="ejercicios">
+ <h2>Ejercicios</h2>
+ <div id="exs"></div>
+ <div class="total" id="total">Llevas 0 de 15 respuestas correctas.</div>
+</section>
+<section class="pag" aria-label="Escribe y habla"><h2>Día 3 · Escribe y habla</h2><p>Día 3: escribe 8 frases sobre tu infancia: qué sabías y qué no sabías hacer (could, couldn't), algo difícil que conseguiste una vez (was able to, managed to) y qué pensabas entonces que serías de mayor (would). Léelo en voz alta.</p><p style="color:var(--suave)"><b>Para empezar:</b> <i>When I was six, I could read but I couldn&#x27;t swim. One summer I managed to swim across the river. I thought I would be a pilot...</i></p><textarea rows="7" style="width:100%;box-sizing:border-box;font:inherit;padding:8px" placeholder="Write here…"></textarea></section>
+</main>
+<p class="fin">Los ejemplos suenan con la voz inglesa de tu navegador.</p>
+
+<script>
+const EX=[{"t": "1. Could, couldn't, was able to", "i": "Elige la opción correcta.", "tipo": "elige", "it": [["When I was eight, I ___ ride a bike.", ["could", "was able to", "would"], 0], ["The fire spread fast, but everybody ___ escape.", ["was able to", "could", "would"], 0], ["We ___ find a taxi, so we walked.", ["couldn't", "wouldn't", "weren't able"], 0], ["Before the telescope, people ___ see Jupiter's moons.", ["couldn't", "wouldn't", "weren't"], 0], ["After hours of work, they ___ open the box.", ["managed to", "could", "would"], 0]]}, {"t": "2. Will o would", "i": "Mira si la frase está en pasado.", "tipo": "elige", "it": [["She said she ___ phone me later.", ["would", "will"], 0], ["I think it ___ rain tomorrow.", ["will", "would"], 0], ["Columbus believed he ___ reach Asia.", ["would", "will"], 0], ["Nobody knew that the war ___ last six years.", ["would", "will"], 0], ["He promised he ___ never do it again.", ["would", "will"], 0]]}, {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [["My grandmother could cook amazing paella.", 0, "Correcta."], ["The doctor told us the baby will arrive in May.", 1, "The doctor told us the baby would arrive in May."], ["The car wouldn't start this morning.", 0, "Correcta."], ["They could to see the mountains.", 1, "They could see the mountains."], ["Every winter my father would light the fire at six.", 0, "Correcta."]]}];
+const $=s=>document.querySelector(s),norm=s=>s.toLowerCase().replace(/[’`]/g,"'").replace(/[.?!,]/g,'').replace(/\s+/g,' ').trim();
+let bien={};const total=()=>{$('#total').textContent='Llevas '+Object.values(bien).filter(Boolean).length+' de 15 respuestas correctas.'};
+function hablar(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=.9;const v=speechSynthesis.getVoices().find(v=>/^en-GB/.test(v.lang))||speechSynthesis.getVoices().find(v=>/^en/.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
+document.querySelectorAll('[data-voz] li').forEach(li=>{const b=document.createElement('button');b.className='oir';b.textContent='▶';b.setAttribute('aria-label','Escuchar');const t=li.querySelector('.en').textContent;b.onclick=()=>hablar(t);li.prepend(b)});
+let h='';EX.forEach((e,ei)=>{h+=`<div class="ex"><h3>${e.t}</h3><p class="ins">${e.i}</p>`;
+ e.it.forEach((x,ii)=>{const id=ei+'-'+ii;h+=`<div class="it" id="it${id}"><span class="n">${ii+1}</span><div class="fr">`;
+  if(e.tipo==='elige'){h+=x[0].replace('___','<b>___</b>')+'<br><span class="op">'+x[1].map((o,oi)=>`<button type="button" data-id="${id}" data-o="${oi}">${o}</button>`).join('')+'</span>'}
+  else if(e.tipo==='escribe'){const largo=x[2]?' ancho':'';h+=x[0].replace(/___( [a-z']+){0,2} ___|___/,`<input class="h${largo}" id="in${id}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="respuesta">`).replace(/ \(([a-z]+)\)/,' <span class="es">($1)</span>')}
+  else{h+=`<i>${x[0]}</i><br><span class="op"><button type="button" data-id="${id}" data-o="0">Bien</button><button type="button" data-id="${id}" data-o="1">Mal</button></span>`}
+  h+=`<span class="sol" id="so${id}" hidden></span></div></div>`});
+ h+=e.tipo==='escribe'?`<div class="pie-ex"><button type="button" class="btn" data-comp="${ei}">Comprobar</button><button type="button" class="btn sec" data-ver="${ei}">Ver soluciones</button></div>`:'';h+='</div>'});
+$('#exs').innerHTML=h;
+document.querySelectorAll('.op button').forEach(b=>b.onclick=()=>{const [ei,ii]=b.dataset.id.split('-').map(Number),e=EX[ei],x=e.it[ii],ok=e.tipo==='elige'?x[2]:x[1],o=+b.dataset.o;
+ b.parentNode.querySelectorAll('button').forEach(z=>z.className='');const id=b.dataset.id;
+ if(o===ok){b.className='si';bien[id]=true}else{b.className='no';bien[id]=false}
+ if(e.tipo==='bienmal'){const s=$('#so'+id);s.hidden=false;s.textContent=(o===ok?'✓ ':'✗ ')+(x[1]?'Mal. Lo correcto: '+x[2]:'Bien: es correcta.')}
+ else if(o!==ok){const s=$('#so'+id);s.hidden=false;s.textContent='Es «'+x[1][ok]+'».'}else $('#so'+id).hidden=true;total()});
+function comp(ei,ver){EX[ei].it.forEach((x,ii)=>{const id=ei+'-'+ii,inp=$('#in'+id),v=norm(inp.value);
+ // en las frases con dos huecos el alumno escribe la parte central (p. ej. «have never read» o «did you visit»)
+ const ok=x[1].some(a=>{const n=norm(a);return v===n||v===n.replace(/^(have|has|did) you /,'$1 you ')});
+ if(ver){inp.value=x[1][0];inp.className=inp.className.replace(/ ?(si|no)/g,'')+' si';bien[id]=bien[id]||false;$('#so'+id).hidden=true;return}
+ if(!v){inp.className=inp.className.replace(/ ?(si|no)/g,'');return}
+ inp.className=inp.className.replace(/ ?(si|no)/g,'')+(ok?' si':' no');bien[id]=ok;const s=$('#so'+id);s.hidden=ok;if(!ok)s.textContent='Es «'+x[1][0]+'».'});total()}
+document.querySelectorAll('[data-comp]').forEach(b=>b.onclick=()=>comp(+b.dataset.comp,false));
+document.querySelectorAll('[data-ver]').forEach(b=>b.onclick=()=>comp(+b.dataset.ver,true));
+</script>
+</body></html>

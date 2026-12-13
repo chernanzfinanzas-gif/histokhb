@@ -1,0 +1,239 @@
+{
+ "id": "condicional-3",
+ "nivel": "B2",
+ "titulo": "El tercer condicional",
+ "sub": "If they had stayed in port, they would have survived",
+ "intro": "El tercer condicional sirve para imaginar un pasado distinto del que fue: «si hubieran sabido…, habrían…». Como lo que pasó ya no tiene arreglo, es la forma de los lamentos, las críticas y las hipótesis de historiador: ¿qué habría pasado si…? Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "La forma: if + had + participio, would have + participio",
+   "html": "<div class=\"tabla\"><table><tr><th>Condición (if)</th><th>Resultado</th></tr><tr><td>If + <b>had</b> + participio</td><td><b>would have</b> + participio</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">If I <b class=\"v\">had known</b>, I <b class=\"v\">would have called</b> you.</span> <span class=\"es\">Si lo hubiera sabido, te habría llamado.</span></li><li><span class=\"en\">If the fleet <b class=\"v\">had stayed</b> in Cádiz, Spain <b class=\"v\">wouldn't have lost</b> its navy.</span></li><li><span class=\"en\">What <b class=\"v\">would</b> you <b class=\"v\">have done</b> if you <b class=\"v\">had been</b> there?</span></li></ul><p>Al hablar se contrae mucho: <i>If I'd known, I'd have called</i>. Cuidado: el primer <i>'d</i> es <i>had</i> y el segundo es <i>would</i>.</p>"
+  },
+  {
+   "h": "Could have y might have",
+   "html": "<p>En el resultado, <i>would</i> se puede cambiar por <b>could have</b> (habría podido) o <b>might have</b> (quizá habría):</p><ul class=\"ej\" data-voz><li><span class=\"en\">If we had left earlier, we <b class=\"v\">could have caught</b> the train.</span></li><li><span class=\"en\">If the gunners had been quicker, the plan <b class=\"v\">might have failed</b>.</span></li></ul><p>Así matizas la seguridad, como hacen los historiadores: <i>would have</i> (seguro) → <i>might have</i> (posible).</p>"
+  },
+  {
+   "h": "La inversión: had + sujeto, sin if",
+   "html": "<p>En inglés formal y escrito, sobre todo en historia, se suprime <i>if</i> y se pone <b>had</b> delante del sujeto:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Had</b> the fleet <b class=\"v\">stayed</b> in Cádiz, Spain might not have lost its navy.</span> <span class=\"es\">= If the fleet had stayed…</span></li><li><span class=\"en\"><b class=\"v\">Had</b> I <b class=\"v\">known</b>, I would have helped.</span></li></ul><p>La negativa va detrás del sujeto: <i>Had he <b>not</b> arrived in time…</i> (nunca <s>Hadn't he arrived…</s>).</p>"
+  },
+  {
+   "h": "Críticas, lamentos y alivio",
+   "html": "<p>En la conversación, el tercer condicional sirve para reprochar, lamentar o alegrarse de lo que no pasó:</p><ul class=\"ej\" data-voz><li><span class=\"en\">If you<b class=\"v\">'d listened</b> to me, this <b class=\"v\">wouldn't have happened</b>.</span></li><li><span class=\"en\">If I <b class=\"v\">hadn't missed</b> that bus, I <b class=\"v\">would never have met</b> my wife.</span></li></ul><div class=\"nota\">El error más común de los hispanohablantes es poner <i>would</i> en las dos partes, por calco del «habría» coloquial: <s>If I would have known…</s>. En la parte del <i>if</i>, siempre <b>had</b>.</div>"
+  }
+ ],
+ "cuidado": [
+  [
+   "If I would have known, I would have come.",
+   "If I had known, I would have come.",
+   "En la parte del <i>if</i>: <i>had</i>."
+  ],
+  [
+   "If she had studied, she would pass.",
+   "If she had studied, she would have passed.",
+   "Resultado en el pasado: <i>would have</i> + participio."
+  ],
+  [
+   "If we had went earlier…",
+   "If we had gone earlier…",
+   "Participio: <i>gone</i>."
+  ],
+  [
+   "Hadn't he arrived, we would have lost.",
+   "Had he not arrived, we would have lost.",
+   "En la inversión, <i>not</i> va detrás."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Forma el tercer condicional",
+   "i": "Escribe los verbos que faltan.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "If you ___ (tell) me, I would have helped you.",
+     [
+      "had told",
+      "'d told"
+     ]
+    ],
+    [
+     "If it hadn't rained, we ___ (go) to the beach.",
+     [
+      "would have gone",
+      "'d have gone"
+     ]
+    ],
+    [
+     "She ___ (not / miss) the plane if she had left earlier.",
+     [
+      "wouldn't have missed",
+      "would not have missed"
+     ]
+    ],
+    [
+     "If they ___ (not / find) water, they would have died.",
+     [
+      "hadn't found",
+      "had not found"
+     ]
+    ],
+    [
+     "What would you have done if you ___ (be) the captain?",
+     [
+      "had been",
+      "'d been"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "2. Elige la forma correcta",
+   "i": "Fíjate en las dos partes.",
+   "tipo": "elige",
+   "it": [
+    [
+     "If I ___ the answer, I would have told you.",
+     [
+      "had known",
+      "would have known",
+      "knew"
+     ],
+     0
+    ],
+    [
+     "___ the wind changed, the fleet would have escaped.",
+     [
+      "Had",
+      "If had",
+      "Would"
+     ],
+     0
+    ],
+    [
+     "If we had taken a map, we ___ lost.",
+     [
+      "wouldn't have got",
+      "didn't get",
+      "hadn't got"
+     ],
+     0
+    ],
+    [
+     "If he had trained more, he ___ won.",
+     [
+      "might have",
+      "might",
+      "had"
+     ],
+     0
+    ],
+    [
+     "If you'd listened, you ___ this.",
+     [
+      "'d have understood",
+      "'d understood",
+      "understood"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "If I had seen you, I would have said hello.",
+     0,
+     "Correcta."
+    ],
+    [
+     "If she would have called, I would have answered.",
+     1,
+     "If she had called, I would have answered."
+    ],
+    [
+     "Had I known about the party, I would have come.",
+     0,
+     "Correcta."
+    ],
+    [
+     "If they had won, they would celebrate all night.",
+     1,
+     "If they had won, they would have celebrated all night."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: elige una decisión importante de tu vida (estudios, trabajo, un viaje, una mudanza) y escribe 8 frases imaginando qué habría pasado si hubieras elegido otra cosa. Usa el tercer condicional, could have, might have y una frase con inversión (Had I…). Léelo en voz alta.",
+  "ejemplo": "If I hadn't studied economics, I would have become a history teacher. Had I moved to Barcelona in 1995, I might never have met my wife..."
+ },
+ "historia": {
+  "titulo": "Trafalgar: The Battle for the Seas",
+  "epoca": "Edad Contemporánea",
+  "ficha": "des-trafalgar",
+  "lam": "img/laminas/des-trafalgar.webp",
+  "texto": [
+   "When the combined fleet sailed out of Cádiz in October 1805, few of its Spanish officers expected to win.",
+   "Their crews had been thinned by epidemics and filled out with soldiers, conscripts and men who had never served at sea.",
+   "Gravina, Churruca and Alcalá Galiano had argued for staying in port, but Villeneuve, stung by Napoleon's reproaches, insisted on putting to sea.",
+   "Off Cape Trafalgar they met Nelson's twenty-seven ships of the line, and Nelson did something no textbook recommended.",
+   "Rather than sailing in a parallel line, he drove two columns straight into the enemy formation, accepting heavy fire on the approach.",
+   "It was a gamble that would have failed had the allied gunners been quicker, but British crews could fire far more rapidly.",
+   "Churruca, a respected scientist and cartographer, kept directing the San Juan Nepomuceno until a cannonball shattered his leg, and he died shortly afterwards.",
+   "Nelson himself was shot by a marksman from the Redoutable and died that afternoon, aware that the battle was won.",
+   "The storm that followed did almost as much damage as the guns, sinking or wrecking ships that had survived the fighting.",
+   "Had the fleet stayed in Cádiz, Spain might not have lost the navy it needed to defend its American empire.",
+   "Britain, by contrast, would rule the seas for a century, and Nelson's column still stands in Trafalgar Square."
+  ],
+  "audio": "audio/en-trafalgar-hard.mp3",
+  "s": 89,
+  "t": [
+   0.0,
+   8.41,
+   16.34,
+   27.26,
+   35.31,
+   44.12,
+   51.29,
+   62.1,
+   69.33,
+   76.4,
+   82.95
+  ],
+  "voz": "Aoede",
+  "acento": "American",
+  "preguntas": [
+   [
+    "Why had the Spanish officers argued for staying in port?",
+    [
+     "Their crews were weak and inexperienced",
+     "They were waiting for Nelson",
+     "The weather was too good"
+    ],
+    0
+   ],
+   [
+    "What did Nelson do that no textbook recommended?",
+    [
+     "He drove two columns straight into the enemy line",
+     "He sailed in a parallel line",
+     "He stayed in port"
+    ],
+    0
+   ],
+   [
+    "What might not have happened had the fleet stayed in Cádiz?",
+    [
+     "Spain might not have lost its navy",
+     "Nelson might have become king",
+     "The storm might not have come"
+    ],
+    0
+   ]
+  ]
+ }
+}

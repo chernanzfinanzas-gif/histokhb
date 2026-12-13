@@ -1,0 +1,65 @@
+{
+ "id": "articulos",
+ "nivel": "A1",
+ "titulo": "Artículos: a, an, the y sin artículo",
+ "sub": "a computer · an idea · the web",
+ "intro": "El inglés tiene dos artículos indeterminados, <b>a</b> y <b>an</b> («un, una»), y uno determinado, <b>the</b> («el, la, los, las»), que no cambia nunca. Lo difícil para nosotros no es la forma, sino saber cuándo <b>no</b> se pone artículo, porque en eso el inglés y el castellano funcionan distinto. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {"h": "A y an: uno, una",
+   "html": "<p>Se usan con una cosa <b>contable</b> en singular, cuando hablamos de ella por primera vez o no importa cuál:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I have <b class=\"v\">a</b> computer.</span> <span class=\"es\">Tengo un ordenador.</span></li><li><span class=\"en\">She is <b class=\"v\">an</b> engineer.</span> <span class=\"es\">Es ingeniera.</span></li></ul><p><b>An</b> va delante de un <b>sonido</b> de vocal; <b>a</b>, delante de un sonido de consonante. Cuenta el sonido, no la letra:</p><div class=\"tabla\"><table><tr><th>a</th><th>an</th></tr><tr><td>a book · a university («iu») · a European city</td><td>an apple · an idea · an hour («aur») · an honest man</td></tr></table></div><div class=\"nota\">Con las profesiones el inglés pone artículo y el castellano no: <i>He's <b>a</b> doctor</i> (es médico), nunca <s>He's doctor</s>.</div>"},
+  {"h": "The: el, la, los, las",
+   "html": "<p><b>The</b> sirve para singular y plural, masculino y femenino. Se usa cuando está claro de qué cosa hablamos:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I have a computer. <b class=\"v\">The</b> computer is old.</span> <span class=\"es\">Ya la hemos mencionado.</span></li><li><span class=\"en\">Close <b class=\"v\">the</b> door, please.</span> <span class=\"es\">La puerta de aquí.</span></li><li><span class=\"en\"><b class=\"v\">The</b> sun, <b class=\"v\">the</b> moon, <b class=\"v\">the</b> internet.</span> <span class=\"es\">Solo hay uno.</span></li></ul><p>Se pronuncia «de» delante de consonante y «di» delante de vocal: <i>the book, the apple</i>.</p>"},
+  {"h": "Sin artículo: cuando hablamos en general",
+   "html": "<p>Aquí está la gran diferencia. Para hablar de algo <b>en general</b> (todos los gatos, la música en general), el inglés <b>no</b> pone artículo con plurales ni con cosas incontables:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I like <b class=\"v\">cats</b>.</span> <span class=\"es\">Me gustan los gatos.</span></li><li><span class=\"en\"><b class=\"v\">Music</b> is important in my life.</span> <span class=\"es\">La música es importante en mi vida.</span></li><li><span class=\"en\"><b class=\"v\">People</b> use the internet every day.</span></li></ul><p>Tampoco llevan artículo, normalmente, los nombres de personas, ciudades, países, idiomas, comidas del día y deportes:</p><ul class=\"ej\" data-voz><li><span class=\"en\">Spain · Madrid · English · lunch · football</span></li><li><span class=\"en\">We have <b class=\"v\">breakfast</b> at eight.</span></li></ul><p>Pero sí: <i><b>the</b> United States, <b>the</b> United Kingdom, <b>the</b> Netherlands</i>, y los ríos y mares: <i><b>the</b> Ebro, <b>the</b> Atlantic</i>.</p>"},
+  {"h": "Expresiones fijas",
+   "html": "<p>Algunas expresiones muy frecuentes van sin artículo, aunque en castellano lo lleven:</p><ul class=\"ej\" data-voz><li><span class=\"en\">go <b class=\"v\">to bed</b> · go <b class=\"v\">to school</b> · go <b class=\"v\">to work</b> · be <b class=\"v\">at home</b></span></li><li><span class=\"en\">by bus · by car · by train</span></li></ul><p>Y otras llevan <i>the</i>: <i>play <b>the</b> guitar, listen to <b>the</b> radio, go to <b>the</b> cinema</i>.</p>"}
+ ],
+ "cuidado": [
+  ["She is doctor.", "She is a doctor.", "Profesiones: con <i>a / an</i>."],
+  ["I like the cats.", "I like cats.", "En general: sin artículo."],
+  ["The life is beautiful.", "Life is beautiful.", "Incontable en general: sin artículo."],
+  ["a hour · an university", "an hour · a university", "Cuenta el sonido, no la letra."],
+  ["I go to the bed at eleven.", "I go to bed at eleven.", "Expresión fija sin artículo."]
+ ],
+ "ejercicios": [
+  {"t": "1. A o an", "i": "Fíjate en el sonido.", "tipo": "elige", "it": [
+   ["___ orange", ["an", "a"], 0],
+   ["___ house", ["a", "an"], 0],
+   ["___ hour", ["an", "a"], 0],
+   ["___ university", ["a", "an"], 0],
+   ["___ old church", ["an", "a"], 0],
+   ["___ European country", ["a", "an"], 0]]},
+  {"t": "2. A, an, the o nada", "i": "Elige la opción correcta (— = sin artículo).", "tipo": "elige", "it": [
+   ["My sister is ___ teacher.", ["a", "the", "—"], 0],
+   ["I love ___ chocolate.", ["—", "the", "a"], 0],
+   ["Can you open ___ window, please?", ["the", "a", "—"], 0],
+   ["___ moon goes round the Earth.", ["The", "A", "—"], 0],
+   ["We have ___ lunch at two.", ["—", "a", "the"], 0],
+   ["He lives in ___ United States.", ["the", "—", "a"], 0],
+   ["I play ___ guitar.", ["the", "a", "—"], 0],
+   ["___ dogs are good friends.", ["—", "The", "A"], 0]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["My father is an engineer.", 0, "Correcta."],
+   ["The football is my favourite sport.", 1, "Football is my favourite sport."],
+   ["I go to work by bus.", 0, "Correcta."],
+   ["She speaks the English very well.", 1, "She speaks English very well."],
+   ["I have a idea!", 1, "I have an idea!"]]}
+ ],
+ "historia": {
+  "titulo": "A web for the world",
+  "epoca": "Actualidad",
+  "ficha": "con5-10",
+  "texto": [
+   "Today people use the internet every day. They read the news, watch films, buy clothes and talk to friends. But thirty-five years ago, very few people had the internet at home.",
+   "In 1989, a British scientist, Tim Berners-Lee, had an idea. He worked at CERN, a big science centre near Geneva, in Switzerland. Scientists there used computers, but sharing information was difficult. His idea was a web of pages with links: you click on a word, and a new page opens.",
+   "In 1991 the first website appeared. It was a simple page with text and links, and no photos. In 1993 CERN decided that the web was free for everybody. That was a very important decision.",
+   "Now there are more than a billion websites, and more than five billion people use the internet. Berners-Lee never patented his invention. He says that the web is for everyone."
+  ],
+  "preguntas": [
+   ["Where did Tim Berners-Lee work?", ["At CERN, near Geneva", "At a university in London", "At a bank in Paris"], 0],
+   ["What was the first website like?", ["Simple, with text and links", "Full of photos and videos", "A shop"], 0],
+   ["What did CERN decide in 1993?", ["The web was free for everybody", "The web was only for scientists", "The web was closed"], 0]
+  ]
+ },
+ "escritura": {"tarea": "Día 3: describe tu casa o tu habitación en 6-8 frases: qué cosas hay (a, an), cómo son (the) y qué te gusta en general (sin artículo). Léelo en voz alta.", "ejemplo": "I have a small flat in Madrid. There is a sofa and an old table. The table is from my grandmother. I like books, so there are books everywhere..."}
+}

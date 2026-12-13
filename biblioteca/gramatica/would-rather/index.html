@@ -1,0 +1,157 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><title>Would rather, had better, it&#x27;s time</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<style>
+/* Layout: página de libro de gramática — explicación a la izquierda, ejercicios a la derecha (apilado en móvil) */
+:root{
+ --bg:#f6f3ec; --papel:#fffdf8; --tinta:#1f2a37; --suave:#5b6573; --linea:#e2dccd;
+ --acento:#1d6b72; --acento-s:#e3f0ef; --oro:#a5781b; --ok:#2f7d46; --ok-s:#e4f2e7; --mal:#b2412f; --mal-s:#f8e6e2;
+ --f-tit:"Fredoka",system-ui,sans-serif; --f-txt:"Nunito",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+ --bg:#141a21; --papel:#1b232c; --tinta:#e8e4da; --suave:#a3acb7; --linea:#2f3a46;
+ --acento:#5fb7bd; --acento-s:#1f3437; --oro:#d9ae55; --ok:#6cc487; --ok-s:#1d3324; --mal:#ee8a76; --mal-s:#3a221d; color-scheme:dark}}
+:root[data-theme="dark"]{
+ --bg:#141a21; --papel:#1b232c; --tinta:#e8e4da; --suave:#a3acb7; --linea:#2f3a46;
+ --acento:#5fb7bd; --acento-s:#1f3437; --oro:#d9ae55; --ok:#6cc487; --ok-s:#1d3324; --mal:#ee8a76; --mal-s:#3a221d; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--tinta);font:16px/1.6 var(--f-txt);padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.cab{max-width:1180px;margin:0 auto 18px}
+.cab .eti{font:600 12px var(--f-tit);letter-spacing:.14em;text-transform:uppercase;color:var(--acento)}
+.cab h1{font:600 clamp(26px,4vw,38px)/1.15 var(--f-tit);margin:4px 0 6px;text-wrap:balance}
+.cab p{margin:0;color:var(--suave);max-width:70ch}
+.libro{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:start}
+@media(max-width:900px){.libro{grid-template-columns:1fr}}
+.pag{background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:22px clamp(16px,3vw,30px);min-width:0}
+.pag>h2{font:600 15px var(--f-tit);letter-spacing:.12em;text-transform:uppercase;color:var(--oro);margin:0 0 6px}
+.ap{display:grid;grid-template-columns:34px 1fr;gap:4px 12px;padding:16px 0;border-top:1px solid var(--linea)}
+.ap:first-of-type{border-top:0}
+.ap .l{font:600 22px/1.1 var(--f-tit);color:var(--acento)}
+.ap>div{min-width:0}
+.ap h3{font:600 18px/1.3 var(--f-tit);margin:0 0 6px}
+.ap p{margin:0 0 8px}
+ul.ej{list-style:none;padding:0;margin:6px 0 10px;display:grid;gap:4px}
+ul.ej li{display:flex;gap:8px;align-items:baseline}
+ul.ej li .en{font-style:italic}
+ul.ej li .es{color:var(--suave);font-size:14px}
+.oir{flex:none;border:0;background:var(--acento-s);color:var(--acento);width:26px;height:26px;border-radius:50%;cursor:pointer;font-size:12px;line-height:26px;padding:0}
+.oir:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
+b.v{color:var(--acento)}
+.tabla{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;font-size:15px;width:100%;min-width:420px}
+th,td{border:1px solid var(--linea);padding:6px 9px;text-align:left;vertical-align:top}
+th{background:var(--acento-s);font-weight:700}
+.nota{background:var(--acento-s);border-radius:6px;padding:10px 12px;margin:8px 0;font-size:15px}
+.cuidado{margin-top:6px;border:1.5px solid var(--mal);border-radius:6px;padding:14px 16px}
+.cuidado h3{font:600 18px var(--f-tit);color:var(--mal);margin:0 0 8px}
+.cuidado ol{margin:0;padding-left:20px;display:grid;gap:8px}
+.cuidado s{color:var(--mal)}
+.cuidado .bien{color:var(--ok);font-weight:700}
+/* ejercicios */
+.ex{padding:16px 0;border-top:1px solid var(--linea)}
+.ex:first-of-type{border-top:0;padding-top:4px}
+.ex h3{font:600 18px/1.3 var(--f-tit);margin:0 0 4px}
+.ex .ins{color:var(--suave);font-size:15px;margin:0 0 10px}
+.it{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;padding:5px 0}
+.it .n{font:600 14px var(--f-tit);color:var(--suave);width:20px;flex:none}
+.it .fr{flex:1;min-width:0}
+.op{display:inline-flex;gap:6px;flex-wrap:wrap;margin:4px 0 0}
+.op button{font:inherit;font-size:15px;border:1px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:16px;padding:3px 12px;cursor:pointer}
+.op button.si{background:var(--ok-s);border-color:var(--ok);color:var(--ok)}
+.op button.no{background:var(--mal-s);border-color:var(--mal);color:var(--mal)}
+input.h{font:inherit;font-size:15px;border:0;border-bottom:1.5px solid var(--suave);background:transparent;color:var(--tinta);padding:0 4px;width:10em;max-width:100%}
+input.h.ancho{width:14em}
+input.h.si{border-color:var(--ok);color:var(--ok);font-weight:700}
+input.h.no{border-color:var(--mal);color:var(--mal)}
+.sol{display:block;font-size:14px;color:var(--ok);margin-top:2px}
+.pie-ex{display:flex;gap:10px;align-items:center;margin-top:10px;flex-wrap:wrap}
+.btn{font:600 14px var(--f-tit);border:0;border-radius:18px;padding:7px 16px;cursor:pointer;background:var(--acento);color:var(--papel)}
+.btn.sec{background:transparent;color:var(--acento);border:1.5px solid var(--acento)}
+.res{font:600 15px var(--f-tit);color:var(--suave)}
+.marca{font:600 13px var(--f-tit);margin-left:4px}
+.total{margin-top:14px;padding:12px 14px;border-radius:6px;background:var(--acento-s);font:600 16px var(--f-tit);font-variant-numeric:tabular-nums}
+.fin{max-width:1180px;margin:18px auto 0;color:var(--suave);font-size:14px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.hist{grid-column:1/-1}.hist .hp{max-width:70ch;font-size:17px}.hist img{max-height:340px;object-fit:cover}.hop{display:inline-flex;gap:6px;flex-wrap:wrap;margin:4px 0 0}.hop button{font:inherit;font-size:15px;border:1px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:16px;padding:3px 12px;cursor:pointer}.hop button.si{background:var(--ok-s);border-color:var(--ok);color:var(--ok)}.hop button.no{background:var(--mal-s);border-color:var(--mal);color:var(--mal)}</style></head><body><p style="max-width:1180px;margin:0 auto 10px"><a href="../../../#/ingles/gramatica" style="color:var(--acento);font-weight:700;text-decoration:none">‹ Clases de gramática</a></p>
+
+<header class="cab">
+ <div class="eti">Inglés con historia · Gramática · Nivel B2 · Avanzado · Unidad 94</div>
+ <h1>Would rather, had better, it&#x27;s time <span style="font-weight:500;color:var(--suave)">(I&#x27;d rather stay · You&#x27;d better go · It&#x27;s time we left)</span></h1>
+ <p>Tres expresiones muy frecuentes que tienen una gramática particular: <b>would rather</b> (preferir), <b>had better</b> (más vale que) e <b>it's time</b> (ya es hora de). Las tres engañan: parecen pasado pero hablan del presente o del futuro, y no llevan <i>to</i> donde esperarías. Pulsa ▶ para oír cada ejemplo.</p>
+</header>
+
+<main class="libro">
+<section class="pag hist" aria-label="Historia"><h2>Historia · Edad Media</h2><img src="../../../img/laminas/med1-0.webp" alt="" style="width:100%;border-radius:6px;margin:6px 0 10px"><h3 style="font:600 22px var(--f-tit);margin:0 0 8px">The emperor who would rather retire</h3><p class="hp"><span class="hf">By the fifth century, the Western Roman Empire was only a shadow of what it had been.</span> <span class="hf">Its armies were made up largely of Germanic soldiers, and the real power belonged to their generals.</span> <span class="hf">Emperors came and went quickly, often placed on the throne by those same generals and removed when they were no longer useful.</span></p><p class="hp"><span class="hf">In 475 a general called Orestes made his own son, a teenager named Romulus, emperor in Ravenna.</span> <span class="hf">People called him Augustulus, the little Augustus.</span> <span class="hf">The boy never really ruled.</span> <span class="hf">Then the Germanic soldiers of the army demanded land in Italy, as their allies had received in other provinces.</span> <span class="hf">Orestes refused, and the soldiers chose another leader, Odoacer, who had been an officer in the imperial guard.</span></p><p class="hp"><span class="hf">In 476 Odoacer defeated and killed Orestes and captured the young emperor.</span> <span class="hf">He could have killed Romulus too, but he decided that he had better not.</span> <span class="hf">According to the sources, he sent the boy to live in a villa near Naples with a generous pension.</span> <span class="hf">And Odoacer did something surprising: he would rather be king of Italy than emperor.</span> <span class="hf">He sent the imperial insignia, the purple robes and the crown, to the emperor in Constantinople, as if to say that it was time the West had no emperor of its own.</span></p><p class="hp"><span class="hf">Many history books say that the Roman Empire ended in 476, but few people at the time noticed a great change.</span> <span class="hf">The senate still met, Roman law still applied, and the Eastern Empire would last almost another thousand years.</span> <span class="hf">The date became symbolic much later, when historians decided that it was time to mark the beginning of the Middle Ages.</span></p><div class="pie-ex"><button type="button" class="btn sec" id="oirH">▶ Escuchar la historia</button><a class="btn sec" style="text-decoration:none" href="../../../#/f/med1-0">Leer más en castellano ›</a></div><h3 style="font:600 17px var(--f-tit);margin:16px 0 4px">Comprueba que lo has entendido</h3><div id="hq"></div></section><script>(function(){const Q=[["Who held the real power in the Western Empire in the fifth century?", ["The army generals", "The senate", "The Pope"], 0], ["What did Odoacer do with Romulus Augustulus?", ["He sent him to a villa near Naples with a pension", "He killed him", "He made him a general"], 0], ["What did Odoacer send to Constantinople?", ["The imperial insignia", "Romulus", "An army"], 0]];const c=document.getElementById("hq");c.innerHTML=Q.map((q,i)=>`<div class="it"><span class="n">${i+1}</span><div class="fr">${q[0]}<br><span class="hop">${q[1].map((o,j)=>`<button type="button" data-hq="${i}" data-o="${j}">${o}</button>`).join("")}</span></div></div>`).join("");c.querySelectorAll("button").forEach(b=>b.onclick=()=>{b.parentNode.querySelectorAll("button").forEach(z=>z.className="");b.className=(+b.dataset.o===Q[+b.dataset.hq][2])?"si":"no"});document.getElementById("oirH").onclick=()=>{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance([...document.querySelectorAll(".hp")].map(p=>p.textContent).join(" "));u.lang="en-GB";u.rate=.9;speechSynthesis.speak(u)}catch(e){}}})()</script>
+<section class="pag" aria-label="Explicación">
+ <h2>Explicación</h2>
+
+ <div class="ap"><span class="l">A</span><div>
+  <h3>Would rather: preferencias</h3>
+  <p><b>Would rather</b> (contraído <i>'d rather</i>) + verbo sin <i>to</i>: «preferiría».</p><ul class="ej" data-voz><li><span class="en">I<b class="v">'d rather</b> stay at home tonight.</span> <span class="es">Prefiero quedarme en casa.</span></li><li><span class="en">I<b class="v">'d rather</b> walk <b class="v">than</b> take the bus.</span></li><li><span class="en"><b class="v">Would</b> you <b class="v">rather</b> have tea or coffee?</span></li><li><span class="en">I<b class="v">'d rather not</b> talk about it.</span> <span class="es">Negativa: <i>rather not</i>.</span></li></ul><p>Compara con <i>prefer</i>, que sí lleva <i>to</i>: <i>I prefer <b>to</b> walk / I'd rather walk</i>.</p>
+ </div></div>
+
+ <div class="ap"><span class="l">B</span><div>
+  <h3>Would rather + otra persona</h3>
+  <p>Cuando prefieres que <b>otra persona</b> haga algo, el verbo que sigue va en <b>pasado</b>, aunque hables del presente o futuro:</p><ul class="ej" data-voz><li><span class="en">I<b class="v">'d rather</b> you <b class="v">came</b> tomorrow.</span> <span class="es">Preferiría que vinieras mañana.</span></li><li><span class="en">She<b class="v">'d rather</b> we <b class="v">didn't</b> tell anybody.</span></li></ul><p>Es la misma lógica que <i>I wish you came</i>: deseo irreal → un paso atrás en el tiempo.</p>
+ </div></div>
+
+ <div class="ap"><span class="l">C</span><div>
+  <h3>Had better: consejos fuertes y advertencias</h3>
+  <p><b>Had better</b> (<i>'d better</i>) + verbo sin <i>to</i>: «más vale que», «será mejor que». Es más fuerte que <i>should</i>: si no lo haces, habrá un problema. Aunque lleva <i>had</i>, habla del presente o del futuro:</p><ul class="ej" data-voz><li><span class="en">You<b class="v">'d better</b> hurry, or you'll miss the train.</span></li><li><span class="en">We<b class="v">'d better not</b> make any noise.</span> <span class="es">Negativa: <i>better not</i>.</span></li></ul><p>Nunca <s>you had better to go</s> ni <s>you would better</s>.</p>
+ </div></div>
+
+ <div class="ap"><span class="l">D</span><div>
+  <h3>It's time: ya es hora</h3>
+  <p>Dos construcciones:</p><ul class="ej" data-voz><li><span class="en"><b class="v">It's time to</b> go.</span> <span class="es">Es hora de irse (neutro).</span></li><li><span class="en"><b class="v">It's time</b> we <b class="v">went</b>.</span> <span class="es">Ya es hora de que nos vayamos (y deberíamos haberlo hecho antes).</span></li><li><span class="en"><b class="v">It's high time</b> you <b class="v">found</b> a job.</span> <span class="es">Ya va siendo hora…</span></li></ul><p>Con sujeto, otra vez el verbo en <b>pasado</b> con sentido presente: <i>it's time we went</i>, no <s>it's time we go</s>.</p>
+ </div></div>
+
+ <div class="cuidado">
+  <h3>¡Cuidado! Errores típicos de hispanohablantes</h3>
+  <ol>
+   <li><s>I&#x27;d rather to stay here.</s> → <span class="bien">I&#x27;d rather stay here.</span> Sin <i>to</i>.</li>
+   <li><s>I&#x27;d rather you come tomorrow.</s> → <span class="bien">I&#x27;d rather you came tomorrow.</span> Con otra persona, pasado.</li>
+   <li><s>You had better to see a doctor.</s> → <span class="bien">You&#x27;d better see a doctor.</span> <i>Had better</i> sin <i>to</i>.</li>
+   <li><s>You&#x27;d better don&#x27;t go.</s> → <span class="bien">You&#x27;d better not go.</span> Negativa: <i>better not</i>.</li>
+   <li><s>It&#x27;s time we go home.</s> → <span class="bien">It&#x27;s time we went home.</span> Con sujeto, pasado.</li>
+  </ol>
+ </div>
+</section>
+
+<section class="pag" aria-label="Ejercicios" id="ejercicios">
+ <h2>Ejercicios</h2>
+ <div id="exs"></div>
+ <div class="total" id="total">Llevas 0 de 14 respuestas correctas.</div>
+</section>
+<section class="pag" aria-label="Escribe y habla"><h2>Día 3 · Escribe y habla</h2><p>Día 3: escribe un diálogo de 10-12 líneas entre dos personas que organizan un fin de semana. Una tiene preferencias claras (I'd rather…, I'd rather you…), la otra da consejos y avisos (you'd better…, we'd better not…), y al final una de las dos dice que ya es hora de decidir (it's time we…). Léelo en voz alta con otra persona si puedes.</p><p style="color:var(--suave)"><b>Para empezar:</b> <i>— Shall we go to the mountains on Saturday? — I&#x27;d rather go to the beach. — We&#x27;d better check the weather first. — I&#x27;d rather you didn&#x27;t invite your brother this time... — It&#x27;s time we decided!</i></p><textarea rows="7" style="width:100%;box-sizing:border-box;font:inherit;padding:8px" placeholder="Write here…"></textarea></section>
+</main>
+<p class="fin">Los ejemplos suenan con la voz inglesa de tu navegador.</p>
+
+<script>
+const EX=[{"t": "1. Elige la forma correcta", "i": "Fíjate en el to y en el tiempo.", "tipo": "elige", "it": [["I'd rather ___ by train.", ["travel", "to travel", "travelled"], 0], ["I'd rather you ___ smoke here.", ["didn't", "don't", "not"], 0], ["You'd better ___ late again.", ["not be", "don't be", "not to be"], 0], ["It's time the children ___ to bed.", ["went", "go", "will go"], 0], ["I prefer ___ alone.", ["to work", "work", "worked"], 0], ["It's time ___ leave.", ["to", "we", "for"], 0]]}, {"t": "2. Completa", "i": "Escribe la palabra o palabras que faltan.", "tipo": "escribe", "it": [["It's cold. You'd ___ take a coat.", ["better"]], ["— Pizza or pasta? — I'd ___ have pasta.", ["rather"]], ["It's high time you ___ (start) studying.", ["started"]], ["I'd rather ___ (not / say) anything.", ["not say"]]]}, {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [["We'd better leave now.", 0, "Correcta."], ["I'd rather you told me the truth.", 0, "Correcta."], ["It's time you go to bed.", 1, "It's time you went to bed."], ["He would rather to read than watch TV.", 1, "He would rather read than watch TV."]]}];
+const $=s=>document.querySelector(s),norm=s=>s.toLowerCase().replace(/[’`]/g,"'").replace(/[.?!,]/g,'').replace(/\s+/g,' ').trim();
+let bien={};const total=()=>{$('#total').textContent='Llevas '+Object.values(bien).filter(Boolean).length+' de 14 respuestas correctas.'};
+function hablar(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=.9;const v=speechSynthesis.getVoices().find(v=>/^en-GB/.test(v.lang))||speechSynthesis.getVoices().find(v=>/^en/.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
+document.querySelectorAll('[data-voz] li').forEach(li=>{const b=document.createElement('button');b.className='oir';b.textContent='▶';b.setAttribute('aria-label','Escuchar');const t=li.querySelector('.en').textContent;b.onclick=()=>hablar(t);li.prepend(b)});
+let h='';EX.forEach((e,ei)=>{h+=`<div class="ex"><h3>${e.t}</h3><p class="ins">${e.i}</p>`;
+ e.it.forEach((x,ii)=>{const id=ei+'-'+ii;h+=`<div class="it" id="it${id}"><span class="n">${ii+1}</span><div class="fr">`;
+  if(e.tipo==='elige'){h+=x[0].replace('___','<b>___</b>')+'<br><span class="op">'+x[1].map((o,oi)=>`<button type="button" data-id="${id}" data-o="${oi}">${o}</button>`).join('')+'</span>'}
+  else if(e.tipo==='escribe'){const largo=x[2]?' ancho':'';h+=x[0].replace(/___( [a-z']+){0,2} ___|___/,`<input class="h${largo}" id="in${id}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="respuesta">`).replace(/ \(([a-z]+)\)/,' <span class="es">($1)</span>')}
+  else{h+=`<i>${x[0]}</i><br><span class="op"><button type="button" data-id="${id}" data-o="0">Bien</button><button type="button" data-id="${id}" data-o="1">Mal</button></span>`}
+  h+=`<span class="sol" id="so${id}" hidden></span></div></div>`});
+ h+=e.tipo==='escribe'?`<div class="pie-ex"><button type="button" class="btn" data-comp="${ei}">Comprobar</button><button type="button" class="btn sec" data-ver="${ei}">Ver soluciones</button></div>`:'';h+='</div>'});
+$('#exs').innerHTML=h;
+document.querySelectorAll('.op button').forEach(b=>b.onclick=()=>{const [ei,ii]=b.dataset.id.split('-').map(Number),e=EX[ei],x=e.it[ii],ok=e.tipo==='elige'?x[2]:x[1],o=+b.dataset.o;
+ b.parentNode.querySelectorAll('button').forEach(z=>z.className='');const id=b.dataset.id;
+ if(o===ok){b.className='si';bien[id]=true}else{b.className='no';bien[id]=false}
+ if(e.tipo==='bienmal'){const s=$('#so'+id);s.hidden=false;s.textContent=(o===ok?'✓ ':'✗ ')+(x[1]?'Mal. Lo correcto: '+x[2]:'Bien: es correcta.')}
+ else if(o!==ok){const s=$('#so'+id);s.hidden=false;s.textContent='Es «'+x[1][ok]+'».'}else $('#so'+id).hidden=true;total()});
+function comp(ei,ver){EX[ei].it.forEach((x,ii)=>{const id=ei+'-'+ii,inp=$('#in'+id),v=norm(inp.value);
+ // en las frases con dos huecos el alumno escribe la parte central (p. ej. «have never read» o «did you visit»)
+ const ok=x[1].some(a=>{const n=norm(a);return v===n||v===n.replace(/^(have|has|did) you /,'$1 you ')});
+ if(ver){inp.value=x[1][0];inp.className=inp.className.replace(/ ?(si|no)/g,'')+' si';bien[id]=bien[id]||false;$('#so'+id).hidden=true;return}
+ if(!v){inp.className=inp.className.replace(/ ?(si|no)/g,'');return}
+ inp.className=inp.className.replace(/ ?(si|no)/g,'')+(ok?' si':' no');bien[id]=ok;const s=$('#so'+id);s.hidden=ok;if(!ok)s.textContent='Es «'+x[1][0]+'».'});total()}
+document.querySelectorAll('[data-comp]').forEach(b=>b.onclick=()=>comp(+b.dataset.comp,false));
+document.querySelectorAll('[data-ver]').forEach(b=>b.onclick=()=>comp(+b.dataset.ver,true));
+</script>
+</body></html>

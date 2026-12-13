@@ -1,0 +1,60 @@
+{
+ "id": "genitivo",
+ "nivel": "A1",
+ "titulo": "El genitivo 's",
+ "sub": "Ana's car · my parents' house",
+ "intro": "Para decir de quién es algo, el castellano usa «de»: «el coche de Ana». El inglés, con personas y animales, usa el <b>genitivo sajón</b>: el dueño va <b>delante</b>, con <b>'s</b>: <i>Ana's car</i>. Con cosas, normalmente se usa <b>of</b>, como en castellano. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {"h": "La forma: dueño + 's + cosa",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Ana's</b> car</span> <span class=\"es\">el coche de Ana</span></li><li><span class=\"en\">my <b class=\"v\">father's</b> name</span> <span class=\"es\">el nombre de mi padre</span></li><li><span class=\"en\">the <b class=\"v\">dog's</b> bed</span> <span class=\"es\">la cama del perro</span></li></ul><p>Fíjate: la cosa poseída va <b>sin artículo</b>: <i>Ana's car</i>, no <s>the Ana's car</s>.</p>"},
+  {"h": "Plurales: s' y 's",
+   "html": "<p>Si el dueño es un plural que ya termina en <i>-s</i>, solo se añade el apóstrofo:</p><ul class=\"ej\" data-voz><li><span class=\"en\">my <b class=\"v\">parents'</b> house</span> <span class=\"es\">la casa de mis padres</span></li><li><span class=\"en\">the <b class=\"v\">students'</b> books</span></li></ul><p>Si el plural es irregular (no termina en -s), se pone <b>'s</b> normal:</p><ul class=\"ej\" data-voz><li><span class=\"en\">the <b class=\"v\">children's</b> room · <b class=\"v\">women's</b> rights · <b class=\"v\">people's</b> lives</span></li></ul><p>Al oído, <i>parent's</i> y <i>parents'</i> suenan igual; la diferencia es solo escrita.</p>"},
+  {"h": "'s o of",
+   "html": "<p>Con <b>personas y animales</b>, normalmente <b>'s</b>. Con <b>cosas</b>, normalmente <b>of</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">the <b class=\"v\">king's</b> palace</span> <span class=\"es\">persona: 's</span></li><li><span class=\"en\">the door <b class=\"v\">of</b> the house · the end <b class=\"v\">of</b> the film</span> <span class=\"es\">cosas: of</span></li></ul><p>Con países, ciudades, organizaciones y expresiones de tiempo, se usan los dos:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Spain's</b> Constitution = the Constitution of Spain</span></li><li><span class=\"en\"><b class=\"v\">today's</b> newspaper · a <b class=\"v\">week's</b> holiday</span></li></ul>"},
+  {"h": "Cuidado con 's",
+   "html": "<p>La terminación <b>'s</b> puede ser tres cosas distintas:</p><ul class=\"ej\" data-voz><li><span class=\"en\">Ana<b class=\"v\">'s</b> car.</span> <span class=\"es\">Posesión: el coche de Ana.</span></li><li><span class=\"en\">Ana<b class=\"v\">'s</b> tired.</span> <span class=\"es\">= Ana <b>is</b> tired.</span></li><li><span class=\"en\">Ana<b class=\"v\">'s</b> got a car.</span> <span class=\"es\">= Ana <b>has</b> got a car.</span></li></ul><p>Y la casa de alguien se puede decir solo con el genitivo: <i>I'm at <b>my sister's</b></i> (en casa de mi hermana), <i>at the <b>doctor's</b></i> (en la consulta del médico).</p>"}
+ ],
+ "cuidado": [
+  ["The car of Ana is red.", "Ana's car is red.", "Persona: genitivo."],
+  ["the Ana's car", "Ana's car", "Sin artículo delante."],
+  ["my parent's house (dos padres)", "my parents' house", "Plural en -s: solo apóstrofo."],
+  ["the childrens' toys", "the children's toys", "Plural irregular: 's."],
+  ["the house's door", "the door of the house", "Con cosas, mejor <i>of</i>."]
+ ],
+ "ejercicios": [
+  {"t": "1. Escribe con 's o '", "i": "Escribe el dueño con su apóstrofo.", "tipo": "escribe", "it": [
+   ["the car of my brother → my ___ car", ["brother's"]],
+   ["the room of the children → the ___ room", ["children's"]],
+   ["the house of my grandparents → my ___ house", ["grandparents'"]],
+   ["the name of the cat → the ___ name", ["cat's"]],
+   ["the job of Luis → ___ job", ["Luis's", "Luis'"]]]},
+  {"t": "2. Elige la forma correcta", "i": "'s, s' u of.", "tipo": "elige", "it": [
+   ["This is ___ bike.", ["Pedro's", "the Pedro's", "of Pedro"], 0],
+   ["I love the end ___.", ["of the film", "the film's of", "film's the"], 0],
+   ["Have you read ___ newspaper?", ["today's", "the today", "of today"], 0],
+   ["My ___ names are Ana and Eva.", ["sisters'", "sister's", "sisters's"], 0],
+   ["We're having dinner at my ___ tonight.", ["mother's", "mother", "mothers'"], 0]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["The women's team won the match.", 0, "Correcta."],
+   ["The book of my friend is on the table.", 1, "My friend's book is on the table."],
+   ["The Ebro is Spain's longest river.", 0, "Correcta."],
+   ["I'm going to the dentist's at five.", 0, "Correcta."]]}
+ ],
+ "historia": {
+  "titulo": "Spain's Constitution",
+  "epoca": "Actualidad",
+  "ficha": "con5-6",
+  "texto": [
+   "Every year on 6 December, Spain celebrates Constitution Day. On 6 December 1978, Spanish people voted in a referendum, and almost nine out of ten voters said yes to the new Constitution. After almost forty years of dictatorship, it was the country's new rule book.",
+   "The Constitution is the most important law in Spain. It describes the King's role, the Parliament's powers and the Government's work. It also protects people's rights: freedom of speech, freedom of religion, and the right to a fair trial.",
+   "The Constitution's authors were seven politicians from different parties. People call them the «fathers of the Constitution». They had very different ideas, but they talked and negotiated for months, and they found an agreement.",
+   "Today, Spain's citizens vote for their town halls, their regional parliaments, the Spanish Parliament and the European Parliament. Every Spanish citizen can vote at eighteen. Spanish women first voted in 1933, but under the dictatorship there were no free elections. That is why many older people remember their first vote, in 1977, with emotion."
+  ],
+  "preguntas": [
+   ["When did Spanish people vote for the Constitution?", ["On 6 December 1978", "In 1933", "In 2000"], 0],
+   ["What does the Constitution protect?", ["People's rights", "Only the King's palace", "The Government's money"], 0],
+   ["Who were the «fathers of the Constitution»?", ["Seven politicians from different parties", "Seven kings", "Seven judges"], 0]
+  ]
+ },
+ "escritura": {"tarea": "Día 3: dibuja (o imagina) tu árbol familiar y escribe 6-8 frases con el genitivo: my mother's name is…, my brother's children are…, my grandparents' house was… Léelo en voz alta.", "ejemplo": "My father's name is José and my mother's name is Carmen. My sister's husband is from Italy. My grandparents' house was in a small village..."}
+}

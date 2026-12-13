@@ -1,0 +1,61 @@
+{
+ "id": "pronombres",
+ "nivel": "A1",
+ "titulo": "Pronombres y posesivos",
+ "sub": "I, me, my, mine",
+ "intro": "Los pronombres sustituyen a los nombres para no repetirlos. En inglés hay cuatro grupos: los que hacen la acción (<i>I, you, he…</i>), los que la reciben (<i>me, you, him…</i>), los posesivos que van delante de un nombre (<i>my, your, his…</i>) y los que van solos (<i>mine, yours, his…</i>). Y una novedad para nosotros: en inglés hay que distinguir <b>his</b> y <b>her</b>, «de él» y «de ella». Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {"h": "La tabla completa",
+   "html": "<div class=\"tabla\"><table><tr><th>Sujeto</th><th>Objeto</th><th>Posesivo + nombre</th><th>Posesivo solo</th></tr><tr><td>I</td><td>me</td><td>my</td><td>mine</td></tr><tr><td>you</td><td>you</td><td>your</td><td>yours</td></tr><tr><td>he</td><td>him</td><td>his</td><td>his</td></tr><tr><td>she</td><td>her</td><td>her</td><td>hers</td></tr><tr><td>it</td><td>it</td><td>its</td><td>—</td></tr><tr><td>we</td><td>us</td><td>our</td><td>ours</td></tr><tr><td>they</td><td>them</td><td>their</td><td>theirs</td></tr></table></div>"},
+  {"h": "Sujeto y objeto",
+   "html": "<p>El pronombre <b>sujeto</b> va delante del verbo; el pronombre <b>objeto</b> va detrás del verbo o de una preposición:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">She</b> loves <b class=\"v\">him</b>.</span> <span class=\"es\">Ella le quiere.</span></li><li><span class=\"en\"><b class=\"v\">He</b> loves <b class=\"v\">her</b>.</span></li><li><span class=\"en\">Can you help <b class=\"v\">me</b>?</span></li><li><span class=\"en\">This is for <b class=\"v\">you</b>. Come with <b class=\"v\">us</b>.</span></li></ul><div class=\"nota\">En inglés el sujeto <b>siempre</b> se dice: <i><b>It</b> is raining. <b>It</b> is late.</i> En castellano lo omitimos («llueve», «es tarde»), en inglés no se puede.</div>"},
+  {"h": "His, her, its, their",
+   "html": "<p>El posesivo en inglés concuerda con el <b>dueño</b>, no con la cosa poseída. Por eso «su» se dice de varias formas:</p><ul class=\"ej\" data-voz><li><span class=\"en\">Juan and <b class=\"v\">his</b> sister.</span> <span class=\"es\">Juan y su hermana (de él).</span></li><li><span class=\"en\">María and <b class=\"v\">her</b> brother.</span> <span class=\"es\">María y su hermano (de ella).</span></li><li><span class=\"en\">The cat and <b class=\"v\">its</b> food.</span> <span class=\"es\">El gato y su comida.</span></li><li><span class=\"en\">My parents and <b class=\"v\">their</b> car.</span></li></ul><p>Y el posesivo no tiene plural: <i>my books</i>, no <s>mys books</s>.</p><div class=\"nota\">No confundas <b>its</b> (su, de una cosa) con <b>it's</b> (= <i>it is</i>): <i><b>It's</b> a dog. <b>Its</b> name is Max.</i></div>"},
+  {"h": "Mine, yours, hers…",
+   "html": "<p>Los posesivos «solos» sustituyen al nombre completo, como «el mío», «la suya»:</p><ul class=\"ej\" data-voz><li><span class=\"en\">This is my phone. Where's <b class=\"v\">yours</b>?</span> <span class=\"es\">¿Dónde está el tuyo?</span></li><li><span class=\"en\">That bag isn't <b class=\"v\">mine</b>. It's <b class=\"v\">hers</b>.</span></li><li><span class=\"en\">Whose is this coat? — It's <b class=\"v\">ours</b>.</span></li></ul><p>Nunca llevan artículo: <i>it's mine</i>, no <s>it's the mine</s>.</p>"}
+ ],
+ "cuidado": [
+  ["María and his brother.", "María and her brother.", "El dueño es ella: <i>her</i>."],
+  ["Is raining.", "It is raining.", "Siempre hay sujeto."],
+  ["Help I!", "Help me!", "Tras el verbo: pronombre objeto."],
+  ["The dog wants it's food.", "The dog wants its food.", "<i>Its</i> sin apóstrofo."],
+  ["This book is the mine.", "This book is mine.", "Sin artículo."]
+ ],
+ "ejercicios": [
+  {"t": "1. Elige el pronombre", "i": "¿Sujeto u objeto?", "tipo": "elige", "it": [
+   ["___ is my sister.", ["She", "Her", "Hers"], 0],
+   ["I love ___.", ["them", "they", "their"], 0],
+   ["Can ___ help me?", ["you", "your", "yours"], 0],
+   ["Look at ___! He's very tall.", ["him", "he", "his"], 0],
+   ["Come with ___ to the cinema.", ["us", "we", "our"], 0]]},
+  {"t": "2. Elige el posesivo", "i": "His, her, its, their, mine…", "tipo": "elige", "it": [
+   ["Carlos and ___ wife live in Madrid.", ["his", "her", "their"], 0],
+   ["Ana lives with ___ parents.", ["her", "his", "hers"], 0],
+   ["The company and ___ workers.", ["its", "it's", "his"], 0],
+   ["My friends love ___ dog.", ["their", "theirs", "them"], 0],
+   ["This pen is ___. Give it to me!", ["mine", "my", "me"], 0],
+   ["Is this car ___? — No, it isn't ours.", ["yours", "your", "you"], 0]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["My brother and his children live in Seville.", 0, "Correcta."],
+   ["Laura loves his job.", 1, "Laura loves her job."],
+   ["It's cold today.", 0, "Correcta."],
+   ["These are the mine keys.", 1, "These are my keys. / These keys are mine."]]}
+ ],
+ "historia": {
+  "titulo": "A machine that talks to you",
+  "epoca": "Actualidad",
+  "ficha": "con5-18",
+  "texto": [
+   "Maybe you have a phone in your pocket now. It can do amazing things. You talk to it, and it answers you. You ask it a question, and it gives you information in seconds. This is artificial intelligence, or AI: programs that do things that only people could do before.",
+   "How does it work? Engineers give a program millions of texts, photos and examples. The program studies them and finds patterns. Then it uses those patterns to write, translate, recognise faces or drive a car.",
+   "AI helps us in many ways. Doctors use it to find illnesses in X-rays. Scientists use it to study proteins and to discover new medicines. Translators, students and companies use it every day.",
+   "But it has problems too. Sometimes its answers are wrong, and some people use it to make false photos and videos. Many people ask: who controls it, and what will it do with our jobs? Governments are writing new laws for it. The big question is how we use it, and who it helps."
+  ],
+  "preguntas": [
+   ["What is artificial intelligence?", ["Programs that do things only people could do before", "A new kind of phone", "A company in America"], 0],
+   ["How do doctors use AI?", ["To find illnesses in X-rays", "To drive ambulances", "To write laws"], 0],
+   ["What is one problem with AI?", ["Sometimes its answers are wrong", "It is always too slow", "Nobody uses it"], 0]
+  ]
+ },
+ "escritura": {"tarea": "Día 3: presenta a tu familia en 6-8 frases usando pronombres y posesivos: cómo se llaman, qué hacen, qué tienen. Usa his y her bien. Léelo en voz alta.", "ejemplo": "This is my family. My wife's name is Ana. Her job is very interesting. My son lives in London with his girlfriend. Their flat is small, but they love it..."}
+}
