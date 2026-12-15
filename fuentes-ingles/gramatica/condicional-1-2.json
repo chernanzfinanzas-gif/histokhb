@@ -1,0 +1,60 @@
+{
+ "id": "condicional-1-2",
+ "nivel": "B1",
+ "titulo": "Condicionales primero y segundo",
+ "sub": "If it rains, we'll stay · If I had time, I would go",
+ "intro": "Las frases con <b>if</b> (si) tienen dos partes: la condición y el resultado. El <b>primer condicional</b> habla de algo <b>posible</b> en el futuro: <i>If it rains, we'll stay at home.</i> El <b>segundo</b>, de algo <b>imaginario o poco probable</b>: <i>If I had a boat, I would sail around the world.</i> Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {"h": "Primer condicional: if + presente, will + verbo",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">If it <b class=\"v\">rains</b>, we<b class=\"v\">'ll stay</b> at home.</span></li><li><span class=\"en\">If you <b class=\"v\">study</b>, you<b class=\"v\">'ll pass</b>.</span></li><li><span class=\"en\">I <b class=\"v\">won't go</b> if you <b class=\"v\">don't come</b>.</span></li></ul><div class=\"nota\">Detrás de <i>if</i> no va <i>will</i>: <i>If it rains</i>, no <s>If it will rain</s>. Igual con <i>when, as soon as, unless</i>.</div>"},
+  {"h": "Segundo condicional: if + pasado, would + verbo",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">If I <b class=\"v\">had</b> more time, I <b class=\"v\">would learn</b> Japanese.</span> <span class=\"es\">Si tuviera…, aprendería…</span></li><li><span class=\"en\">If she <b class=\"v\">lived</b> near the sea, she<b class=\"v\">'d swim</b> every day.</span></li><li><span class=\"en\">What <b class=\"v\">would</b> you <b class=\"v\">do</b> if you <b class=\"v\">won</b> the lottery?</span></li></ul><p>El pasado aquí no habla del pasado: habla de algo irreal ahora.</p>"},
+  {"h": "If I were you",
+   "html": "<p>Con <i>be</i>, en el segundo condicional se usa <b>were</b> para todas las personas (en el habla también se oye <i>was</i>):</p><ul class=\"ej\" data-voz><li><span class=\"en\">If I <b class=\"v\">were</b> you, I'd accept the job.</span> <span class=\"es\">Yo que tú…</span></li><li><span class=\"en\">If it <b class=\"v\">were</b> cheaper, I'd buy it.</span></li></ul>"},
+  {"h": "¿Primero o segundo?",
+   "html": "<div class=\"tabla\"><table><tr><th>Situación</th><th>Condicional</th><th>Ejemplo</th></tr><tr><td>Puede pasar de verdad</td><td>primero</td><td><i>If I get the job, I'll move to Madrid.</i></td></tr><tr><td>Imaginario, improbable</td><td>segundo</td><td><i>If I were the president, I'd change the law.</i></td></tr></table></div><p>La misma idea cambia de tono: <i>If I see her, I'll tell her</i> (es posible que la vea) y <i>If I saw her, I'd tell her</i> (no creo que la vea).</p>"}
+ ],
+ "cuidado": [
+  ["If it will rain, we'll stay.", "If it rains, we'll stay.", "Tras <i>if</i>, presente."],
+  ["If I would have money, I would travel.", "If I had money, I would travel.", "Tras <i>if</i>, pasado."],
+  ["If I am you, I'd go.", "If I were you, I'd go.", "<i>If I were you</i>."],
+  ["If you heat ice, it would melt.", "If you heat ice, it melts / it will melt.", "Real: presente o will."],
+  ["I'll be happy if you will come.", "I'll be happy if you come.", "Tras <i>if</i>, presente."]
+ ],
+ "ejercicios": [
+  {"t": "1. Elige la forma", "i": "Posible o imaginario.", "tipo": "elige", "it": [
+   ["If you ___ now, you'll catch the train.", ["leave", "will leave", "left"], 0],
+   ["If I ___ rich, I would buy a house by the sea.", ["were", "am", "will be"], 0],
+   ["She ___ angry if you don't call her.", ["will be", "would be", "is"], 0],
+   ["What would you do if you ___ a million euros?", ["found", "find", "will find"], 0],
+   ["If I were you, I ___ that car.", ["wouldn't buy", "won't buy", "don't buy"], 0],
+   ["If it ___ tomorrow, we'll go to the museum.", ["rains", "will rain", "rained"], 0]]},
+  {"t": "2. Completa", "i": "Escribe el verbo en la forma correcta.", "tipo": "escribe", "it": [
+   ["If I ___ (have) a car, I would drive to work.", ["had"]],
+   ["If you heat water to 100 degrees, it ___ (boil).", ["boils", "will boil"]],
+   ["If she ___ (not / hurry), she'll miss the bus.", ["doesn't hurry", "does not hurry"]],
+   ["I ___ (help) you if I knew the answer.", ["would help", "'d help"]]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["If I see Tom, I'll give him your message.", 0, "Correcta."],
+   ["If I would know the answer, I would tell you.", 1, "If I knew the answer, I would tell you."],
+   ["If I were taller, I'd play basketball.", 0, "Correcta."],
+   ["We'll go out if it will stop raining.", 1, "We'll go out if it stops raining."]]}
+ ],
+ "historia": {
+  "titulo": "If the Earth is flat at the poles…",
+  "epoca": "Edad Moderna",
+  "ficha": "mod4-7",
+  "texto": [
+   "Paris, around 1730. The scientists of Europe have a big question: what is the exact shape of the Earth? Newton says it is a little flat at the poles, like an orange. Some French astronomers think the opposite: that it is long at the poles, like a lemon. Who is right?",
+   "The French Academy has an idea. If we measure the length of one degree of latitude near the equator and another near the North Pole, we will know the answer. If the Earth is flat at the poles, the degree in the north will be longer. So in 1735 they send one expedition to Peru, near the equator, and another to Lapland, in the far north.",
+   "The King of Spain allows the French to work in his American lands, but he sends two young Spanish officers with them: Jorge Juan and Antonio de Ulloa. On the high plain of Yaruquí, near Quito, they measure distances, climb mountains and suffer cold, illness and long delays. The work takes years. If they had modern instruments, it would take weeks.",
+   "The Lapland team finishes first, and their result supports Newton. The measurements in Peru confirm it: the Earth is flatter at the poles. Jorge Juan and Ulloa return to Spain and write a famous book about the journey. If you visit the Ecuadorian Andes today, you will find monuments that remember that mission."
+  ],
+  "preguntas": [
+   ["What did Newton say about the shape of the Earth?", ["It is a little flat at the poles", "It is long at the poles", "It is completely round"], 0],
+   ["Where did the two expeditions go?", ["Peru and Lapland", "Spain and France", "Africa and India"], 0],
+   ["Who were Jorge Juan and Antonio de Ulloa?", ["Two young Spanish officers", "Two French astronomers", "Two kings"], 0]
+  ]
+ },
+ "escritura": {"tarea": "Día 3: escribe 4 frases con el primer condicional sobre tus planes reales (If I have time this weekend, I'll…) y 4 con el segundo sobre cosas imaginarias (If I lived in another country, I would…). Léelo en voz alta.", "ejemplo": "If it's sunny on Saturday, I'll go walking in the mountains. If I finish work early, I'll call my brother... If I could travel in time, I'd visit Rome in the year 100. If I were younger, I'd learn to surf..."}
+}
