@@ -1,0 +1,60 @@
+{
+ "id": "like-ing",
+ "nivel": "A1",
+ "titulo": "Like, love, hate + -ing",
+ "sub": "I like reading · She loves travelling · He doesn't mind waiting",
+ "intro": "Para hablar de lo que te gusta o no te gusta hacer, el inglés pone el segundo verbo en <b>-ing</b>: <i>I like swimming</i>. Fíjate también en que en inglés la persona que siente es el sujeto: <i>I like…</i> (yo), y no «a mí me gusta». Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {"h": "Verbo + -ing",
+   "html": "<div class=\"tabla\"><table><tr><th>Verbo</th><th>Significa</th><th>Ejemplo</th></tr><tr><td>love</td><td>encantar</td><td><i>I love cooking.</i></td></tr><tr><td>like / enjoy</td><td>gustar, disfrutar</td><td><i>She enjoys walking.</i></td></tr><tr><td>don't mind</td><td>no importar</td><td><i>I don't mind waiting.</i></td></tr><tr><td>don't like</td><td>no gustar</td><td><i>He doesn't like flying.</i></td></tr><tr><td>hate</td><td>odiar</td><td><i>They hate getting up early.</i></td></tr></table></div>"},
+  {"h": "Cómo se forma el -ing",
+   "html": "<ul><li>Normal: <i>read → reading, play → playing</i></li><li>-e final se va: <i>write → writing, dance → dancing</i></li><li>Consonante doble en sílabas cortas: <i>swim → swimming, run → running, travel → travelling (GB)</i></li><li>-ie → -ying: <i>lie → lying</i></li></ul>"},
+  {"h": "Ella, él: likes, loves, hates",
+   "html": "<p>Con <i>he, she, it</i>, el primer verbo lleva -s. El segundo va siempre en -ing:</p><ul class=\"ej\" data-voz><li><span class=\"en\">She <b class=\"v\">loves</b> writ<b class=\"v\">ing</b>.</span></li><li><span class=\"en\"><b class=\"v\">Does</b> he <b class=\"v\">like</b> danc<b class=\"v\">ing</b>?</span></li><li><span class=\"en\">My father <b class=\"v\">doesn't like</b> travell<b class=\"v\">ing</b> by plane.</span></li></ul>"},
+  {"h": "Like o would like",
+   "html": "<p><b>Like + -ing</b> habla de gustos en general. <b>Would like + to</b> es un deseo concreto (lo verás en la próxima unidad):</p><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">like</b> swimming.</span> <span class=\"es\">Me gusta nadar (en general).</span></li><li><span class=\"en\">I <b class=\"v\">would like to</b> swim now.</span> <span class=\"es\">Me gustaría nadar ahora.</span></li></ul>"}
+ ],
+ "cuidado": [
+  ["Me like swimming.", "I like swimming.", "Sujeto: <i>I</i>."],
+  ["I like swim.", "I like swimming.", "Con -ing."],
+  ["She like reading.", "She likes reading.", "<i>She likes</i>."],
+  ["I don't mind to wait.", "I don't mind waiting.", "<i>mind</i> + -ing."],
+  ["He enjoys to cook.", "He enjoys cooking.", "<i>enjoy</i> + -ing."]
+ ],
+ "ejercicios": [
+  {"t": "1. Elige la forma", "i": "Fíjate en el sujeto y en el -ing.", "tipo": "elige", "it": [
+   ["I love ___ in the sea.", ["swimming", "swim", "swiming"], 0],
+   ["My sister ___ dancing.", ["likes", "like", "is like"], 0],
+   ["We don't mind ___ for the bus.", ["waiting", "to wait", "wait"], 0],
+   ["___ your brother like football?", ["Does", "Do", "Is"], 0],
+   ["They hate ___ up early.", ["getting", "get", "to getting"], 0],
+   ["She enjoys ___ letters.", ["writing", "writeing", "write"], 0]]},
+  {"t": "2. Escribe la forma -ing", "i": "A partir del verbo.", "tipo": "escribe", "it": [
+   ["run → ___", ["running"]],
+   ["make → ___", ["making"]],
+   ["travel → ___", ["travelling", "traveling"]],
+   ["read → ___", ["reading"]]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["He loves cooking for his friends.", 0, "Correcta."],
+   ["I don't like drive at night.", 1, "I don't like driving at night."],
+   ["Do you enjoy reading?", 0, "Correcta."],
+   ["She hate shopping.", 1, "She hates shopping."]]}
+ ],
+ "historia": {
+  "titulo": "A woman who loves writing",
+  "epoca": "Actualidad",
+  "ficha": "con4-10",
+  "texto": [
+   "Eleanor Roosevelt is the wife of an American president, Franklin Roosevelt. But she doesn't like staying at home. She loves travelling, she enjoys talking to people, and she loves writing.",
+   "For many years she writes a short newspaper column, «My Day», almost every day. In it she talks about her life, her journeys and the problems of ordinary people. Millions of Americans read it.",
+   "After the Second World War, her husband dies, but Eleanor doesn't stop working. She goes to the new United Nations. There, she leads a group of people from many countries. They have a difficult job: to write the rights of every person in the world.",
+   "They don't always agree, and the work takes two years. But on the tenth of December 1948, in Paris, the United Nations accepts the Universal Declaration of Human Rights. Today, the tenth of December is Human Rights Day."
+  ],
+  "preguntas": [
+   ["What does Eleanor love?", ["Travelling and writing", "Staying at home", "Cooking"], 0],
+   ["What is «My Day»?", ["Her newspaper column", "A film", "A song"], 0],
+   ["When does the UN accept the Declaration of Human Rights?", ["On the tenth of December 1948", "On the fourth of July 1945", "On the first of May 1950"], 0]
+  ]
+ },
+ "escritura": {"tarea": "Día 3: escribe 8 frases sobre lo que te encanta, te gusta, no te importa y odias hacer, y sobre los gustos de alguien de tu familia (likes, loves, hates). Léelo en voz alta.", "ejemplo": "I love walking in the mountains. I like reading history books. I don't mind cooking, but I hate washing the dishes. My wife loves dancing, but she hates..."}
+}

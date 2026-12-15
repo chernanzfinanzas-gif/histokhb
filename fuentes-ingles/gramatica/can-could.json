@@ -1,0 +1,219 @@
+{
+ "id": "can-could",
+ "nivel": "A1",
+ "titulo": "Can y could: poder",
+ "sub": "I can swim · Can you help me? · She couldn't go",
+ "intro": "<b>Can</b> sirve para decir lo que alguien sabe o puede hacer, para pedir permiso y para pedir favores. <b>Could</b> es su pasado (<i>podía, pude</i>) y también una forma más educada de pedir. Los dos son iguales para todas las personas y van seguidos del verbo sin <i>to</i>. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Can: capacidad y posibilidad",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">She <b class=\"v\">can</b> read and write.</span></li><li><span class=\"en\">I <b class=\"v\">can't</b> swim.</span></li><li><span class=\"en\"><b class=\"v\">Can</b> you speak French?</span> — <span class=\"en\">Yes, I <b class=\"v\">can</b>. / No, I <b class=\"v\">can't</b>.</span></li></ul><p>No lleva -s ni <i>do</i>: <i>She can</i>, no <s>She cans</s>; <i>Can you…?</i>, no <s>Do you can…?</s> La negativa es <b>can't</b> (cannot).</p>"
+  },
+  {
+   "h": "Can: permiso y peticiones",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Can</b> I open the window?</span> <span class=\"es\">¿Puedo…?</span></li><li><span class=\"en\"><b class=\"v\">Can</b> you help me, please?</span> <span class=\"es\">¿Puedes…?</span></li><li><span class=\"en\">You <b class=\"v\">can't</b> park here.</span> <span class=\"es\">No se puede.</span></li></ul>"
+  },
+  {
+   "h": "Could: el pasado de can",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">When I was five, I <b class=\"v\">could</b> read.</span> <span class=\"es\">Sabía leer.</span></li><li><span class=\"en\">She <b class=\"v\">couldn't</b> go to that school.</span> <span class=\"es\">No podía ir.</span></li><li><span class=\"en\"><b class=\"v\">Could</b> you see the sea from your room?</span></li></ul>"
+  },
+  {
+   "h": "Could: más educado",
+   "html": "<p>Para pedir con más cortesía, <b>could</b> en lugar de <i>can</i>:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Could</b> you repeat that, please?</span></li><li><span class=\"en\"><b class=\"v\">Could</b> I have the bill, please?</span></li></ul><div class=\"nota\">«Poder» en futuro no es <i>will can</i>: se dice <i>will be able to</i>. Lo verás más adelante.</div>"
+  }
+ ],
+ "cuidado": [
+  [
+   "She cans swim.",
+   "She can swim.",
+   "Sin -s."
+  ],
+  [
+   "I can to drive.",
+   "I can drive.",
+   "Sin <i>to</i>."
+  ],
+  [
+   "Do you can help me?",
+   "Can you help me?",
+   "Sin <i>do</i>."
+  ],
+  [
+   "Yesterday I can't go.",
+   "Yesterday I couldn't go.",
+   "Pasado: <i>couldn't</i>."
+  ],
+  [
+   "I will can come.",
+   "I will be able to come.",
+   "Futuro: <i>will be able to</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Can, can't, could o couldn't.",
+   "tipo": "elige",
+   "it": [
+    [
+     "My son is two. He ___ read yet.",
+     [
+      "can't",
+      "can",
+      "could"
+     ],
+     0
+    ],
+    [
+     "___ you help me with this box?",
+     [
+      "Can",
+      "Do",
+      "Are"
+     ],
+     0
+    ],
+    [
+     "When she was young, she ___ run very fast.",
+     [
+      "could",
+      "can",
+      "cans"
+     ],
+     0
+    ],
+    [
+     "I ___ see anything. It was very dark.",
+     [
+      "couldn't",
+      "can't",
+      "don't can"
+     ],
+     0
+    ],
+    [
+     "___ I have a glass of water, please?",
+     [
+      "Could",
+      "Do",
+      "Am"
+     ],
+     0
+    ],
+    [
+     "She ___ speak three languages.",
+     [
+      "can",
+      "cans",
+      "can to"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe can, can't, could o couldn't.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "Penguins are birds, but they ___ fly.",
+     [
+      "can't",
+      "cannot",
+      "can not"
+     ]
+    ],
+    [
+     "Last night I ___ sleep. It was too hot.",
+     [
+      "couldn't"
+     ]
+    ],
+    [
+     "___ you open the door, please? (educado)",
+     [
+      "Could"
+     ]
+    ],
+    [
+     "Mozart ___ play the piano when he was five.",
+     [
+      "could"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "Can I use your phone?",
+     0,
+     "Correcta."
+    ],
+    [
+     "He can to play the guitar.",
+     1,
+     "He can play the guitar."
+    ],
+    [
+     "We couldn't find the hotel.",
+     0,
+     "Correcta."
+    ],
+    [
+     "Do you can swim?",
+     1,
+     "Can you swim?"
+    ]
+   ]
+  }
+ ],
+ "historia": {
+  "titulo": "Ruby can go to school",
+  "epoca": "Actualidad",
+  "ficha": "con4-14",
+  "texto": [
+   "New Orleans, USA, the fourteenth of November 1960. Ruby Bridges is six years old. She is a Black girl, and today is her first day at a new school. Until now, Black children couldn't go to this school. It was only for white children.",
+   "Ruby can't walk to school alone. A crowd is waiting outside, and many people are shouting at her. So four men from the government walk with her. They are federal marshals, and they protect her every day.",
+   "Inside the school, many white parents take their children home. They don't want their children in the same class as Ruby. For a whole year, Ruby is the only child in her class. Her teacher, Barbara Henry, is from Boston. She teaches Ruby alone, and they become good friends.",
+   "Ruby is brave. She can read, she can write, and she never misses a day. The next year, more children come back to the school. Today, Ruby Bridges visits schools and talks to children about that year."
+  ],
+  "preguntas": [
+   [
+    "How old is Ruby in 1960?",
+    [
+     "Six",
+     "Ten",
+     "Fourteen"
+    ],
+    0
+   ],
+   [
+    "Who walks with Ruby to school?",
+    [
+     "Four federal marshals",
+     "Her teacher",
+     "Her parents"
+    ],
+    0
+   ],
+   [
+    "How many children are in Ruby's class that year?",
+    [
+     "Only Ruby",
+     "Twenty",
+     "Four"
+    ],
+    0
+   ]
+  ]
+ },
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases: cuatro sobre lo que puedes y no puedes hacer ahora (can, can't) y cuatro sobre lo que podías o no podías hacer de niño (could, couldn't). Léelo en voz alta.",
+  "ejemplo": "Now I can drive and I can cook paella, but I can't play the piano. When I was a child, I could climb trees, but I couldn't swim..."
+ }
+}

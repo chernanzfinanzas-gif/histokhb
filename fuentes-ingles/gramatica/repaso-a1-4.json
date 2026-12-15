@@ -1,0 +1,46 @@
+{
+ "id": "repaso-a1-4",
+ "nivel": "A1",
+ "titulo": "Repaso: pedir y expresarse",
+ "sub": "can / could, imperativo, like + -ing, would like",
+ "intro": "Fin del bloque y fin del nivel A1. Esta unidad no trae teoría nueva: reúne lo esencial de las cuatro anteriores y te pone a prueba con ejercicios mezclados. Con esto ya puedes pedir, ofrecer, dar instrucciones y hablar de tus gustos.",
+ "apartados": [
+  {"h": "Lo esencial de un vistazo",
+   "html": "<div class=\"tabla\"><table><tr><th>Forma</th><th>Para qué</th><th>Ejemplo</th></tr><tr><td><b>can / can't</b></td><td>capacidad, permiso, favores</td><td><i>Can you help me?</i></td></tr><tr><td><b>could / couldn't</b></td><td>pasado de can; pedir con cortesía</td><td><i>I couldn't sleep. Could you repeat that?</i></td></tr><tr><td><b>imperativo</b></td><td>órdenes e instrucciones</td><td><i>Turn left. Don't run. Let's go.</i></td></tr><tr><td><b>like / love / hate + -ing</b></td><td>gustos en general</td><td><i>I love reading.</i></td></tr><tr><td><b>would like + to</b></td><td>deseos, pedir y ofrecer</td><td><i>I'd like to go. Would you like a tea?</i></td></tr></table></div>"},
+  {"h": "Las cinco trampas del bloque",
+   "html": "<ul><li><i>Can</i> sin -s, sin <i>to</i> y sin <i>do</i>: <i>She can swim. Can you…?</i></li><li>Imperativo sin sujeto; negativo con <i>don't</i>.</li><li><i>like</i> + -ing: <i>I like swimming</i>.</li><li><i>would like</i> + <i>to</i>: <i>I'd like to swim</i>.</li><li>Para ofrecer: <i>Would you like…?</i>, no <i>Do you like…?</i></li></ul>"}
+ ],
+ "cuidado": [
+  ["He cans drive.", "He can drive.", "Sin -s."],
+  ["No smoke here!", "Don't smoke here!", "Negativo: <i>don't</i>."],
+  ["I like read.", "I like reading.", "<i>like</i> + -ing."],
+  ["I'd like go home.", "I'd like to go home.", "<i>would like</i> + <i>to</i>."],
+  ["Do you like a coffee? (ofrecer)", "Would you like a coffee?", "Ofrecer: <i>would</i>."]
+ ],
+ "ejercicios": [
+  {"t": "1. Elige la forma correcta", "i": "Mezclamos todo el bloque.", "tipo": "elige", "it": [
+   ["___ you speak German?", ["Can", "Do", "Are"], 0],
+   ["When I was ten, I ___ swim.", ["couldn't", "can't", "don't can"], 0],
+   ["___ the door, please. It's cold.", ["Close", "You close", "Closing"], 0],
+   ["___ late tomorrow!", ["Don't be", "No be", "Be not"], 0],
+   ["It's sunny. ___ go for a walk.", ["Let's", "Let", "We let"], 0],
+   ["My brother loves ___ football.", ["playing", "play", "to playing"], 0],
+   ["I don't mind ___ the dishes.", ["washing", "to wash", "wash"], 0],
+   ["___ you like some more cake?", ["Would", "Do", "Can"], 0],
+   ["She'd like ___ a doctor.", ["to be", "being", "be"], 0],
+   ["___ I use your pen, please?", ["Could", "Would", "Do"], 0]]},
+  {"t": "2. Completa", "i": "Escribe la palabra que falta.", "tipo": "escribe", "it": [
+   ["I'm sorry, I ___ come yesterday. (no pude)", ["couldn't"]],
+   ["___ touch the oven. It's hot! (no)", ["Don't"]],
+   ["She enjoys ___. (cook)", ["cooking"]],
+   ["Would you like ___ come to my party?", ["to"]],
+   ["___ you pass the salt, please? (educado)", ["Could", "Can"]]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["Can I sit here?", 0, "Correcta."],
+   ["Please you wait here.", 1, "Please wait here."],
+   ["I hate getting up early.", 0, "Correcta."],
+   ["I would like visit Rome.", 1, "I would like to visit Rome."],
+   ["Would you like a glass of water?", 0, "Correcta."]]}
+ ],
+ "escritura": {"tarea": "Día 3: escribe un correo de 10 frases invitando a un amigo a pasar un fin de semana contigo: qué te gustaría hacer (I'd like to…), qué le gusta a él (Do you like…?), lo que puedes y no puedes hacer (can, can't) y unas instrucciones para llegar a tu casa (imperativo). Léelo en voz alta.", "ejemplo": "Hi Mark! Would you like to come to Madrid next weekend? I'd like to show you the city. Do you like walking? We can visit the Retiro park. I can't drive, so let's take the metro. Take the train to Atocha and call me..."}
+}
