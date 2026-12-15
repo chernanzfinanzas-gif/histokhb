@@ -1,0 +1,242 @@
+{
+ "id": "cantidades",
+ "nivel": "A2",
+ "titulo": "Much, many, a few, a lot of, some, any",
+ "sub": "many ships · much food · a few men · a little water",
+ "intro": "Para decir cuánto hay de algo, el inglés elige la palabra según el nombre sea <b>contable</b> (ships, men) o <b>incontable</b> (food, water). Además, <i>a few</i> y <i>few</i> no significan lo mismo: uno es «unos pocos» y el otro, «muy pocos». Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Many y much",
+   "html": "<p><b>Many</b> + contable en plural; <b>much</b> + incontable. Se usan sobre todo en <b>preguntas y negativas</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">There weren't <b class=\"v\">many</b> ships.</span></li><li><span class=\"en\">We don't have <b class=\"v\">much</b> time.</span></li><li><span class=\"en\">Did you take <b class=\"v\">many</b> photos?</span></li></ul><p>En frases afirmativas suena más natural <b>a lot of / lots of</b>, que vale para los dos: <i>a lot of ships, a lot of water</i>.</p>"
+  },
+  {
+   "h": "A few y a little",
+   "html": "<p><b>A few</b> + contable (unos pocos, algunos); <b>a little</b> + incontable (un poco):</p><ul class=\"ej\" data-voz><li><span class=\"en\">I have <b class=\"v\">a few</b> friends in London.</span></li><li><span class=\"en\">Can I have <b class=\"v\">a little</b> milk?</span></li></ul><p>Sin <i>a</i>, cambian de sentido: <b>few</b> y <b>little</b> significan «muy pocos, casi nada», con tono negativo.</p><ul class=\"ej\" data-voz><li><span class=\"en\">She has <b class=\"v\">a few</b> friends. <span class=\"es\">(tiene algunos: está bien)</span></span></li><li><span class=\"en\">She has <b class=\"v\">few</b> friends. <span class=\"es\">(casi ninguno: es triste)</span></span></li><li><span class=\"en\">There was <b class=\"v\">very little</b> food on the ship.</span></li></ul>"
+  },
+  {
+   "h": "Some y any",
+   "html": "<p><b>Some</b> en afirmativas; <b>any</b> en preguntas y negativas. Valen para contables en plural e incontables:</p><ul class=\"ej\" data-voz><li><span class=\"en\">They bought <b class=\"v\">some</b> rice.</span></li><li><span class=\"en\">Is there <b class=\"v\">any</b> water left?</span></li><li><span class=\"en\">We didn't see <b class=\"v\">any</b> other ships.</span></li></ul><p>Para ofrecer o pedir, <i>some</i> también en preguntas: <i>Would you like some tea?</i></p>"
+  },
+  {
+   "h": "Resumen",
+   "html": "<div class=\"tabla\"><table><tr><th></th><th>Contables (ships)</th><th>Incontables (water)</th></tr><tr><td>mucho</td><td>many / a lot of</td><td>much / a lot of</td></tr><tr><td>algunos, un poco</td><td>a few / some</td><td>a little / some</td></tr><tr><td>muy pocos, casi nada</td><td>few</td><td>little</td></tr><tr><td>ninguno (preguntas, negativas)</td><td>any / no</td><td>any / no</td></tr></table></div>"
+  }
+ ],
+ "cuidado": [
+  [
+   "There is much people here.",
+   "There are a lot of people here.",
+   "<i>People</i> es contable y plural."
+  ],
+  [
+   "I have many work today.",
+   "I have a lot of work today.",
+   "<i>Work</i> es incontable."
+  ],
+  [
+   "Can I have a few water?",
+   "Can I have a little water?",
+   "Incontable: <i>a little</i>."
+  ],
+  [
+   "There isn't some bread.",
+   "There isn't any bread.",
+   "Negativa: <i>any</i>."
+  ],
+  [
+   "I have very much friends.",
+   "I have a lot of friends.",
+   "Afirmativa: <i>a lot of</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la palabra",
+   "i": "Piensa si el nombre es contable o incontable.",
+   "tipo": "elige",
+   "it": [
+    [
+     "How ___ sugar do you want?",
+     [
+      "much",
+      "many",
+      "few"
+     ],
+     0
+    ],
+    [
+     "There aren't ___ eggs in the fridge.",
+     [
+      "many",
+      "much",
+      "little"
+     ],
+     0
+    ],
+    [
+     "I speak ___ Italian, but not much.",
+     [
+      "a little",
+      "a few",
+      "few"
+     ],
+     0
+    ],
+    [
+     "We stayed in Rome for ___ days.",
+     [
+      "a few",
+      "a little",
+      "much"
+     ],
+     0
+    ],
+    [
+     "Is there ___ coffee left?",
+     [
+      "any",
+      "some",
+      "many"
+     ],
+     0
+    ],
+    [
+     "He was sad because he had ___ friends at the new school.",
+     [
+      "few",
+      "a few",
+      "a little"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe much, many, a few o a little.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "I don't have ___ money this month.",
+     [
+      "much"
+     ]
+    ],
+    [
+     "___ students came late, but most were on time.",
+     [
+      "A few"
+     ]
+    ],
+    [
+     "Add ___ salt to the soup.",
+     [
+      "a little"
+     ]
+    ],
+    [
+     "How ___ languages do you speak?",
+     [
+      "many"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "There were a lot of tourists in the museum.",
+     0,
+     "Correcta."
+    ],
+    [
+     "I've got a little friends here.",
+     1,
+     "I've got a few friends here."
+    ],
+    [
+     "We didn't buy any bread.",
+     0,
+     "Correcta."
+    ],
+    [
+     "How much people live in your town?",
+     1,
+     "How many people live in your town?"
+    ]
+   ]
+  }
+ ],
+ "historia": {
+  "titulo": "The Victoria: The Ship That Lost a Day",
+  "epoca": "Edad Moderna",
+  "ficha": "des-victoria",
+  "texto": [
+   "The Victoria was a cargo ship, wide and strong.",
+   "It was not very big: it was about twenty-five metres long.",
+   "In 1521, Juan Sebastián Elcano became its captain.",
+   "In the Moluccas, they filled the ship with cloves.",
+   "Then the Victoria sailed home alone, across the Indian Ocean.",
+   "Elcano did not want to stop, because Portuguese ports meant prison.",
+   "They had very little food, and many men died.",
+   "In July 1522 they stopped in Cape Verde to buy some rice.",
+   "There, they found something very strange about the date.",
+   "On the ship it was Wednesday, but on land it was Thursday!",
+   "On 6 September, only eighteen men from Europe arrived in Spain."
+  ],
+  "preguntas": [
+   [
+    "Who became the captain in 1521?",
+    [
+     "Magellan",
+     "Pigafetta",
+     "Juan Sebastián Elcano"
+    ],
+    2
+   ],
+   [
+    "What did they buy in Cape Verde?",
+    [
+     "Rice",
+     "Cloves",
+     "Wine"
+    ],
+    0
+   ],
+   [
+    "How many men from Europe arrived in Spain?",
+    [
+     "Sixty",
+     "Eighteen",
+     "Thirteen"
+    ],
+    1
+   ]
+  ],
+  "lam": "img/laminas/des-victoria.webp",
+  "audio": "audio/en-victoria-easy.mp3",
+  "s": 65,
+  "t": [
+   0.0,
+   6.54,
+   12.98,
+   15.44,
+   20.53,
+   29.06,
+   34.79,
+   38.75,
+   46.09,
+   50.07,
+   59.78
+  ],
+  "voz": "Leda",
+  "acento": "American"
+ },
+ "escritura": {
+  "tarea": "Día 3: describe en 8 frases qué hay en tu cocina o en tu nevera ahora mismo, usando a lot of, much, many, a few, a little, some y any. Léelo en voz alta.",
+  "ejemplo": "There are a lot of vegetables in my fridge, but there isn't much milk. I've got a few eggs and a little cheese. There aren't any yogurts..."
+ }
+}

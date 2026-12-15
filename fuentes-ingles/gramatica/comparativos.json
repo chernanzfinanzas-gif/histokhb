@@ -1,0 +1,240 @@
+{
+ "id": "comparativos",
+ "nivel": "A2",
+ "titulo": "Comparativos y superlativos",
+ "sub": "bigger than · more dangerous than · the biggest · as big as",
+ "intro": "Para comparar dos cosas se usa el <b>comparativo</b> (<i>bigger than</i>, más grande que); para destacar una entre todas, el <b>superlativo</b> (<i>the biggest</i>, el más grande). Los adjetivos cortos cambian con <b>-er / -est</b>; los largos, con <b>more / the most</b>. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Adjetivos cortos: -er y -est",
+   "html": "<div class=\"tabla\"><table><tr><th>Adjetivo</th><th>Comparativo</th><th>Superlativo</th></tr><tr><td>fast</td><td>faster than</td><td>the fastest</td></tr><tr><td>big (doble consonante)</td><td>bigger than</td><td>the biggest</td></tr><tr><td>large (-e)</td><td>larger than</td><td>the largest</td></tr><tr><td>easy (-y → -i)</td><td>easier than</td><td>the easiest</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">My brother is <b class=\"v\">taller than</b> me.</span></li><li><span class=\"en\">It's <b class=\"v\">the oldest</b> building in the city.</span></li></ul>"
+  },
+  {
+   "h": "Adjetivos largos: more y the most",
+   "html": "<p>Con adjetivos de dos sílabas o más (salvo los acabados en -y):</p><ul class=\"ej\" data-voz><li><span class=\"en\">This plan is <b class=\"v\">more dangerous than</b> the other one.</span></li><li><span class=\"en\">It's <b class=\"v\">the most famous</b> painting in the museum.</span></li><li><span class=\"en\">The second test was <b class=\"v\">less difficult</b>.</span></li></ul>"
+  },
+  {
+   "h": "Irregulares",
+   "html": "<div class=\"tabla\"><table><tr><th>Adjetivo</th><th>Comparativo</th><th>Superlativo</th></tr><tr><td>good</td><td>better</td><td>the best</td></tr><tr><td>bad</td><td>worse</td><td>the worst</td></tr><tr><td>far</td><td>further / farther</td><td>the furthest</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">Her English is <b class=\"v\">better</b> than mine.</span></li><li><span class=\"en\">It was <b class=\"v\">the worst</b> day of my life.</span></li></ul>"
+  },
+  {
+   "h": "As … as: igual de",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">Your car is <b class=\"v\">as fast as</b> mine.</span> <span class=\"es\">Igual de rápido.</span></li><li><span class=\"en\">The film was<b class=\"v\">n't as good as</b> the book.</span> <span class=\"es\">No tan buena como.</span></li></ul><div class=\"nota\">Tras el comparativo va <b>than</b>, no <s>that</s>: <i>bigger than</i>.</div>"
+  }
+ ],
+ "cuidado": [
+  [
+   "She is more tall than me.",
+   "She is taller than me.",
+   "Corto: <i>-er</i>."
+  ],
+  [
+   "This is more better.",
+   "This is better.",
+   "<i>Better</i> ya es comparativo."
+  ],
+  [
+   "He is the most fast.",
+   "He is the fastest.",
+   "Corto: <i>-est</i>."
+  ],
+  [
+   "It's bigger that mine.",
+   "It's bigger than mine.",
+   "<i>than</i>, no <i>that</i>."
+  ],
+  [
+   "She's as tall than her mother.",
+   "She's as tall as her mother.",
+   "<i>as … as</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Comparativo o superlativo.",
+   "tipo": "elige",
+   "it": [
+    [
+     "Madrid is ___ than Valencia.",
+     [
+      "bigger",
+      "more big",
+      "biggest"
+     ],
+     0
+    ],
+    [
+     "It's ___ book I've ever read.",
+     [
+      "the best",
+      "the better",
+      "the most good"
+     ],
+     0
+    ],
+    [
+     "This exercise is ___ than the first one.",
+     [
+      "more difficult",
+      "difficulter",
+      "most difficult"
+     ],
+     0
+    ],
+    [
+     "Today is ___ than yesterday.",
+     [
+      "hotter",
+      "more hot",
+      "hoter"
+     ],
+     0
+    ],
+    [
+     "Everest is ___ mountain in the world.",
+     [
+      "the highest",
+      "the higher",
+      "the most high"
+     ],
+     0
+    ],
+    [
+     "My cold is ___ today. I feel terrible.",
+     [
+      "worse",
+      "badder",
+      "the worst"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Escribe la forma",
+   "i": "Comparativo de cada adjetivo.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "happy → ___",
+     [
+      "happier"
+     ]
+    ],
+    [
+     "expensive → ___",
+     [
+      "more expensive"
+     ]
+    ],
+    [
+     "thin → ___",
+     [
+      "thinner"
+     ]
+    ],
+    [
+     "good → ___",
+     [
+      "better"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "My house isn't as big as yours.",
+     0,
+     "Correcta."
+    ],
+    [
+     "She's the most intelligent student in the class.",
+     0,
+     "Correcta."
+    ],
+    [
+     "This road is more safe.",
+     1,
+     "This road is safer."
+    ],
+    [
+     "He runs faster that me.",
+     1,
+     "He runs faster than me."
+    ]
+   ]
+  }
+ ],
+ "historia": {
+  "titulo": "Trafalgar: The Battle for the Seas",
+  "epoca": "Edad Contemporánea",
+  "ficha": "des-trafalgar",
+  "texto": [
+   "In 1805 Spain and France were friends, and Britain was their enemy.",
+   "Napoleon wanted to invade England, but first he needed the sea.",
+   "On 21 October, a big Spanish and French fleet met the British ships near Cádiz.",
+   "The place was Cape Trafalgar, on the south coast of Spain.",
+   "The British admiral was Horatio Nelson, and he had a new plan.",
+   "His ships cut the enemy line in two places.",
+   "The British gunners were faster and better trained.",
+   "The Santísima Trinidad was the biggest ship in the world, but the British captured it.",
+   "Nelson won the battle, but a French soldier on another ship shot him, and he died.",
+   "After the battle, a terrible storm sank many more ships."
+  ],
+  "preguntas": [
+   [
+    "Where was the battle?",
+    [
+     "Near Cádiz",
+     "Near London",
+     "In the Caribbean"
+    ],
+    0
+   ],
+   [
+    "What was special about the Santísima Trinidad?",
+    [
+     "It was the biggest ship in the world",
+     "It was the fastest ship",
+     "It was a British ship"
+    ],
+    0
+   ],
+   [
+    "What happened after the battle?",
+    [
+     "A storm sank many ships",
+     "The ships sailed to America",
+     "Nelson went home"
+    ],
+    0
+   ]
+  ],
+  "lam": "img/laminas/des-trafalgar.webp",
+  "audio": "audio/en-trafalgar-easy.mp3",
+  "s": 66,
+  "t": [
+   0.0,
+   10.15,
+   16.89,
+   25.89,
+   31.37,
+   37.38,
+   41.96,
+   46.24,
+   53.26,
+   60.28
+  ],
+  "voz": "Aoede",
+  "acento": "American"
+ },
+ "escritura": {
+  "tarea": "Día 3: compara en 8 frases dos ciudades, dos coches o dos equipos que conozcas, y di cuál es el mejor de todos. Usa -er, more, the most, better, worse y as … as. Léelo en voz alta.",
+  "ejemplo": "Madrid is bigger than Toledo, but Toledo is older and more beautiful. Madrid isn't as quiet as Toledo. For me, the best city in Spain is..."
+ }
+}

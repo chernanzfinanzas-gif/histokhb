@@ -6506,7 +6506,7 @@
    "t": "Will y going to para el futuro",
    "r": "it will work / they are going to sail"
   },
-  "comparativos": {
+  "comparativos": {"u": "2030-01-01", 
    "n": "easy",
    "t": "Comparativos y superlativos",
    "r": "bigger, the biggest, more important",
@@ -6517,18 +6517,18 @@
    "t": "Adverbios de frecuencia",
    "r": "always, often, never"
   },
-  "adj-adv": {
+  "adj-adv": {"u": "2030-01-01", 
    "n": "easy",
    "t": "Adjetivos y adverbios en -ly",
    "r": "slow → slowly, careful → carefully"
   },
-  "cantidades": {
+  "cantidades": {"u": "2030-01-01", 
    "n": "easy",
    "t": "Much, many, a few, a lot of, some, any",
    "r": "many people, a few days",
    "ex": "<b>much</b> con lo que no se cuenta (<i>much food</i>) y <b>many</b> con lo que se cuenta (<i>many sailors</i>); <b>a lot of</b> vale para los dos. <b>a few</b> = unos pocos (contables) y <b>a little</b> = un poco (incontables). <b>some</b> en frases afirmativas y <b>any</b> en preguntas y negativas: <i>they didn't have any food</i>."
   },
-  "contables": {
+  "contables": {"u": "2030-01-01", 
    "n": "easy",
    "t": "Contables e incontables",
    "r": "information, advice, two ships"
@@ -6580,12 +6580,12 @@
    "t": "Would like: pedir y ofrecer",
    "r": "would you like to try?"
   },
-  "how-much-many": {
+  "how-much-many": {"u": "2030-01-01", 
    "n": "easy",
    "t": "How much, how many, how long",
    "r": "how many children?"
   },
-  "indefinidos": {
+  "indefinidos": {"u": "2030-01-01", 
    "n": "easy",
    "t": "Somebody, nothing, everyone, anywhere",
    "r": "nobody could solve it"

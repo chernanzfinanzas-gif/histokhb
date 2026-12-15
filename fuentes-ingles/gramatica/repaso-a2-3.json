@@ -1,0 +1,46 @@
+{
+ "id": "repaso-a2-3",
+ "nivel": "A2",
+ "titulo": "Repaso: cantidades y comparaciones",
+ "sub": "contables, much / many, some- / any-, all / every, -ly, -er / more",
+ "intro": "Fin del bloque. Esta unidad no trae teoría nueva: reúne lo esencial de las siete anteriores y te pone a prueba con ejercicios mezclados. La clave de todo el bloque es saber si un nombre se cuenta o no, y elegir bien entre adjetivo y adverbio.",
+ "apartados": [
+  {"h": "Lo esencial de un vistazo",
+   "html": "<div class=\"tabla\"><table><tr><th>Tema</th><th>Regla</th><th>Ejemplo</th></tr><tr><td>Contables / incontables</td><td>Incontable: sin <i>a</i> ni plural</td><td><i>some information, a piece of advice</i></td></tr><tr><td>Cantidades</td><td>many + plural, much + incontable</td><td><i>many ships, much water, a lot of both</i></td></tr><tr><td>a few / a little</td><td>unos pocos / un poco</td><td><i>a few days, a little milk</i></td></tr><tr><td>How…?</td><td>much, many, long, far, often</td><td><i>How far is it?</i></td></tr><tr><td>some- / any- / no- / every-</td><td>una sola negación</td><td><i>I didn't see anybody.</i></td></tr><tr><td>all / every / each / whole</td><td>every + singular</td><td><i>every child, all the children</i></td></tr><tr><td>Comparativos</td><td>-er / more; the -est / the most</td><td><i>bigger, more dangerous, the best</i></td></tr><tr><td>Adverbios</td><td>-ly; good → well</td><td><i>quickly, fast, hard, well</i></td></tr></table></div>"},
+  {"h": "Las cinco trampas del bloque",
+   "html": "<ul><li><i>Information, advice, news, furniture</i>: incontables, sin plural.</li><li><i>People</i> es plural: <i>many people, how many people</i>.</li><li>Una sola negación: <i>nobody came</i> o <i>I didn't see anybody</i>.</li><li><i>Every</i> y <i>everybody</i> con el verbo en singular.</li><li><i>Good</i> es adjetivo; el adverbio es <i>well</i>.</li></ul>"}
+ ],
+ "cuidado": [
+  ["I need some advices.", "I need some advice.", "Incontable."],
+  ["How much people came?", "How many people came?", "<i>People</i>: contable."],
+  ["I didn't do nothing.", "I didn't do anything.", "Una sola negación."],
+  ["She cooks very good.", "She cooks very well.", "Adverbio: <i>well</i>."],
+  ["It's more cheap than the other.", "It's cheaper than the other.", "Corto: <i>-er</i>."]
+ ],
+ "ejercicios": [
+  {"t": "1. Elige la forma correcta", "i": "Mezclamos todo el bloque.", "tipo": "elige", "it": [
+   ["Can you give me ___ information?", ["some", "an", "many"], 0],
+   ["There weren't ___ people at the concert.", ["many", "much", "a little"], 0],
+   ["I need ___ help with these boxes.", ["a little", "a few", "many"], 0],
+   ["___ is your office from here?", ["How far", "How long", "How much"], 0],
+   ["I knocked, but ___ answered.", ["nobody", "anybody", "somebody"], 0],
+   ["___ student must bring a dictionary.", ["Every", "All", "Whole"], 0],
+   ["We waited the ___ afternoon.", ["whole", "all", "every"], 0],
+   ["She speaks French really ___.", ["well", "good", "goodly"], 0],
+   ["This is ___ restaurant in town.", ["the best", "the better", "the most good"], 0],
+   ["The new bridge is ___ than the old one.", ["longer", "more long", "longest"], 0]]},
+  {"t": "2. Completa", "i": "Escribe la palabra que falta.", "tipo": "escribe", "it": [
+   ["How ___ does a ticket cost?", ["much"]],
+   ["I looked for my phone ___. (en todas partes)", ["everywhere"]],
+   ["He drives very ___. (careful)", ["carefully"]],
+   ["My bag isn't as heavy ___ yours.", ["as"]],
+   ["a ___ of furniture", ["piece"]]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["Everybody is waiting for you.", 0, "Correcta."],
+   ["The news are very good.", 1, "The news is very good."],
+   ["I've got a few friends in Paris.", 0, "Correcta."],
+   ["He works hardly every day.", 1, "He works hard every day."],
+   ["This exercise is easier than the last one.", 0, "Correcta."]]}
+ ],
+ "escritura": {"tarea": "Día 3: escribe 10-12 frases comparando tu vida de hoy con la de hace diez años: qué tienes más o menos (more, fewer, less, a lot of), qué haces mejor o peor (better, worse, more carefully…) y qué hace todo el mundo ahora (everybody, nobody, every day). Léelo en voz alta.", "ejemplo": "Ten years ago I had more free time and fewer worries. Now I work harder, but I cook better. Everybody has a smartphone now, and nobody writes letters..."}
+}

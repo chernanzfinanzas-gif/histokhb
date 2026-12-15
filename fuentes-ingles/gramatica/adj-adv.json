@@ -1,0 +1,223 @@
+{
+ "id": "adj-adv",
+ "nivel": "A2",
+ "titulo": "Adjetivos y adverbios en -ly",
+ "sub": "a quick train · it runs quickly · fast, hard, well",
+ "intro": "Los <b>adjetivos</b> dicen cómo es una persona o una cosa (<i>a careful driver</i>); los <b>adverbios</b>, cómo se hace algo (<i>she drives carefully</i>). La mayoría de los adverbios se forman con <b>-ly</b>, como nuestro «-mente», pero hay algunos que no cambian y uno muy irregular: <i>good → well</i>. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Adjetivo o adverbio",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">She's a <b class=\"v\">careful</b> driver.</span> <span class=\"es\">Adjetivo: describe a la persona.</span></li><li><span class=\"en\">She drives <b class=\"v\">carefully</b>.</span> <span class=\"es\">Adverbio: describe cómo conduce.</span></li><li><span class=\"en\">The test was <b class=\"v\">easy</b>. I passed it <b class=\"v\">easily</b>.</span></li></ul><p>El adjetivo va delante del nombre o detrás de <i>be, look, seem, feel</i>: <i>You look tired</i>. El adverbio acompaña a los demás verbos.</p>"
+  },
+  {
+   "h": "Cómo se forma -ly",
+   "html": "<div class=\"tabla\"><table><tr><th>Regla</th><th>Ejemplos</th></tr><tr><td>Normal: + -ly</td><td>quick → quickly, slow → slowly, careful → carefully</td></tr><tr><td>-y → -ily</td><td>easy → easily, happy → happily, angry → angrily</td></tr><tr><td>-le → -ly</td><td>terrible → terribly, possible → possibly, gentle → gently</td></tr><tr><td>-ic → -ically</td><td>automatic → automatically, dramatic → dramatically</td></tr></table></div>"
+  },
+  {
+   "h": "Los que no siguen la regla",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">He's a <b class=\"v\">good</b> player. He plays <b class=\"v\">well</b>.</span></li><li><span class=\"en\">It's a <b class=\"v\">fast</b> train. It goes very <b class=\"v\">fast</b>.</span></li><li><span class=\"en\">She's a <b class=\"v\">hard</b> worker. She works <b class=\"v\">hard</b>.</span></li><li><span class=\"en\">I got up <b class=\"v\">late</b>. / We arrived <b class=\"v\">early</b>.</span></li></ul><div class=\"nota\">Ojo: <i>hardly</i> no es «duramente», sino «apenas»: <i>I hardly slept</i> (apenas dormí). Y <i>lately</i> es «últimamente».</div>"
+  },
+  {
+   "h": "Algunas palabras en -ly son adjetivos",
+   "html": "<p><i>friendly, lovely, lonely, ugly, silly</i> terminan en -ly pero son adjetivos: <i>a friendly waiter</i>. No tienen adverbio propio; se dice <i>in a friendly way</i>.</p><ul class=\"ej\" data-voz><li><span class=\"en\">She smiled at me <b class=\"v\">in a friendly way</b>.</span></li></ul>"
+  }
+ ],
+ "cuidado": [
+  [
+   "She speaks English very good.",
+   "She speaks English very well.",
+   "Adverbio de <i>good</i>: <i>well</i>."
+  ],
+  [
+   "He drives very careful.",
+   "He drives very carefully.",
+   "Cómo conduce: adverbio."
+  ],
+  [
+   "I work hardly every day.",
+   "I work hard every day.",
+   "<i>Hardly</i> = apenas."
+  ],
+  [
+   "The train goes very fastly.",
+   "The train goes very fast.",
+   "<i>Fast</i> no cambia."
+  ],
+  [
+   "You look tiredly.",
+   "You look tired.",
+   "Tras <i>look</i>, adjetivo."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. ¿Adjetivo o adverbio?",
+   "i": "Elige la forma correcta.",
+   "tipo": "elige",
+   "it": [
+    [
+     "Please speak ___. The baby is sleeping.",
+     [
+      "quietly",
+      "quiet",
+      "quietness"
+     ],
+     0
+    ],
+    [
+     "This soup is very ___.",
+     [
+      "good",
+      "well",
+      "goodly"
+     ],
+     0
+    ],
+    [
+     "She sings really ___.",
+     [
+      "well",
+      "good",
+      "goodly"
+     ],
+     0
+    ],
+    [
+     "He's a ___ worker. He never stops.",
+     [
+      "hard",
+      "hardly",
+      "hardy"
+     ],
+     0
+    ],
+    [
+     "We finished the exercise ___.",
+     [
+      "easily",
+      "easy",
+      "easyly"
+     ],
+     0
+    ],
+    [
+     "The bus was late, so I ran ___.",
+     [
+      "fast",
+      "fastly",
+      "faster than"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Escribe el adverbio",
+   "i": "A partir del adjetivo.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "slow → ___",
+     [
+      "slowly"
+     ]
+    ],
+    [
+     "happy → ___",
+     [
+      "happily"
+     ]
+    ],
+    [
+     "terrible → ___",
+     [
+      "terribly"
+     ]
+    ],
+    [
+     "good → ___",
+     [
+      "well"
+     ]
+    ],
+    [
+     "automatic → ___",
+     [
+      "automatically"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "The music was so loud that I could hardly hear you.",
+     0,
+     "Correcta: apenas te oía."
+    ],
+    [
+     "He answered angry.",
+     1,
+     "He answered angrily."
+    ],
+    [
+     "The waiter was very friendly.",
+     0,
+     "Correcta."
+    ],
+    [
+     "She plays the piano beautiful.",
+     1,
+     "She plays the piano beautifully."
+    ]
+   ]
+  }
+ ],
+ "historia": {
+  "titulo": "Fast trains and a quiet runner",
+  "epoca": "Edad Contemporánea",
+  "ficha": "con4-18",
+  "texto": [
+   "Tokyo, 10 October 1964. After days of rain, the sun shines brightly over the National Stadium. Japan is hosting the Olympic Games for the first time, only nineteen years after the war. The country wants to show the world that it has changed completely.",
+   "The last runner with the Olympic torch is a young student, Yoshinori Sakai. He was born on 6 August 1945, the day the atomic bomb fell on Hiroshima. He climbs the steps slowly and carefully, and he lights the flame. Many people in the stadium cry quietly.",
+   "Nine days before, a new train began to run between Tokyo and Osaka: the Shinkansen. People call it the bullet train because it is so fast. It travels at more than two hundred kilometres an hour, and the journey becomes hours shorter. It is quiet, comfortable and very punctual.",
+   "In the marathon, the Ethiopian runner Abebe Bikila runs calmly and easily. Only six weeks earlier, doctors operated on him. Even so, he wins again, as in Rome four years before, and he breaks the world record. After the finish, he does some exercises happily on the grass, as if the race was easy."
+  ],
+  "preguntas": [
+   [
+    "What is special about Yoshinori Sakai?",
+    [
+     "He was born the day the bomb fell on Hiroshima",
+     "He won the marathon",
+     "He drove the first bullet train"
+    ],
+    0
+   ],
+   [
+    "Why do people call the Shinkansen the bullet train?",
+    [
+     "Because it is very fast",
+     "Because it is very old",
+     "Because it carries soldiers"
+    ],
+    0
+   ],
+   [
+    "What happened to Abebe Bikila six weeks before the marathon?",
+    [
+     "Doctors operated on him",
+     "He lost a race in Rome",
+     "He moved to Japan"
+    ],
+    0
+   ]
+  ]
+ },
+ "escritura": {
+  "tarea": "Día 3: describe en 8 frases a dos personas que conozcas: cómo son (adjetivos) y cómo hacen las cosas (adverbios). Usa al menos well, hard y fast. Léelo en voz alta.",
+  "ejemplo": "My sister is a careful person. She drives carefully and speaks quietly. My friend Luis is very different: he's a fast talker and he works hard, but he doesn't cook well..."
+ }
+}

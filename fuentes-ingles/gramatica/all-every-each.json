@@ -1,0 +1,60 @@
+{
+ "id": "all-every-each",
+ "nivel": "A2",
+ "titulo": "All, every, each y whole",
+ "sub": "all the children · every child · each child · the whole day",
+ "intro": "Las cuatro palabras traducen «todo» o «cada», pero se construyen distinto. <b>All</b> va con plural o incontable; <b>every</b> y <b>each</b>, con singular; <b>whole</b> significa «entero». Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {"h": "All + plural o incontable",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">All</b> children need love.</span> <span class=\"es\">(todos en general)</span></li><li><span class=\"en\"><b class=\"v\">All the</b> students passed the exam.</span> <span class=\"es\">(todos los de un grupo concreto)</span></li><li><span class=\"en\">She spent <b class=\"v\">all her</b> money.</span></li><li><span class=\"en\">We <b class=\"v\">all</b> like music. / They were <b class=\"v\">all</b> tired.</span></li></ul><p>Con pronombres: <i>all of us, all of them</i>.</p>"},
+  {"h": "Every + singular",
+   "html": "<p><b>Every</b> va con un nombre en <b>singular</b> y el verbo también en singular, aunque piense en todos:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Every student has</b> a computer.</span> <span class=\"es\">Todos los alumnos tienen un ordenador.</span></li><li><span class=\"en\">I go swimming <b class=\"v\">every</b> morning.</span></li><li><span class=\"en\">There's a bus <b class=\"v\">every</b> ten minutes.</span></li></ul>"},
+  {"h": "Each: uno por uno",
+   "html": "<p><b>Each</b> también va con singular, pero mira a los elementos <b>uno a uno</b>, a menudo en grupos pequeños. Se puede usar solo o con <i>of</i>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">The teacher spoke to <b class=\"v\">each</b> student.</span> <span class=\"es\">(a cada uno, por separado)</span></li><li><span class=\"en\">They cost five euros <b class=\"v\">each</b>.</span></li><li><span class=\"en\"><b class=\"v\">Each of</b> my two sons has a bike.</span></li></ul><p>Con dos cosas solo vale <i>each</i>: <i>She had a ring on each hand</i>, no <s>every hand</s>.</p>"},
+  {"h": "Whole: entero",
+   "html": "<p><b>Whole</b> va detrás de <i>the, a, my…</i> y delante de un nombre en singular:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I slept <b class=\"v\">the whole</b> day.</span> <span class=\"es\">Dormí todo el día (el día entero).</span></li><li><span class=\"en\">She ate <b class=\"v\">a whole</b> pizza.</span></li></ul><div class=\"nota\">Compara: <i>every day</i> (cada día, todos los días) y <i>the whole day / all day</i> (el día entero).</div>"}
+ ],
+ "cuidado": [
+  ["Every students have a book.", "Every student has a book.", "<i>Every</i> + singular."],
+  ["All the day I worked.", "I worked all day. / the whole day.", "Sin <i>the</i>: <i>all day</i>."],
+  ["She has a ring on every hand.", "She has a ring on each hand.", "Con dos: <i>each</i>."],
+  ["Everyone of them came.", "Every one of them came. / All of them came.", "Separado: <i>every one of</i>."],
+  ["I go to the gym all days.", "I go to the gym every day.", "Costumbre: <i>every day</i>."]
+ ],
+ "ejercicios": [
+  {"t": "1. Elige la palabra", "i": "All, every, each o whole.", "tipo": "elige", "it": [
+   ["___ child in the class got a present.", ["Every", "All", "Whole"], 0],
+   ["___ the shops were closed on Sunday.", ["All", "Every", "Each"], 0],
+   ["The tickets cost ten euros ___.", ["each", "every", "all"], 0],
+   ["He spent the ___ weekend in bed.", ["whole", "all", "every"], 0],
+   ["I check my email ___ morning.", ["every", "all", "whole"], 0],
+   ["___ of the two brothers speaks French.", ["Each", "Every", "All"], 0]]},
+  {"t": "2. Completa", "i": "Escribe all, every, each o whole.", "tipo": "escribe", "it": [
+   ["It rained the ___ day.", ["whole"]],
+   ["___ my friends live in Madrid.", ["All"]],
+   ["There's a train ___ twenty minutes.", ["every"]],
+   ["The two players shook hands and ___ got a medal.", ["each"]]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["Every house in the street is white.", 0, "Correcta."],
+   ["All the people was happy.", 1, "All the people were happy."],
+   ["I read the whole book in two days.", 0, "Correcta."],
+   ["Every of my friends came.", 1, "Every one of my friends came. / All my friends came."]]}
+ ],
+ "historia": {
+  "titulo": "A doctor for everyone",
+  "epoca": "Edad Contemporánea",
+  "ficha": "con4-3",
+  "texto": [
+   "Britain, before 1948. When a person got sick, a visit to the doctor cost money. Not every family could pay. Many poor people waited until they were very ill, and some children never saw a doctor in their whole childhood.",
+   "After the Second World War, the British government wanted to change this. The minister of health, Aneurin Bevan, was the son of a coal miner from Wales. He had a simple idea: every person in Britain should get medical care, and nobody should pay at the moment of treatment. All the money would come from taxes.",
+   "Many doctors were against the plan, but on 5 July 1948 the National Health Service began. That morning, Bevan visited Park Hospital, near Manchester. He met a thirteen-year-old girl, Sylvia, who was ill in bed. Many years later, she remembered that he sat down and asked her what was wrong with her. Sylvia was one of the first patients of the new system.",
+   "In the first months, millions of people went to the doctor, the dentist and the optician. Many got glasses and false teeth for the first time in their whole lives. Today, almost every country in Europe has a public health system, and the British one is still one of the biggest employers in the world."
+  ],
+  "preguntas": [
+   ["What was the problem before 1948?", ["Not every family could pay for a doctor", "There were no hospitals in Britain", "Doctors didn't want to work"], 0],
+   ["Who was Aneurin Bevan?", ["The minister of health, son of a coal miner", "A famous doctor from London", "The first patient of the new system"], 0],
+   ["What did many people get for the first time?", ["Glasses and false teeth", "A new house", "A job in a hospital"], 0]
+  ]
+ },
+ "escritura": {"tarea": "Día 3: escribe 8 frases sobre las costumbres de tu familia o de tu barrio usando all, every, each y whole. Léelo en voz alta.", "ejemplo": "Every Sunday, all my family has lunch at my mother's house. Each person brings something. My brother spends the whole afternoon in the kitchen. All of us..."}
+}
