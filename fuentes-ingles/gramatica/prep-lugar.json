@@ -1,0 +1,240 @@
+{
+ "id": "prep-lugar",
+ "nivel": "A1",
+ "titulo": "Preposiciones de lugar y movimiento",
+ "sub": "in, on, at · under, next to, between · to, from, across",
+ "intro": "Las preposiciones dicen <b>dónde está</b> algo (<i>in the box, on the table, at the door</i>) o <b>hacia dónde va</b> (<i>to Manila, across the ocean</i>). El castellano usa «en» para casi todo; el inglés distingue entre <i>in, on</i> y <i>at</i>. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "In, on, at",
+   "html": "<div class=\"tabla\"><table><tr><th></th><th>Idea</th><th>Ejemplos</th></tr><tr><td><b>in</b></td><td>dentro; ciudades y países</td><td><i>in the box, in the ship, in Manila, in Spain</i></td></tr><tr><td><b>on</b></td><td>sobre una superficie; calles, plantas</td><td><i>on the table, on the wall, on the third floor</i></td></tr><tr><td><b>at</b></td><td>un punto, un lugar concreto</td><td><i>at the door, at the port, at home, at work</i></td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">The silk is <b class=\"v\">in</b> the boxes.</span></li><li><span class=\"en\">There's a map <b class=\"v\">on</b> the wall.</span></li><li><span class=\"en\">She's <b class=\"v\">at</b> home.</span></li></ul>"
+  },
+  {
+   "h": "Otras preposiciones de lugar",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">The cat is <b class=\"v\">under</b> the table.</span> <span class=\"es\">debajo de</span></li><li><span class=\"en\">The bank is <b class=\"v\">next to</b> the station.</span> <span class=\"es\">al lado de</span></li><li><span class=\"en\">The shop is <b class=\"v\">between</b> the bank and the café.</span> <span class=\"es\">entre</span></li><li><span class=\"en\">There's a park <b class=\"v\">opposite</b> my house.</span> <span class=\"es\">enfrente de</span></li><li><span class=\"en\">The car is <b class=\"v\">behind</b> / <b class=\"v\">in front of</b> the bus.</span> <span class=\"es\">detrás de / delante de</span></li></ul>"
+  },
+  {
+   "h": "Movimiento: to, from, into, across",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">The ship sails <b class=\"v\">from</b> Manila <b class=\"v\">to</b> Acapulco.</span> <span class=\"es\">de… a…</span></li><li><span class=\"en\">They walk <b class=\"v\">into</b> the church.</span> <span class=\"es\">hacia dentro</span></li><li><span class=\"en\">They sail <b class=\"v\">across</b> the Pacific.</span> <span class=\"es\">de un lado a otro</span></li><li><span class=\"en\">We go <b class=\"v\">up</b> / <b class=\"v\">down</b> the stairs.</span></li></ul><div class=\"nota\"><i>go home</i> y <i>arrive</i>: sin <i>to</i> con home (<i>I go home</i>), y <i>arrive in</i> + ciudad, <i>arrive at</i> + lugar concreto (<i>arrive in London, arrive at the station</i>).</div>"
+  }
+ ],
+ "cuidado": [
+  [
+   "I'm in home.",
+   "I'm at home.",
+   "<i>at home</i>."
+  ],
+  [
+   "The book is in the table.",
+   "The book is on the table.",
+   "Superficie: <i>on</i>."
+  ],
+  [
+   "I go to home.",
+   "I go home.",
+   "Sin <i>to</i>."
+  ],
+  [
+   "We arrived to Madrid.",
+   "We arrived in Madrid.",
+   "<i>arrive in</i> + ciudad."
+  ],
+  [
+   "The bank is next the station.",
+   "The bank is next to the station.",
+   "<i>next to</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la preposición",
+   "i": "In, on, at u otra.",
+   "tipo": "elige",
+   "it": [
+    [
+     "My keys are ___ my bag.",
+     [
+      "in",
+      "on",
+      "at"
+     ],
+     0
+    ],
+    [
+     "There's a picture ___ the wall.",
+     [
+      "on",
+      "in",
+      "at"
+     ],
+     0
+    ],
+    [
+     "I'll meet you ___ the bus stop.",
+     [
+      "at",
+      "in",
+      "on"
+     ],
+     0
+    ],
+    [
+     "She lives ___ Barcelona.",
+     [
+      "in",
+      "at",
+      "on"
+     ],
+     0
+    ],
+    [
+     "The ship sails ___ the ocean.",
+     [
+      "across",
+      "between",
+      "under"
+     ],
+     0
+    ],
+    [
+     "The café is ___ the bank and the cinema.",
+     [
+      "between",
+      "next",
+      "across"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe la preposición.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "The dog is sleeping ___ the bed. (debajo)",
+     [
+      "under"
+     ]
+    ],
+    [
+     "We fly ___ Madrid to Lima.",
+     [
+      "from"
+     ]
+    ],
+    [
+     "My office is on the fifth floor, ___ the lift. (al lado de: dos palabras)",
+     [
+      "next to"
+     ]
+    ],
+    [
+     "She walks ___ the kitchen. (hacia dentro)",
+     [
+      "into"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "I'm at work now.",
+     0,
+     "Correcta."
+    ],
+    [
+     "The plane arrives to London at six.",
+     1,
+     "The plane arrives in London at six."
+    ],
+    [
+     "The milk is in the fridge.",
+     0,
+     "Correcta."
+    ],
+    [
+     "I go to home after school.",
+     1,
+     "I go home after school."
+    ]
+   ]
+  }
+ ],
+ "historia": {
+  "titulo": "The Manila Galleon: Silk for Silver",
+  "epoca": "Edad Moderna",
+  "ficha": "des-galeon-manila",
+  "texto": [
+   "For two hundred and fifty years, a big Spanish ship sailed between Asia and America.",
+   "It went from Manila, in the Philippines, to Acapulco, in Mexico.",
+   "People built most of the galleons in the Philippines, with very hard wood.",
+   "On board there were between two hundred and four hundred people.",
+   "Many of the sailors came from the Philippines.",
+   "The ship carried silk and blue and white porcelain from China to Mexico.",
+   "On the way back to Manila, it carried boxes of silver coins.",
+   "The trip across the Pacific was very long: up to six months.",
+   "The water went bad, and many sailors got very ill.",
+   "When the ship arrived in Acapulco, there was a big fair in the town.",
+   "From Acapulco, mules carried the goods up to Mexico City.",
+   "The last voyage ended in 1815."
+  ],
+  "preguntas": [
+   [
+    "Where were most of the galleons built?",
+    [
+     "In Mexico",
+     "In Spain",
+     "In the Philippines"
+    ],
+    2
+   ],
+   [
+    "How long could the trip to Mexico take?",
+    [
+     "Up to six months",
+     "Two weeks",
+     "Two years"
+    ],
+    0
+   ],
+   [
+    "What carried the goods up to Mexico City?",
+    [
+     "Ships",
+     "Mules",
+     "Carts"
+    ],
+    1
+   ]
+  ],
+  "lam": "img/laminas/des-galeon-manila.webp",
+  "audio": "audio/en-manila-easy.mp3",
+  "s": 74,
+  "t": [
+   0.0,
+   9.91,
+   17.2,
+   24.46,
+   29.86,
+   34.45,
+   41.66,
+   47.71,
+   53.42,
+   58.95,
+   65.01,
+   70.83
+  ],
+  "voz": "Sadaltager",
+  "acento": "British"
+ },
+ "escritura": {
+  "tarea": "Día 3: describe en 8 frases tu salón o tu calle: qué hay y dónde está cada cosa (in, on, at, under, next to, between, opposite). Léelo en voz alta.",
+  "ejemplo": "In my living room there is a big sofa. The TV is opposite the sofa, and there is a lamp next to it. My books are on the shelves, and the cat sleeps under the table..."
+ }
+}

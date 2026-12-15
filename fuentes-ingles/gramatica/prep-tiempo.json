@@ -1,0 +1,242 @@
+{
+ "id": "prep-tiempo",
+ "nivel": "A1",
+ "titulo": "In, on, at con fechas y horas",
+ "sub": "at nine o'clock · on Monday · in July · in 1789",
+ "intro": "Para decir <b>cuándo</b> pasa algo, el inglés usa tres preposiciones según el tamaño del tiempo: <b>at</b> para horas y momentos, <b>on</b> para días y fechas, <b>in</b> para meses, años, estaciones y épocas. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "La regla",
+   "html": "<div class=\"tabla\"><table><tr><th></th><th>Para…</th><th>Ejemplos</th></tr><tr><td><b>at</b></td><td>horas, momentos</td><td><i>at nine o'clock, at noon, at night, at the weekend (GB)</i></td></tr><tr><td><b>on</b></td><td>días y fechas</td><td><i>on Monday, on 30 July, on my birthday, on Christmas Day</i></td></tr><tr><td><b>in</b></td><td>partes del día, meses, años, estaciones, siglos</td><td><i>in the morning, in July, in 1789, in summer, in the 18th century</i></td></tr></table></div>"
+  },
+  {
+   "h": "Ejemplos",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">The ships leave Cádiz <b class=\"v\">on</b> the thirtieth of July.</span></li><li><span class=\"en\">They arrive <b class=\"v\">in</b> September.</span></li><li><span class=\"en\">The class starts <b class=\"v\">at</b> half past six.</span></li><li><span class=\"en\">I work <b class=\"v\">in</b> the morning and I rest <b class=\"v\">at</b> night.</span></li></ul><div class=\"nota\">Ojo: <i>in the morning</i>, pero <i>on Monday morning</i>: si hay un día, manda <i>on</i>.</div>"
+  },
+  {
+   "h": "Sin preposición",
+   "html": "<p>Con <b>this, next, last, every, today, tomorrow, yesterday</b> no se pone preposición:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I'm going to Rome <b class=\"v\">next</b> week.</span></li><li><span class=\"en\">She visits her mother <b class=\"v\">every</b> Sunday.</span></li><li><span class=\"en\">We met <b class=\"v\">last</b> year.</span></li></ul>"
+  },
+  {
+   "h": "From… to…, until, for",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">The shop opens <b class=\"v\">from</b> nine <b class=\"v\">to</b> five.</span></li><li><span class=\"en\">I'm at work <b class=\"v\">until</b> six.</span> <span class=\"es\">hasta</span></li><li><span class=\"en\">The voyage lasts <b class=\"v\">for</b> five years.</span> <span class=\"es\">durante</span></li></ul>"
+  }
+ ],
+ "cuidado": [
+  [
+   "in Monday",
+   "on Monday",
+   "Días: <i>on</i>."
+  ],
+  [
+   "on July",
+   "in July",
+   "Meses: <i>in</i>."
+  ],
+  [
+   "in 9 o'clock",
+   "at 9 o'clock",
+   "Horas: <i>at</i>."
+  ],
+  [
+   "on next week",
+   "next week",
+   "Con <i>next</i>, sin preposición."
+  ],
+  [
+   "in Monday morning",
+   "on Monday morning",
+   "Con día: <i>on</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la preposición",
+   "i": "At, on, in o nada.",
+   "tipo": "elige",
+   "it": [
+    [
+     "The film starts ___ eight o'clock.",
+     [
+      "at",
+      "on",
+      "in"
+     ],
+     0
+    ],
+    [
+     "My birthday is ___ March.",
+     [
+      "in",
+      "on",
+      "at"
+     ],
+     0
+    ],
+    [
+     "We don't work ___ Sundays.",
+     [
+      "on",
+      "in",
+      "at"
+     ],
+     0
+    ],
+    [
+     "The Wall fell ___ 1989.",
+     [
+      "in",
+      "on",
+      "at"
+     ],
+     0
+    ],
+    [
+     "I'll call you ___ tomorrow.",
+     [
+      "—",
+      "on",
+      "in"
+     ],
+     0
+    ],
+    [
+     "I read ___ night.",
+     [
+      "at",
+      "in",
+      "on"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe at, on o in.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "The shop closes ___ midnight.",
+     [
+      "at"
+     ]
+    ],
+    [
+     "We go to the beach ___ summer.",
+     [
+      "in"
+     ]
+    ],
+    [
+     "The meeting is ___ Friday.",
+     [
+      "on"
+     ]
+    ],
+    [
+     "My grandfather was born ___ 1935.",
+     [
+      "in"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "I get up at seven in the morning.",
+     0,
+     "Correcta."
+    ],
+    [
+     "See you in Saturday!",
+     1,
+     "See you on Saturday!"
+    ],
+    [
+     "She moved to London last year.",
+     0,
+     "Correcta."
+    ],
+    [
+     "The concert is on 21 June.",
+     0,
+     "Correcta."
+    ]
+   ]
+  }
+ ],
+ "historia": {
+  "titulo": "Malaspina: From Hero to Prisoner",
+  "epoca": "Edad Moderna",
+  "ficha": "des-malaspina",
+  "texto": [
+   "Alejandro Malaspina was an Italian officer in the Spanish navy.",
+   "In the eighteenth century, France and Britain sent ships around the world.",
+   "Spain had the biggest empire, and it wanted a great voyage too.",
+   "Spain built two ships in Cádiz: the Descubierta and the Atrevida.",
+   "Sailors, scientists and painters went on board.",
+   "They left Cádiz on 30 July 1789.",
+   "In 1791 they sailed north to Alaska.",
+   "The King wanted a sea route from the Pacific to the Atlantic.",
+   "They did not find it, but they made maps of the coast.",
+   "They came back to Cádiz on 21 September 1794, after five years.",
+   "Malaspina was a hero, but in 1795 he went to prison."
+  ],
+  "preguntas": [
+   [
+    "When did the ships leave Cádiz?",
+    [
+     "In 1794",
+     "In 1789",
+     "In 1795"
+    ],
+    1
+   ],
+   [
+    "What did the King want in the north?",
+    [
+     "Gold from the mountains",
+     "A new colony",
+     "A sea route to the Atlantic"
+    ],
+    2
+   ],
+   [
+    "How long was the voyage?",
+    [
+     "Five years",
+     "Two years",
+     "Ten years"
+    ],
+    0
+   ]
+  ],
+  "lam": "img/laminas/des-malaspina.webp",
+  "audio": "audio/en-malaspina-easy.mp3",
+  "s": 68,
+  "t": [
+   0.0,
+   7.26,
+   14.22,
+   20.6,
+   27.88,
+   33.12,
+   38.69,
+   43.73,
+   49.16,
+   53.85,
+   61.87
+  ],
+  "voz": "Algieba",
+  "acento": "British"
+ },
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases sobre tu semana y tu año: a qué hora haces las cosas, qué días, en qué meses o estaciones. Usa at, on, in y alguna frase sin preposición (next, every, last). Léelo en voz alta.",
+  "ejemplo": "I get up at seven every day. On Mondays I go to the gym in the evening. In August we go to the beach, and next year we want to visit Portugal..."
+ }
+}

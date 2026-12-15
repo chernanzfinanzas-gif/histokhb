@@ -6533,29 +6533,29 @@
    "t": "Contables e incontables",
    "r": "information, advice, two ships"
   },
-  "prep-tiempo": {
+  "prep-tiempo": {"u": "2030-01-01", 
    "n": "easy",
    "t": "In, on, at con fechas y horas",
    "r": "in 1803, on 30 November, at night",
    "ex": "<b>in</b> con años, meses, estaciones y siglos (<i>in 1789</i>, <i>in July</i>, <i>in the 18th century</i>); <b>on</b> con días y fechas (<i>on Monday</i>, <i>on 30 July</i>); <b>at</b> con horas y momentos concretos (<i>at noon</i>, <i>at night</i>, <i>at the end</i>). Para duraciones: <b>for</b> (<i>for five years</i>) y <b>during</b> (<i>during the voyage</i>)."
   },
-  "prep-lugar": {
+  "prep-lugar": {"u": "2030-01-01", 
    "n": "easy",
    "t": "Preposiciones de lugar y movimiento",
    "r": "on board, across the sea, to America",
    "ex": "<b>in</b> dentro de un sitio (<i>in Mexico</i>, <i>in the ship</i>); <b>on</b> sobre una superficie o a bordo (<i>on board</i>, <i>on the island</i>); <b>at</b> en un punto concreto (<i>at the port</i>). Para el movimiento: <b>from … to</b> (de… a), <b>across</b> (cruzando), <b>up to</b> (subiendo hasta), <b>into</b> (hacia dentro)."
   },
-  "conectores-basicos": {
+  "conectores-basicos": {"u": "2030-01-01", 
    "n": "easy",
    "t": "Conectores: and, but, because, so",
    "r": "it lasted a few days, so…"
   },
-  "numeros-fechas": {
+  "numeros-fechas": {"u": "2030-01-01", 
    "n": "easy",
    "t": "Números, ordinales y fechas",
    "r": "the eighteenth century, 30 November 1803"
   },
-  "orden-frase": {
+  "orden-frase": {"u": "2030-01-01", 
    "n": "easy",
    "t": "El orden de la frase en inglés",
    "r": "sujeto + verbo + complemento"
@@ -6590,7 +6590,7 @@
    "t": "Somebody, nothing, everyone, anywhere",
    "r": "nobody could solve it"
   },
-  "preguntas-wh": {
+  "preguntas-wh": {"u": "2030-01-01", 
    "n": "easy",
    "t": "Preguntas con who, what, where, when, why",
    "r": "Who was Balmis?"

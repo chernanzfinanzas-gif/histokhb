@@ -1,0 +1,60 @@
+{
+ "id": "preguntas-wh",
+ "nivel": "A1",
+ "titulo": "Preguntas con who, what, where, when, why",
+ "sub": "Who is she? · Where does she live? · Why do they plant trees?",
+ "intro": "Las palabras interrogativas (<i>who, what, where, when, why, how, which, whose</i>) van al <b>principio</b> de la pregunta. Después viene el orden de una pregunta normal: <i>is she…?, does she…?, can you…?</i> Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {"h": "Las palabras",
+   "html": "<div class=\"tabla\"><table><tr><th>Palabra</th><th>Pregunta por…</th><th>Ejemplo</th></tr><tr><td>who</td><td>persona</td><td><i>Who is that man?</i></td></tr><tr><td>what</td><td>cosa</td><td><i>What do you do?</i></td></tr><tr><td>where</td><td>lugar</td><td><i>Where do you live?</i></td></tr><tr><td>when</td><td>momento</td><td><i>When is your birthday?</i></td></tr><tr><td>why</td><td>causa (respuesta: because…)</td><td><i>Why are you sad?</i></td></tr><tr><td>how</td><td>manera</td><td><i>How do you go to work?</i></td></tr><tr><td>which</td><td>cuál (entre pocos)</td><td><i>Which bus goes to the centre?</i></td></tr><tr><td>whose</td><td>de quién</td><td><i>Whose bag is this?</i></td></tr></table></div>"},
+  {"h": "Con be y con can",
+   "html": "<p>Palabra + <b>be</b> o <b>can</b> + sujeto:</p><ul class=\"ej\" data-voz><li><span class=\"en\">Where <b class=\"v\">is</b> the station?</span></li><li><span class=\"en\">Who <b class=\"v\">are</b> those people?</span></li><li><span class=\"en\">What <b class=\"v\">can</b> I do?</span></li></ul>"},
+  {"h": "Con los demás verbos: do / does",
+   "html": "<p>Palabra + <b>do / does</b> + sujeto + verbo:</p><ul class=\"ej\" data-voz><li><span class=\"en\">Where <b class=\"v\">do</b> you work?</span></li><li><span class=\"en\">What <b class=\"v\">does</b> she study?</span></li><li><span class=\"en\">Why <b class=\"v\">do</b> they plant trees?</span></li></ul><div class=\"nota\">Con <i>does</i>, el verbo va sin -s: <i>Where does she live?</i>, no <s>Where does she lives?</s></div>"},
+  {"h": "Cuando who o what es el sujeto",
+   "html": "<p>Si la pregunta es por quien hace la acción, no se usa <i>do</i>:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Who lives</b> here?</span> <span class=\"es\">¿Quién vive aquí?</span></li><li><span class=\"en\"><b class=\"v\">What happens</b> next?</span></li></ul><p>Compara: <i>Who do you love?</i> (¿A quién quieres?) y <i>Who loves you?</i> (¿Quién te quiere?).</p>"}
+ ],
+ "cuidado": [
+  ["Where you live?", "Where do you live?", "Falta <i>do</i>."],
+  ["What does she wants?", "What does she want?", "Tras <i>does</i>, sin -s."],
+  ["Who does live here?", "Who lives here?", "<i>Who</i> sujeto: sin <i>do</i>."],
+  ["Why you are late?", "Why are you late?", "<i>be</i> delante del sujeto."],
+  ["Whose is this bag?", "Whose bag is this?", "<i>Whose</i> + nombre."]
+ ],
+ "ejercicios": [
+  {"t": "1. Elige la palabra", "i": "Mira la respuesta.", "tipo": "elige", "it": [
+   ["___ is your birthday? — In May.", ["When", "Where", "Who"], 0],
+   ["___ do you live? — In Seville.", ["Where", "What", "Why"], 0],
+   ["___ is that woman? — My aunt.", ["Who", "What", "Which"], 0],
+   ["___ are you tired? — Because I work at night.", ["Why", "How", "When"], 0],
+   ["___ do you go to school? — By bus.", ["How", "What", "Where"], 0],
+   ["___ coat is this? — It's Ana's.", ["Whose", "Who", "Which"], 0]]},
+  {"t": "2. Completa la pregunta", "i": "Escribe do, does, is o are.", "tipo": "escribe", "it": [
+   ["Where ___ your parents live?", ["do"]],
+   ["What ___ your name?", ["is", "'s"]],
+   ["Why ___ she study English?", ["does"]],
+   ["Where ___ my keys?", ["are"]]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["Where does your brother work?", 0, "Correcta."],
+   ["What you want?", 1, "What do you want?"],
+   ["Who lives in that house?", 0, "Correcta."],
+   ["When does the film starts?", 1, "When does the film start?"]]}
+ ],
+ "historia": {
+  "titulo": "Who plants a tree?",
+  "epoca": "Actualidad",
+  "ficha": "con5-16",
+  "texto": [
+   "Who is this woman? Her name is Wangari Maathai. She is from Kenya, in Africa. She is a scientist and a teacher, and she loves trees.",
+   "What is the problem? In many villages in Kenya, people cut down the trees. There is no wood for cooking, the rivers are dirty and the land is dry. Women walk for hours every day to find water and wood.",
+   "What does Wangari do? In 1977 she starts a group, the Green Belt Movement. She pays women a little money for every small tree that lives. The women plant trees near their homes, near schools and on the hills.",
+   "Why is it important? Trees keep the water in the ground, give wood and fruit, and stop the rain from taking the earth away. Today, the women of the movement have more than fifty million trees. In 2004, Wangari Maathai is the first African woman to win the Nobel Peace Prize."
+  ],
+  "preguntas": [
+   ["Where is Wangari Maathai from?", ["Kenya", "Nigeria", "Egypt"], 0],
+   ["What does she pay the women for?", ["Every small tree that lives", "Every kilo of wood", "Every hour of work"], 0],
+   ["When does she win the Nobel Peace Prize?", ["In 2004", "In 1977", "In 2010"], 0]
+  ]
+ },
+ "escritura": {"tarea": "Día 3: escribe 8 preguntas para conocer a una persona nueva (dónde vive, qué hace, por qué estudia inglés, cuándo es su cumpleaños…) y contesta tú a todas. Léelo en voz alta.", "ejemplo": "What's your name? — My name is Carlos. Where do you live? — I live in Madrid. What do you do? — I... Why do you study English? — Because..."}
+}

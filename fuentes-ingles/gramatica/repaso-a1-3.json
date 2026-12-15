@@ -1,0 +1,46 @@
+{
+ "id": "repaso-a1-3",
+ "nivel": "A1",
+ "titulo": "Repaso: dónde, cuándo y cómo se dice",
+ "sub": "in / on / at, números y fechas, preguntas, orden, and / but / because / so",
+ "intro": "Fin del bloque. Esta unidad no trae teoría nueva: reúne lo esencial de las seis anteriores y te pone a prueba con ejercicios mezclados. Con lo que has visto ya puedes decir dónde está algo, cuándo pasa, preguntar y unir frases.",
+ "apartados": [
+  {"h": "Lo esencial de un vistazo",
+   "html": "<div class=\"tabla\"><table><tr><th>Tema</th><th>Regla</th><th>Ejemplo</th></tr><tr><td>Lugar</td><td>in dentro, on encima, at un punto</td><td><i>in Madrid, on the table, at home</i></td></tr><tr><td>Tiempo</td><td>at horas, on días, in meses y años</td><td><i>at six, on Monday, in 1789</i></td></tr><tr><td>Fechas</td><td>con ordinal; años de dos en dos</td><td><i>the fourth of July, nineteen sixty-four</i></td></tr><tr><td>Preguntas</td><td>wh- + do / does / be</td><td><i>Where do you live?</i></td></tr><tr><td>Orden</td><td>sujeto + verbo + objeto</td><td><i>It is cold. I like it very much.</i></td></tr><tr><td>Conectores</td><td>and, but, because, so</td><td><i>It's late, so I'm going home.</i></td></tr></table></div>"},
+  {"h": "Las cinco trampas del bloque",
+   "html": "<ul><li><i>at home, at work</i>, pero <i>in Madrid</i>.</li><li><i>on Monday</i>, <i>in July</i>, <i>at nine</i>; sin preposición con <i>next, last, every</i>.</li><li>Fechas con ordinal: <i>the twenty-first</i>, no <s>the twenty-one</s>.</li><li>Preguntas con <i>do / does</i>: <i>What does she want?</i></li><li>Siempre con sujeto: <i>It is raining.</i></li></ul>"}
+ ],
+ "cuidado": [
+  ["I'm in home.", "I'm at home.", "<i>at home</i>."],
+  ["See you in Friday.", "See you on Friday.", "Días: <i>on</i>."],
+  ["Where you work?", "Where do you work?", "Falta <i>do</i>."],
+  ["Is very late.", "It is very late.", "Falta <i>it</i>."],
+  ["I'm cold, because I close the window.", "I'm cold, so I close the window.", "Consecuencia: <i>so</i>."]
+ ],
+ "ejercicios": [
+  {"t": "1. Elige la forma correcta", "i": "Mezclamos todo el bloque.", "tipo": "elige", "it": [
+   ["The keys are ___ the table.", ["on", "in", "at"], 0],
+   ["I'll see you ___ the station.", ["at", "on", "in"], 0],
+   ["The concert is ___ Saturday.", ["on", "in", "at"], 0],
+   ["She was born ___ 1990.", ["in", "on", "at"], 0],
+   ["12th = ___", ["twelfth", "twelveth", "twelve"], 0],
+   ["___ does your sister live? — In Bilbao.", ["Where", "When", "Who"], 0],
+   ["___ is that man? — My boss.", ["Who", "What", "Whose"], 0],
+   ["¿Cuál es correcta?", ["I like this song very much.", "I like very much this song.", "Very much I like this song."], 0],
+   ["I have no money, ___ I can't buy it.", ["so", "because", "but"], 0],
+   ["The hotel is small, ___ it's very nice.", ["but", "so", "because"], 0]]},
+  {"t": "2. Completa", "i": "Escribe la palabra que falta.", "tipo": "escribe", "it": [
+   ["The train leaves ___ half past seven.", ["at"]],
+   ["What ___ he do? — He's a nurse.", ["does"]],
+   ["___ is cold today. (hace)", ["It"]],
+   ["I study ___ I want a better job. (porque)", ["because"]],
+   ["We fly ___ Madrid to Rome.", ["from"]]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["My birthday is on the third of May.", 0, "Correcta."],
+   ["I go to home at six.", 1, "I go home at six."],
+   ["Why do you study English?", 0, "Correcta."],
+   ["We arrived to Paris on Monday.", 1, "We arrived in Paris on Monday."],
+   ["I don't drink tea or coffee.", 0, "Correcta."]]}
+ ],
+ "escritura": {"tarea": "Día 3: escribe 10 frases sobre un viaje que te gustaría hacer: dónde vas (from, to, in), cuándo (on, in, at, next), qué preguntas harías al llegar (where, how much, what time) y por qué quieres ir (because, so). Léelo en voz alta.", "ejemplo": "I want to go to Japan next year because I love its history. I want to fly from Madrid to Tokyo in April. When I arrive, I'll ask: Where is the hotel? How much is a train ticket?..."}
+}
