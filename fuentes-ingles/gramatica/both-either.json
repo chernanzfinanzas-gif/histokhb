@@ -1,0 +1,217 @@
+{
+ "id": "both-either",
+ "nivel": "B1",
+ "titulo": "Both, either, neither",
+ "sub": "both brothers · either day · neither of them · both… and",
+ "intro": "Para hablar de <b>dos</b> personas o cosas: <b>both</b> = las dos, <b>either</b> = cualquiera de las dos (o ninguna, en negativa), <b>neither</b> = ninguna de las dos. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Both, either, neither + nombre",
+   "html": "<div class=\"tabla\"><table><tr><th>Palabra</th><th>Significa</th><th>Ejemplo</th></tr><tr><td>both + plural</td><td>las dos, los dos</td><td><i>Both guns worked.</i></td></tr><tr><td>either + singular</td><td>cualquiera de los dos</td><td><i>You can sit on either side.</i></td></tr><tr><td>neither + singular</td><td>ninguno de los dos</td><td><i>Neither answer is correct.</i></td></tr></table></div>"
+  },
+  {
+   "h": "Con of + the / pronombre",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Both of</b> them speak English.</span></li><li><span class=\"en\">I don't like <b class=\"v\">either of</b> them.</span></li><li><span class=\"en\"><b class=\"v\">Neither of</b> us knew the way.</span></li></ul>"
+  },
+  {
+   "h": "Both… and, either… or, neither… nor",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Both</b> my brother <b class=\"v\">and</b> my sister live in Madrid.</span></li><li><span class=\"en\">You can pay <b class=\"v\">either</b> by card <b class=\"v\">or</b> in cash.</span></li><li><span class=\"en\"><b class=\"v\">Neither</b> the captain <b class=\"v\">nor</b> the sailors spoke Japanese.</span></li></ul>"
+  },
+  {
+   "h": "Una sola negación",
+   "html": "<p><i>Neither</i> ya es negativo: el verbo va en afirmativa. Es lo mismo que <i>not … either</i>:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Neither</b> of them came. = They <b class=\"v\">didn</b>'t <b class=\"v\">either</b> come. → <b class=\"v\">Neither</b> came.</span></li><li><span class=\"en\">I don't like it. — Me <b class=\"v\">neither</b>. / I don't <b class=\"v\">either</b>.</span></li></ul><div class=\"nota\">«Yo tampoco»: <i>Me neither</i> o <i>Neither do I</i>.</div>"
+  }
+ ],
+ "cuidado": [
+  [
+   "Both of they came.",
+   "Both of them came.",
+   "Pronombre objeto: <i>them</i>."
+  ],
+  [
+   "Neither of them didn't come.",
+   "Neither of them came.",
+   "Una sola negación."
+  ],
+  [
+   "I don't like neither.",
+   "I don't like either.",
+   "Con <i>not</i>, <i>either</i>."
+  ],
+  [
+   "Both my brother or my sister…",
+   "Both my brother and my sister…",
+   "<i>both… and</i>."
+  ],
+  [
+   "Me too. (= yo tampoco)",
+   "Me neither.",
+   "«Yo tampoco»: <i>me neither</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la palabra",
+   "i": "Both, either o neither.",
+   "tipo": "elige",
+   "it": [
+    [
+     "___ my parents are teachers.",
+     [
+      "Both",
+      "Either",
+      "Neither"
+     ],
+     0
+    ],
+    [
+     "We can meet ___ on Monday or on Tuesday.",
+     [
+      "either",
+      "both",
+      "neither"
+     ],
+     0
+    ],
+    [
+     "___ of the answers was right. Both were wrong.",
+     [
+      "Neither",
+      "Either",
+      "Both"
+     ],
+     0
+    ],
+    [
+     "I didn't like ___ of the films.",
+     [
+      "either",
+      "neither",
+      "both"
+     ],
+     0
+    ],
+    [
+     "— I don't eat meat. — Me ___.",
+     [
+      "neither",
+      "either",
+      "too"
+     ],
+     0
+    ],
+    [
+     "___ the hotel and the food were excellent.",
+     [
+      "Both",
+      "Either",
+      "Neither"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe both, either, neither, and, or o nor.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "Neither Ana ___ Luis knew the answer.",
+     [
+      "nor"
+     ]
+    ],
+    [
+     "You can have either tea ___ coffee.",
+     [
+      "or"
+     ]
+    ],
+    [
+     "Both Paris ___ Rome are beautiful.",
+     [
+      "and"
+     ]
+    ],
+    [
+     "She speaks ___ French nor German.",
+     [
+      "neither"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "Both of my sisters live abroad.",
+     0,
+     "Correcta."
+    ],
+    [
+     "Neither of us didn't know.",
+     1,
+     "Neither of us knew."
+    ],
+    [
+     "You can sit on either side.",
+     0,
+     "Correcta."
+    ],
+    [
+     "I don't like neither of them.",
+     1,
+     "I don't like either of them."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: compara en 8 frases a dos personas de tu familia, o dos ciudades que conozcas, con both, either, neither, both… and y neither… nor. Léelo en voz alta.",
+  "ejemplo": "Both my brothers live in Madrid. Neither of them likes football, but both of them love music. You can visit them either on Saturday or on Sunday..."
+ },
+ "historia": {
+  "titulo": "Two guns on a beach",
+  "epoca": "Edad Moderna",
+  "ficha": "mod1-16",
+  "texto": [
+   "Tanegashima, a small island in the south of Japan, autumn 1543. A big Chinese ship arrives after a storm. On board there are two or three Portuguese traders, the first Europeans to reach Japan. Neither the Japanese nor the Portuguese can speak the other's language, so they write messages in Chinese characters with the help of a Chinese sailor.",
+   "The young lord of the island, Tanegashima Tokitaka, watches one of the Portuguese shoot a duck with a strange weapon: an arquebus, a long gun with a slow fuse. He has never seen either a gun or gunpowder used like this. He is so impressed that he buys both guns for a very high price.",
+   "Then he gives one gun to his best swordsmith and orders him to make copies. The smith has problems with both the barrel and the screw at the back, which the Japanese don't know how to make. According to a later story, he learns the secret the following year with the help of a Portuguese smith.",
+   "Within a few years, Japanese workshops are making thousands of guns, and either the warlords use them or they lose their battles. For a long time, the Japanese call these weapons simply «tanegashima», after the island where they arrived."
+  ],
+  "preguntas": [
+   [
+    "How did the Japanese and the Portuguese communicate?",
+    [
+     "They wrote in Chinese characters",
+     "They both spoke Latin",
+     "With signs only"
+    ],
+    0
+   ],
+   [
+    "How many guns did the lord buy?",
+    [
+     "Both of them, two",
+     "None",
+     "A hundred"
+    ],
+    0
+   ],
+   [
+    "What did the Japanese call these guns?",
+    [
+     "Tanegashima",
+     "Portugal",
+     "Arquebus"
+    ],
+    0
+   ]
+  ]
+ }
+}

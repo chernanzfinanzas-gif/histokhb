@@ -1,0 +1,217 @@
+{
+ "id": "too-enough",
+ "nivel": "B1",
+ "titulo": "Too y enough",
+ "sub": "too cold · not warm enough · too much food · enough time",
+ "intro": "<b>Too</b> significa «demasiado» (más de lo que conviene) y <b>enough</b>, «suficiente» o «bastante». Lo importante es su posición: <i>too</i> va <b>delante</b> del adjetivo, y <i>enough</i> va <b>detrás</b> del adjetivo pero <b>delante</b> del nombre. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Too + adjetivo",
+   "html": "<p><b>Too</b> + adjetivo o adverbio = más de lo necesario, con resultado negativo:</p><ul class=\"ej\" data-voz><li><span class=\"en\">The coffee is <b class=\"v\">too hot</b>. I can't drink it.</span></li><li><span class=\"en\">You drive <b class=\"v\">too fast</b>.</span></li></ul><div class=\"nota\">No confundas <i>too</i> con <i>very</i>: <i>It's very hot</i> (hace mucho calor) / <i>It's too hot to go out</i> (hace demasiado calor para salir).</div>"
+  },
+  {
+   "h": "Too much / too many",
+   "html": "<p>Con nombres: <b>too much</b> + incontable, <b>too many</b> + plural:</p><ul class=\"ej\" data-voz><li><span class=\"en\">There's <b class=\"v\">too much</b> sugar in this cake.</span></li><li><span class=\"en\">There were <b class=\"v\">too many</b> people.</span></li></ul>"
+  },
+  {
+   "h": "Enough: detrás del adjetivo, delante del nombre",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">He isn't <b class=\"v\">old enough</b> to drive.</span></li><li><span class=\"en\">We have <b class=\"v\">enough time</b>.</span></li><li><span class=\"en\">Is the room <b class=\"v\">big enough</b>?</span></li></ul><p>Y al final de la frase, solo: <i>I've eaten enough.</i></p>"
+  },
+  {
+   "h": "Con to + verbo",
+   "html": "<p>Los dos se combinan a menudo con <b>(for someone) to + verbo</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">It's <b class=\"v\">too cold to swim</b>.</span></li><li><span class=\"en\">The box is <b class=\"v\">too heavy for me to carry</b>.</span></li><li><span class=\"en\">She's <b class=\"v\">tall enough to reach</b> the shelf.</span></li></ul>"
+  }
+ ],
+ "cuidado": [
+  [
+   "The soup is enough hot.",
+   "The soup is hot enough.",
+   "<i>enough</i> detrás del adjetivo."
+  ],
+  [
+   "We don't have time enough.",
+   "We don't have enough time.",
+   "<i>enough</i> delante del nombre."
+  ],
+  [
+   "There are too much cars.",
+   "There are too many cars.",
+   "Plural: <i>too many</i>."
+  ],
+  [
+   "It's too much expensive.",
+   "It's too expensive.",
+   "Con adjetivo, solo <i>too</i>."
+  ],
+  [
+   "I'm very tired to walk.",
+   "I'm too tired to walk.",
+   "Resultado negativo: <i>too</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Too, too much, too many o enough.",
+   "tipo": "elige",
+   "it": [
+    [
+     "This jacket is ___ small for me.",
+     [
+      "too",
+      "enough",
+      "too much"
+     ],
+     0
+    ],
+    [
+     "I can't come. I have ___ work.",
+     [
+      "too much",
+      "too many",
+      "enough"
+     ],
+     0
+    ],
+    [
+     "Is the water warm ___ to swim?",
+     [
+      "enough",
+      "too",
+      "too much"
+     ],
+     0
+    ],
+    [
+     "There are ___ cars in the city centre.",
+     [
+      "too many",
+      "too much",
+      "enough of"
+     ],
+     0
+    ],
+    [
+     "We haven't got ___ chairs for everybody.",
+     [
+      "enough",
+      "too",
+      "too many"
+     ],
+     0
+    ],
+    [
+     "He's ___ young to vote.",
+     [
+      "too",
+      "enough",
+      "very much"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Ordena",
+   "i": "Escribe la palabra que va en el hueco (too o enough).",
+   "tipo": "escribe",
+   "it": [
+    [
+     "She isn't strong ___ to lift it.",
+     [
+      "enough"
+     ]
+    ],
+    [
+     "It's ___ late to call him now.",
+     [
+      "too"
+     ]
+    ],
+    [
+     "Have you got ___ money for the ticket?",
+     [
+      "enough"
+     ]
+    ],
+    [
+     "You're working ___ hard. Have a rest.",
+     [
+      "too"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "The film was too long and I fell asleep.",
+     0,
+     "Correcta."
+    ],
+    [
+     "We have food enough for three days.",
+     1,
+     "We have enough food for three days."
+    ],
+    [
+     "There was too much noise.",
+     0,
+     "Correcta."
+    ],
+    [
+     "My son isn't enough old to drive.",
+     1,
+     "My son isn't old enough to drive."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases sobre tu casa, tu ciudad o tu trabajo con too, too much, too many y enough: qué sobra y qué falta. Léelo en voz alta.",
+  "ejemplo": "My flat is big enough for the three of us, but the kitchen is too small. There are too many cars in my street and there isn't enough parking. I have too much work this month..."
+ },
+ "historia": {
+  "titulo": "Too cold, not enough food",
+  "epoca": "Edad Moderna",
+  "ficha": "mod3-6",
+  "texto": [
+   "The North Pacific, November 1741. A Russian ship, the St. Peter, is trying to get back to Kamchatka after exploring the coast of Alaska. The captain is the Danish explorer Vitus Bering. The weather is too bad to sail safely, and many sailors are too ill to work. They don't have enough fresh food, and scurvy is killing them.",
+   "Finally, they see land. They think it is Kamchatka, but it is an unknown island. A storm destroys the ship on the rocks. The survivors dig holes in the sand and cover them with sails, because there is not enough wood to build huts.",
+   "Bering is too weak to survive. He dies in December, and the island takes his name. But the naturalist Georg Steller helps the others. He looks for plants that cure scurvy, and the men hunt sea otters and a giant sea cow, which is big enough to feed many people for weeks.",
+   "In spring, the men decide that the wreck is too damaged to repair, but there is enough wood in it to build a smaller boat. In August 1742, forty-six survivors sail away and reach Kamchatka. They carry thousands of otter skins, and soon Russian hunters begin to sail to Alaska."
+  ],
+  "preguntas": [
+   [
+    "Why couldn't many sailors work?",
+    [
+     "They were too ill",
+     "They were too young",
+     "They were asleep"
+    ],
+    0
+   ],
+   [
+    "Why did they live in holes in the sand?",
+    [
+     "There was not enough wood to build huts",
+     "It was warmer than a ship",
+     "The island had no trees but many houses"
+    ],
+    0
+   ],
+   [
+    "What did they build in spring?",
+    [
+     "A smaller boat from the wreck",
+     "A house",
+     "A bridge"
+    ],
+    0
+   ]
+  ]
+ }
+}

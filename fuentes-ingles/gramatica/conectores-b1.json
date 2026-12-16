@@ -1,0 +1,244 @@
+{
+ "id": "conectores-b1",
+ "nivel": "B1",
+ "titulo": "Conectores: however, although, while, as a result",
+ "sub": "although · however · while · as a result · in spite of",
+ "intro": "Los conectores unen ideas y muestran su relación: contraste (<i>although, however</i>), simultaneidad o contraste (<i>while</i>), consecuencia (<i>as a result, so</i>). Lo difícil es su <b>posición</b> y su puntuación: <i>although</i> une dos partes de una frase, y <i>however</i> empieza una frase nueva. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Contraste: although / even though",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Although</b> the ship was damaged, they reached Spain.</span></li><li><span class=\"en\">They carried on, <b class=\"v\">even though</b> they were exhausted.</span></li></ul><p><b>Although</b> (aunque) va con sujeto y verbo, en cualquiera de las dos partes.</p>"
+  },
+  {
+   "h": "Contraste: however",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">The voyage was a success. <b class=\"v\">However</b>, most of the men died.</span></li></ul><p><b>However</b> (sin embargo) empieza una frase nueva o va tras punto y coma, siempre con coma detrás.</p>"
+  },
+  {
+   "h": "In spite of / despite + nombre o -ing",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">In spite of</b> the storm, they sailed on.</span></li><li><span class=\"en\"><b class=\"v\">Despite</b> being ill, he continued.</span></li></ul><div class=\"nota\">Tras <i>in spite of / despite</i> no va una frase con verbo conjugado: <s>despite they were ill</s> → <i>although they were ill</i>.</div>"
+  },
+  {
+   "h": "While, as a result, therefore",
+   "html": "<div class=\"tabla\"><table><tr><th>Conector</th><th>Significa</th><th>Ejemplo</th></tr><tr><td>while</td><td>mientras (que)</td><td><i>While some men rested, others fished.</i></td></tr><tr><td>as a result</td><td>como resultado</td><td><i>They had no food. As a result, many got ill.</i></td></tr><tr><td>therefore</td><td>por lo tanto (formal)</td><td><i>It was late; therefore, they stopped.</i></td></tr><tr><td>whereas</td><td>mientras que (contraste)</td><td><i>He was tall, whereas his brother was short.</i></td></tr></table></div>"
+  }
+ ],
+ "cuidado": [
+  [
+   "Although it was raining, but we went out.",
+   "Although it was raining, we went out.",
+   "<i>although</i> sin <i>but</i>."
+  ],
+  [
+   "However it was late, we continued.",
+   "Although it was late, we continued.",
+   "<i>However</i> no une dos partes."
+  ],
+  [
+   "Despite it was cold, we swam.",
+   "Despite the cold, we swam. / Although it was cold…",
+   "<i>despite</i> + nombre."
+  ],
+  [
+   "In spite the rain…",
+   "In spite of the rain…",
+   "<i>in spite of</i>."
+  ],
+  [
+   "The bus was late. As result, I missed the train.",
+   "As a result, I missed the train.",
+   "<i>as a result</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige el conector",
+   "i": "Contraste, consecuencia o tiempo.",
+   "tipo": "elige",
+   "it": [
+    [
+     "___ he was tired, he finished the race.",
+     [
+      "Although",
+      "However",
+      "Despite"
+     ],
+     0
+    ],
+    [
+     "The hotel was expensive. ___, it was very comfortable.",
+     [
+      "However",
+      "Although",
+      "In spite of"
+     ],
+     0
+    ],
+    [
+     "___ the rain, we went for a walk.",
+     [
+      "Despite",
+      "Although",
+      "However"
+     ],
+     0
+    ],
+    [
+     "The road was closed. ___, we arrived late.",
+     [
+      "As a result",
+      "Although",
+      "Despite"
+     ],
+     0
+    ],
+    [
+     "___ I was cooking, the children played.",
+     [
+      "While",
+      "Despite",
+      "However"
+     ],
+     0
+    ],
+    [
+     "She stayed calm ___ the noise.",
+     [
+      "in spite of",
+      "although",
+      "however"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe although, however, despite o while.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "___ it was late, nobody wanted to go home.",
+     [
+      "Although",
+      "Even though"
+     ]
+    ],
+    [
+     "The food was good. ___, the service was slow.",
+     [
+      "However"
+     ]
+    ],
+    [
+     "___ the bad weather, the plane took off.",
+     [
+      "Despite",
+      "In spite of"
+     ]
+    ],
+    [
+     "My phone rang ___ I was in the meeting.",
+     [
+      "while"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "Although he studied a lot, he failed.",
+     0,
+     "Correcta."
+    ],
+    [
+     "Despite it was raining, we went out.",
+     1,
+     "Although it was raining, we went out. / Despite the rain…"
+    ],
+    [
+     "It was cold. However, we went swimming.",
+     0,
+     "Correcta."
+    ],
+    [
+     "Although she was tired, but she worked.",
+     1,
+     "Although she was tired, she worked."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: escribe un texto de 8-10 frases sobre un año difícil o una decisión complicada de tu vida, uniendo las ideas con although, however, despite, while y as a result. Léelo en voz alta.",
+  "ejemplo": "Although I loved my job in Bilbao, I decided to move to Madrid. The first months were hard. However, little by little I made new friends. Despite the long hours, I enjoyed the work. As a result, ..."
+ },
+ "historia": {
+  "epoca": "Edad Moderna",
+  "ficha": "des-victoria",
+  "titulo": "The Victoria: The Ship That Lost a Day",
+  "lam": "img/laminas/des-victoria.webp",
+  "texto": [
+   "The Victoria was a wide, strong cargo ship, and it was not the largest of the five ships.",
+   "It took its name from a church in Triana, where Magellan swore loyalty to the King before leaving.",
+   "In September 1521, near Borneo, the officers chose Juan Sebastián Elcano, a sailor from Getaria, as captain.",
+   "In Tidore they filled the ship with cloves, exchanging cloth, knives and mirrors for the spice.",
+   "However, the Trinidad was leaking, so the Victoria left alone on 21 December 1521.",
+   "Although the Portuguese ports were closer, Elcano chose a route with no stops, because there he would face prison.",
+   "They sailed far to the south of the Indian Ocean, through weeks of cold and storms.",
+   "While they were crossing it, the salted meat went bad and the food began to run out.",
+   "As a result, hunger and scurvy killed more than twenty men.",
+   "In Cape Verde they bought rice, and Pigafetta discovered that his diary was one day behind.",
+   "On 6 September 1522 the Victoria reached Sanlúcar with eighteen Europeans on board."
+  ],
+  "audio": "audio/en-victoria-medium.mp3",
+  "s": 79,
+  "t": [
+   0.0,
+   7.68,
+   14.94,
+   24.15,
+   33.17,
+   40.82,
+   46.09,
+   54.91,
+   60.74,
+   65.23,
+   71.53
+  ],
+  "voz": "Leda",
+  "acento": "American",
+  "preguntas": [
+   [
+    "Where did Magellan swear loyalty to the King?",
+    [
+     "In a church in Triana",
+     "In Getaria",
+     "In Tidore"
+    ],
+    0
+   ],
+   [
+    "When did the Victoria leave Tidore alone?",
+    [
+     "In September 1521",
+     "On 21 December 1521",
+     "On 6 September 1522"
+    ],
+    1
+   ],
+   [
+    "How many men did hunger and scurvy kill?",
+    [
+     "Eighteen",
+     "Thirteen",
+     "More than twenty"
+    ],
+    2
+   ]
+  ]
+ }
+}

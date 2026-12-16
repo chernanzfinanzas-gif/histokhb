@@ -1,0 +1,220 @@
+{
+ "id": "grado",
+ "nivel": "B1",
+ "titulo": "Quite, rather, fairly, really",
+ "sub": "quite good · really expensive · rather difficult · fairly easy",
+ "intro": "Estas palabras matizan un adjetivo: lo suavizan o lo refuerzan. <b>Really</b> y <b>very</b> lo refuerzan; <b>quite</b>, <b>fairly</b> y <b>rather</b> lo suavizan, como «bastante». Lo difícil es el matiz: <i>quite good</i> puede ser un elogio moderado y <i>rather expensive</i> suena a queja. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "De menos a más",
+   "html": "<div class=\"tabla\"><table><tr><th>Palabra</th><th>Fuerza</th><th>Ejemplo</th></tr><tr><td>a bit / a little</td><td>un poco (a menudo negativo)</td><td><i>It's a bit cold.</i></td></tr><tr><td>fairly</td><td>bastante (moderado)</td><td><i>It's fairly easy.</i></td></tr><tr><td>quite</td><td>bastante</td><td><i>The film was quite good.</i></td></tr><tr><td>rather</td><td>bastante (más formal; suele indicar algo inesperado o negativo)</td><td><i>It's rather expensive.</i></td></tr><tr><td>very / really</td><td>muy</td><td><i>It's really cold today.</i></td></tr><tr><td>extremely</td><td>extremadamente</td><td><i>It was extremely dangerous.</i></td></tr></table></div>"
+  },
+  {
+   "h": "Quite a / rather a + nombre",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">It was <b class=\"v\">quite a</b> long journey.</span></li><li><span class=\"en\">She's <b class=\"v\">quite a</b> good singer.</span></li></ul><p>Fíjate en el orden: <b>quite a</b> + adjetivo + nombre (no <s>a quite long journey</s>). Con <i>fairly</i> y <i>very</i>, al revés: <i>a fairly long journey</i>.</p>"
+  },
+  {
+   "h": "Absolutely con adjetivos «extremos»",
+   "html": "<p>Con adjetivos que ya son extremos (<i>amazing, huge, terrible, freezing, exhausted</i>) no se usa <i>very</i>, sino <b>absolutely</b> o <b>really</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">It was <b class=\"v\">absolutely</b> amazing!</span></li><li><span class=\"en\">I'm <b class=\"v\">really</b> exhausted.</span></li></ul><div class=\"nota\">No se dice <s>very amazing</s> ni <s>very enormous</s>.</div>"
+  },
+  {
+   "h": "Not very: suavizar lo negativo",
+   "html": "<p>En inglés suena más educado decir <i>not very</i> que el adjetivo negativo:</p><ul class=\"ej\" data-voz><li><span class=\"en\">The food was<b class=\"v\">n</b>'t <b class=\"v\">very</b> good.</span></li><li><span class=\"en\">He's not very tall. (mejor que «He's short»)</span></li></ul>"
+  }
+ ],
+ "cuidado": [
+  [
+   "It was a quite long day.",
+   "It was quite a long day.",
+   "<i>quite a</i> + adjetivo + nombre."
+  ],
+  [
+   "The view was very amazing.",
+   "The view was absolutely amazing.",
+   "Adjetivo extremo: <i>absolutely</i>."
+  ],
+  [
+   "It's very freezing.",
+   "It's really freezing.",
+   "Adjetivo extremo: <i>really</i>."
+  ],
+  [
+   "I'm a little very tired.",
+   "I'm a bit tired. / I'm very tired.",
+   "Uno solo."
+  ],
+  [
+   "It's rather cheap, so I'll buy it.",
+   "It's quite cheap, so I'll buy it.",
+   "Algo positivo: mejor <i>quite</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la palabra",
+   "i": "Piensa en la fuerza y el tono.",
+   "tipo": "elige",
+   "it": [
+    [
+     "The concert was ___ fantastic!",
+     [
+      "absolutely",
+      "very",
+      "fairly"
+     ],
+     0
+    ],
+    [
+     "It was ___ long film, but I enjoyed it.",
+     [
+      "quite a",
+      "a quite",
+      "quite"
+     ],
+     0
+    ],
+    [
+     "I'm ___ tired. I think I'll go to bed.",
+     [
+      "really",
+      "absolutely",
+      "quite a"
+     ],
+     0
+    ],
+    [
+     "The exam was ___ easy. I finished early.",
+     [
+      "fairly",
+      "absolutely",
+      "a quite"
+     ],
+     0
+    ],
+    [
+     "It's ___ cold today. Take a jacket.",
+     [
+      "a bit",
+      "absolutely",
+      "quite a"
+     ],
+     0
+    ],
+    [
+     "The hotel was ___ expensive, so we didn't stay long.",
+     [
+      "rather",
+      "absolutely",
+      "quite a"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe quite, really, absolutely o a bit.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "The Alhambra is ___ amazing.",
+     [
+      "absolutely",
+      "really"
+     ]
+    ],
+    [
+     "It's ___ a good idea.",
+     [
+      "quite"
+     ]
+    ],
+    [
+     "This soup is ___ salty. Can I have water? (un poco)",
+     [
+      "a bit",
+      "a little"
+     ]
+    ],
+    [
+     "I'm ___ hungry. Let's eat now. (muy)",
+     [
+      "really",
+      "very"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "It was quite a difficult exam.",
+     0,
+     "Correcta."
+    ],
+    [
+     "The pyramids are very enormous.",
+     1,
+     "The pyramids are absolutely enormous."
+    ],
+    [
+     "The film was fairly good.",
+     0,
+     "Correcta."
+    ],
+    [
+     "We had a quite good time.",
+     1,
+     "We had quite a good time."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: describe en 8 frases una película, un libro y un restaurante que conozcas, matizando con quite, fairly, rather, a bit, really y absolutely. Léelo en voz alta.",
+  "ejemplo": "Last week I saw a film that was really good, although it was a bit long. The restaurant near my house is quite cheap and the food is fairly good. The last book I read was absolutely brilliant..."
+ },
+ "historia": {
+  "titulo": "A rather dangerous book",
+  "epoca": "Edad Moderna",
+  "ficha": "mod4-1",
+  "texto": [
+   "Paris, June 1751. Subscribers collect the first volume of a new work: the Encyclopédie, or Dictionary of Sciences, Arts and Crafts. It is quite a heavy book, really expensive, and it is only the first of many volumes. Its editors are the writer Denis Diderot and the mathematician Jean d'Alembert.",
+   "The idea is fairly simple: to collect all human knowledge in one work, from astronomy to the making of shoes. Hundreds of authors write articles, and artists draw very detailed plates of workshops and machines. For the first time, the work of artisans appears in a book next to philosophy and science.",
+   "But some articles are rather dangerous for the time. They criticise intolerance, superstition and the abuse of power, sometimes in a very indirect way. The Church and the government become quite worried. In 1752 and again in 1759 the authorities ban the work. By then, d'Alembert has already left the project.",
+   "Diderot is absolutely determined to finish it. For years, the volumes are printed almost in secret. In 1772 the last volumes of plates appear: in total, seventeen volumes of text and eleven of illustrations. The Encyclopédie is extremely influential, and its ideas spread across Europe and America."
+  ],
+  "preguntas": [
+   [
+    "Who were the editors of the Encyclopédie?",
+    [
+     "Diderot and d'Alembert",
+     "Voltaire and Rousseau",
+     "Newton and Halley"
+    ],
+    0
+   ],
+   [
+    "What was new about the Encyclopédie?",
+    [
+     "The work of artisans appeared next to philosophy and science",
+     "It had no pictures",
+     "It was written by one person"
+    ],
+    0
+   ],
+   [
+    "What did the authorities do in 1759?",
+    [
+     "They banned the work",
+     "They paid for it",
+     "They translated it"
+    ],
+    0
+   ]
+  ]
+ }
+}

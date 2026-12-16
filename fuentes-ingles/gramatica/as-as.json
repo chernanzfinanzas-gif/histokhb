@@ -1,0 +1,217 @@
+{
+ "id": "as-as",
+ "nivel": "B1",
+ "titulo": "Comparaciones con as… as",
+ "sub": "as tall as · not as fast as · twice as long as · the same as",
+ "intro": "Con <b>as + adjetivo + as</b> decimos que dos cosas son iguales en algo: <i>She's as tall as her mother</i> (tan alta como). En negativa, <b>not as… as</b> = «no tan… como». Es muy frecuente y a menudo suena más natural que un comparativo. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "As… as: igual de",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">My son is <b class=\"v\">as tall as</b> me now.</span></li><li><span class=\"en\">This book is <b class=\"v\">as interesting as</b> the film.</span></li></ul>"
+  },
+  {
+   "h": "Not as… as: no tan… como",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">The train is<b class=\"v\">n</b>'t <b class=\"v\">as fast as</b> the plane.</span></li><li><span class=\"en\">It's <b class=\"v\">not as</b> cold <b class=\"v\">as</b> yesterday.</span></li></ul><p>Es una forma suave de decir que algo es <i>menos</i>: <i>not as expensive as</i> = más barato.</p>"
+  },
+  {
+   "h": "Con adverbios y cantidades",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">Come <b class=\"v\">as soon as</b> you can.</span></li><li><span class=\"en\">He doesn't work <b class=\"v\">as hard as</b> his sister.</span></li><li><span class=\"en\">I don't have <b class=\"v\">as much</b> time <b class=\"v\">as</b> you.</span></li><li><span class=\"en\">There weren't <b class=\"v\">as many</b> people <b class=\"v\">as</b> last year.</span></li></ul>"
+  },
+  {
+   "h": "Twice as… as, the same as",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">Her house is <b class=\"v\">twice as big as</b> mine.</span></li><li><span class=\"en\">Your phone is <b class=\"v\">the same as</b> mine.</span></li></ul><div class=\"nota\">Detrás de <i>the same</i> va <b>as</b>, no <s>that</s>: <i>the same as</i>.</div>"
+  }
+ ],
+ "cuidado": [
+  [
+   "She's as tall than me.",
+   "She's as tall as me.",
+   "<i>as… as</i>."
+  ],
+  [
+   "It's not so expensive like this one.",
+   "It's not as expensive as this one.",
+   "<i>as… as</i>."
+  ],
+  [
+   "My phone is the same that yours.",
+   "My phone is the same as yours.",
+   "<i>the same as</i>."
+  ],
+  [
+   "He's two times as tall as his son.",
+   "He's twice as tall as his son.",
+   "«El doble»: <i>twice</i>."
+  ],
+  [
+   "I don't have as many time as you.",
+   "I don't have as much time as you.",
+   "Incontable: <i>much</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "As… as y sus variantes.",
+   "tipo": "elige",
+   "it": [
+    [
+     "The new car is ___ the old one.",
+     [
+      "as fast as",
+      "as fast than",
+      "so fast like"
+     ],
+     0
+    ],
+    [
+     "It isn't ___ it was yesterday.",
+     [
+      "as hot as",
+      "as hot than",
+      "hot as"
+     ],
+     0
+    ],
+    [
+     "Call me ___ you arrive.",
+     [
+      "as soon as",
+      "so soon as",
+      "as soon than"
+     ],
+     0
+    ],
+    [
+     "Your bag is ___ mine.",
+     [
+      "the same as",
+      "the same that",
+      "same as"
+     ],
+     0
+    ],
+    [
+     "This flat is ___ big as our old one.",
+     [
+      "twice as",
+      "two times as",
+      "twice than"
+     ],
+     0
+    ],
+    [
+     "I don't earn ___ money as my brother.",
+     [
+      "as much",
+      "as many",
+      "so many"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe la palabra que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "She swims as well ___ a fish.",
+     [
+      "as"
+     ]
+    ],
+    [
+     "The test was ___ as difficult as I expected. (no tan)",
+     [
+      "not"
+     ]
+    ],
+    [
+     "I'm not ___ tall as my father.",
+     [
+      "as"
+     ]
+    ],
+    [
+     "There weren't as ___ tourists as in summer.",
+     [
+      "many"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "My English isn't as good as yours.",
+     0,
+     "Correcta."
+    ],
+    [
+     "She's as old than her husband.",
+     1,
+     "She's as old as her husband."
+    ],
+    [
+     "Come as quickly as possible.",
+     0,
+     "Correcta."
+    ],
+    [
+     "This shirt is the same that mine.",
+     1,
+     "This shirt is the same as mine."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: compara en 8 frases tu vida de ahora con la de hace veinte años usando as… as, not as… as, as much / as many… as y the same as. Léelo en voz alta.",
+  "ejemplo": "I'm not as fit as I was twenty years ago, but I'm as curious as ever. I don't have as much free time as before. My street is the same as it was, but the shops aren't as small..."
+ },
+ "historia": {
+  "titulo": "As light as a traveller can be",
+  "epoca": "Edad Moderna",
+  "ficha": "mod3-13",
+  "texto": [
+   "Edo, the old name of Tokyo, spring 1689. A man of forty-five, thin, with a shaved head and simple clothes, leaves his small house near the river. He is Matsuo Bashō, the most famous haiku poet in Japan. He sells his house and sets off on a long walk to the north with his friend and student, Sora.",
+   "Bashō wants to travel as lightly as possible: a paper coat, a straw hat, a little bag with a brush and ink. His body is not as strong as it was when he was young, and the roads to the north are not as safe as the roads around Edo. But he wants to visit the places that the old poets wrote about.",
+   "They walk for about five months and more than two thousand kilometres. They see temples, mountains, rivers and small villages. At each place Bashō writes short notes and haiku. A haiku is as short as a breath: only three lines and seventeen syllables, but it can describe a whole moment.",
+   "Some years later, Bashō turns his notes into a book: «The Narrow Road to the Deep North». It is one of the most famous books in Japanese literature. Today, many Japanese and foreign travellers follow his route, step by step."
+  ],
+  "preguntas": [
+   [
+    "Who travelled with Bashō?",
+    [
+     "His friend and student Sora",
+     "His wife",
+     "A group of soldiers"
+    ],
+    0
+   ],
+   [
+    "How long is a haiku?",
+    [
+     "Three lines and seventeen syllables",
+     "Fourteen lines",
+     "A whole book"
+    ],
+    0
+   ],
+   [
+    "What is the name of his famous book?",
+    [
+     "The Narrow Road to the Deep North",
+     "The Road to Edo",
+     "The Book of Rivers"
+    ],
+    0
+   ]
+  ]
+ }
+}

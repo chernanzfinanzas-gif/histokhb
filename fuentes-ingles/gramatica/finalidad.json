@@ -1,0 +1,244 @@
+{
+ "id": "finalidad",
+ "nivel": "B1",
+ "titulo": "To e in order to: para qué",
+ "sub": "I went there to study · in order to learn · so that",
+ "intro": "Para decir <b>para qué</b> hacemos algo, el inglés usa simplemente <b>to + verbo</b>: <i>I went to the shop <b>to buy</b> bread</i>. Un error muy típico es traducir «para» por <i>for</i>: <s>I went for buy bread</s>. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "To + verbo: lo normal",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">They sailed to America <b class=\"v\">to study</b> its plants.</span></li><li><span class=\"en\">I'm learning English <b class=\"v\">to travel</b>.</span></li><li><span class=\"en\">She called <b class=\"v\">to ask</b> about the meeting.</span></li></ul>"
+  },
+  {
+   "h": "In order to y so as to: más formal",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">The king sent the ships <b class=\"v\">in order to</b> map the coasts.</span></li><li><span class=\"en\">We left early <b class=\"v\">so as not to</b> miss the train.</span></li></ul><p>En negativa, <b>in order not to / so as not to</b> (no se dice <s>to not</s> en estilo cuidado).</p>"
+  },
+  {
+   "h": "For + nombre / -ing",
+   "html": "<p><b>For</b> va con un nombre (<i>for a coffee</i>) o explica la función de un objeto (<i>for cutting</i>):</p><ul class=\"ej\" data-voz><li><span class=\"en\">Let's go out <b class=\"v\">for</b> a walk.</span></li><li><span class=\"en\">This knife is <b class=\"v\">for cutting</b> bread.</span></li></ul><div class=\"nota\">Para la finalidad de una persona, <i>to</i>: <i>I came here <b>to</b> work</i>, no <s>for work</s> / <s>for to work</s>.</div>"
+  },
+  {
+   "h": "So that + otra persona o un modal",
+   "html": "<p>Si cambia el sujeto, o hay <i>can / could / will / would</i>, se usa <b>so that</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I'll write it down <b class=\"v\">so that</b> you don't forget.</span></li><li><span class=\"en\">They spoke slowly <b class=\"v\">so that</b> everybody could understand.</span></li></ul>"
+  }
+ ],
+ "cuidado": [
+  [
+   "I went to Paris for study French.",
+   "I went to Paris to study French.",
+   "Finalidad: <i>to</i>."
+  ],
+  [
+   "I came for to see you.",
+   "I came to see you.",
+   "Sin <i>for</i>."
+  ],
+  [
+   "She saved money for buy a car.",
+   "She saved money to buy a car.",
+   "<i>to buy</i>."
+  ],
+  [
+   "Speak slowly so that I understand you can.",
+   "Speak slowly so that I can understand you.",
+   "<i>so that</i> + sujeto + verbo."
+  ],
+  [
+   "I left early for not miss the bus.",
+   "I left early so as not to miss the bus.",
+   "Negativa: <i>so as not to</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "To, for, in order to o so that.",
+   "tipo": "elige",
+   "it": [
+    [
+     "She went to the bank ___ get some money.",
+     [
+      "to",
+      "for",
+      "for to"
+     ],
+     0
+    ],
+    [
+     "We stopped ___ a coffee.",
+     [
+      "for",
+      "to",
+      "so that"
+     ],
+     0
+    ],
+    [
+     "Take an umbrella ___ you don't get wet.",
+     [
+      "so that",
+      "to",
+      "for"
+     ],
+     0
+    ],
+    [
+     "They left early ___ avoid the traffic.",
+     [
+      "in order to",
+      "for",
+      "so that"
+     ],
+     0
+    ],
+    [
+     "This machine is ___ making pasta.",
+     [
+      "for",
+      "to",
+      "so that"
+     ],
+     0
+    ],
+    [
+     "I'm saving money ___ buy a house.",
+     [
+      "to",
+      "for",
+      "so"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe to, for o so that.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "I phoned the hotel ___ book a room.",
+     [
+      "to"
+     ]
+    ],
+    [
+     "Let's go out ___ dinner.",
+     [
+      "for"
+     ]
+    ],
+    [
+     "Turn on the light ___ we can see.",
+     [
+      "so that"
+     ]
+    ],
+    [
+     "He went to Ireland ___ improve his English.",
+     [
+      "to"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "I went to the gym to do some exercise.",
+     0,
+     "Correcta."
+    ],
+    [
+     "She called me for ask a question.",
+     1,
+     "She called me to ask a question."
+    ],
+    [
+     "We spoke quietly so that the baby could sleep.",
+     0,
+     "Correcta."
+    ],
+    [
+     "I'm here for to help you.",
+     1,
+     "I'm here to help you."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases sobre por qué haces algunas cosas en tu vida (estudias inglés, ahorras, haces deporte…) usando to, in order to, so that y for. Léelo en voz alta.",
+  "ejemplo": "I'm learning English to travel more easily. I walk every morning to stay fit. I'm saving money in order to buy a new car. I always write a list so that I don't forget anything..."
+ },
+ "historia": {
+  "epoca": "Edad Moderna",
+  "ficha": "des-malaspina",
+  "titulo": "Malaspina: From Hero to Prisoner",
+  "lam": "img/laminas/des-malaspina.webp",
+  "texto": [
+   "In the eighteenth century, France and Britain sent scientific voyages around the world, like those of Cook.",
+   "Spain, which had the biggest empire of the time, decided to organise an expedition of its own.",
+   "The idea came from two navy officers, the Italian Alejandro Malaspina and José de Bustamante.",
+   "Two twin ships, the Descubierta and the Atrevida, were built in Cádiz to carry out the voyage.",
+   "Besides sailors, naturalists and artists went on board to draw landscapes, plants, animals and people.",
+   "The ships left Cádiz on 30 July 1789, two weeks after the fall of the Bastille.",
+   "In 1791, following the King's orders, they sailed to Alaska to look for a passage to the Atlantic.",
+   "They never found it, but they mapped the coast and spent time with the Tlingit people.",
+   "Then they crossed the Pacific to the Philippines, New Zealand and the British colony of Sydney.",
+   "When they returned to Cádiz in September 1794, they brought thousands of plants and hundreds of drawings.",
+   "Malaspina came home convinced that the empire needed big reforms.",
+   "A year later, he was arrested and sentenced to ten years in prison."
+  ],
+  "audio": "audio/en-malaspina-medium.mp3",
+  "s": 102,
+  "t": [
+   0.0,
+   10.39,
+   18.79,
+   28.75,
+   38.11,
+   47.96,
+   56.6,
+   65.91,
+   72.97,
+   80.51,
+   89.85,
+   96.17
+  ],
+  "voz": "Algieba",
+  "acento": "British",
+  "preguntas": [
+   [
+    "What happened two weeks before the ships left Cádiz?",
+    [
+     "Cook died",
+     "The fall of the Bastille",
+     "The King of Spain died"
+    ],
+    1
+   ],
+   [
+    "Which people did they spend time with in Alaska?",
+    [
+     "The Tlingit",
+     "The Maori",
+     "The Inca"
+    ],
+    0
+   ],
+   [
+    "How many years in prison was Malaspina sentenced to?",
+    [
+     "Five",
+     "Two",
+     "Ten"
+    ],
+    2
+   ]
+  ]
+ }
+}

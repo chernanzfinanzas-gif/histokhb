@@ -1,0 +1,245 @@
+{
+ "id": "relativos",
+ "nivel": "B1",
+ "titulo": "Who, which, that, where, whose",
+ "sub": "the man who · the tool which · the cave where · the girl whose",
+ "intro": "Los pronombres relativos unen dos frases y evitan repetir: <i>This is the cave. They found the bones there.</i> → <i>This is the cave <b>where</b> they found the bones.</i> En castellano casi todo es «que»; en inglés depende de si hablamos de personas, cosas, lugares o posesión. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Cuál usar",
+   "html": "<div class=\"tabla\"><table><tr><th>Relativo</th><th>Para</th><th>Ejemplo</th></tr><tr><td>who / that</td><td>personas</td><td><i>The scientist who found it…</i></td></tr><tr><td>which / that</td><td>cosas, animales</td><td><i>The tool which they used…</i></td></tr><tr><td>where</td><td>lugares</td><td><i>The cave where they dug…</i></td></tr><tr><td>whose</td><td>posesión (cuyo)</td><td><i>The boy whose skull they found…</i></td></tr><tr><td>when</td><td>momentos</td><td><i>The year when it happened…</i></td></tr></table></div>"
+  },
+  {
+   "h": "That: el comodín",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">The people <b class=\"v\">that</b> live here are very friendly.</span></li><li><span class=\"en\">The book <b class=\"v\">that</b> I'm reading is great.</span></li></ul><p><i>That</i> vale para personas y cosas en las frases que identifican de quién o qué hablamos.</p>"
+  },
+  {
+   "h": "Cuándo se puede quitar el relativo",
+   "html": "<p>Si el relativo es el <b>objeto</b> (detrás viene otro sujeto), se puede omitir:</p><ul class=\"ej\" data-voz><li><span class=\"en\">The film (<b class=\"v\">that</b>) we saw was long.</span></li><li><span class=\"en\">The woman (<b class=\"v\">who</b>) I met was Irish.</span></li></ul><p>Si es el <b>sujeto</b>, no: <i>The woman <b>who</b> lives here</i>.</p>"
+  },
+  {
+   "h": "Con comas: información extra",
+   "html": "<p>Si la frase añade información extra, va entre comas, y <b>no</b> se usa <i>that</i>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">Atapuerca, <b class=\"v\">which</b> is near Burgos, is a famous site.</span></li><li><span class=\"en\">My brother, <b class=\"v\">who</b> lives in London, is a doctor.</span></li></ul><div class=\"nota\">No repitas el pronombre: <i>the man who lives here</i>, no <s>the man who he lives here</s>.</div>"
+  }
+ ],
+ "cuidado": [
+  [
+   "The man which lives here…",
+   "The man who lives here…",
+   "Personas: <i>who</i>."
+  ],
+  [
+   "The house where I live in…",
+   "The house where I live… / The house I live in…",
+   "No dobles la preposición."
+  ],
+  [
+   "The girl who her father is a pilot…",
+   "The girl whose father is a pilot…",
+   "Posesión: <i>whose</i>."
+  ],
+  [
+   "Madrid, that is the capital, …",
+   "Madrid, which is the capital, …",
+   "Con comas, nunca <i>that</i>."
+  ],
+  [
+   "The book that I bought it…",
+   "The book that I bought…",
+   "Sin repetir <i>it</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige el relativo",
+   "i": "Persona, cosa, lugar o posesión.",
+   "tipo": "elige",
+   "it": [
+    [
+     "The man ___ found the skull was a young student.",
+     [
+      "who",
+      "which",
+      "where"
+     ],
+     0
+    ],
+    [
+     "This is the cave ___ they found the bones.",
+     [
+      "where",
+      "which",
+      "who"
+     ],
+     0
+    ],
+    [
+     "The tool ___ they used was made of stone.",
+     [
+      "which",
+      "who",
+      "whose"
+     ],
+     0
+    ],
+    [
+     "That's the woman ___ son plays for Real Madrid.",
+     [
+      "whose",
+      "who",
+      "which"
+     ],
+     0
+    ],
+    [
+     "My car, ___ is twenty years old, still works.",
+     [
+      "which",
+      "that",
+      "who"
+     ],
+     0
+    ],
+    [
+     "I remember the day ___ we met.",
+     [
+      "when",
+      "where",
+      "which"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe who, which, where o whose.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "The hotel ___ we stayed was very nice.",
+     [
+      "where"
+     ]
+    ],
+    [
+     "I have a friend ___ speaks five languages.",
+     [
+      "who",
+      "that"
+     ]
+    ],
+    [
+     "The museum, ___ opened in 2000, is free.",
+     [
+      "which"
+     ]
+    ],
+    [
+     "He's the writer ___ books I love.",
+     [
+      "whose"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "The film we saw last night was great.",
+     0,
+     "Correcta: relativo omitido."
+    ],
+    [
+     "The people which work here are nice.",
+     1,
+     "The people who work here are nice."
+    ],
+    [
+     "That's the house where I was born.",
+     0,
+     "Correcta."
+    ],
+    [
+     "The phone that I bought it is broken.",
+     1,
+     "The phone that I bought is broken."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: describe en 8 frases a personas y lugares importantes de tu vida usando who, which, where y whose (por ejemplo: la casa donde creciste, un amigo cuyo padre…). Léelo en voz alta.",
+  "ejemplo": "The house where I grew up had a big garden. My best friend, who lives in Valencia now, was my neighbour. Her father, whose shop was next to our house, sold bicycles..."
+ },
+ "historia": {
+  "epoca": "Prehistoria",
+  "ficha": "des-atapuerca",
+  "titulo": "Atapuerca: The Trench That Changed History",
+  "lam": "img/laminas/des-atapuerca.webp",
+  "texto": [
+   "At the end of the nineteenth century, a British businessman built a railway to carry iron and coal from the mines near Burgos.",
+   "To cross the small hills of Atapuerca, workers dug a narrow trench that cut through several caves.",
+   "The railway failed after a few years, but the trench, which showed the caves like the pages of a book, remained open.",
+   "In 1976 Trinidad Torres, an engineer who was studying fossil bears, found a human jaw in the Pit of the Bones.",
+   "He took it to Emiliano Aguirre, a palaeontologist who understood its value immediately.",
+   "In 1978 Aguirre began the excavations with a few students and very little money.",
+   "Three of those students, Arsuaga, Bermúdez de Castro and Carbonell, later directed the project.",
+   "In 1992 they found three skulls in a single summer, including one that they called Miguelón.",
+   "Two years later, in the Gran Dolina, they found human remains that were more than 780,000 years old.",
+   "Until then, many experts believed that Europe had been populated much later.",
+   "In 1997 the new species was named Homo antecessor, and the team won the Prince of Asturias Award.",
+   "Atapuerca became a World Heritage Site in 2000, and it is still a school for young scientists."
+  ],
+  "audio": "audio/en-atapuerca-medium.mp3",
+  "s": 121,
+  "t": [
+   0.0,
+   12.71,
+   23.12,
+   34.39,
+   46.97,
+   56.13,
+   65.82,
+   75.83,
+   85.68,
+   96.01,
+   103.61,
+   113.98
+  ],
+  "voz": "Achird",
+  "acento": "British",
+  "preguntas": [
+   [
+    "What was Trinidad Torres studying?",
+    [
+     "Fossil bears",
+     "Railways",
+     "Ancient coins"
+    ],
+    0
+   ],
+   [
+    "What did they call one of the skulls found in 1992?",
+    [
+     "Miguelón",
+     "Excalibur",
+     "Pink"
+    ],
+    0
+   ],
+   [
+    "Which prize did the team win in 1997?",
+    [
+     "The Prince of Asturias Award",
+     "The Nobel Prize",
+     "An Olympic medal"
+    ],
+    0
+   ]
+  ]
+ }
+}
