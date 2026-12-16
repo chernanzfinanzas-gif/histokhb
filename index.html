@@ -2148,9 +2148,9 @@ function ingCuaderno(){const T=ingT(),n=ingN(),GC=n.gram&&(ING.gram||{})[n.gram.
  const w=window.open('','_blank');if(!w){return;}
  w.document.write(`<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cuaderno · ${esc(T.tEN)}</title><style>
  body{font:15px/1.5 Georgia,serif;color:#222;max-width:760px;margin:24px auto;padding:0 16px;background:#fff}h1{font-size:22px;margin:0}h2{font-size:17px;border-bottom:2px solid #b8860b;padding-bottom:3px;margin-top:26px}
- .sub{color:#666;margin:2px 0 14px}.lin{border-bottom:1px solid #999;height:26px}.glos div{display:inline-block;width:48%;margin:2px 0}ol ol{margin:4px 0 8px}li{margin:4px 0}
+ .sub{color:#666;margin:2px 0 14px}.lin{border-bottom:1px solid #999;height:26px}.glos{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px}.glos div{margin:0}@media(max-width:560px){.glos{grid-template-columns:1fr}body{margin-top:12px}}.no button{font:15px system-ui,sans-serif;padding:10px 16px;border-radius:10px;border:1px solid #b8860b;background:#fff8e6;margin:0 8px 8px 0}ol ol{margin:4px 0 8px}li{margin:4px 0}
  .ej p{margin:4px 0;padding-left:10px;border-left:3px solid #ddd}.sol{font-size:12px;color:#666;margin-top:30px;transform:rotate(180deg);text-align:right}.no{margin:14px 0}@media print{.no{display:none}h2{break-after:avoid}}
- </style></head><body><p class="no"><button onclick="print()">🖨 Imprimir o guardar en PDF</button></p>
+ </style></head><body><p class="no"><button onclick="print()">🖨 Imprimir o guardar en PDF</button><button onclick="close()">✕ Cerrar</button></p>
  <h1>${esc(T.tEN)}</h1><p class="sub">${esc(T.tES)} · ${esc(n.et)} · historiatotal.es</p>
  <h2>Día 1 · Escuchar y entender</h2><p><b>Key words</b></p><div class="glos">${n.glos.map(([a,b])=>`<div><b>${esc(a)}</b> — ${esc(b)}</div>`).join('')}</div>
  <p><b>What was it about?</b></p><ol>${preg(n.gist)}</ol><p><b>Now the details</b></p><ol start="${(n.gist||[]).length+1}">${preg(n.det)}</ol>
