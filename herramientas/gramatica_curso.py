@@ -6,6 +6,7 @@ Uso: python3 herramientas/gramatica_curso.py
      por nivel y bloque, en el orden de datos/ingles-plan.json.
   2. Mete en cada biblioteca/gramatica/<id>/index.html el bloque <!--CURSO-INI-->…<!--CURSO-FIN-->
      (anterior / siguiente, y marca de «vista» / «hecha») y cambia el enlace de arriba a «‹ Curso de inglés».
+  3. Escribe biblioteca/gramatica/.htaccess: el servidor abre cada unidad en su fecha «abre».
 Abrir unidades al público: poner "abre": "AAAA-MM-DD" en la unidad de datos/ingles-plan.json.
   No hace falta volver a pasar esta herramienta: el curso y las unidades leen esa fecha al abrirse.
   Sin «abre» (o con fecha futura) la unidad sale como «próximamente», salvo en vista previa (hk_bib_prev).
@@ -91,4 +92,15 @@ for u in plan:
                   '<a href="../curso/" style="color:var(--acento);font-weight:700;text-decoration:none">‹ Curso de inglés</a>')
     s = s.replace('</body>', bloque(u['id']) + '</body>', 1)
     open(f, 'w', encoding='utf-8').write(s); n += 1
+# ---- 3. el servidor: la carpeta sigue cerrada salvo el curso, el test y cada unidad desde su fecha «abre» ----
+fechas = {}
+for u in plan:
+    if u.get('abre'): fechas.setdefault(u['abre'], []).append(u['id'])
+ht = ['# Libro de gramática: cerrado (solo la vista previa del autor) salvo el curso, el test y las unidades ya abiertas.',
+      '# Lo escribe herramientas/gramatica_curso.py a partir de las fechas «abre» de datos/ingles-plan.json: no editar a mano.',
+      'RewriteEngine On', 'RewriteRule ^(curso|test)(/.*)?$ - [L]']
+for f in sorted(fechas):
+    ht += [f'RewriteCond %{{TIME}} >={f.replace("-", "")}000000', f'RewriteRule ^({"|".join(fechas[f])})(/.*)?$ - [L]']
+ht += ['RewriteCond %{TIME} <20300101000000', 'RewriteRule ^(.*)$ /api/biblio.php?f=gramatica/$1 [L,QSA]']
+open(os.path.join(G, '.htaccess'), 'w', encoding='utf-8').write('\n'.join(ht) + '\n')
 print('curso:', len(LISTA), 'unidades ·', len(AUD), 'con historia grabada · navegación en', n, 'unidades')
