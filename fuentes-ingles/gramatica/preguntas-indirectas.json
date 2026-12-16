@@ -1,0 +1,218 @@
+{
+ "id": "preguntas-indirectas",
+ "nivel": "B1",
+ "titulo": "Preguntas indirectas",
+ "sub": "Could you tell me where the station is? · I wonder why they came",
+ "intro": "Las preguntas indirectas suenan más educadas y aparecen al contar lo que alguien pregunta: <i>Could you tell me <b>where the station is</b>?</i> Tienen una trampa: después de la introducción, el orden vuelve a ser el de una frase normal (sujeto + verbo), sin <i>do / does / did</i>. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Directa e indirecta",
+   "html": "<div class=\"tabla\"><table><tr><th>Directa</th><th>Indirecta</th></tr><tr><td>Where <b>is</b> the station?</td><td>Could you tell me where the station <b>is</b>?</td></tr><tr><td>What time <b>does</b> it <b>open</b>?</td><td>Do you know what time it <b>opens</b>?</td></tr><tr><td>Why <b>did</b> they <b>come</b>?</td><td>I wonder why they <b>came</b>.</td></tr></table></div>"
+  },
+  {
+   "h": "Introducciones frecuentes",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Could you tell me</b> where the toilets are?</span></li><li><span class=\"en\"><b class=\"v\">Do you know</b> if the museum is open?</span></li><li><span class=\"en\"><b class=\"v\">I wonder</b> who those men are.</span></li><li><span class=\"en\"><b class=\"v\">I'd like to know</b> how much it costs.</span></li><li><span class=\"en\"><b class=\"v\">I have no idea</b> what he wants.</span></li></ul>"
+  },
+  {
+   "h": "Preguntas de sí o no: if / whether",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">Is it far? → Do you know <b class=\"v\">if</b> it's far?</span></li><li><span class=\"en\">Did they stay? → Nobody knew <b class=\"v\">whether</b> they would stay.</span></li></ul>"
+  },
+  {
+   "h": "Cuidado con el orden",
+   "html": "<p>Tras la introducción, <b>nada de inversión</b> ni <i>do</i>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">Can you tell me where <b>is the bank</b>? ✗</span></li><li><span class=\"en\">Can you tell me where <b>the bank is</b>? ✓</span></li></ul><div class=\"nota\">Si la introducción es una frase afirmativa (<i>I wonder…, I don't know…</i>), al final va punto, no interrogación.</div>"
+  }
+ ],
+ "cuidado": [
+  [
+   "Could you tell me where is the station?",
+   "Could you tell me where the station is?",
+   "Orden normal."
+  ],
+  [
+   "Do you know what time does it open?",
+   "Do you know what time it opens?",
+   "Sin <i>does</i>."
+  ],
+  [
+   "I wonder why did they come.",
+   "I wonder why they came.",
+   "Sin <i>did</i>."
+  ],
+  [
+   "Do you know is it far?",
+   "Do you know if it's far?",
+   "Sí / no: <i>if</i>."
+  ],
+  [
+   "I don't know what does he want.",
+   "I don't know what he wants.",
+   "Orden normal."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Orden de frase normal.",
+   "tipo": "elige",
+   "it": [
+    [
+     "Could you tell me where ___?",
+     [
+      "the museum is",
+      "is the museum",
+      "does the museum"
+     ],
+     0
+    ],
+    [
+     "Do you know what time ___?",
+     [
+      "the train leaves",
+      "does the train leave",
+      "leaves the train"
+     ],
+     0
+    ],
+    [
+     "I wonder ___ she's so angry.",
+     [
+      "why",
+      "why is",
+      "why does"
+     ],
+     0
+    ],
+    [
+     "Do you know ___ the shop is open on Sundays?",
+     [
+      "if",
+      "that",
+      "what"
+     ],
+     0
+    ],
+    [
+     "I have no idea how much ___.",
+     [
+      "it costs",
+      "does it cost",
+      "costs it"
+     ],
+     0
+    ],
+    [
+     "Can you tell me who ___?",
+     [
+      "that man is",
+      "is that man",
+      "does that man"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Reescribe",
+   "i": "Escribe la parte que falta, en orden normal.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "Where is the bank? → Do you know where ___?",
+     [
+      "the bank is"
+     ]
+    ],
+    [
+     "When did they arrive? → I wonder when ___.",
+     [
+      "they arrived"
+     ]
+    ],
+    [
+     "Is she married? → Do you know ___ she's married?",
+     [
+      "if",
+      "whether"
+     ]
+    ],
+    [
+     "What does he do? → I don't know what ___.",
+     [
+      "he does"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "Could you tell me how I can get to the airport?",
+     0,
+     "Correcta."
+    ],
+    [
+     "Do you know where does she live?",
+     1,
+     "Do you know where she lives?"
+    ],
+    [
+     "I wonder if it will rain tomorrow.",
+     0,
+     "Correcta."
+    ],
+    [
+     "Can you tell me what time is it?",
+     1,
+     "Can you tell me what time it is?"
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: imagina que llegas a una ciudad desconocida y escribe 8 preguntas indirectas y educadas que harías (Could you tell me…, Do you know if…, I'd like to know…). Después escribe tres cosas que te preguntas sobre la historia del lugar (I wonder why…). Léelo en voz alta.",
+  "ejemplo": "Excuse me, could you tell me where the old town is? Do you know if the cathedral is open today? I'd like to know how much a taxi to the airport costs... I wonder why this city has so many bridges."
+ },
+ "historia": {
+  "titulo": "Does anyone know where they come from?",
+  "epoca": "Edad Moderna",
+  "ficha": "mod2-13",
+  "texto": [
+   "Coria del Río, on the Guadalquivir near Seville, October 1614. Some small boats come up the river carrying a group of very strange visitors. They wear silk robes and carry two swords at their belts. The people of Coria gather on the bank and ask each other where these men come from and why they have travelled so far.",
+   "They come from Japan. Their leader is a samurai, Hasekura Tsunenaga, sent by the powerful lord Date Masamune. He has crossed the Pacific to New Spain, crossed Mexico by land and the Atlantic by sea. Masamune wants to know whether Spain will agree to trade directly with his lands, and he hopes that the Pope will send missionaries.",
+   "The embassy goes on to Seville, Madrid and Rome. Hasekura is baptised in Madrid, in the presence of King Philip III, and in Rome he is received by the Pope. But the king's advisers wonder if the trade will really benefit Spain, and in Japan the persecution of Christians is beginning. Nobody can tell Hasekura when, or if, his mission will succeed.",
+   "In 1617 the embassy sails back from Seville. Some Japanese, however, decide to stay in Coria del Río. Historians still don't know exactly how many there were, but today hundreds of people in the town have the surname Japón, and many wonder whether they are descendants of those samurai."
+  ],
+  "preguntas": [
+   [
+    "How did the Japanese visitors arrive in Coria del Río?",
+    [
+     "In small boats up the river",
+     "On horses from Madrid",
+     "By walking from Portugal"
+    ],
+    0
+   ],
+   [
+    "What did lord Date Masamune want to know?",
+    [
+     "Whether Spain would agree to trade with his lands",
+     "How big Spain was",
+     "Who the Pope was"
+    ],
+    0
+   ],
+   [
+    "What surname do hundreds of people in Coria have today?",
+    [
+     "Japón",
+     "Samurai",
+     "Hasekura"
+    ],
+    0
+   ]
+  ]
+ }
+}
