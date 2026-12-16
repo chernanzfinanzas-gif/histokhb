@@ -1,0 +1,217 @@
+{
+ "id": "adjetivos-compuestos",
+ "nivel": "B2",
+ "titulo": "Adjetivos compuestos",
+ "sub": "a well-known writer · a two-hour journey · a fast-moving river",
+ "intro": "Un adjetivo compuesto une dos palabras con guion para describir algo en una sola pieza: <i>a <b>two-hour</b> film</i>, <i>a <b>well-known</b> actor</i>. El castellano lo dice con una frase larga (<i>una película de dos horas</i>); el inglés lo condensa delante del nombre. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Número + nombre (en singular)",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">a <b class=\"v\">ten-minute</b> walk</span></li><li><span class=\"en\">a <b class=\"v\">three-day</b> trip</span></li><li><span class=\"en\">a <b class=\"v\">2,700-kilometre</b> road</span></li></ul><div class=\"nota\">El nombre va en singular: <i>a ten-<b>minute</b> walk</i>, nunca <s>ten-minutes</s>. Compara: <i>The walk takes ten minutes.</i></div>"
+  },
+  {
+   "h": "Well / badly + participio",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">a <b class=\"v\">well-known</b> writer</span></li><li><span class=\"en\">a <b class=\"v\">well-paid</b> job</span></li><li><span class=\"en\">a <b class=\"v\">badly-written</b> letter</span></li></ul>"
+  },
+  {
+   "h": "Adjetivo o nombre + -ing",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">a <b class=\"v\">good-looking</b> man</span></li><li><span class=\"en\">a <b class=\"v\">fast-moving</b> river</span></li><li><span class=\"en\">a <b class=\"v\">time-consuming</b> task</span></li><li><span class=\"en\">an <b class=\"v\">English-speaking</b> country</span></li></ul>"
+  },
+  {
+   "h": "Adjetivo + nombre-ed",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">a <b class=\"v\">blue-eyed</b> baby</span></li><li><span class=\"en\">a <b class=\"v\">long-haired</b> cat</span></li><li><span class=\"en\">a <b class=\"v\">kind-hearted</b> woman</span></li><li><span class=\"en\">a <b class=\"v\">left-handed</b> player</span></li></ul>"
+  }
+ ],
+ "cuidado": [
+  [
+   "a ten-minutes walk",
+   "a ten-minute walk",
+   "Singular."
+  ],
+  [
+   "The walk is ten-minute.",
+   "The walk is ten minutes.",
+   "Detrás del verbo, sin guion y en plural."
+  ],
+  [
+   "a well known writer",
+   "a well-known writer",
+   "Con guion delante del nombre."
+  ],
+  [
+   "a blue-eye girl",
+   "a blue-eyed girl",
+   "-ed al final."
+  ],
+  [
+   "a five-years-old boy",
+   "a five-year-old boy",
+   "Singular."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Elige la opción correcta.",
+   "tipo": "elige",
+   "it": [
+    [
+     "It's a ___ flight.",
+     [
+      "two-hour",
+      "two-hours",
+      "two hours"
+     ],
+     0
+    ],
+    [
+     "She is a ___ singer.",
+     [
+      "world-famous",
+      "world famous's",
+      "famous-world"
+     ],
+     0
+    ],
+    [
+     "We need ___ workers.",
+     [
+      "hard-working",
+      "hard-worked",
+      "hardly-working"
+     ],
+     0
+    ],
+    [
+     "He has a ___ daughter.",
+     [
+      "six-year-old",
+      "six-years-old",
+      "six-year-olds"
+     ],
+     0
+    ],
+    [
+     "It was a ___ decision.",
+     [
+      "last-minute",
+      "last-minutes",
+      "minute-last"
+     ],
+     0
+    ],
+    [
+     "A ___ dog jumped on me.",
+     [
+      "short-legged",
+      "short-leg",
+      "short-legs"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe lo que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "The drive takes three hours. → It's a three-___ drive.",
+     [
+      "hour"
+     ]
+    ],
+    [
+     "She earns a lot. → She has a well-___ job. (pay)",
+     [
+      "paid"
+     ]
+    ],
+    [
+     "The baby has green eyes. → a green-___ baby",
+     [
+      "eyed"
+     ]
+    ],
+    [
+     "People speak Spanish there. → a Spanish-___ country",
+     [
+      "speaking"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "We went on a five-day trip.",
+     0,
+     "Correcta."
+    ],
+    [
+     "I live in a three-bedrooms flat.",
+     1,
+     "I live in a three-bedroom flat."
+    ],
+    [
+     "He's a well-known actor.",
+     0,
+     "Correcta."
+    ],
+    [
+     "It was a time consume job.",
+     1,
+     "It was a time-consuming job."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: describe en 8 frases tu ciudad, tu trabajo o tu familia con adjetivos compuestos: a ten-minute walk, a well-paid job, a hard-working person, a three-bedroom flat, a blue-eyed child… Usa al menos seis distintos. Léelo en voz alta.",
+  "ejemplo": "I live in a two-bedroom flat in a quiet street. It's a ten-minute walk from the station. My sister is a hard-working nurse with a long-haired cat. My neighbour is a kind-hearted old man. Last summer we went on a three-week trip to Italy..."
+ },
+ "historia": {
+  "titulo": "A ninety-day road",
+  "epoca": "Edad Antigua",
+  "ficha": "ant4-15",
+  "texto": [
+   "Around 500 BC, the Persian Empire was the largest the world had ever seen. To control it, King Darius I and his officials relied on a well-built network of roads. The most famous was the Royal Road, a road of some 2,500 to 2,700 kilometres that linked Sardis, near the Aegean Sea, with Susa, one of the royal capitals, in what is now Iran.",
+   "The Greek historian Herodotus, who wrote about it several decades later, said that there were 111 stations along the way, with well-guarded inns and good places to rest. For an ordinary traveller on foot, he calculated, it was a ninety-day journey.",
+   "But the king's messages travelled much faster. Herodotus explained that men and horses were waiting at each station, one day's ride apart. A rider galloped to the next station and handed the message to a fresh rider, who set off at once. In this way a message could cross the empire in about a week. Herodotus wrote that nothing stopped these riders, neither snow, nor rain, nor heat, nor darkness.",
+   "This fast-moving relay was one of the first long-distance postal systems in history. Centuries later, his words about the riders were carved, in an English translation, on the front of a large post office building in New York."
+  ],
+  "preguntas": [
+   [
+    "Which two cities did the Royal Road link?",
+    [
+     "Sardis and Susa",
+     "Athens and Rome",
+     "Babylon and Memphis"
+    ],
+    0
+   ],
+   [
+    "How long did the journey take on foot?",
+    [
+     "About ninety days",
+     "About a week",
+     "About a year"
+    ],
+    0
+   ],
+   [
+    "How did the king's messages travel so fast?",
+    [
+     "Fresh riders waited at each station",
+     "They were sent by ship",
+     "They used pigeons"
+    ],
+    0
+   ]
+  ]
+ }
+}

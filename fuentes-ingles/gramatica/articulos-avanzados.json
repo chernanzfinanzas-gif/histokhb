@@ -1,0 +1,217 @@
+{
+ "id": "articulos-avanzados",
+ "nivel": "B2",
+ "titulo": "Artículos con nombres de lugares y épocas",
+ "sub": "Lake Texcoco · the Valley of Mexico · in the 1300s · Mexico City",
+ "intro": "Con los nombres propios, el inglés no pone artículo casi nunca: <i>Spain, Madrid, Mount Everest</i>. Pero hay grupos de nombres que sí lo llevan siempre: ríos, mares, cordilleras, países en plural… Y con las épocas, siglos y décadas también hay reglas fijas. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Sin the",
+   "html": "<div class=\"tabla\"><table><tr><th>Tipo</th><th>Ejemplos</th></tr><tr><td>países y ciudades</td><td>Mexico, France, Mexico City</td></tr><tr><td>continentes</td><td>Africa, Asia</td></tr><tr><td>lagos sueltos</td><td>Lake Texcoco, Lake Titicaca</td></tr><tr><td>montañas sueltas</td><td>Mount Fuji, Mount Everest</td></tr><tr><td>calles y plazas</td><td>Oxford Street, Times Square</td></tr><tr><td>islas sueltas</td><td>Sicily, Crete</td></tr></table></div>"
+  },
+  {
+   "h": "Con the",
+   "html": "<div class=\"tabla\"><table><tr><th>Tipo</th><th>Ejemplos</th></tr><tr><td>ríos, mares, océanos</td><td>the Nile, the Mediterranean, the Pacific</td></tr><tr><td>cordilleras y archipiélagos</td><td>the Andes, the Alps, the Canaries</td></tr><tr><td>países en plural o con «Republic / Kingdom / States»</td><td>the Netherlands, the United Kingdom, the USA</td></tr><tr><td>desiertos y valles</td><td>the Sahara, the Valley of Mexico</td></tr><tr><td>nombres con of</td><td>the Gulf of Mexico, the Great Wall of China</td></tr></table></div>"
+  },
+  {
+   "h": "Épocas y siglos",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">in <b class=\"v\">the</b> fourteenth century</span></li><li><span class=\"en\">in <b class=\"v\">the</b> 1960s</span></li><li><span class=\"en\">during <b class=\"v\">the</b> Middle Ages</span></li><li><span class=\"en\">in 1325 (sin artículo)</span></li></ul><div class=\"nota\">Los pueblos como grupo llevan <i>the</i>: <i>the Mexica, the Romans, the Spanish</i>.</div>"
+  },
+  {
+   "h": "Edificios y lugares famosos",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">the</b> Templo Mayor, <b class=\"v\">the</b> Louvre, <b class=\"v\">the</b> Alhambra</span></li><li><span class=\"en\">Westminster Abbey, Buckingham Palace, Seville Cathedral</span></li></ul><p>Regla práctica: si empieza por el nombre de un lugar (<i>Seville Cathedral</i>), sin <i>the</i>; si es «el X de Y» (<i>the Cathedral of Seville</i>), con <i>the</i>.</p>"
+  }
+ ],
+ "cuidado": [
+  [
+   "the Lake Texcoco",
+   "Lake Texcoco",
+   "Lago suelto, sin <i>the</i>."
+  ],
+  [
+   "Nile is very long.",
+   "The Nile is very long.",
+   "Ríos con <i>the</i>."
+  ],
+  [
+   "in fourteenth century",
+   "in the fourteenth century",
+   "Siglos con <i>the</i>."
+  ],
+  [
+   "She lives in the Mexico.",
+   "She lives in Mexico.",
+   "Países, sin <i>the</i>."
+  ],
+  [
+   "Netherlands are flat.",
+   "The Netherlands is flat.",
+   "Plural con <i>the</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Elige la opción correcta.",
+   "tipo": "elige",
+   "it": [
+    [
+     "___ Amazon is the largest river in the world by volume.",
+     [
+      "The",
+      "—",
+      "A"
+     ],
+     0
+    ],
+    [
+     "They climbed ___ Mount Kilimanjaro.",
+     [
+      "—",
+      "the",
+      "a"
+     ],
+     0
+    ],
+    [
+     "The empire grew in ___ fifteenth century.",
+     [
+      "the",
+      "—",
+      "a"
+     ],
+     0
+    ],
+    [
+     "We sailed across ___ Atlantic.",
+     [
+      "the",
+      "—",
+      "an"
+     ],
+     0
+    ],
+    [
+     "He was born in ___ Mexico City.",
+     [
+      "—",
+      "the",
+      "a"
+     ],
+     0
+    ],
+    [
+     "___ Aztecs built a great city.",
+     [
+      "The",
+      "—",
+      "An"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe lo que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "We spent a week in ___ Alps.",
+     [
+      "the"
+     ]
+    ],
+    [
+     "She swam every day in ___ Mediterranean.",
+     [
+      "the"
+     ]
+    ],
+    [
+     "My parents met in ___ 1980s.",
+     [
+      "the"
+     ]
+    ],
+    [
+     "Have you been to ___ United States?",
+     [
+      "the"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "The Sahara is a huge desert.",
+     0,
+     "Correcta."
+    ],
+    [
+     "We visited the Lake Como.",
+     1,
+     "We visited Lake Como."
+    ],
+    [
+     "In the Middle Ages, few people could read.",
+     0,
+     "Correcta."
+    ],
+    [
+     "Thames flows through London.",
+     1,
+     "The Thames flows through London."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases sobre un viaje real o soñado con muchos nombres de lugares: un país, una ciudad, un río, un lago, una montaña, una cordillera, un museo y un siglo. Cuida dónde va the y dónde no. Léelo en voz alta.",
+  "ejemplo": "Two years ago I travelled to Peru. We flew to Lima and then took a bus through the Andes. We saw Lake Titicaca and visited the ruins of Machu Picchu, which was built in the fifteenth century. On the way back we stopped in the United States..."
+ },
+ "historia": {
+  "titulo": "A city on a lake",
+  "epoca": "Edad Media",
+  "ficha": "med4-15",
+  "texto": [
+   "According to tradition, in 1325 a people called the Mexica reached the Valley of Mexico after a long journey from the north. Their god had told them to settle where they saw an eagle standing on a cactus. They found the sign on a small, marshy island in Lake Texcoco, and there they founded their city, Tenochtitlan.",
+   "It was not an easy place to live. The island was small and surrounded by water, so the Mexica built chinampas, floating gardens made of mud and plants, to grow maize, beans and flowers. They connected the island to the shore with long causeways and brought fresh water from the hill of Chapultepec through an aqueduct.",
+   "By the early sixteenth century, Tenochtitlan was the capital of the Aztec Empire and one of the largest cities in the world, with perhaps more than 200,000 inhabitants. In the centre stood the Templo Mayor, a great pyramid with two temples on top. Canoes filled the canals, and the market of Tlatelolco attracted thousands of people every day.",
+   "When the Spanish arrived in 1519, they could hardly believe what they saw. One of them, Bernal Díaz del Castillo, later wrote that it seemed like a dream. Two years later the city was destroyed. Today Mexico City stands on the same place, and most of the lake has disappeared, but the ruins of the Templo Mayor can still be visited."
+  ],
+  "preguntas": [
+   [
+    "What sign were the Mexica looking for?",
+    [
+     "An eagle on a cactus",
+     "A white mountain",
+     "A river of gold"
+    ],
+    0
+   ],
+   [
+    "What were chinampas?",
+    [
+     "Floating gardens",
+     "Temples",
+     "Canoes"
+    ],
+    0
+   ],
+   [
+    "What stands on the site of Tenochtitlan today?",
+    [
+     "Mexico City",
+     "Lake Texcoco",
+     "A forest"
+    ],
+    0
+   ]
+  ]
+ }
+}
