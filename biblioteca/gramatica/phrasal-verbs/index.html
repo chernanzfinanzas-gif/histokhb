@@ -1,0 +1,157 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><title>Phrasal verbs frecuentes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<style>
+/* Layout: página de libro de gramática — explicación a la izquierda, ejercicios a la derecha (apilado en móvil) */
+:root{
+ --bg:#f6f3ec; --papel:#fffdf8; --tinta:#1f2a37; --suave:#5b6573; --linea:#e2dccd;
+ --acento:#1d6b72; --acento-s:#e3f0ef; --oro:#a5781b; --ok:#2f7d46; --ok-s:#e4f2e7; --mal:#b2412f; --mal-s:#f8e6e2;
+ --f-tit:"Fredoka",system-ui,sans-serif; --f-txt:"Nunito",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+ --bg:#141a21; --papel:#1b232c; --tinta:#e8e4da; --suave:#a3acb7; --linea:#2f3a46;
+ --acento:#5fb7bd; --acento-s:#1f3437; --oro:#d9ae55; --ok:#6cc487; --ok-s:#1d3324; --mal:#ee8a76; --mal-s:#3a221d; color-scheme:dark}}
+:root[data-theme="dark"]{
+ --bg:#141a21; --papel:#1b232c; --tinta:#e8e4da; --suave:#a3acb7; --linea:#2f3a46;
+ --acento:#5fb7bd; --acento-s:#1f3437; --oro:#d9ae55; --ok:#6cc487; --ok-s:#1d3324; --mal:#ee8a76; --mal-s:#3a221d; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--tinta);font:16px/1.6 var(--f-txt);padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.cab{max-width:1180px;margin:0 auto 18px}
+.cab .eti{font:600 12px var(--f-tit);letter-spacing:.14em;text-transform:uppercase;color:var(--acento)}
+.cab h1{font:600 clamp(26px,4vw,38px)/1.15 var(--f-tit);margin:4px 0 6px;text-wrap:balance}
+.cab p{margin:0;color:var(--suave);max-width:70ch}
+.libro{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:start}
+@media(max-width:900px){.libro{grid-template-columns:1fr}}
+.pag{background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:22px clamp(16px,3vw,30px);min-width:0}
+.pag>h2{font:600 15px var(--f-tit);letter-spacing:.12em;text-transform:uppercase;color:var(--oro);margin:0 0 6px}
+.ap{display:grid;grid-template-columns:34px 1fr;gap:4px 12px;padding:16px 0;border-top:1px solid var(--linea)}
+.ap:first-of-type{border-top:0}
+.ap .l{font:600 22px/1.1 var(--f-tit);color:var(--acento)}
+.ap>div{min-width:0}
+.ap h3{font:600 18px/1.3 var(--f-tit);margin:0 0 6px}
+.ap p{margin:0 0 8px}
+ul.ej{list-style:none;padding:0;margin:6px 0 10px;display:grid;gap:4px}
+ul.ej li{display:flex;gap:8px;align-items:baseline}
+ul.ej li .en{font-style:italic}
+ul.ej li .es{color:var(--suave);font-size:14px}
+.oir{flex:none;border:0;background:var(--acento-s);color:var(--acento);width:26px;height:26px;border-radius:50%;cursor:pointer;font-size:12px;line-height:26px;padding:0}
+.oir:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
+b.v{color:var(--acento)}
+.tabla{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;font-size:15px;width:100%;min-width:420px}
+th,td{border:1px solid var(--linea);padding:6px 9px;text-align:left;vertical-align:top}
+th{background:var(--acento-s);font-weight:700}
+.nota{background:var(--acento-s);border-radius:6px;padding:10px 12px;margin:8px 0;font-size:15px}
+.cuidado{margin-top:6px;border:1.5px solid var(--mal);border-radius:6px;padding:14px 16px}
+.cuidado h3{font:600 18px var(--f-tit);color:var(--mal);margin:0 0 8px}
+.cuidado ol{margin:0;padding-left:20px;display:grid;gap:8px}
+.cuidado s{color:var(--mal)}
+.cuidado .bien{color:var(--ok);font-weight:700}
+/* ejercicios */
+.ex{padding:16px 0;border-top:1px solid var(--linea)}
+.ex:first-of-type{border-top:0;padding-top:4px}
+.ex h3{font:600 18px/1.3 var(--f-tit);margin:0 0 4px}
+.ex .ins{color:var(--suave);font-size:15px;margin:0 0 10px}
+.it{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;padding:5px 0}
+.it .n{font:600 14px var(--f-tit);color:var(--suave);width:20px;flex:none}
+.it .fr{flex:1;min-width:0}
+.op{display:inline-flex;gap:6px;flex-wrap:wrap;margin:4px 0 0}
+.op button{font:inherit;font-size:15px;border:1px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:16px;padding:3px 12px;cursor:pointer}
+.op button.si{background:var(--ok-s);border-color:var(--ok);color:var(--ok)}
+.op button.no{background:var(--mal-s);border-color:var(--mal);color:var(--mal)}
+input.h{font:inherit;font-size:15px;border:0;border-bottom:1.5px solid var(--suave);background:transparent;color:var(--tinta);padding:0 4px;width:10em;max-width:100%}
+input.h.ancho{width:14em}
+input.h.si{border-color:var(--ok);color:var(--ok);font-weight:700}
+input.h.no{border-color:var(--mal);color:var(--mal)}
+.sol{display:block;font-size:14px;color:var(--ok);margin-top:2px}
+.pie-ex{display:flex;gap:10px;align-items:center;margin-top:10px;flex-wrap:wrap}
+.btn{font:600 14px var(--f-tit);border:0;border-radius:18px;padding:7px 16px;cursor:pointer;background:var(--acento);color:var(--papel)}
+.btn.sec{background:transparent;color:var(--acento);border:1.5px solid var(--acento)}
+.res{font:600 15px var(--f-tit);color:var(--suave)}
+.marca{font:600 13px var(--f-tit);margin-left:4px}
+.total{margin-top:14px;padding:12px 14px;border-radius:6px;background:var(--acento-s);font:600 16px var(--f-tit);font-variant-numeric:tabular-nums}
+.fin{max-width:1180px;margin:18px auto 0;color:var(--suave);font-size:14px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.hist{grid-column:1/-1}.hist .hp{max-width:70ch;font-size:17px}.hist img{max-height:340px;object-fit:cover}.hop{display:inline-flex;gap:6px;flex-wrap:wrap;margin:4px 0 0}.hop button{font:inherit;font-size:15px;border:1px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:16px;padding:3px 12px;cursor:pointer}.hop button.si{background:var(--ok-s);border-color:var(--ok);color:var(--ok)}.hop button.no{background:var(--mal-s);border-color:var(--mal);color:var(--mal)}</style></head><body><p style="max-width:1180px;margin:0 auto 10px"><a href="../../../#/ingles/gramatica" style="color:var(--acento);font-weight:700;text-decoration:none">‹ Clases de gramática</a></p>
+
+<header class="cab">
+ <div class="eti">Inglés con historia · Gramática · Nivel B1 · Umbral · Unidad 68</div>
+ <h1>Phrasal verbs frecuentes <span style="font-weight:500;color:var(--suave)">(get up · give up · find out · look after · run away · turn off)</span></h1>
+ <p>Los <b>phrasal verbs</b> son verbos con una partícula (<i>up, down, out, off, away, on…</i>) que cambia su significado: <i>give</i> es «dar», pero <i>give up</i> es «rendirse, dejar de». Son muy frecuentes en el inglés hablado. Lo mejor es aprenderlos de pocos en pocos, con ejemplos. Pulsa ▶ para oír cada ejemplo.</p>
+</header>
+
+<main class="libro">
+<section class="pag hist" aria-label="Historia"><h2>Historia · Edad Moderna</h2><img src="../../../img/laminas/mod2-8.webp" alt="" style="width:100%;border-radius:6px;margin:6px 0 10px"><h3 style="font:600 22px var(--f-tit);margin:0 0 8px">A friar runs away</h3><p class="hp"><span class="hf">Toledo, December 1577.</span> <span class="hf">A small, thin friar, John of the Cross, is locked up in a tiny cell in a Carmelite convent.</span> <span class="hf">Some friars of his own order are angry with him because he wants to reform the order, so they have taken him away by force.</span> <span class="hf">The cell has almost no light.</span> <span class="hf">He is cold, hungry and ill, but he doesn&#x27;t give up.</span></p><p class="hp"><span class="hf">In the dark, he makes up poems and learns them by heart, because he has no paper.</span> <span class="hf">Months later, a kinder jailer gives him paper and ink, and he writes them down.</span> <span class="hf">Some of these poems will become the most beautiful in the Spanish language.</span></p><p class="hp"><span class="hf">One night in August 1578, he decides to escape.</span> <span class="hf">He has cut his blankets into long strips and tied them together.</span> <span class="hf">When everybody is asleep, he gets out of his cell, ties the strips to a window and climbs down the wall in the darkness.</span> <span class="hf">The rope of blankets is too short, so at the end he has to jump.</span></p><p class="hp"><span class="hf">He runs away through the dark streets of Toledo and hides until morning.</span> <span class="hf">Then he knocks on the door of a convent of Carmelite nuns, who take him in and hide him.</span> <span class="hf">Weak and very thin, he reads them his new poems.</span> <span class="hf">The friars find out the next morning that their prisoner has disappeared.</span></p><div class="pie-ex"><button type="button" class="btn sec" id="oirH">▶ Escuchar la historia</button><a class="btn sec" style="text-decoration:none" href="../../../#/f/mod2-8">Leer más en castellano ›</a></div><h3 style="font:600 17px var(--f-tit);margin:16px 0 4px">Comprueba que lo has entendido</h3><div id="hq"></div></section><script>(function(){const Q=[["Why was John of the Cross locked up?", ["He wanted to reform his order", "He had stolen money", "He was a foreign spy"], 0], ["How did he escape from the convent?", ["He climbed down the wall with a rope of blankets", "He walked out of the door", "A friend opened the window"], 0], ["Who took him in after his escape?", ["A convent of Carmelite nuns", "His family", "The king"], 0]];const c=document.getElementById("hq");c.innerHTML=Q.map((q,i)=>`<div class="it"><span class="n">${i+1}</span><div class="fr">${q[0]}<br><span class="hop">${q[1].map((o,j)=>`<button type="button" data-hq="${i}" data-o="${j}">${o}</button>`).join("")}</span></div></div>`).join("");c.querySelectorAll("button").forEach(b=>b.onclick=()=>{b.parentNode.querySelectorAll("button").forEach(z=>z.className="");b.className=(+b.dataset.o===Q[+b.dataset.hq][2])?"si":"no"});document.getElementById("oirH").onclick=()=>{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance([...document.querySelectorAll(".hp")].map(p=>p.textContent).join(" "));u.lang="en-GB";u.rate=.9;speechSynthesis.speak(u)}catch(e){}}})()</script>
+<section class="pag" aria-label="Explicación">
+ <h2>Explicación</h2>
+
+ <div class="ap"><span class="l">A</span><div>
+  <h3>Veinte muy frecuentes</h3>
+  <div class="tabla"><table><tr><th>Phrasal verb</th><th>Significado</th></tr><tr><td>get up</td><td>levantarse</td></tr><tr><td>wake up</td><td>despertarse</td></tr><tr><td>go out</td><td>salir</td></tr><tr><td>come back</td><td>volver</td></tr><tr><td>give up</td><td>rendirse, dejar (un hábito)</td></tr><tr><td>find out</td><td>descubrir, enterarse</td></tr><tr><td>look after</td><td>cuidar</td></tr><tr><td>look for</td><td>buscar</td></tr><tr><td>run away</td><td>huir, escaparse</td></tr><tr><td>climb down</td><td>bajar (trepando)</td></tr><tr><td>carry on</td><td>seguir, continuar</td></tr><tr><td>set off</td><td>salir de viaje, ponerse en marcha</td></tr><tr><td>turn on / off</td><td>encender / apagar</td></tr><tr><td>put on / take off</td><td>ponerse / quitarse (ropa)</td></tr><tr><td>pick up</td><td>recoger</td></tr><tr><td>fill in</td><td>rellenar (un impreso)</td></tr><tr><td>break down</td><td>averiarse</td></tr><tr><td>hold on</td><td>esperar; agarrarse</td></tr></table></div>
+ </div></div>
+
+ <div class="ap"><span class="l">B</span><div>
+  <h3>En la frase</h3>
+  <ul class="ej" data-voz><li><span class="en">I <b class="v">get up</b> at seven.</span></li><li><span class="en">She <b class="v">gave up</b> smoking last year.</span></li><li><span class="en">We <b class="v">found out</b> the truth.</span></li><li><span class="en">Who <b class="v">looks after</b> your children?</span></li></ul>
+ </div></div>
+
+ <div class="ap"><span class="l">C</span><div>
+  <h3>¿Dónde va el objeto?</h3>
+  <p>Con muchos phrasal verbs el objeto puede ir en medio o detrás: <i>turn off the light</i> o <i>turn the light off</i>. Pero si es un pronombre (<i>it, them, him</i>), va <b>siempre en medio</b>:</p><ul class="ej" data-voz><li><span class="en">Turn <b class="v">it</b> off.</span> <span class="es">No: <s>Turn off it</s>.</span></li><li><span class="en">Put <b class="v">them</b> on.</span></li></ul><p>Otros no se separan nunca: <i>look after the baby → look after her</i>.</p>
+ </div></div>
+
+ <div class="ap"><span class="l">D</span><div>
+  <h3>Un truco</h3>
+  <p>Muchas partículas tienen un sentido de fondo: <b>up</b> = completar o subir (<i>eat up, fill up</i>); <b>out</b> = hacia fuera o hasta el final (<i>go out, find out</i>); <b>off</b> = separar o apagar (<i>take off, turn off</i>); <b>on</b> = continuar o poner (<i>carry on, put on</i>); <b>away</b> = alejarse (<i>run away, go away</i>).</p>
+ </div></div>
+
+ <div class="cuidado">
+  <h3>¡Cuidado! Errores típicos de hispanohablantes</h3>
+  <ol>
+   <li><s>Turn off it, please.</s> → <span class="bien">Turn it off, please.</span> Pronombre en medio.</li>
+   <li><s>I wake at seven.</s> → <span class="bien">I wake up at seven.</span> <i>wake up</i>.</li>
+   <li><s>She left smoking.</s> → <span class="bien">She gave up smoking.</span> «Dejar un hábito»: <i>give up</i>.</li>
+   <li><s>Please put on them.</s> → <span class="bien">Please put them on.</span> Pronombre en medio.</li>
+   <li><s>Can you look the baby?</s> → <span class="bien">Can you look after the baby?</span> «Cuidar»: <i>look after</i>.</li>
+  </ol>
+ </div>
+</section>
+
+<section class="pag" aria-label="Ejercicios" id="ejercicios">
+ <h2>Ejercicios</h2>
+ <div id="exs"></div>
+ <div class="total" id="total">Llevas 0 de 14 respuestas correctas.</div>
+</section>
+<section class="pag" aria-label="Escribe y habla"><h2>Día 3 · Escribe y habla</h2><p>Día 3: cuenta tu día de ayer en 8-10 frases usando al menos seis phrasal verbs: wake up, get up, set off, pick up, come back, turn off, look after, carry on… Léelo en voz alta.</p><p style="color:var(--suave)"><b>Para empezar:</b> <i>Yesterday I woke up at half past six, but I got up at seven. I set off for work at eight. On the way, the bus broke down, so I walked. In the afternoon I picked up my son from school, and when we came back home...</i></p><textarea rows="7" style="width:100%;box-sizing:border-box;font:inherit;padding:8px" placeholder="Write here…"></textarea></section>
+</main>
+<p class="fin">Los ejemplos suenan con la voz inglesa de tu navegador.</p>
+
+<script>
+const EX=[{"t": "1. Elige el phrasal verb", "i": "Piensa en el significado.", "tipo": "elige", "it": [["It's cold. ___ your coat.", ["Put on", "Take off", "Give up"], 0], ["My car ___ on the motorway.", ["broke down", "gave up", "set off"], 0], ["Please ___ the TV. I'm trying to sleep.", ["turn off", "turn on", "carry on"], 0], ["Don't ___! You can do it!", ["give up", "give in up", "look after"], 0], ["We ___ very early to avoid the traffic.", ["set off", "set up", "broke down"], 0], ["How did you ___ about the party?", ["find out", "look for", "pick up"], 0]]}, {"t": "2. Completa", "i": "Escribe la partícula (up, out, off, after…).", "tipo": "escribe", "it": [["Can you pick me ___ at the station?", ["up"]], ["My grandmother looks ___ my children on Fridays.", ["after"]], ["Please fill ___ this form.", ["in", "out"]], ["Carry ___! You're doing very well.", ["on"]]]}, {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [["I usually get up at seven.", 0, "Correcta."], ["The light is on. Can you turn off it?", 1, "Can you turn it off?"], ["She gave up her job and moved to Ireland.", 0, "Correcta."], ["Take off your shoes, please.", 0, "Correcta."]]}];
+const $=s=>document.querySelector(s),norm=s=>s.toLowerCase().replace(/[’`]/g,"'").replace(/[.?!,]/g,'').replace(/\s+/g,' ').trim();
+let bien={};const total=()=>{$('#total').textContent='Llevas '+Object.values(bien).filter(Boolean).length+' de 14 respuestas correctas.'};
+function hablar(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=.9;const v=speechSynthesis.getVoices().find(v=>/^en-GB/.test(v.lang))||speechSynthesis.getVoices().find(v=>/^en/.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
+document.querySelectorAll('[data-voz] li').forEach(li=>{const b=document.createElement('button');b.className='oir';b.textContent='▶';b.setAttribute('aria-label','Escuchar');const t=li.querySelector('.en').textContent;b.onclick=()=>hablar(t);li.prepend(b)});
+let h='';EX.forEach((e,ei)=>{h+=`<div class="ex"><h3>${e.t}</h3><p class="ins">${e.i}</p>`;
+ e.it.forEach((x,ii)=>{const id=ei+'-'+ii;h+=`<div class="it" id="it${id}"><span class="n">${ii+1}</span><div class="fr">`;
+  if(e.tipo==='elige'){h+=x[0].replace('___','<b>___</b>')+'<br><span class="op">'+x[1].map((o,oi)=>`<button type="button" data-id="${id}" data-o="${oi}">${o}</button>`).join('')+'</span>'}
+  else if(e.tipo==='escribe'){const largo=x[2]?' ancho':'';h+=x[0].replace(/___( [a-z']+){0,2} ___|___/,`<input class="h${largo}" id="in${id}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="respuesta">`).replace(/ \(([a-z]+)\)/,' <span class="es">($1)</span>')}
+  else{h+=`<i>${x[0]}</i><br><span class="op"><button type="button" data-id="${id}" data-o="0">Bien</button><button type="button" data-id="${id}" data-o="1">Mal</button></span>`}
+  h+=`<span class="sol" id="so${id}" hidden></span></div></div>`});
+ h+=e.tipo==='escribe'?`<div class="pie-ex"><button type="button" class="btn" data-comp="${ei}">Comprobar</button><button type="button" class="btn sec" data-ver="${ei}">Ver soluciones</button></div>`:'';h+='</div>'});
+$('#exs').innerHTML=h;
+document.querySelectorAll('.op button').forEach(b=>b.onclick=()=>{const [ei,ii]=b.dataset.id.split('-').map(Number),e=EX[ei],x=e.it[ii],ok=e.tipo==='elige'?x[2]:x[1],o=+b.dataset.o;
+ b.parentNode.querySelectorAll('button').forEach(z=>z.className='');const id=b.dataset.id;
+ if(o===ok){b.className='si';bien[id]=true}else{b.className='no';bien[id]=false}
+ if(e.tipo==='bienmal'){const s=$('#so'+id);s.hidden=false;s.textContent=(o===ok?'✓ ':'✗ ')+(x[1]?'Mal. Lo correcto: '+x[2]:'Bien: es correcta.')}
+ else if(o!==ok){const s=$('#so'+id);s.hidden=false;s.textContent='Es «'+x[1][ok]+'».'}else $('#so'+id).hidden=true;total()});
+function comp(ei,ver){EX[ei].it.forEach((x,ii)=>{const id=ei+'-'+ii,inp=$('#in'+id),v=norm(inp.value);
+ // en las frases con dos huecos el alumno escribe la parte central (p. ej. «have never read» o «did you visit»)
+ const ok=x[1].some(a=>{const n=norm(a);return v===n||v===n.replace(/^(have|has|did) you /,'$1 you ')});
+ if(ver){inp.value=x[1][0];inp.className=inp.className.replace(/ ?(si|no)/g,'')+' si';bien[id]=bien[id]||false;$('#so'+id).hidden=true;return}
+ if(!v){inp.className=inp.className.replace(/ ?(si|no)/g,'');return}
+ inp.className=inp.className.replace(/ ?(si|no)/g,'')+(ok?' si':' no');bien[id]=ok;const s=$('#so'+id);s.hidden=ok;if(!ok)s.textContent='Es «'+x[1][0]+'».'});total()}
+document.querySelectorAll('[data-comp]').forEach(b=>b.onclick=()=>comp(+b.dataset.comp,false));
+document.querySelectorAll('[data-ver]').forEach(b=>b.onclick=()=>comp(+b.dataset.ver,true));
+</script>
+</body></html>

@@ -1,0 +1,242 @@
+{
+ "id": "gerundio-infinitivo",
+ "nivel": "B1",
+ "titulo": "Gerundio o infinitivo después de un verbo",
+ "sub": "I enjoy reading · I decided to go · I stopped smoking / stopped to smoke",
+ "intro": "Cuando un verbo va detrás de otro, el inglés usa unas veces <b>-ing</b> (<i>I enjoy reading</i>) y otras <b>to + verbo</b> (<i>I decided to go</i>). Depende del primer verbo, y casi no hay regla: hay que aprender cuáles van con cada forma. Algunos admiten las dos, y unos pocos cambian de significado. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Verbos + -ing",
+   "html": "<p><i>enjoy, finish, mind, avoid, keep, suggest, imagine, practise, miss, give up, can't stand</i>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">enjoy walking</b> in the mountains.</span></li><li><span class=\"en\">She <b class=\"v\">kept working</b> until midnight.</span></li><li><span class=\"en\">Do you <b class=\"v\">mind waiting</b> a moment?</span></li></ul>"
+  },
+  {
+   "h": "Verbos + to + verbo",
+   "html": "<p><i>want, decide, hope, plan, promise, agree, refuse, learn, manage, offer, afford, seem, need</i>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">We <b class=\"v\">decided to stay</b>.</span></li><li><span class=\"en\">He <b class=\"v\">refused to answer</b>.</span></li><li><span class=\"en\">I <b class=\"v\">managed to finish</b> on time.</span> <span class=\"es\">Conseguí terminar.</span></li></ul>"
+  },
+  {
+   "h": "Los dos, casi igual",
+   "html": "<p><i>like, love, hate, prefer, start, begin, continue</i> admiten las dos formas sin gran cambio:</p><ul class=\"ej\" data-voz><li><span class=\"en\">It started <b class=\"v\">raining</b>. / It started <b class=\"v\">to rain</b>.</span></li></ul><p>Pero con <i>would like / would love / would prefer</i>, siempre <b>to</b>: <i>I'd like to go</i>.</p>"
+  },
+  {
+   "h": "Los dos, con distinto significado",
+   "html": "<div class=\"tabla\"><table><tr><th>Verbo</th><th>+ -ing</th><th>+ to</th></tr><tr><td>stop</td><td><i>I stopped smoking.</i> (dejé de fumar)</td><td><i>I stopped to smoke.</i> (paré para fumar)</td></tr><tr><td>remember</td><td><i>I remember meeting her.</i> (recuerdo haberla conocido)</td><td><i>Remember to call her.</i> (acuérdate de llamarla)</td></tr><tr><td>forget</td><td><i>I'll never forget seeing the sea.</i></td><td><i>Don't forget to lock the door.</i></td></tr><tr><td>try</td><td><i>Try adding salt.</i> (prueba a…)</td><td><i>I tried to open it.</i> (intenté…)</td></tr></table></div>"
+  }
+ ],
+ "cuidado": [
+  [
+   "I enjoy to read.",
+   "I enjoy reading.",
+   "<i>enjoy</i> + -ing."
+  ],
+  [
+   "I decided going.",
+   "I decided to go.",
+   "<i>decide</i> + to."
+  ],
+  [
+   "Would you like coming?",
+   "Would you like to come?",
+   "<i>would like</i> + to."
+  ],
+  [
+   "I stopped to smoke last year. (= dejé de fumar)",
+   "I stopped smoking last year.",
+   "Dejar un hábito: <i>stop</i> + -ing."
+  ],
+  [
+   "Remember calling your mother tomorrow.",
+   "Remember to call your mother tomorrow.",
+   "Algo por hacer: <i>remember to</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. -ing o to",
+   "i": "Depende del primer verbo.",
+   "tipo": "elige",
+   "it": [
+    [
+     "I can't afford ___ a new car.",
+     [
+      "to buy",
+      "buying",
+      "buy"
+     ],
+     0
+    ],
+    [
+     "She suggested ___ a taxi.",
+     [
+      "taking",
+      "to take",
+      "take"
+     ],
+     0
+    ],
+    [
+     "They promised ___ early.",
+     [
+      "to come",
+      "coming",
+      "come"
+     ],
+     0
+    ],
+    [
+     "Have you finished ___ the report?",
+     [
+      "writing",
+      "to write",
+      "write"
+     ],
+     0
+    ],
+    [
+     "He avoids ___ at night.",
+     [
+      "driving",
+      "to drive",
+      "drive"
+     ],
+     0
+    ],
+    [
+     "Don't forget ___ the lights.",
+     [
+      "to turn off",
+      "turning off",
+      "turn off"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe el verbo en -ing o con to.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "I really miss ___ (live) by the sea.",
+     [
+      "living"
+     ]
+    ],
+    [
+     "We hope ___ (see) you soon.",
+     [
+      "to see"
+     ]
+    ],
+    [
+     "She gave up ___ (eat) meat.",
+     [
+      "eating"
+     ]
+    ],
+    [
+     "He managed ___ (open) the door.",
+     [
+      "to open"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "I enjoy cooking for my friends.",
+     0,
+     "Correcta."
+    ],
+    [
+     "She wants learning Chinese.",
+     1,
+     "She wants to learn Chinese."
+    ],
+    [
+     "We stopped to buy some water.",
+     0,
+     "Correcta: paramos para comprar."
+    ],
+    [
+     "I don't mind to wait.",
+     1,
+     "I don't mind waiting."
+    ]
+   ]
+  }
+ ],
+ "historia": {
+  "epoca": "Edad Contemporánea",
+  "ficha": "des-garbo",
+  "titulo": "Garbo: The Spy Who Fooled Hitler",
+  "lam": "img/laminas/des-garbo.webp",
+  "texto": [
+   "Juan Pujol was born in Barcelona in 1912, and after the Spanish Civil War he decided to fight against Hitler in his own way.",
+   "In 1941 he offered to work for the British as a spy, but they refused to accept him.",
+   "Instead of giving up, he pretended to admire the Nazis and managed to join the German secret service.",
+   "The Germans expected him to travel to Britain, but he settled in Lisbon.",
+   "He made up his reports with a tourist guide, a road map and railway timetables.",
+   "When the British discovered what he was doing, they brought him to London in 1942 and called him Garbo, after the actress Greta Garbo.",
+   "Little by little he made up a network of twenty-seven agents who did not exist.",
+   "He kept writing letters for up to eighteen hours a day, and the Germans never stopped paying his imaginary agents.",
+   "On 9 June 1944, three days after the landings in Normandy, he warned the Germans that the real attack was going to come at Calais.",
+   "The German command believed him, and many troops stayed in Calais for weeks.",
+   "Hitler gave him the Iron Cross, and a few months later King George VI made him a member of the Order of the British Empire."
+  ],
+  "audio": "audio/en-garbo-medium.mp3",
+  "s": 101,
+  "t": [
+   0.0,
+   13.38,
+   22.55,
+   31.74,
+   38.39,
+   45.82,
+   57.3,
+   64.7,
+   73.99,
+   85.61,
+   92.37
+  ],
+  "voz": "Charon",
+  "acento": "American",
+  "preguntas": [
+   [
+    "What did he use to make up his reports?",
+    [
+     "Newspapers from Berlin",
+     "A tourist guide, a road map and train timetables",
+     "Letters from his family"
+    ],
+    1
+   ],
+   [
+    "How many imaginary agents did he invent?",
+    [
+     "Seven",
+     "Twenty-seven",
+     "Seventy"
+    ],
+    1
+   ],
+   [
+    "When did he send the message about Calais?",
+    [
+     "On 6 June 1944",
+     "On 9 June 1944",
+     "In December 1944"
+    ],
+    1
+   ]
+  ]
+ },
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases sobre tus aficiones y tus planes: lo que disfrutas haciendo, lo que has dejado de hacer, lo que has decidido o esperas hacer este año, y algo que siempre olvidas hacer. Léelo en voz alta.",
+  "ejemplo": "I enjoy reading history books and I love walking in the mountains. I gave up eating sweets in October. This year I've decided to learn English properly and I hope to visit London. I always forget to water the plants..."
+ }
+}
