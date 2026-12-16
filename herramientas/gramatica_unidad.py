@@ -94,3 +94,5 @@ const EX={json.dumps(U["ejercicios"], ensure_ascii=False)};
     open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(head + cuerpo)
     pal = len(re.sub('<[^>]+>', ' ', ap).split())
     print(U['id'], '·', pal, 'palabras de explicación ·', n, 'ejercicios')
+# el curso (orden, anterior / siguiente) se vuelve a meter en todas las unidades
+import subprocess; subprocess.run([sys.executable, os.path.join(R, 'herramientas/gramatica_curso.py')])
