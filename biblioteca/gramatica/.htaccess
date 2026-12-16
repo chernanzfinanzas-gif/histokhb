@@ -1,4 +1,8 @@
-# Libro de gramática: cerrado hasta que empiece el curso (fecha por decidir) (solo la vista previa del autor).
+# Libro de gramática: cerrado (solo la vista previa del autor) salvo el curso, el test y las unidades ya abiertas.
+# Lo escribe herramientas/gramatica_curso.py a partir de las fechas «abre» de datos/ingles-plan.json: no editar a mano.
 RewriteEngine On
+RewriteRule ^(curso|test)(/.*)?$ - [L]
+RewriteCond %{TIME} >=20261216000000
+RewriteRule ^(verbo-to-be|presente-simple|adverbios-frecuencia|presente-continuo|simple-vs-continuo|have-got|repaso-a1-1|was-were|pasado-simple|irregulares|preguntas-did|pasado-continuo|pasado-simple-continuo|repaso-a2-1)(/.*)?$ - [L]
 RewriteCond %{TIME} <20300101000000
 RewriteRule ^(.*)$ /api/biblio.php?f=gramatica/$1 [L,QSA]
