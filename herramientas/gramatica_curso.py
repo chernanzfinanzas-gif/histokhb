@@ -6,6 +6,7 @@ Uso: python3 herramientas/gramatica_curso.py
      por nivel y bloque, en el orden de datos/ingles-plan.json.
   2. Mete en cada biblioteca/gramatica/<id>/index.html el bloque <!--CURSO-INI-->…<!--CURSO-FIN-->
      (anterior / siguiente, y marca de «vista» / «hecha») y cambia el enlace de arriba a «‹ Curso de inglés».
+  4. Hace tocables las palabras en inglés (historia y ejemplos): significado de datos/ingles-dic.json y 🔊.
   3. Escribe biblioteca/gramatica/.htaccess: el servidor abre cada unidad en su fecha «abre».
 Abrir unidades al público: poner "abre": "AAAA-MM-DD" en la unidad de datos/ingles-plan.json.
   No hace falta volver a pasar esta herramienta: el curso y las unidades leen esa fecha al abrirse.
@@ -83,14 +84,40 @@ def bloque(uid):
             "document.getElementById('cursoNav').innerHTML=bt(U[i-1],'‹ Anterior',0)+`<a href=\"../curso/#${U[i].niv}\" style=\"align-self:center;color:var(--acento);font-weight:700;text-decoration:none\">☰ Curso</a>`+bt(U[i+1],'Siguiente ›',1);}).catch(()=>{});"
             '})()</script><!--CURSO-FIN-->')
 
+# ---- 4. tocar una palabra en inglés: significado (datos/ingles-dic.json) y 🔊 con la voz del navegador ----
+PAL = ('<!--PAL-INI--><style>.pw{cursor:pointer;border-radius:3px}.pw:hover,.pw.sel{background:var(--acento-s,#e3eef0)}'
+       '#palPop{position:fixed;z-index:50;max-width:320px;background:var(--papel,#fff);color:var(--tinta,#222);border:1px solid var(--linea,#ccc);'
+       'border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.18);padding:10px 12px;font-size:15px;line-height:1.4}'
+       '#palPop b{font-size:16px}#palPop button{font:inherit;border:1px solid var(--linea,#ccc);background:transparent;border-radius:14px;padding:2px 10px;margin-left:6px;cursor:pointer}'
+       '#palPop .np{color:var(--suave,#666);font-style:italic}</style>'
+       '<script>(function(){let D=null;const R=/[^\\W\\d_](?:[\\w\'’-]*[^\\W_])?/gu;'
+       "fetch('../../../datos/ingles-dic.json').then(r=>r.json()).then(d=>{D=d}).catch(()=>{D={}});"
+       "const busca=w=>{if(!D)return null;for(const c of [w,w.replace(/'s$/,''),w.replace(/ies$/,'y'),w.replace(/es$/,''),w.replace(/s$/,''),w.replace(/ed$/,''),w.replace(/d$/,''),w.replace(/ing$/,''),w.replace(/ing$/,'e'),w.replace(/([a-z])\\1(ed|ing)$/,'$1')])if(D[c])return D[c];return null};"
+       "const envuelve=el=>{const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),ns=[];while(tw.nextNode())ns.push(tw.currentNode);"
+       "ns.forEach(n=>{const t=n.nodeValue;if(!R.test(t))return;R.lastIndex=0;const f=document.createDocumentFragment();let i=0,m;"
+       "while((m=R.exec(t))){if(m.index>i)f.appendChild(document.createTextNode(t.slice(i,m.index)));const s=document.createElement('span');s.className='pw';s.textContent=m[0];f.appendChild(s);i=m.index+m[0].length}"
+       "if(i<t.length)f.appendChild(document.createTextNode(t.slice(i)));n.parentNode.replaceChild(f,n)})};"
+       "document.querySelectorAll('.hf,.en').forEach(envuelve);"
+       "const quita=()=>{const p=document.getElementById('palPop');if(p)p.remove();document.querySelectorAll('.pw.sel').forEach(e=>e.classList.remove('sel'))};"
+       "const di=t=>{if(typeof hablar==='function')hablar(t);else try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';speechSynthesis.speak(u)}catch(e){}};"
+       "document.addEventListener('click',e=>{const el=e.target.closest&&e.target.closest('.pw');if(!el){if(!(e.target.closest&&e.target.closest('#palPop')))quita();return}"
+       "e.stopPropagation();quita();el.classList.add('sel');const w=el.textContent,k=w.toLowerCase().replace('’',\"'\"),m=busca(k),prop=!m&&w[0]!==w[0].toLowerCase();"
+       "const b=document.createElement('div');b.id='palPop';b.innerHTML='<b></b> <span class=\"sg\"></span><button aria-label=\"Escuchar\">🔊</button>';"
+       "b.querySelector('b').textContent=w;const sg=b.querySelector('.sg');if(m)sg.textContent='— '+m;else{sg.className='np';sg.textContent=prop?'nombre propio':'sin traducción en el diccionario'}"
+       "b.querySelector('button').onclick=ev=>{ev.stopPropagation();di(w)};document.body.appendChild(b);di(w);"
+       "const r=el.getBoundingClientRect(),W=Math.min(320,innerWidth-24);b.style.maxWidth=W+'px';let x=Math.min(Math.max(12,r.left+r.width/2-b.offsetWidth/2),innerWidth-b.offsetWidth-12),y=r.bottom+8;"
+       "if(y+b.offsetHeight>innerHeight-12)y=r.top-b.offsetHeight-8;b.style.left=x+'px';b.style.top=y+'px'},true);"
+       "addEventListener('scroll',quita,{passive:true});})()</script><!--PAL-FIN-->")
+
 n = 0
 for u in plan:
     f = os.path.join(G, u['id'], 'index.html')
     s = open(f, encoding='utf-8').read()
     s = re.sub(r'<!--CURSO-INI-->.*?<!--CURSO-FIN-->', '', s, flags=re.S)
+    s = re.sub(r'<!--PAL-INI-->.*?<!--PAL-FIN-->', '', s, flags=re.S)
     s = s.replace('<a href="../../../#/ingles/gramatica" style="color:var(--acento);font-weight:700;text-decoration:none">‹ Clases de gramática</a>',
                   '<a href="../curso/" style="color:var(--acento);font-weight:700;text-decoration:none">‹ Curso de inglés</a>')
-    s = s.replace('</body>', bloque(u['id']) + '</body>', 1)
+    s = s.replace('</body>', bloque(u['id']) + PAL + '</body>', 1)
     open(f, 'w', encoding='utf-8').write(s); n += 1
 # ---- 3. el servidor: la carpeta sigue cerrada salvo el curso, el test y cada unidad desde su fecha «abre» ----
 fechas = {}
