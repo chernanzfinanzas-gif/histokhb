@@ -1,0 +1,217 @@
+{
+ "id": "relativos-explicativos",
+ "nivel": "B2",
+ "titulo": "Oraciones de relativo explicativas",
+ "sub": "My sister, who lives in Lyon, … · Seville, which is in the south, …",
+ "intro": "Hay dos tipos de oraciones de relativo. Las <b>especificativas</b> dicen de quién o de qué hablamos (<i>the man who called</i>). Las <b>explicativas</b> añaden un dato extra sobre algo que ya está claro, y van entre comas: <i>My mother, <b>who is a doctor</b>, …</i>. En castellano funcionan igual, pero en inglés tienen reglas propias. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Información extra entre comas",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">My grandmother, <b class=\"v\">who is ninety</b>, still swims every day.</span></li><li><span class=\"en\">Seville, <b class=\"v\">which is in the south of Spain</b>, is very hot in summer.</span></li><li><span class=\"en\">Hildegard, <b class=\"v\">whose family was noble</b>, entered a monastery as a child.</span></li></ul><div class=\"nota\">Si quitas lo que va entre comas, la frase sigue teniendo sentido completo.</div>"
+  },
+  {
+   "h": "Nunca con that",
+   "html": "<p>En las explicativas solo se usa <b>who</b>, <b>which</b> o <b>whose</b>, nunca <i>that</i>, y el pronombre no se puede omitir.</p><ul class=\"ej\" data-voz><li><span class=\"en\">The Rhine, <b class=\"v\">which</b> flows through Germany, is a busy river.</span></li><li><span class=\"en\">Our teacher, <b class=\"v\">who</b> we all liked, retired last year.</span></li></ul>"
+  },
+  {
+   "h": "Which para toda la frase",
+   "html": "<p><b>which</b> puede referirse a todo lo anterior, no solo a una palabra:</p><ul class=\"ej\" data-voz><li><span class=\"en\">She passed all her exams, <b class=\"v\">which surprised everybody</b>.</span></li><li><span class=\"en\">The train was late again, <b class=\"v\">which meant</b> I missed the meeting.</span></li></ul>"
+  },
+  {
+   "h": "Cuantificadores: most of whom, some of which",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">I have three brothers, <b class=\"v\">all of whom</b> live abroad.</span></li><li><span class=\"en\">She wrote many songs, <b class=\"v\">some of which</b> are still sung today.</span></li></ul><div class=\"tabla\"><table><tr><th>Personas</th><th>Cosas</th></tr><tr><td>all of whom / most of whom / none of whom</td><td>all of which / some of which / both of which</td></tr></table></div>"
+  }
+ ],
+ "cuidado": [
+  [
+   "My father, that is a pilot, travels a lot.",
+   "My father, who is a pilot, travels a lot.",
+   "Nada de <i>that</i> en explicativas."
+  ],
+  [
+   "Madrid, is the capital, is very big.",
+   "Madrid, which is the capital, is very big.",
+   "El pronombre no se omite."
+  ],
+  [
+   "He failed the test, what was a surprise.",
+   "He failed the test, which was a surprise.",
+   "<i>which</i> para toda la frase."
+  ],
+  [
+   "I have two sisters, both of them live in Paris.",
+   "I have two sisters, both of whom live in Paris.",
+   "<i>of whom</i>."
+  ],
+  [
+   "My brother who lives in Rome is a cook. (solo tengo un hermano)",
+   "My brother, who lives in Rome, is a cook.",
+   "Con comas si es el único."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Elige la opción correcta.",
+   "tipo": "elige",
+   "it": [
+    [
+     "Paris, ___ is the capital of France, has many museums.",
+     [
+      "which",
+      "that",
+      "what"
+     ],
+     0
+    ],
+    [
+     "My neighbour, ___ dog barks all night, is never at home.",
+     [
+      "whose",
+      "who",
+      "which"
+     ],
+     0
+    ],
+    [
+     "She lost her keys, ___ made her late.",
+     [
+      "which",
+      "what",
+      "that"
+     ],
+     0
+    ],
+    [
+     "The students, most of ___ were tired, went home early.",
+     [
+      "whom",
+      "who",
+      "them"
+     ],
+     0
+    ],
+    [
+     "Our boss, ___ we met yesterday, is very kind.",
+     [
+      "who",
+      "that",
+      "which"
+     ],
+     0
+    ],
+    [
+     "He bought ten books, none of ___ he has read.",
+     [
+      "which",
+      "them",
+      "that"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe lo que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "Mr Lee, ___ teaches maths, is retiring.",
+     [
+      "who"
+     ]
+    ],
+    [
+     "The Thames, ___ flows through London, is not very long.",
+     [
+      "which"
+     ]
+    ],
+    [
+     "My aunt, ___ husband is Italian, cooks great pasta.",
+     [
+      "whose"
+     ]
+    ],
+    [
+     "I met five people, all of ___ were from Brazil.",
+     [
+      "whom"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "My mother, who is a nurse, works at night.",
+     0,
+     "Correcta."
+    ],
+    [
+     "Barcelona, that I love, is near the sea.",
+     1,
+     "Barcelona, which I love, is near the sea."
+    ],
+    [
+     "It started to rain, which ruined the picnic.",
+     0,
+     "Correcta."
+    ],
+    [
+     "I have two cars, both of them are old.",
+     1,
+     "I have two cars, both of which are old."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases sobre personas y lugares de tu vida con información extra entre comas: tu familia, tu ciudad, un amigo, un libro. Usa who, which, whose y al menos una vez which para toda la frase y una vez some of whom / all of which. Léelo en voz alta.",
+  "ejemplo": "My father, who was born in a small village, moved to Valencia when he was twenty. Valencia, which is on the Mediterranean, is a lovely city. My best friend, whose name is Lucía, works in a hospital. Last summer it rained every day, which was a disaster..."
+ },
+ "historia": {
+  "titulo": "A nun whose voice reached the Pope",
+  "epoca": "Edad Media",
+  "ficha": "med3-15",
+  "texto": [
+   "Hildegard of Bingen, who was born in Germany in 1098, was the tenth child of a noble family. When she was a young girl, her parents placed her with a holy woman called Jutta, who lived enclosed in a small cell next to the monastery of Disibodenberg. There Hildegard learned to read the Psalms in Latin, which was the language of the Church.",
+   "Since childhood she had seen strange lights and images, which she called «the shadow of the living light». For many years she told almost nobody about them. In 1136 Jutta died, and Hildegard, who was then about thirty-eight, was chosen to lead the small group of nuns.",
+   "In 1141 she began to write down her visions in a book called Scivias, which took her about ten years to finish. A few years later Pope Eugenius III, who was holding a meeting of bishops in Trier, read parts of it aloud and encouraged her to continue. From then on, people all over Europe, many of whom were kings and bishops, wrote letters asking for her advice.",
+   "Around 1150 she moved with her nuns to Rupertsberg, near Bingen on the Rhine, where she founded her own convent. She wrote about plants and medicine, composed songs, some of which are still sung today, and even invented a secret language. In 2012, more than eight hundred years after her death, the Church declared her a Doctor of the Church, which is one of its highest honours."
+  ],
+  "preguntas": [
+   [
+    "Who looked after Hildegard as a girl?",
+    [
+     "A holy woman called Jutta",
+     "Her older sister",
+     "The Pope"
+    ],
+    0
+   ],
+   [
+    "What was Scivias?",
+    [
+     "A book of her visions",
+     "A monastery",
+     "A secret language"
+    ],
+    0
+   ],
+   [
+    "Where did she found her own convent?",
+    [
+     "At Rupertsberg, near Bingen",
+     "In Trier",
+     "In Rome"
+    ],
+    0
+   ]
+  ]
+ }
+}

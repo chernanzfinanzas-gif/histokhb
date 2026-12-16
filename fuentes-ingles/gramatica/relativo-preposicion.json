@@ -1,0 +1,232 @@
+{
+ "id": "relativo-preposicion",
+ "nivel": "B2",
+ "titulo": "Relativos con preposición: in which, by whom",
+ "sub": "the house in which I was born · the man to whom I spoke",
+ "intro": "A veces el verbo de la oración de relativo lleva preposición: <i>live <b>in</b></i>, <i>talk <b>to</b></i>, <i>depend <b>on</b></i>. En inglés hablado la preposición se deja al final (<i>the house I lived <b>in</b></i>); en el escrito formal pasa delante del relativo (<i>the house <b>in which</b> I lived</i>). Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Dos maneras de decirlo",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">This is the town <b class=\"v\">I grew up in</b>.</span></li><li><span class=\"en\">This is the town <b class=\"v\">in which I grew up</b>.</span></li><li><span class=\"en\">She's the person <b class=\"v\">I talked to</b>.</span></li><li><span class=\"en\">She is the person <b class=\"v\">to whom I spoke</b>.</span></li></ul><div class=\"nota\">La primera de cada par es la normal al hablar; la segunda, la de un texto formal.</div>"
+  },
+  {
+   "h": "Whom y which detrás de preposición",
+   "html": "<p>Detrás de una preposición solo valen <b>whom</b> (personas) y <b>which</b> (cosas). Nunca <i>who</i> ni <i>that</i>.</p><ul class=\"ej\" data-voz><li><span class=\"en\">the ship <b class=\"v\">on which</b> they sailed</span></li><li><span class=\"en\">the merchants <b class=\"v\">with whom</b> they traded</span></li><li><span class=\"en\">the king <b class=\"v\">for whom</b> it was built</span></li></ul>"
+  },
+  {
+   "h": "Expresiones fijas",
+   "html": "<div class=\"tabla\"><table><tr><th>Expresión</th><th>Ejemplo</th></tr><tr><td>in which</td><td>the year in which the war ended</td></tr><tr><td>by which</td><td>the date by which you must pay</td></tr><tr><td>during which</td><td>a storm during which ten ships sank</td></tr><tr><td>at which point</td><td>…, at which point everybody laughed</td></tr><tr><td>through which</td><td>the port through which the silver passed</td></tr></table></div>"
+  }
+ ],
+ "cuidado": [
+  [
+   "the house in that I lived",
+   "the house in which I lived",
+   "Nada de <i>that</i> tras preposición."
+  ],
+  [
+   "the man to who I wrote",
+   "the man to whom I wrote",
+   "<i>whom</i> tras preposición."
+  ],
+  [
+   "the city in which I live in",
+   "the city in which I live",
+   "La preposición una sola vez."
+  ],
+  [
+   "the hotel where we stayed at",
+   "the hotel where we stayed / the hotel we stayed at",
+   "<i>where</i> ya incluye <i>at</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Elige la opción correcta.",
+   "tipo": "elige",
+   "it": [
+    [
+     "This is the chair ___ my grandfather used to sit.",
+     [
+      "on which",
+      "on that",
+      "which"
+     ],
+     0
+    ],
+    [
+     "The woman ___ I was speaking is my boss.",
+     [
+      "to whom",
+      "to who",
+      "whom to"
+     ],
+     0
+    ],
+    [
+     "The reasons ___ he left are unclear.",
+     [
+      "for which",
+      "which for",
+      "for that"
+     ],
+     0
+    ],
+    [
+     "It was a period ___ prices rose fast.",
+     [
+      "during which",
+      "which",
+      "during that"
+     ],
+     0
+    ],
+    [
+     "That's the song I was telling you ___.",
+     [
+      "about",
+      "of which",
+      "—"
+     ],
+     0
+    ],
+    [
+     "The committee, ___ the decision depends, meets on Friday.",
+     [
+      "on which",
+      "which",
+      "on that"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe lo que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "The friend ___ whom I travelled lives in Oslo.",
+     [
+      "with"
+     ]
+    ],
+    [
+     "The box in ___ we found the letters was very old.",
+     [
+      "which"
+     ]
+    ],
+    [
+     "Is this the book you were looking ___?",
+     [
+      "for"
+     ]
+    ],
+    [
+     "The people ___ whom it was written never read it.",
+     [
+      "for",
+      "by"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "The village in which she was born is tiny.",
+     0,
+     "Correcta."
+    ],
+    [
+     "The boy to who I gave the ball ran away.",
+     1,
+     "The boy to whom I gave the ball ran away."
+    ],
+    [
+     "That's the job I applied for.",
+     0,
+     "Correcta."
+    ],
+    [
+     "The office in that I work is on the fifth floor.",
+     1,
+     "The office in which I work is on the fifth floor."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: describe en 8 frases un lugar o un objeto importante para ti: la casa en la que creciste, la gente con la que vivías, la época durante la cual… Escribe cuatro frases en estilo hablado (preposición al final) y cuatro en estilo formal (in which, with whom…). Léelo en voz alta.",
+  "ejemplo": "This is the house I grew up in. The street on which it stands is very quiet. My grandparents, with whom I spent every summer, lived next door. The garden I used to play in is now a car park..."
+ },
+ "historia": {
+  "epoca": "Edad Moderna",
+  "ficha": "des-galeon-manila",
+  "titulo": "The Manila Galleon: Silk for Silver",
+  "lam": "img/laminas/des-galeon-manila.webp",
+  "texto": [
+   "For two and a half centuries, from 1565 to 1815, the Manila Galleon was the thread by which Asia and America were tied together.",
+   "Most were built at Cavite, on Manila Bay, from tropical hardwoods such as molave and narra, which resisted woodworm and cannon fire better than European oak.",
+   "The timber was felled and dragged to the coast by thousands of Filipinos conscripted under the polo, a system of forced labour.",
+   "Cargo space was shared out through tickets called boletas, which Spanish residents of Manila often sold on to wealthy merchants.",
+   "Eastbound went Chinese silks, blue-and-white porcelain, Indian cottons, spices, ivory and lacquer; westbound, above all, chests of silver pesos.",
+   "The return voyage, during which a ship might go six months without sighting land, was among the longest and hardest in the world.",
+   "Water rotted in clay jars hung from the rigging, food crawled with worms, and scurvy set in.",
+   "Dozens of galleons were lost, among them the San Agustín, wrecked in 1595 in what is now Drakes Bay, on whose shores fragments of its porcelain still wash up today.",
+   "In Acapulco, a sleepy port for most of the year, the galleon's arrival brought a great fair, at which merchants from Mexico City and Puebla bought the goods of Asia.",
+   "Along with the cargo came thousands of Asians, many of whom had been enslaved, and all of whom were called «chinos» in Mexico."
+  ],
+  "audio": "audio/en-manila-hard.mp3",
+  "s": 136,
+  "t": [
+   0.0,
+   15.06,
+   31.02,
+   44.1,
+   57.12,
+   73.3,
+   86.5,
+   97.62,
+   113.3,
+   128.33
+  ],
+  "voz": "Sadaltager",
+  "acento": "British",
+  "preguntas": [
+   [
+    "What were the boletas?",
+    [
+     "Tickets that shared out the cargo space",
+     "Coins of silver",
+     "Letters from the King"
+    ],
+    0
+   ],
+   [
+    "Where was the San Agustín wrecked?",
+    [
+     "In the Marianas",
+     "In what is now Drakes Bay",
+     "In Acapulco"
+    ],
+    1
+   ],
+   [
+    "Who bought the Asian goods at the Acapulco fair?",
+    [
+     "Sailors from Cavite",
+     "Merchants from Mexico City and Puebla",
+     "Dutch traders"
+    ],
+    1
+   ]
+  ]
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "id": "estilo-indirecto",
+ "nivel": "B2",
+ "titulo": "El estilo indirecto",
+ "sub": "He said he was tired · She asked if I could come · They told us to wait",
+ "intro": "En el nivel B1 viste lo básico del estilo indirecto (<i>He said that…</i>). Aquí lo completamos: cómo cambian los tiempos, las palabras de tiempo y lugar, y cómo se cuentan preguntas, órdenes y peticiones. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Los tiempos dan un paso atrás",
+   "html": "<div class=\"tabla\"><table><tr><th>Dijo</th><th>Contado</th></tr><tr><td>«I am tired.»</td><td>He said he <b>was</b> tired.</td></tr><tr><td>«I'm working.»</td><td>He said he <b>was working</b>.</td></tr><tr><td>«I have finished.»</td><td>He said he <b>had finished</b>.</td></tr><tr><td>«I saw it.»</td><td>He said he <b>had seen</b> it.</td></tr><tr><td>«I will help.»</td><td>He said he <b>would</b> help.</td></tr><tr><td>«I can swim.»</td><td>He said he <b>could</b> swim.</td></tr><tr><td>«I may be late.»</td><td>He said he <b>might</b> be late.</td></tr></table></div><div class=\"nota\">Si lo dicho sigue siendo verdad, se puede dejar el tiempo: <i>She said she <b>lives</b> in Lyon.</i></div>"
+  },
+  {
+   "h": "Tiempo y lugar",
+   "html": "<div class=\"tabla\"><table><tr><th>Directo</th><th>Indirecto</th></tr><tr><td>now</td><td>then / at that moment</td></tr><tr><td>today</td><td>that day</td></tr><tr><td>yesterday</td><td>the day before / the previous day</td></tr><tr><td>tomorrow</td><td>the next day / the following day</td></tr><tr><td>last week</td><td>the week before</td></tr><tr><td>here</td><td>there</td></tr><tr><td>this</td><td>that</td></tr></table></div>"
+  },
+  {
+   "h": "Preguntas",
+   "html": "<p>Sin inversión y sin <i>do/did</i>. Con <b>if/whether</b> si la respuesta es sí o no.</p><ul class=\"ej\" data-voz><li><span class=\"en\">«Where do you live?» → She asked me <b class=\"v\">where I lived</b>.</span></li><li><span class=\"en\">«Are you coming?» → He asked <b class=\"v\">if I was coming</b>.</span></li></ul>"
+  },
+  {
+   "h": "Órdenes y peticiones",
+   "html": "<p><b>tell / ask</b> + persona + <b>(not) to</b> + verbo:</p><ul class=\"ej\" data-voz><li><span class=\"en\">«Sit down.» → The teacher <b class=\"v\">told us to sit down</b>.</span></li><li><span class=\"en\">«Please don't cry.» → He <b class=\"v\">asked her not to cry</b>.</span></li></ul>"
+  }
+ ],
+ "cuidado": [
+  [
+   "She said me that she was busy.",
+   "She told me that she was busy. / She said that she was busy.",
+   "<i>tell</i> + persona; <i>say</i> sin persona."
+  ],
+  [
+   "He asked me where did I live.",
+   "He asked me where I lived.",
+   "Sin <i>did</i>."
+  ],
+  [
+   "She asked if was I hungry.",
+   "She asked if I was hungry.",
+   "Orden normal."
+  ],
+  [
+   "He told me don't touch it.",
+   "He told me not to touch it.",
+   "<i>not to</i>."
+  ],
+  [
+   "He said he will come tomorrow. (ya pasó)",
+   "He said he would come the next day.",
+   "Tiempo y palabra de tiempo."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Elige la opción correcta.",
+   "tipo": "elige",
+   "it": [
+    [
+     "«I'm hungry.» → She said she ___ hungry.",
+     [
+      "was",
+      "is being",
+      "has been"
+     ],
+     0
+    ],
+    [
+     "«I've lost my keys.» → He said he ___ his keys.",
+     [
+      "had lost",
+      "has lost",
+      "lost"
+     ],
+     0
+    ],
+    [
+     "«Can you help me?» → She asked me if I ___ help her.",
+     [
+      "could",
+      "can",
+      "will"
+     ],
+     0
+    ],
+    [
+     "«Don't be late.» → Mum told us ___ late.",
+     [
+      "not to be",
+      "don't be",
+      "to not being"
+     ],
+     0
+    ],
+    [
+     "«Where are you going?» → He asked me where ___.",
+     [
+      "I was going",
+      "was I going",
+      "did I go"
+     ],
+     0
+    ],
+    [
+     "He told me he had seen her ___.",
+     [
+      "the day before",
+      "yesterday ago",
+      "the last day"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe lo que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "«I will call you.» → He said he ___ call me.",
+     [
+      "would"
+     ]
+    ],
+    [
+     "«Are you OK?» → She asked me ___ I was OK.",
+     [
+      "if",
+      "whether"
+     ]
+    ],
+    [
+     "«Please wait.» → He asked us ___ wait.",
+     [
+      "to"
+     ]
+    ],
+    [
+     "«We arrived yesterday.» → They said they had arrived the ___ before.",
+     [
+      "day"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "She told me she was leaving the next day.",
+     0,
+     "Correcta."
+    ],
+    [
+     "He said me the answer.",
+     1,
+     "He told me the answer."
+    ],
+    [
+     "They asked what time it was.",
+     0,
+     "Correcta."
+    ],
+    [
+     "I asked him where did he work.",
+     1,
+     "I asked him where he worked."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: cuenta en 8 frases una conversación real de esta semana en estilo indirecto: qué te dijo alguien, qué te preguntó y qué te pidió. Usa said, told, asked if, asked where y told / asked + to. Léelo en voz alta.",
+  "ejemplo": "Yesterday my boss told me that the meeting had been moved to Friday. She asked me if I could prepare the report. I said I would finish it the next day. Then my son phoned and asked me where his football boots were. I told him to look under his bed..."
+ },
+ "historia": {
+  "titulo": "The last day of Socrates",
+  "epoca": "Edad Antigua",
+  "ficha": "ant4-10",
+  "texto": [
+   "Athens, 399 BC. Socrates, who was seventy years old, had been sentenced to death for not respecting the gods of the city and for corrupting young people. His friend Plato later described his last day in a dialogue called the Phaedo, although the dialogue itself says that Plato was ill and was not there.",
+   "For about a month the execution was delayed, because no one could be put to death until a sacred ship returned from the island of Delos. During those days his old friend Crito visited him in prison. According to Plato, Crito told him that everything was ready for his escape and begged him to leave. Socrates replied that he would not break the laws of Athens, even if they had been used unjustly against him.",
+   "On the last day his friends came early. Socrates said that a true philosopher should not be afraid of death, and he spent the day talking with them about whether the soul could survive the body. In the evening a servant brought the poison, hemlock. He told Socrates to drink it and then to walk around until his legs felt heavy.",
+   "His friends began to cry, and Socrates asked them to be quiet and patient. When the numbness reached his body, he uncovered his face and spoke for the last time. He told Crito that they owed a cock to Asclepius, the god of healing, and asked him not to forget to pay it. Crito promised that he would, and asked whether there was anything else. There was no answer."
+  ],
+  "preguntas": [
+   [
+    "Why was the execution delayed?",
+    [
+     "A sacred ship had not yet returned from Delos",
+     "Socrates was ill",
+     "The judges changed their minds"
+    ],
+    0
+   ],
+   [
+    "What did Crito ask Socrates to do?",
+    [
+     "To escape from prison",
+     "To write a book",
+     "To apologise to the judges"
+    ],
+    0
+   ],
+   [
+    "What did the servant tell Socrates to do after drinking?",
+    [
+     "To walk until his legs felt heavy",
+     "To lie down at once",
+     "To say goodbye to his wife"
+    ],
+    0
+   ]
+  ]
+ }
+}

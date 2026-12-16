@@ -1,0 +1,183 @@
+{
+ "id": "repaso-b2-5",
+ "nivel": "B2",
+ "titulo": "Repaso: frases complejas",
+ "sub": "which / in which · said, told, asked · although, despite · see him go / going · it's hard to",
+ "intro": "Fin del bloque. Esta unidad no trae teoría nueva: reúne lo esencial de las siete anteriores y te pone a prueba con ejercicios mezclados.",
+ "apartados": [
+  {
+   "h": "Lo esencial de un vistazo",
+   "html": "<div class=\"tabla\"><table><tr><th>Tema</th><th>Recuerda</th></tr><tr><td>Relativas explicativas</td><td>entre comas; <i>who / which / whose</i>, nunca <i>that</i></td></tr><tr><td>Relativo + preposición</td><td><i>in which, to whom</i>; o la preposición al final</td></tr><tr><td>Estilo indirecto</td><td>un tiempo atrás; preguntas sin inversión; <i>tell sb to</i></td></tr><tr><td>Verbos de reporte</td><td><i>refuse to, deny -ing, suggest -ing, warn sb not to</i></td></tr><tr><td>Concesivas</td><td><i>although</i> + frase; <i>despite</i> + nombre / -ing</td></tr><tr><td>Percepción</td><td><i>saw him go</i> (entera) / <i>saw him going</i> (en marcha)</td></tr><tr><td>It + adjetivo</td><td><i>It's hard to…, It's clear that…, kind of you</i></td></tr></table></div>"
+  },
+  {
+   "h": "Las trampas del bloque",
+   "html": "<ul><li><i>which</i> con coma, nunca <i>that</i>.</li><li><i>despite</i> sin <i>of</i> y sin frase detrás.</li><li><i>suggest</i> no lleva persona + <i>to</i>.</li><li>Sin <i>to</i> tras <i>see / hear</i> en activa.</li><li>No olvides el <i>it</i>.</li></ul>"
+  }
+ ],
+ "cuidado": [
+  [
+   "Rome, that is the capital, is old.",
+   "Rome, which is the capital, is old.",
+   "Explicativa."
+  ],
+  [
+   "He asked me where did I go.",
+   "He asked me where I went.",
+   "Sin <i>did</i>."
+  ],
+  [
+   "Despite it rained, we played.",
+   "Although it rained, we played.",
+   "<i>although</i> + frase."
+  ],
+  [
+   "I saw him to fall.",
+   "I saw him fall.",
+   "Sin <i>to</i>."
+  ],
+  [
+   "Is easy to forget.",
+   "It's easy to forget.",
+   "<i>it</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Elige la opción correcta.",
+   "tipo": "elige",
+   "it": [
+    [
+     "My cousin, ___ lives in Dublin, is a vet.",
+     [
+      "who",
+      "that",
+      "which"
+     ],
+     0
+    ],
+    [
+     "The hotel ___ we stayed was lovely.",
+     [
+      "in which",
+      "which",
+      "in that"
+     ],
+     0
+    ],
+    [
+     "She told me ___ worry.",
+     [
+      "not to",
+      "don't",
+      "to not"
+     ],
+     0
+    ],
+    [
+     "He denied ___ the car.",
+     [
+      "damaging",
+      "to damage",
+      "damage"
+     ],
+     0
+    ],
+    [
+     "___ his injury, he finished the match.",
+     [
+      "Despite",
+      "Although",
+      "However"
+     ],
+     0
+    ],
+    [
+     "It's very generous ___ you.",
+     [
+      "of",
+      "for",
+      "to"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe lo que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "She said she ___ been to Peru before. (había)",
+     [
+      "had"
+     ]
+    ],
+    [
+     "I heard the phone ___ but I didn't answer. (ring)",
+     [
+      "ring",
+      "ringing"
+     ]
+    ],
+    [
+     "___ it was expensive, we bought it.",
+     [
+      "Although",
+      "Though",
+      "Even though"
+     ]
+    ],
+    [
+     "It's hard ___ me to say no.",
+     [
+      "for"
+     ]
+    ],
+    [
+     "They accused him ___ cheating.",
+     [
+      "of"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "I have two brothers, both of whom are teachers.",
+     0,
+     "Correcta."
+    ],
+    [
+     "She suggested me to rest.",
+     1,
+     "She suggested that I rest. / She suggested resting."
+    ],
+    [
+     "In spite of being tired, he went out.",
+     0,
+     "Correcta."
+    ],
+    [
+     "He asked if was I ready.",
+     1,
+     "He asked if I was ready."
+    ],
+    [
+     "It was clear that she was upset.",
+     0,
+     "Correcta."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: cuenta en 10 frases una noticia o una historia que te contaron: qué dijo cada persona (estilo indirecto y verbos de reporte), con alguna explicativa, una concesiva y una frase con it + adjetivo. Léelo en voz alta.",
+  "ejemplo": "My neighbour, who works at the airport, told me a funny story. A passenger, whose bag had been lost, refused to leave the counter. Although the staff apologised for the delay, he insisted on speaking to the manager. It was clear that he was very angry..."
+ }
+}
