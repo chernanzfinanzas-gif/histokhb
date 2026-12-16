@@ -6642,7 +6642,7 @@
    "t": "Los tres futuros: will, going to y presente continuo",
    "r": "we leave tomorrow"
   },
-  "pasiva-simple": {
+  "pasiva-simple": {"u": "2030-01-01", 
    "n": "medium",
    "t": "La pasiva sencilla",
    "r": "was built, were vaccinated",
@@ -6654,17 +6654,17 @@
    "r": "a doctor who…, the ship that…",
    "ex": "Para unir dos frases sin repetir: <b>who</b> para personas (<i>the man who found it</i>), <b>which</b> para cosas (<i>the cave which…</i>), <b>that</b> vale para las dos en lenguaje corriente, <b>where</b> para lugares (<i>the hill where they dug</i>) y <b>whose</b> para «cuyo» (<i>a boy whose bones…</i>)."
   },
-  "condicional-1-2": {
+  "condicional-1-2": {"u": "2030-01-01", 
    "n": "medium",
    "t": "Condicionales primero y segundo",
    "r": "if it travels… / if it could travel…"
   },
-  "may-might": {
+  "may-might": {"u": "2030-01-01", 
    "n": "medium",
    "t": "May, might y could: posibilidad",
    "r": "it might fail"
   },
-  "should": {
+  "should": {"u": "2030-01-01", 
    "n": "medium",
    "t": "Should y ought to: consejo",
    "r": "you should rest"
