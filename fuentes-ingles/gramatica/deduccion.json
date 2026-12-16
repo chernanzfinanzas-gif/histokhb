@@ -1,0 +1,220 @@
+{
+ "id": "deduccion",
+ "nivel": "B2",
+ "titulo": "Modales de deducción en presente",
+ "sub": "It must be… · It can't be… · It might be…",
+ "intro": "Cuando sacamos una conclusión a partir de pistas, el inglés usa modales: <b>must</b> (seguro que sí), <b>can't</b> (seguro que no) y <b>might / may / could</b> (es posible). Ojo: para la deducción negativa no se usa <i>mustn't</i>, sino <i>can't</i>. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "La escala de seguridad",
+   "html": "<div class=\"tabla\"><table><tr><th>Seguridad</th><th>Modal</th><th>Ejemplo</th></tr><tr><td>casi seguro que sí</td><td>must</td><td><i>She must be his sister. They look identical.</i></td></tr><tr><td>posible</td><td>might / may / could</td><td><i>It might be a letter.</i></td></tr><tr><td>casi seguro que no</td><td>can't / couldn't</td><td><i>It can't be a shopping list; it's too long.</i></td></tr></table></div>"
+  },
+  {
+   "h": "Must y can't",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">The lights are on. They <b class=\"v\">must be</b> at home.</span></li><li><span class=\"en\">He <b class=\"v\">can</b>'t <b class=\"v\">be</b> hungry. He's just eaten.</span></li></ul><div class=\"nota\">No: <s>He mustn't be hungry</s>. <i>Mustn't</i> es prohibición, no deducción.</div>"
+  },
+  {
+   "h": "Con -ing: lo que está pasando",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">She <b class=\"v\">must be working</b>. She isn't answering.</span></li><li><span class=\"en\">They <b class=\"v\">can</b>'t <b class=\"v\">be sleeping</b>. I can hear music.</span></li></ul>"
+  },
+  {
+   "h": "Pistas que justifican la deducción",
+   "html": "<p>En textos de historia o arqueología se combinan con la evidencia:</p><ul class=\"ej\" data-voz><li><span class=\"en\">Judging by the handwriting, this part <b class=\"v\">must be</b> hers.</span></li><li><span class=\"en\">Given the date, it <b class=\"v\">could be</b> one of the oldest examples.</span></li></ul>"
+  }
+ ],
+ "cuidado": [
+  [
+   "He mustn't be at home. (deducción)",
+   "He can't be at home.",
+   "Deducción negativa: <i>can't</i>."
+  ],
+  [
+   "She must to be tired.",
+   "She must be tired.",
+   "Sin <i>to</i>."
+  ],
+  [
+   "It can be him. (posible ahora)",
+   "It could / might be him.",
+   "Posibilidad concreta: <i>might, could</i>."
+  ],
+  [
+   "They must working.",
+   "They must be working.",
+   "<i>must be</i> + -ing."
+  ],
+  [
+   "It might is true.",
+   "It might be true.",
+   "<i>might be</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Elige la opción correcta.",
+   "tipo": "elige",
+   "it": [
+    [
+     "Her car isn't here. She ___ be out.",
+     [
+      "must",
+      "can't",
+      "mustn't"
+     ],
+     0
+    ],
+    [
+     "That ___ be Juan. He's in Brazil this week.",
+     [
+      "can't",
+      "must",
+      "mustn't"
+     ],
+     0
+    ],
+    [
+     "I'm not sure who it is. It ___ be the postman.",
+     [
+      "might",
+      "must",
+      "can't"
+     ],
+     0
+    ],
+    [
+     "He's yawning. He ___ be very tired.",
+     [
+      "must",
+      "can't",
+      "might not"
+     ],
+     0
+    ],
+    [
+     "They ___ be playing. I can't hear anything.",
+     [
+      "can't",
+      "must",
+      "mustn't"
+     ],
+     0
+    ],
+    [
+     "This ring ___ be very old. Look at the style.",
+     [
+      "must",
+      "can't",
+      "mustn't"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe lo que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "She speaks perfect Italian. She ___ be Italian. (seguro)",
+     [
+      "must"
+     ]
+    ],
+    [
+     "He ___ be the boss. He's too young. (imposible)",
+     [
+      "can't",
+      "cannot"
+     ]
+    ],
+    [
+     "I don't know where Ana is. She ___ be in the library. (posible)",
+     [
+      "might",
+      "may",
+      "could"
+     ]
+    ],
+    [
+     "The phone is busy. They ___ be talking. (seguro)",
+     [
+      "must"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "You've been travelling all day. You must be exhausted.",
+     0,
+     "Correcta."
+    ],
+    [
+     "He mustn't be rich. He lives in a tiny flat.",
+     1,
+     "He can't be rich."
+    ],
+    [
+     "It might be a mistake.",
+     0,
+     "Correcta."
+    ],
+    [
+     "She must to know the answer.",
+     1,
+     "She must know the answer."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: describe a 3 personas que ves en una foto o por la ventana y haz deducciones sobre ellas (They must be…, She can't be…, He might be…). Escribe 8 frases. Léelo en voz alta.",
+  "ejemplo": "The woman with the suitcase must be a tourist. She's looking at a map, so she can't know the city well. The man next to her might be her husband, but he could also be a guide..."
+ },
+ "historia": {
+  "titulo": "It must be her own handwriting",
+  "epoca": "Edad Antigua",
+  "ficha": "ant5-0",
+  "texto": [
+   "Vindolanda, a Roman fort near Hadrian's Wall, in the north of England. In 1973 the archaeologist Robin Birley is digging in waterlogged layers when he finds thin pieces of wood, no thicker than a postcard. At first they look like rubbish. But under a magnifying glass, faint lines of ink appear. They can't be just pieces of wood: they must be letters.",
+   "More than a thousand of these tablets have been found since then. Most are lists, reports and letters written by soldiers and officers around the year 100. One of them is special. It is an invitation from a woman called Claudia Severa to her friend Sulpicia Lepidina, the wife of the fort's commander, asking her to come to her birthday party on the eleventh of September.",
+   "Most of the letter is written in a neat, professional hand. It must be the work of a scribe. But the last lines are different: the writing is clumsy and uneven, and they are written in the first person. «I shall expect you, sister. Farewell, sister, my dearest soul.» Experts agree that these lines must be Claudia's own handwriting.",
+   "If they are right, and they almost certainly are, this is one of the oldest known examples of Latin written by a woman's own hand. It can't have been easy to keep friendships alive across the cold frontier of the empire, and this little piece of wood shows how much they mattered."
+  ],
+  "preguntas": [
+   [
+    "What did the tablets look like at first?",
+    [
+     "Rubbish",
+     "Gold coins",
+     "Stones"
+    ],
+    0
+   ],
+   [
+    "What is the special tablet?",
+    [
+     "A birthday invitation from Claudia Severa",
+     "A military report",
+     "A shopping list"
+    ],
+    0
+   ],
+   [
+    "Why do experts think the last lines are Claudia's?",
+    [
+     "The writing is different and in the first person",
+     "They are in Greek",
+     "They are signed by the commander"
+    ],
+    0
+   ]
+  ]
+ }
+}

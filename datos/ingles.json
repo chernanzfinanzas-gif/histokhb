@@ -6790,24 +6790,24 @@
    "t": "Wish e if only",
    "r": "I wish I had known"
   },
-  "modales-pasado": {
+  "modales-pasado": {"u": "2030-01-01", 
    "n": "hard",
    "t": "Must have, could have, should have",
    "r": "must have known, could have died",
    "ex": "Para opinar sobre el pasado: <b>must have + participio</b>, casi seguro que sí (<i>they must have used torches</i>); <b>could have</b> / <b>might have</b>, es posible (<i>it could have been a ritual</i>); <b>can't have</b>, imposible (<i>it can't have been easy</i>); <b>should have</b>, debería haber (<i>they should have believed him</i>)."
   },
-  "deduccion": {
+  "deduccion": {"u": "2030-01-01", 
    "n": "hard",
    "t": "Modales de deducción en presente",
    "r": "it can't be true, it must be"
   },
-  "pasiva-compleja": {
+  "pasiva-compleja": {"u": "2030-01-01", 
    "n": "hard",
    "t": "La pasiva de opinión: it is said that…",
    "r": "is thought to have…, was believed to…",
    "ex": "Para contar lo que se dice o se cree sin decir quién: <b>it is said that…</b>, <b>it is believed that…</b> (se dice que, se cree que). Otra forma más elegante: <b>he is said to be…</b>, <b>they are thought to have lived…</b> En pasado: <i>it was thought that…</i>. Muy útil en historia, cuando las fuentes no son seguras."
   },
-  "causativa": {
+  "causativa": {"u": "2030-01-01", 
    "n": "hard",
    "t": "La causativa: have something done",
    "r": "he had the children vaccinated"

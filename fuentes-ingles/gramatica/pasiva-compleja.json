@@ -1,0 +1,242 @@
+{
+ "id": "pasiva-compleja",
+ "nivel": "B2",
+ "titulo": "La pasiva de opinión: it is said that…",
+ "sub": "It is said that… · He is believed to be… · They are thought to have…",
+ "intro": "Para contar lo que la gente dice, cree o piensa sin decir quién, el inglés formal usa dos estructuras: <b>It is said that…</b> y <b>He is said to…</b>. Son típicas de la prensa y la divulgación histórica, porque permiten informar con prudencia. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "It + pasiva + that",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">It is said that</b> the cave was used for rituals.</span></li><li><span class=\"en\"><b class=\"v\">It is believed that</b> they lived here for centuries.</span></li><li><span class=\"en\"><b class=\"v\">It was thought that</b> the bones were from bears.</span></li></ul><p>Verbos: <i>say, believe, think, know, report, consider, estimate, claim, expect</i>.</p>"
+  },
+  {
+   "h": "Sujeto + pasiva + to + infinitivo",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">The bones <b class=\"v\">are believed to be</b> 400,000 years old.</span></li><li><span class=\"en\">He <b class=\"v\">is said to live</b> in the mountains.</span></li></ul>"
+  },
+  {
+   "h": "Con infinitivo perfecto: el pasado",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">They <b class=\"v\">are thought to have buried</b> their dead here.</span></li><li><span class=\"en\">The fire <b class=\"v\">is believed to have started</b> in the kitchen.</span></li></ul><p>Si lo que se cree ocurrió <b>antes</b> que el momento en que se cree, <b>to have + participio</b>.</p>"
+  },
+  {
+   "h": "Comparación",
+   "html": "<div class=\"tabla\"><table><tr><th>Activa</th><th>It… that</th><th>Sujeto + to</th></tr><tr><td>People say he is rich.</td><td>It is said that he is rich.</td><td>He is said to be rich.</td></tr><tr><td>Experts think they died in a flood.</td><td>It is thought that they died in a flood.</td><td>They are thought to have died in a flood.</td></tr></table></div>"
+  }
+ ],
+ "cuidado": [
+  [
+   "It is said he to be rich.",
+   "It is said that he is rich. / He is said to be rich.",
+   "No mezcles las dos."
+  ],
+  [
+   "They are believed that they lived here.",
+   "They are believed to have lived here.",
+   "Sujeto + to."
+  ],
+  [
+   "He is thought to be died in 1600.",
+   "He is thought to have died in 1600.",
+   "Pasado: <i>to have died</i>."
+  ],
+  [
+   "Is said that…",
+   "It is said that…",
+   "Falta <i>it</i>."
+  ],
+  [
+   "The painting is believed be a fake.",
+   "The painting is believed to be a fake.",
+   "Falta <i>to</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Elige la opción correcta.",
+   "tipo": "elige",
+   "it": [
+    [
+     "___ that the castle is haunted.",
+     [
+      "It is said",
+      "It says",
+      "Is said"
+     ],
+     0
+    ],
+    [
+     "The king is believed ___ here.",
+     [
+      "to have been buried",
+      "to be buried yesterday",
+      "that he was buried"
+     ],
+     0
+    ],
+    [
+     "The minister is expected ___ tomorrow.",
+     [
+      "to resign",
+      "resigning",
+      "that he resigns"
+     ],
+     0
+    ],
+    [
+     "She is said ___ ten languages.",
+     [
+      "to speak",
+      "speaking",
+      "that she speaks"
+     ],
+     0
+    ],
+    [
+     "The fire is thought ___ at night.",
+     [
+      "to have started",
+      "to start",
+      "started"
+     ],
+     0
+    ],
+    [
+     "___ that the bones are 400,000 years old.",
+     [
+      "It is estimated",
+      "They are estimated",
+      "It estimates"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe lo que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "People say he is a genius. → He is said ___ a genius.",
+     [
+      "to be"
+     ]
+    ],
+    [
+     "People think they left in 1500. → They are thought to ___ left in 1500.",
+     [
+      "have"
+     ]
+    ],
+    [
+     "Experts believe the tomb is empty. → ___ is believed that the tomb is empty.",
+     [
+      "It"
+     ]
+    ],
+    [
+     "Reports say ten people were injured. → Ten people are reported to ___ been injured.",
+     [
+      "have"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "The ship is said to have sunk near here.",
+     0,
+     "Correcta."
+    ],
+    [
+     "It is believed him to be guilty.",
+     1,
+     "He is believed to be guilty. / It is believed that he is guilty."
+    ],
+    [
+     "The house is thought to be over 500 years old.",
+     0,
+     "Correcta."
+    ],
+    [
+     "They are said that they are rich.",
+     1,
+     "They are said to be rich."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases sobre leyendas o misterios de tu ciudad o de la historia usando It is said that…, X is believed to…, X is thought to have… Léelo en voz alta.",
+  "ejemplo": "It is said that a tunnel connects the castle with the cathedral. The treasure of the last king is believed to be hidden under the river. The old monastery is thought to have been built by the Templars..."
+ },
+ "historia": {
+  "epoca": "Prehistoria",
+  "ficha": "des-atapuerca",
+  "titulo": "Atapuerca: The Trench That Changed History",
+  "lam": "img/laminas/des-atapuerca.webp",
+  "texto": [
+   "The trench that runs through the Sierra de Atapuerca was never meant for science: it was dug around 1900 for a mining railway that soon went bankrupt.",
+   "Yet by slicing through the hill, the workers exposed caves packed with sediment, as if a book had been split down the middle.",
+   "Systematic excavation began in 1978 under Emiliano Aguirre, a palaeontologist with experience in East Africa, and a handful of students with almost no funding.",
+   "The Pit of the Bones had been looted by amateurs searching for bear teeth, so the disturbed sediment had to be hauled out by hand through narrow passages.",
+   "Since then, every bucket of earth has been washed and sieved, because tiny rodent teeth are known to be excellent clocks for dating each layer.",
+   "In 1994 human remains turned up in a layer of the Gran Dolina lying below the last reversal of the Earth's magnetic field.",
+   "That made them more than 780,000 years old, at a time when Europe was widely believed to have been settled only half a million years ago.",
+   "The fossils were assigned to a new species, Homo antecessor, which is thought to have been one of the earliest Europeans.",
+   "In 2022 an even older face emerged from the Sima del Elefante; nicknamed Pink, it is estimated to be between 1.1 and 1.4 million years old.",
+   "Its discoverers cautiously attributed it to Homo affinis erectus, a reminder that the story of the first Europeans is still being rewritten.",
+   "Above all, Atapuerca has trained generations of researchers, and many of Spain's palaeoanthropologists are said to have learned their trade in that trench."
+  ],
+  "audio": "audio/en-atapuerca-hard.mp3",
+  "s": 97,
+  "t": [
+   0.0,
+   10.7,
+   18.83,
+   30.91,
+   39.76,
+   48.31,
+   56.58,
+   65.13,
+   71.8,
+   82.04,
+   89.73
+  ],
+  "voz": "Achird",
+  "acento": "British",
+  "preguntas": [
+   [
+    "Why did the sediment in the Pit of the Bones have to be removed by hand?",
+    [
+     "Amateurs had disturbed it looking for bear teeth",
+     "The trench was flooded",
+     "Machines were not allowed in the hills"
+    ],
+    0
+   ],
+   [
+    "What helps scientists to date each layer?",
+    [
+     "Tiny rodent teeth",
+     "Pieces of the railway",
+     "Old coins"
+    ],
+    0
+   ],
+   [
+    "How old is Pink estimated to be?",
+    [
+     "Between 1.1 and 1.4 million years",
+     "About 780,000 years",
+     "About 400,000 years"
+    ],
+    0
+   ]
+  ]
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "id": "causativa",
+ "nivel": "B2",
+ "titulo": "La causativa: have something done",
+ "sub": "I had my hair cut · She got her car repaired · He had a statue made",
+ "intro": "La causativa sirve para decir que otra persona hace algo <b>por nosotros</b>, normalmente porque lo pagamos o lo ordenamos: <i>I <b>had my hair cut</b></i> (me corté el pelo… en la peluquería). En castellano lo decimos igual que si lo hiciéramos nosotros; en inglés hay que marcarlo. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Have + objeto + participio",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">had my car repaired</b> last week.</span></li><li><span class=\"en\">We're <b class=\"v\">having the kitchen painted</b>.</span></li><li><span class=\"en\">The emperor <b class=\"v\">had a giant statue made</b>.</span></li></ul><div class=\"nota\">Compara: <i>I repaired my car</i> (lo hice yo) / <i>I had my car repaired</i> (me lo arreglaron).</div>"
+  },
+  {
+   "h": "Get en lugar de have",
+   "html": "<p>En la lengua hablada, <b>get</b> es igual de frecuente:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I need to <b class=\"v\">get my eyes tested</b>.</span></li><li><span class=\"en\">She <b class=\"v\">got her phone fixed</b>.</span></li></ul>"
+  },
+  {
+   "h": "Para cosas malas que nos pasan",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">He <b class=\"v\">had his wallet stolen</b> on the bus.</span></li><li><span class=\"en\">They <b class=\"v\">had their house flooded</b>.</span></li></ul><p>Aquí no lo pedimos nosotros: nos ocurrió.</p>"
+  },
+  {
+   "h": "Have / get someone to do",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">had the mechanic check</b> the brakes.</span></li><li><span class=\"en\">She <b class=\"v\">got her brother to help</b> her.</span></li></ul><p>Con la persona: <i>have</i> + persona + verbo sin <i>to</i>; <i>get</i> + persona + <i>to</i> + verbo.</p>"
+  }
+ ],
+ "cuidado": [
+  [
+   "I cut my hair yesterday. (en la peluquería)",
+   "I had my hair cut yesterday.",
+   "Causativa."
+  ],
+  [
+   "I had repaired my car.",
+   "I had my car repaired.",
+   "Objeto antes del participio."
+  ],
+  [
+   "She got fixed her bike.",
+   "She got her bike fixed.",
+   "Objeto en medio."
+  ],
+  [
+   "I had the mechanic to check it.",
+   "I had the mechanic check it.",
+   "<i>have</i> + persona + verbo."
+  ],
+  [
+   "I got my brother help me.",
+   "I got my brother to help me.",
+   "<i>get</i> + persona + <i>to</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Elige la opción correcta.",
+   "tipo": "elige",
+   "it": [
+    [
+     "I'm going to ___ tomorrow.",
+     [
+      "have my hair cut",
+      "cut my hair by someone",
+      "have cut my hair"
+     ],
+     0
+    ],
+    [
+     "We ___ the windows cleaned every month.",
+     [
+      "have",
+      "make",
+      "do"
+     ],
+     0
+    ],
+    [
+     "She ___ her bag stolen at the station.",
+     [
+      "had",
+      "made",
+      "did"
+     ],
+     0
+    ],
+    [
+     "I need to get my passport ___.",
+     [
+      "renewed",
+      "renew",
+      "renewing"
+     ],
+     0
+    ],
+    [
+     "He got his son ___ the car.",
+     [
+      "to wash",
+      "wash",
+      "washed"
+     ],
+     0
+    ],
+    [
+     "They had the architect ___ the plans.",
+     [
+      "change",
+      "to change",
+      "changed"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe lo que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "Someone painted our house for us. → We ___ our house painted.",
+     [
+      "had",
+      "got"
+     ]
+    ],
+    [
+     "A technician will fix my laptop. → I'm going to have my laptop ___.",
+     [
+      "fixed",
+      "repaired"
+     ]
+    ],
+    [
+     "Someone stole his car. → He had his car ___.",
+     [
+      "stolen"
+     ]
+    ],
+    [
+     "I asked my sister to cook. → I got my sister ___ cook.",
+     [
+      "to"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "I'm having my teeth checked tomorrow.",
+     0,
+     "Correcta."
+    ],
+    [
+     "She had cleaned her flat by a company.",
+     1,
+     "She had her flat cleaned by a company."
+    ],
+    [
+     "We got the roof repaired after the storm.",
+     0,
+     "Correcta."
+    ],
+    [
+     "I had my brother to help me.",
+     1,
+     "I had my brother help me. / I got my brother to help me."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases sobre cosas que te hacen otros (has had something done) en tu vida diaria o que tienes que hacer pronto: el pelo, el coche, la casa, la vista, una reparación. Usa have / get something done y una frase con have / get someone to do. Léelo en voz alta.",
+  "ejemplo": "I have my hair cut every month in a small barber's near my house. Last week I had my car serviced. We're going to have the bathroom painted in spring. I need to get my eyes tested..."
+ },
+ "historia": {
+  "titulo": "An emperor who had a giant made",
+  "epoca": "Edad Media",
+  "ficha": "med2-6",
+  "texto": [
+   "Nara, Japan, spring 752. Thousands of monks and guests from all over Asia gather in front of a new wooden hall. Inside sits the largest bronze statue of the Buddha ever made in Japan, about fifteen metres tall. Today it will be brought to life in a ceremony called «the opening of the eyes».",
+   "Years earlier, in 743, Emperor Shōmu had decided to have the statue made. Japan was suffering from epidemics, bad harvests and rebellions, and he hoped the Buddha would protect the country. He had copper collected from mines all over Japan and had the statue cast in sections, one ring of bronze on top of another, a work that took several years.",
+   "The emperor also had the statue covered with gold, and he had a huge hall built to protect it. Thousands of workers took part, and it is said that the project almost ruined the treasury. The emperor even asked ordinary people to contribute, so that everyone would feel part of the work.",
+   "By then Shōmu had given up the throne, but he attended the ceremony. The court had an Indian monk, Bodhisena, paint the pupils of the Buddha's eyes with a large brush. Long cords were tied to the brush so that hundreds of guests could hold them and share the moment. The hall has been destroyed and rebuilt several times, but the Great Buddha of the Tōdai-ji temple is still there today."
+  ],
+  "preguntas": [
+   [
+    "Why did Emperor Shōmu want the statue?",
+    [
+     "He hoped the Buddha would protect the country",
+     "He wanted to sell it",
+     "To celebrate a victory"
+    ],
+    0
+   ],
+   [
+    "How was the statue made?",
+    [
+     "It was cast in sections of bronze",
+     "It was carved from one stone",
+     "It was made of wood"
+    ],
+    0
+   ],
+   [
+    "Who painted the eyes in the ceremony?",
+    [
+     "An Indian monk, Bodhisena",
+     "The emperor himself",
+     "A child"
+    ],
+    0
+   ]
+  ]
+ }
+}
