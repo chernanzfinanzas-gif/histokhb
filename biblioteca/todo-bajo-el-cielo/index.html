@@ -294,7 +294,7 @@ document.addEventListener('pointerdown',e=>{const w=W();if(w&&!w.classList.conta
  function dormido(){if(!D.ck||!P.c(D.ck.cap)){D.est='';guarda();return}ir(D.ck.cap,D.ck.pos);D.est='';guarda();oculta()}
  // Sin gesto en 15 minutos: no se decide solo; se pregunta al volver
  function pregunta(){const alt=puntoSeguir();clearInterval(cuenta);modo='pregunta';
-  el('dormT').textContent='¿Te dormiste escuchando?';el('dormS').textContent='Empezaste en el '+donde(D.ck)+'. Lo último que sonó llega hasta el '+donde(alt)+'.';
+  el('dormT').textContent='¿Te dormiste escuchando?';el('dormS').textContent='Empezaste en el '+donde(D.ck)+'. Lo último que sonó fue '+(D.est==='espera'?'el final del '+nom(P.c()):'el '+donde(alt))+'.';
   boton2('Volver a donde empecé',()=>{dormido()},'Seguir donde lo dejé',()=>{ir(alt.cap,alt.pos);marca(alt.cap,alt.pos);D.est='';guarda();oculta()});el('dorm').hidden=false}
  // Tras ▶ en la pantalla bloqueada: se volvió al inicio de la noche; al abrir, se ofrece deshacerlo
  function deshacer(){const x=D.deshacer;if(!x||Date.now()-x.t>30*60000){if(x){delete D.deshacer;guarda()}return}modo='deshacer';
