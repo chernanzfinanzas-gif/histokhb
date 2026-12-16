@@ -1,0 +1,218 @@
+{
+ "id": "inversion",
+ "nivel": "C1",
+ "titulo": "La inversión para dar énfasis",
+ "sub": "Never before had… · Not until… did · Only then did… · Hardly had…",
+ "intro": "En un registro formal o literario, algunas expresiones negativas o restrictivas se ponen al principio de la frase y el verbo se <b>invierte</b>, como en una pregunta: <i>Never <b>had</b> anyone <b>found</b> such an old skull.</i> El efecto es dramático y enfático, muy típico de la divulgación histórica y los discursos. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "La estructura",
+   "html": "<p>Expresión negativa + auxiliar + sujeto + verbo:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Never before had</b> scientists <b class=\"v\">seen</b> such an old skull.</span></li><li><span class=\"en\"><b class=\"v\">Rarely does</b> a discovery <b class=\"v\">change</b> a whole field.</span></li><li><span class=\"en\"><b class=\"v\">Not only did</b> they <b class=\"v\">find</b> a skull, but they also found teeth.</span></li></ul><p>Si no hay auxiliar, se usa <i>do / does / did</i>, como en las preguntas.</p>"
+  },
+  {
+   "h": "Expresiones que provocan inversión",
+   "html": "<div class=\"tabla\"><table><tr><th>Expresión</th><th>Ejemplo</th></tr><tr><td>Never (before)</td><td><i>Never had I seen anything like it.</i></td></tr><tr><td>Rarely / Seldom</td><td><i>Seldom do we get such a chance.</i></td></tr><tr><td>Not only… but also</td><td><i>Not only is it old, but it is also complete.</i></td></tr><tr><td>Not until…</td><td><i>Not until 2002 was the find announced.</i></td></tr><tr><td>Only then / Only when / Only after</td><td><i>Only then did they understand.</i></td></tr><tr><td>Hardly / No sooner… than</td><td><i>No sooner had they arrived than the storm began.</i></td></tr><tr><td>Under no circumstances</td><td><i>Under no circumstances should you touch it.</i></td></tr><tr><td>Little</td><td><i>Little did he know what he had found.</i></td></tr></table></div>"
+  },
+  {
+   "h": "Inversión condicional",
+   "html": "<p>En inglés formal se puede quitar <i>if</i> e invertir:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Had they</b> dug a metre further, they would have missed it. = If they had dug…</span></li><li><span class=\"en\"><b class=\"v\">Should</b> you need help, call me. = If you need…</span></li><li><span class=\"en\"><b class=\"v\">Were</b> it not for the sand, the bones would have disappeared.</span></li></ul>"
+  },
+  {
+   "h": "Cuándo no usarla",
+   "html": "<p>En la conversación normal suena exagerada. Úsala al escribir, al dar una charla o para dar dramatismo. <i>Never had I…</i> en un correo a un amigo suena teatral; <i>I'd never…</i> es lo natural.</p>"
+  }
+ ],
+ "cuidado": [
+  [
+   "Never before scientists had seen it.",
+   "Never before had scientists seen it.",
+   "Invierte: <i>had scientists</i>."
+  ],
+  [
+   "Not until 2002 the find was announced.",
+   "Not until 2002 was the find announced.",
+   "Invierte: <i>was the find</i>."
+  ],
+  [
+   "Only then they understood.",
+   "Only then did they understand.",
+   "Sin auxiliar: <i>did</i>."
+  ],
+  [
+   "Little he knew…",
+   "Little did he know…",
+   "<i>Little did</i> + sujeto."
+  ],
+  [
+   "No sooner had they arrived when it rained.",
+   "No sooner had they arrived than it rained.",
+   "<i>No sooner… than</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Inversión correcta.",
+   "tipo": "elige",
+   "it": [
+    [
+     "Never ___ such a beautiful place.",
+     [
+      "have I seen",
+      "I have seen",
+      "I saw"
+     ],
+     0
+    ],
+    [
+     "Not only ___ late, but he also forgot the tickets.",
+     [
+      "was he",
+      "he was",
+      "he is"
+     ],
+     0
+    ],
+    [
+     "Only after the meeting ___ the truth.",
+     [
+      "did we learn",
+      "we learned",
+      "learned we"
+     ],
+     0
+    ],
+    [
+     "Hardly ___ sat down when the phone rang.",
+     [
+      "had I",
+      "I had",
+      "have I"
+     ],
+     0
+    ],
+    [
+     "___ you have any questions, please call us.",
+     [
+      "Should",
+      "Would",
+      "If should"
+     ],
+     0
+    ],
+    [
+     "Little ___ that she would become famous.",
+     [
+      "did she know",
+      "she knew",
+      "knew she"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe el auxiliar que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "Rarely ___ we go out on weekdays.",
+     [
+      "do"
+     ]
+    ],
+    [
+     "Not until the end ___ they realise their mistake.",
+     [
+      "did"
+     ]
+    ],
+    [
+     "Under no circumstances ___ you open this door.",
+     [
+      "should",
+      "must"
+     ]
+    ],
+    [
+     "___ I known, I would have helped. (Si lo hubiera sabido)",
+     [
+      "Had"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "Seldom have I heard such nonsense.",
+     0,
+     "Correcta."
+    ],
+    [
+     "Not only she sings, but she also dances.",
+     1,
+     "Not only does she sing, but she also dances."
+    ],
+    [
+     "Were it not for your help, we would have failed.",
+     0,
+     "Correcta."
+    ],
+    [
+     "Only when he left we noticed the problem.",
+     1,
+     "Only when he left did we notice the problem."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: escribe un pequeño discurso de 8 frases (para una boda, una jubilación o un premio) usando al menos cinco inversiones: Never have I…, Not only… but also, Rarely…, Only then did…, Little did we know… Léelo en voz alta con tono solemne.",
+  "ejemplo": "Never have I been so proud to stand here. Not only is Elena the best colleague I have ever had, but she is also a true friend. Little did we know, twenty years ago, that..."
+ },
+ "historia": {
+  "titulo": "Never before had anyone found so old a face",
+  "epoca": "Prehistoria",
+  "ficha": "paleolitico-0",
+  "texto": [
+   "The Djurab Desert, northern Chad, 19 July 2001. The wind has moved the dunes and uncovered an old surface of sandstone. A young Chadian student, Ahounta Djimdoumalbaye, member of a French-Chadian team led by the palaeontologist Michel Brunet, sees a dark, rounded shape on the ground. It is a cranium, crushed and deformed, but almost complete.",
+   "Not until the fossil had been carefully studied did the team realise its importance. The animals found with it suggested an age of about seven million years. Never before had anyone found a possible member of the human lineage so old, and so far from the East African sites where most early fossils had been discovered.",
+   "The skull was given the scientific name Sahelanthropus tchadensis, and the nickname Toumaï, which in a local language means «hope of life», a name given to children born just before the dry season. Only in July 2002, after a year of analysis, was the discovery announced to the world.",
+   "Not everyone agreed with Brunet's interpretation. Some researchers argued that Toumaï was closer to an ape than to a human ancestor, and only later did a thigh bone from the site enter the debate on whether he walked upright. Rarely has a single fossil provoked such a long scientific controversy, and the discussion continues today."
+  ],
+  "preguntas": [
+   [
+    "Who found the skull?",
+    [
+     "Ahounta Djimdoumalbaye",
+     "Michel Brunet",
+     "A tourist"
+    ],
+    0
+   ],
+   [
+    "How old was the fossil thought to be?",
+    [
+     "About seven million years",
+     "About seven thousand years",
+     "About seventy million years"
+    ],
+    0
+   ],
+   [
+    "What does Toumaï mean?",
+    [
+     "Hope of life",
+     "Old man",
+     "Desert stone"
+    ],
+    0
+   ]
+  ]
+ }
+}

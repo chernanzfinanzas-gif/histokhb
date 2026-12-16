@@ -1,0 +1,218 @@
+{
+ "id": "elipsis",
+ "nivel": "C1",
+ "titulo": "Elipsis y sustitución",
+ "sub": "so do I · I hope so · one / ones · do so · not to",
+ "intro": "En inglés, como en castellano, se evita repetir lo que ya se ha dicho. Para eso se <b>omite</b> parte de la frase (elipsis) o se <b>sustituye</b> por palabras cortas: <i>one, ones, so, do, not</i>. Dominarlo hace que tu inglés suene mucho más natural. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Auxiliares en lugar del verbo",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">Some walked on two legs; others <b class=\"v\">didn</b>'t.</span></li><li><span class=\"en\">She can swim, but I <b class=\"v\">can</b>'t.</span></li><li><span class=\"en\">— Have you finished? — Yes, I <b class=\"v\">have</b>.</span></li></ul><p>Y para decir «yo también / yo tampoco»: <i>So do I. / Neither do I.</i> (con inversión).</p>"
+  },
+  {
+   "h": "One / ones en lugar de un nombre",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">This footprint is smaller than the other <b class=\"v\">one</b>.</span></li><li><span class=\"en\">The deep prints are clearer than the shallow <b class=\"v\">ones</b>.</span></li></ul><p>Se usa con contables; con incontables, nada: <i>I prefer white wine to red.</i></p>"
+  },
+  {
+   "h": "So y not en lugar de una frase",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">— Is it an adult? — I think <b class=\"v\">so</b>.</span></li><li><span class=\"en\">— Will it rain? — I hope <b class=\"v\">not</b>.</span></li><li><span class=\"en\">If <b class=\"v\">so</b>, … / If <b class=\"v\">not</b>, …</span></li></ul><p>Con <i>think, hope, expect, suppose, believe, be afraid</i>. Ojo: <i>I don't think so</i> es más natural que <i>I think not</i>.</p>"
+  },
+  {
+   "h": "Do so, to y omisiones",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">They were asked to leave the site, and they <b class=\"v\">did so</b> reluctantly.</span></li><li><span class=\"en\">I didn't want to go, but I had <b class=\"v\">to</b>.</span></li><li><span class=\"en\">You can come if you <b class=\"v\">want to</b>.</span></li></ul><div class=\"nota\">Tras <i>want, need, have, try, would like</i>, basta con <b>to</b>: <i>I'd love to</i>, no <s>I'd love to it</s>.</div>"
+  }
+ ],
+ "cuidado": [
+  [
+   "— Is it right? — I think it.",
+   "— Is it right? — I think so.",
+   "Sustituye la frase: <i>so</i>."
+  ],
+  [
+   "I like the red shoes more than the blue.",
+   "I like the red shoes more than the blue ones.",
+   "Contable: <i>ones</i>."
+  ],
+  [
+   "— I'm tired. — So I am.",
+   "— I'm tired. — So am I.",
+   "Inversión: <i>So am I</i>."
+  ],
+  [
+   "I'd like to go but I can't to.",
+   "I'd like to go but I can't.",
+   "Tras modal, sin <i>to</i>."
+  ],
+  [
+   "— Will it rain? — I don't hope.",
+   "— Will it rain? — I hope not.",
+   "<i>I hope not</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Evita repetir.",
+   "tipo": "elige",
+   "it": [
+    [
+     "— I love jazz. — So ___ I.",
+     [
+      "do",
+      "am",
+      "have"
+     ],
+     0
+    ],
+    [
+     "— Is the museum open today? — I think ___.",
+     [
+      "so",
+      "it",
+      "that"
+     ],
+     0
+    ],
+    [
+     "These boots are nicer than the black ___.",
+     [
+      "ones",
+      "one",
+      "others"
+     ],
+     0
+    ],
+    [
+     "— Will we be late? — I hope ___.",
+     [
+      "not",
+      "no",
+      "don't"
+     ],
+     0
+    ],
+    [
+     "I didn't want to tell her, but I had ___.",
+     [
+      "to",
+      "it",
+      "so"
+     ],
+     0
+    ],
+    [
+     "Some children were excited; others ___.",
+     [
+      "weren't",
+      "not",
+      "didn't excited"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe la palabra que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "— I can't swim. — Neither ___ I.",
+     [
+      "can"
+     ]
+    ],
+    [
+     "— Is she coming? — I'm afraid ___.",
+     [
+      "not",
+      "so"
+     ]
+    ],
+    [
+     "I'll help you if you want me ___.",
+     [
+      "to"
+     ]
+    ],
+    [
+     "My phone is older than yours, but this ___ works better.",
+     [
+      "one"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "— Are you coming? — I suppose so.",
+     0,
+     "Correcta."
+    ],
+    [
+     "— I don't like coffee. — Neither I do.",
+     1,
+     "Neither do I."
+    ],
+    [
+     "She asked me to sign it, and I did so.",
+     0,
+     "Correcta."
+    ],
+    [
+     "Which dress do you prefer, the red or the green one?",
+     0,
+     "Correcta."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: escribe un diálogo de 10 líneas con un amigo planeando un viaje, usando So do I, Neither can I, I think so, I hope not, one / ones y to (I'd love to). Léelo en voz alta con otra voz.",
+  "ejemplo": "— I really want to visit Scotland. — So do I! — Do you think it'll rain? — I'm afraid so. — Which hotel do you prefer, the old one or the modern one? — The old one. — Can you drive on the left? — I'd love to, but I can't..."
+ },
+ "historia": {
+  "titulo": "Footprints in the ash",
+  "epoca": "Prehistoria",
+  "ficha": "paleolitico-1",
+  "texto": [
+   "Laetoli, northern Tanzania, about 3.66 million years ago. The Sadiman volcano has covered the plain with a layer of fine ash. A light rain falls and turns it into something like wet cement. Animals cross it: elephants, antelopes, hares, birds. So do some creatures that walk on two legs.",
+   "In 1976, members of Mary Leakey's team were joking and throwing dry elephant dung at each other when one of them fell and noticed animal prints in the hardened ash. Two years later the geochemist Paul Abell found some that were very different from the others: not the prints of animals, but those of upright walkers.",
+   "Most researchers attribute them to Australopithecus afarensis, the species of the famous Lucy. Did they walk like us? In many ways they did: the big toe is in line with the others, and the heel strikes the ground first, as ours does. Were they large creatures? Not really; some of the prints suggest individuals barely more than a metre tall.",
+   "Could the prints have been made by other animals walking on two legs? Some sceptics once thought so, but few do today. The trail was later covered again to protect it from erosion, and in 2015 a second set of tracks was found at the site. What the ash preserved was not a bone, but a moment: a few seconds of a walk, frozen for millions of years."
+  ],
+  "preguntas": [
+   [
+    "What turned the ash into something like wet cement?",
+    [
+     "A light rain",
+     "A river",
+     "The sun"
+    ],
+    0
+   ],
+   [
+    "How were the first animal prints noticed?",
+    [
+     "Someone fell while throwing dung",
+     "A child found them",
+     "A plane photographed them"
+    ],
+    0
+   ],
+   [
+    "Which species are the prints usually attributed to?",
+    [
+     "Australopithecus afarensis",
+     "Homo sapiens",
+     "Neanderthals"
+    ],
+    0
+   ]
+  ]
+ }
+}
