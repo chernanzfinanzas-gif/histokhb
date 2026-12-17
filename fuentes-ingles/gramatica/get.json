@@ -5,40 +5,170 @@
  "sub": "get a letter · get tired · get home · get up · get on",
  "intro": "<b>Get</b> es probablemente el verbo más usado del inglés hablado, y tiene muchos significados según lo que venga detrás: <b>recibir u obtener</b> (get a present), <b>llegar</b> (get home), <b>ponerse, volverse</b> (get tired) y forma muchos phrasal verbs (get up, get on). Pulsa ▶ para oír cada ejemplo.",
  "apartados": [
-  {"h": "Get + cosa: recibir, conseguir, comprar",
-   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">got</b> a letter from the bank.</span> <span class=\"es\">recibí</span></li><li><span class=\"en\">She <b class=\"v\">got</b> a new job.</span> <span class=\"es\">consiguió</span></li><li><span class=\"en\">Can you <b class=\"v\">get</b> some bread?</span> <span class=\"es\">comprar, traer</span></li></ul>"},
-  {"h": "Get + lugar: llegar",
-   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">What time did you <b class=\"v\">get home</b>?</span> <span class=\"es\">Sin <i>to</i> con <i>home</i>.</span></li><li><span class=\"en\">We <b class=\"v\">got to</b> Madrid at nine.</span></li><li><span class=\"en\">How do you <b class=\"v\">get to</b> work?</span></li></ul>"},
-  {"h": "Get + adjetivo: ponerse, volverse",
-   "html": "<p>Para un <b>cambio de estado</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">It's <b class=\"v\">getting dark</b>.</span> <span class=\"es\">Está oscureciendo.</span></li><li><span class=\"en\">I <b class=\"v\">got tired</b> after the walk.</span></li><li><span class=\"en\">They <b class=\"v\">got married</b> in 2010.</span> <span class=\"es\">Se casaron.</span></li><li><span class=\"en\">Don't <b class=\"v\">get angry</b>!</span></li></ul><p>Y en comparativo, para algo que cambia poco a poco: <i>It's getting colder.</i> <i>Things are getting better.</i></p>"},
-  {"h": "Phrasal verbs con get",
-   "html": "<div class=\"tabla\"><table><tr><th>Phrasal verb</th><th>Significado</th></tr><tr><td>get up</td><td>levantarse</td></tr><tr><td>get on / off (bus, train)</td><td>subir / bajar</td></tr><tr><td>get in / out (car)</td><td>entrar / salir</td></tr><tr><td>get on with (someone)</td><td>llevarse bien con</td></tr><tr><td>get back</td><td>volver</td></tr><tr><td>get over (an illness)</td><td>recuperarse de</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">get on well with</b> my neighbours.</span></li></ul>"}
+  {
+   "h": "Get + cosa: recibir, conseguir, comprar",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">got</b> a letter from the bank.</span> <span class=\"es\">recibí</span></li><li><span class=\"en\">She <b class=\"v\">got</b> a new job.</span> <span class=\"es\">consiguió</span></li><li><span class=\"en\">Can you <b class=\"v\">get</b> some bread?</span> <span class=\"es\">comprar, traer</span></li></ul>"
+  },
+  {
+   "h": "Get + lugar: llegar",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">What time did you <b class=\"v\">get home</b>?</span> <span class=\"es\">Sin <i>to</i> con <i>home</i>.</span></li><li><span class=\"en\">We <b class=\"v\">got to</b> Madrid at nine.</span></li><li><span class=\"en\">How do you <b class=\"v\">get to</b> work?</span></li></ul>"
+  },
+  {
+   "h": "Get + adjetivo: ponerse, volverse",
+   "html": "<p>Para un <b>cambio de estado</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">It's <b class=\"v\">getting dark</b>.</span> <span class=\"es\">Está oscureciendo.</span></li><li><span class=\"en\">I <b class=\"v\">got tired</b> after the walk.</span></li><li><span class=\"en\">They <b class=\"v\">got married</b> in 2010.</span> <span class=\"es\">Se casaron.</span></li><li><span class=\"en\">Don't <b class=\"v\">get angry</b>!</span></li></ul><p>Y en comparativo, para algo que cambia poco a poco: <i>It's getting colder.</i> <i>Things are getting better.</i></p>"
+  },
+  {
+   "h": "Phrasal verbs con get",
+   "html": "<div class=\"tabla\"><table><tr><th>Phrasal verb</th><th>Significado</th></tr><tr><td>get up</td><td>levantarse</td></tr><tr><td>get on / off (bus, train)</td><td>subir / bajar</td></tr><tr><td>get in / out (car)</td><td>entrar / salir</td></tr><tr><td>get on with (someone)</td><td>llevarse bien con</td></tr><tr><td>get back</td><td>volver</td></tr><tr><td>get over (an illness)</td><td>recuperarse de</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">get on well with</b> my neighbours.</span></li></ul>"
+  }
  ],
  "cuidado": [
-  ["I got to home late.", "I got home late.", "Sin <i>to</i> con <i>home</i>."],
-  ["They married with in 2010.", "They got married in 2010.", "«Se casaron»: <i>got married</i>."],
-  ["I'm getting tired of. (= me estoy cansando)", "I'm getting tired.", "Sin preposición si no hay objeto."],
-  ["We got in the bus.", "We got on the bus.", "Bus, tren: <i>get on</i>."],
-  ["It's doing dark.", "It's getting dark.", "Cambio de estado: <i>get</i>."]
+  [
+   "I got to home late.",
+   "I got home late.",
+   "Sin <i>to</i> con <i>home</i>."
+  ],
+  [
+   "They married with in 2010.",
+   "They got married in 2010.",
+   "«Se casaron»: <i>got married</i>."
+  ],
+  [
+   "I'm getting tired of. (= me estoy cansando)",
+   "I'm getting tired.",
+   "Sin preposición si no hay objeto."
+  ],
+  [
+   "We got in the bus.",
+   "We got on the bus.",
+   "Bus, tren: <i>get on</i>."
+  ],
+  [
+   "It's doing dark.",
+   "It's getting dark.",
+   "Cambio de estado: <i>get</i>."
+  ]
  ],
  "ejercicios": [
-  {"t": "1. ¿Qué significa get?", "i": "Elige la traducción.", "tipo": "elige", "it": [
-   ["What time did you get home? → get =", ["llegar", "recibir", "ponerse"], 0],
-   ["I got an email from my boss. → get =", ["recibir", "llegar", "levantarse"], 0],
-   ["It's getting cold. → get =", ["ponerse, volverse", "comprar", "llegar"], 0],
-   ["She gets on well with her sister. → get on with =", ["llevarse bien", "subir", "volver"], 0],
-   ["Get off the train at the next stop. → get off =", ["bajar", "subir", "esperar"], 0],
-   ["He got over the flu quickly. → get over =", ["recuperarse", "contagiarse", "olvidar"], 0]]},
-  {"t": "2. Completa", "i": "Escribe la palabra que falta.", "tipo": "escribe", "it": [
-   ["They got ___ in a small church. (casarse)", ["married"]],
-   ["I usually get ___ at seven. (levantarse)", ["up"]],
-   ["How do you get ___ the airport from here?", ["to"]],
-   ["It's getting ___. Let's turn on the lights. (oscuro)", ["dark"]]]},
-  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
-   ["I got home at midnight.", 0, "Correcta."],
-   ["We got to home very tired.", 1, "We got home very tired."],
-   ["My English is getting better.", 0, "Correcta."],
-   ["She got in the train.", 1, "She got on the train."]]}
+  {
+   "t": "1. ¿Qué significa get?",
+   "i": "Elige la traducción.",
+   "tipo": "elige",
+   "it": [
+    [
+     "What time did you get home? → get =",
+     [
+      "llegar",
+      "recibir",
+      "ponerse"
+     ],
+     0
+    ],
+    [
+     "I got an email from my boss. → get =",
+     [
+      "recibir",
+      "llegar",
+      "levantarse"
+     ],
+     0
+    ],
+    [
+     "It's getting cold. → get =",
+     [
+      "ponerse, volverse",
+      "comprar",
+      "llegar"
+     ],
+     0
+    ],
+    [
+     "She gets on well with her sister. → get on with =",
+     [
+      "llevarse bien",
+      "subir",
+      "volver"
+     ],
+     0
+    ],
+    [
+     "Get off the train at the next stop. → get off =",
+     [
+      "bajar",
+      "subir",
+      "esperar"
+     ],
+     0
+    ],
+    [
+     "He got over the flu quickly. → get over =",
+     [
+      "recuperarse",
+      "contagiarse",
+      "olvidar"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe la palabra que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "They got ___ in a small church. (casarse)",
+     [
+      "married"
+     ]
+    ],
+    [
+     "I usually get ___ at seven. (levantarse)",
+     [
+      "up"
+     ]
+    ],
+    [
+     "How do you get ___ the airport from here?",
+     [
+      "to"
+     ]
+    ],
+    [
+     "It's getting ___. Let's turn on the lights. (oscuro)",
+     [
+      "dark"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "I got home at midnight.",
+     0,
+     "Correcta."
+    ],
+    [
+     "We got to home very tired.",
+     1,
+     "We got home very tired."
+    ],
+    [
+     "My English is getting better.",
+     0,
+     "Correcta."
+    ],
+    [
+     "She got in the train.",
+     1,
+     "She got on the train."
+    ]
+   ]
+  }
  ],
  "historia": {
   "titulo": "The mill that never sleeps",
@@ -51,10 +181,59 @@
    "Arkwright needs more workers, so he builds houses, a shop and later a school for their families. Little by little, the village gets bigger. Arkwright gets very rich, and in 1786 the king makes him a knight. His mill is a model for factories all over Britain, and the age of factories is getting started."
   ],
   "preguntas": [
-   ["What moved the machines in Arkwright's mill?", ["The water of a stream", "Horses", "Electricity"], 0],
-   ["Why did the machines never stop?", ["There were two shifts of twelve hours", "The workers lived inside", "They were automatic"], 0],
-   ["What happened to workers who arrived late?", ["They found the gate closed and lost a day's pay", "They worked at night", "Nothing"], 0]
-  ]
+   [
+    "What moved the machines in Arkwright's mill?",
+    [
+     "The water of a stream",
+     "Horses",
+     "Electricity"
+    ],
+    0
+   ],
+   [
+    "Why did the machines never stop?",
+    [
+     "There were two shifts of twelve hours",
+     "The workers lived inside",
+     "They were automatic"
+    ],
+    0
+   ],
+   [
+    "What happened to workers who arrived late?",
+    [
+     "They found the gate closed and lost a day's pay",
+     "They worked at night",
+     "Nothing"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-get.mp3",
+  "s": 91,
+  "t": [
+   0.0,
+   8.38,
+   16.9,
+   17.92,
+   22.3,
+   28.03,
+   34.9,
+   45.87,
+   48.91,
+   51.64,
+   54.16,
+   62.36,
+   66.31,
+   75.74,
+   78.59,
+   82.73
+  ],
+  "voz": "Sadaltager",
+  "acento": "British"
  },
- "escritura": {"tarea": "Día 3: escribe 8 frases sobre tu vida usando get con distintos significados: a qué hora te levantas (get up), cómo llegas al trabajo (get to), qué recibiste hace poco (got), qué cambia (getting colder, getting better) y con quién te llevas bien (get on with). Léelo en voz alta.", "ejemplo": "I get up at half past six and I get to work by bus. Last week I got a present from my sister. It's getting colder every day. I get on very well with my neighbours, but I get angry when..."}
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases sobre tu vida usando get con distintos significados: a qué hora te levantas (get up), cómo llegas al trabajo (get to), qué recibiste hace poco (got), qué cambia (getting colder, getting better) y con quién te llevas bien (get on with). Léelo en voz alta.",
+  "ejemplo": "I get up at half past six and I get to work by bus. Last week I got a present from my sister. It's getting colder every day. I get on very well with my neighbours, but I get angry when..."
+ }
 }

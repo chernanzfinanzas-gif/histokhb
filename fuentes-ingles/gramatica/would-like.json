@@ -5,40 +5,171 @@
  "sub": "I'd like a coffee · Would you like to come? · What would you like?",
  "intro": "<b>Would like</b> es la forma educada de decir lo que quieres: <i>I'd like a coffee, please</i> suena mucho mejor que <i>I want a coffee</i>. También sirve para ofrecer e invitar: <i>Would you like some tea?</i> Pulsa ▶ para oír cada ejemplo.",
  "apartados": [
-  {"h": "La forma",
-   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">I<b class=\"v\">'d like</b> a glass of water, please.</span> <span class=\"es\">(I'd = I would)</span></li><li><span class=\"en\">She<b class=\"v\">'d like</b> to see the doctor.</span></li><li><span class=\"en\">We <b class=\"v\">wouldn't like</b> to live there.</span></li></ul><p>Igual para todas las personas: <i>she'd like</i>, no <s>she'd likes</s>.</p>"},
-  {"h": "Con un nombre o con to + verbo",
-   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">I'd like <b class=\"v\">a table</b> for two.</span></li><li><span class=\"en\">I'd like <b class=\"v\">to book</b> a table for two.</span></li></ul><div class=\"nota\">Tras <i>would like</i>, el verbo va con <b>to</b>: <i>I'd like to go</i>, no <s>I'd like going</s>.</div>"},
-  {"h": "Ofrecer e invitar: Would you like…?",
-   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Would you like</b> some tea?</span> — <span class=\"en\">Yes, please. / No, thank you.</span></li><li><span class=\"en\"><b class=\"v\">Would you like to</b> come to dinner on Saturday?</span> — <span class=\"en\">I'd love to!</span></li><li><span class=\"en\">What <b class=\"v\">would you like</b> to drink?</span></li></ul>"},
-  {"h": "Like o would like",
-   "html": "<div class=\"tabla\"><table><tr><th></th><th>Significa</th><th>Ejemplo</th></tr><tr><td>Do you like…?</td><td>¿Te gusta? (en general)</td><td><i>Do you like coffee? — Yes, I love it.</i></td></tr><tr><td>Would you like…?</td><td>¿Quieres? (ahora, ofrecimiento)</td><td><i>Would you like a coffee? — Yes, please.</i></td></tr></table></div>"}
+  {
+   "h": "La forma",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">I<b class=\"v\">'d like</b> a glass of water, please.</span> <span class=\"es\">(I'd = I would)</span></li><li><span class=\"en\">She<b class=\"v\">'d like</b> to see the doctor.</span></li><li><span class=\"en\">We <b class=\"v\">wouldn't like</b> to live there.</span></li></ul><p>Igual para todas las personas: <i>she'd like</i>, no <s>she'd likes</s>.</p>"
+  },
+  {
+   "h": "Con un nombre o con to + verbo",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">I'd like <b class=\"v\">a table</b> for two.</span></li><li><span class=\"en\">I'd like <b class=\"v\">to book</b> a table for two.</span></li></ul><div class=\"nota\">Tras <i>would like</i>, el verbo va con <b>to</b>: <i>I'd like to go</i>, no <s>I'd like going</s>.</div>"
+  },
+  {
+   "h": "Ofrecer e invitar: Would you like…?",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Would you like</b> some tea?</span> — <span class=\"en\">Yes, please. / No, thank you.</span></li><li><span class=\"en\"><b class=\"v\">Would you like to</b> come to dinner on Saturday?</span> — <span class=\"en\">I'd love to!</span></li><li><span class=\"en\">What <b class=\"v\">would you like</b> to drink?</span></li></ul>"
+  },
+  {
+   "h": "Like o would like",
+   "html": "<div class=\"tabla\"><table><tr><th></th><th>Significa</th><th>Ejemplo</th></tr><tr><td>Do you like…?</td><td>¿Te gusta? (en general)</td><td><i>Do you like coffee? — Yes, I love it.</i></td></tr><tr><td>Would you like…?</td><td>¿Quieres? (ahora, ofrecimiento)</td><td><i>Would you like a coffee? — Yes, please.</i></td></tr></table></div>"
+  }
  ],
  "cuidado": [
-  ["I would like go.", "I would like to go.", "Con <i>to</i>."],
-  ["She'd likes a tea.", "She'd like a tea.", "Sin -s."],
-  ["Do you like a coffee? (ofrecer)", "Would you like a coffee?", "Ofrecer: <i>would you like</i>."],
-  ["I want a beer. (en un bar, educado)", "I'd like a beer, please.", "Más educado."],
-  ["Would you like come?", "Would you like to come?", "Con <i>to</i>."]
+  [
+   "I would like go.",
+   "I would like to go.",
+   "Con <i>to</i>."
+  ],
+  [
+   "She'd likes a tea.",
+   "She'd like a tea.",
+   "Sin -s."
+  ],
+  [
+   "Do you like a coffee? (ofrecer)",
+   "Would you like a coffee?",
+   "Ofrecer: <i>would you like</i>."
+  ],
+  [
+   "I want a beer. (en un bar, educado)",
+   "I'd like a beer, please.",
+   "Más educado."
+  ],
+  [
+   "Would you like come?",
+   "Would you like to come?",
+   "Con <i>to</i>."
+  ]
  ],
  "ejercicios": [
-  {"t": "1. Elige la forma", "i": "Like o would like.", "tipo": "elige", "it": [
-   ["___ you like a sandwich? — Yes, please.", ["Would", "Do", "Are"], 0],
-   ["I'd like ___ a room for tonight.", ["to book", "booking", "book"], 0],
-   ["___ you like jazz? — Yes, I love it.", ["Do", "Would", "Are"], 0],
-   ["What would you like ___ eat?", ["to", "—", "for"], 0],
-   ["She'd ___ to visit Japan one day.", ["like", "likes", "liking"], 0],
-   ["Would you like to come with us? — I'd love ___!", ["to", "it", "—"], 0]]},
-  {"t": "2. Completa en el restaurante", "i": "Escribe la palabra que falta.", "tipo": "escribe", "it": [
-   ["What ___ you like to drink?", ["would"]],
-   ["I'd ___ the fish, please.", ["like"]],
-   ["Would you like ___ dessert? (algo de postre)", ["some", "a"]],
-   ["I'd like ___ pay, please.", ["to"]]]},
-  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
-   ["I'd like a glass of water, please.", 0, "Correcta."],
-   ["Would you like dance?", 1, "Would you like to dance?"],
-   ["He'd like to be a pilot.", 0, "Correcta."],
-   ["Do you like a cup of tea? — Yes, please.", 1, "Would you like a cup of tea? — Yes, please."]]}
+  {
+   "t": "1. Elige la forma",
+   "i": "Like o would like.",
+   "tipo": "elige",
+   "it": [
+    [
+     "___ you like a sandwich? — Yes, please.",
+     [
+      "Would",
+      "Do",
+      "Are"
+     ],
+     0
+    ],
+    [
+     "I'd like ___ a room for tonight.",
+     [
+      "to book",
+      "booking",
+      "book"
+     ],
+     0
+    ],
+    [
+     "___ you like jazz? — Yes, I love it.",
+     [
+      "Do",
+      "Would",
+      "Are"
+     ],
+     0
+    ],
+    [
+     "What would you like ___ eat?",
+     [
+      "to",
+      "—",
+      "for"
+     ],
+     0
+    ],
+    [
+     "She'd ___ to visit Japan one day.",
+     [
+      "like",
+      "likes",
+      "liking"
+     ],
+     0
+    ],
+    [
+     "Would you like to come with us? — I'd love ___!",
+     [
+      "to",
+      "it",
+      "—"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa en el restaurante",
+   "i": "Escribe la palabra que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "What ___ you like to drink?",
+     [
+      "would"
+     ]
+    ],
+    [
+     "I'd ___ the fish, please.",
+     [
+      "like"
+     ]
+    ],
+    [
+     "Would you like ___ dessert? (algo de postre)",
+     [
+      "some",
+      "a"
+     ]
+    ],
+    [
+     "I'd like ___ pay, please.",
+     [
+      "to"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "I'd like a glass of water, please.",
+     0,
+     "Correcta."
+    ],
+    [
+     "Would you like dance?",
+     1,
+     "Would you like to dance?"
+    ],
+    [
+     "He'd like to be a pilot.",
+     0,
+     "Correcta."
+    ],
+    [
+     "Do you like a cup of tea? — Yes, please.",
+     1,
+     "Would you like a cup of tea? — Yes, please."
+    ]
+   ]
+  }
  ],
  "historia": {
   "titulo": "What would you like for Spain?",
@@ -51,10 +182,54 @@
    "Imagine a reporter in the street that day. He asks: «What would you like for Spain?» A woman answers: «I'd like peace and work for my children.» A student says: «I'd like freedom.» The next year, in 1978, Spain has a new Constitution."
   ],
   "preguntas": [
-   ["Why is the fifteenth of June 1977 special?", ["There are the first free elections in more than forty years", "It is a holiday", "The school opens"], 0],
-   ["Where do people put the envelope?", ["In the ballot box", "In a bag", "On the table"], 0],
-   ["What would the student like for Spain?", ["Freedom", "Money", "A new school"], 0]
-  ]
+   [
+    "Why is the fifteenth of June 1977 special?",
+    [
+     "There are the first free elections in more than forty years",
+     "It is a holiday",
+     "The school opens"
+    ],
+    0
+   ],
+   [
+    "Where do people put the envelope?",
+    [
+     "In the ballot box",
+     "In a bag",
+     "On the table"
+    ],
+    0
+   ],
+   [
+    "What would the student like for Spain?",
+    [
+     "Freedom",
+     "Money",
+     "A new school"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-would-like.mp3",
+  "s": 82,
+  "t": [
+   0.0,
+   7.24,
+   9.57,
+   22.67,
+   25.82,
+   32.79,
+   35.9,
+   41.84,
+   52.73,
+   60.0,
+   63.67
+  ],
+  "voz": "Aoede",
+  "acento": "American"
  },
- "escritura": {"tarea": "Día 3: escribe un diálogo de 8-10 líneas en una cafetería o un restaurante: el camarero ofrece (Would you like…?) y tú pides (I'd like…). Después, añade tres frases sobre cosas que te gustaría hacer este año. Léelo en voz alta.", "ejemplo": "Waiter: Good afternoon. What would you like? — Me: I'd like a coffee with milk, please. — Waiter: Would you like something to eat? — Me: Yes, I'd like a piece of cake... This year I'd like to visit Scotland..."}
+ "escritura": {
+  "tarea": "Día 3: escribe un diálogo de 8-10 líneas en una cafetería o un restaurante: el camarero ofrece (Would you like…?) y tú pides (I'd like…). Después, añade tres frases sobre cosas que te gustaría hacer este año. Léelo en voz alta.",
+  "ejemplo": "Waiter: Good afternoon. What would you like? — Me: I'd like a coffee with milk, please. — Waiter: Would you like something to eat? — Me: Yes, I'd like a piece of cake... This year I'd like to visit Scotland..."
+ }
 }

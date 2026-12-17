@@ -5,40 +5,170 @@
  "sub": "You should rest · She shouldn't work so much · We ought to go",
  "intro": "<b>Should</b> sirve para dar un consejo o decir lo que nos parece correcto: equivale a «deberías», «debería». Es más suave que <i>must</i> o <i>have to</i>: no es una obligación, es una recomendación. <b>Ought to</b> significa lo mismo, pero es menos frecuente. Pulsa ▶ para oír cada ejemplo.",
  "apartados": [
-  {"h": "La forma",
-   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">You <b class=\"v\">should</b> see a doctor.</span> <span class=\"es\">Deberías ir al médico.</span></li><li><span class=\"en\">You <b class=\"v\">shouldn't</b> drive so fast.</span></li><li><span class=\"en\"><b class=\"v\">Should</b> I call her?</span> <span class=\"es\">¿La llamo? ¿Debería llamarla?</span></li></ul><p>Igual que <i>can</i> o <i>must</i>: sin -s, sin <i>to</i> y sin <i>do</i>.</p>"},
-  {"h": "Para opinar",
-   "html": "<p>Con <b>I think / I don't think</b> se usa mucho para dar opinión:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I think the government <b class=\"v\">should</b> build more schools.</span></li><li><span class=\"en\">I <b class=\"v\">don't think</b> you <b class=\"v\">should</b> buy it.</span> <span class=\"es\">Mejor que «I think you shouldn't».</span></li></ul>"},
-  {"h": "Should, must y have to",
-   "html": "<div class=\"tabla\"><table><tr><th>Forma</th><th>Fuerza</th><th>Ejemplo</th></tr><tr><td>should</td><td>consejo, recomendación</td><td><i>You should wear a helmet.</i></td></tr><tr><td>must / have to</td><td>obligación</td><td><i>You must wear a helmet. It's the law.</i></td></tr></table></div>"},
-  {"h": "Ought to y should have",
-   "html": "<p><b>Ought to</b> = <i>should</i>, algo más formal: <i>You ought to apologise.</i></p><p>Y para lamentar algo del pasado, <b>should have</b> + participio (lo verás a fondo en B2):</p><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">should have</b> studied more.</span> <span class=\"es\">Debería haber estudiado más.</span></li></ul>"}
+  {
+   "h": "La forma",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">You <b class=\"v\">should</b> see a doctor.</span> <span class=\"es\">Deberías ir al médico.</span></li><li><span class=\"en\">You <b class=\"v\">shouldn't</b> drive so fast.</span></li><li><span class=\"en\"><b class=\"v\">Should</b> I call her?</span> <span class=\"es\">¿La llamo? ¿Debería llamarla?</span></li></ul><p>Igual que <i>can</i> o <i>must</i>: sin -s, sin <i>to</i> y sin <i>do</i>.</p>"
+  },
+  {
+   "h": "Para opinar",
+   "html": "<p>Con <b>I think / I don't think</b> se usa mucho para dar opinión:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I think the government <b class=\"v\">should</b> build more schools.</span></li><li><span class=\"en\">I <b class=\"v\">don't think</b> you <b class=\"v\">should</b> buy it.</span> <span class=\"es\">Mejor que «I think you shouldn't».</span></li></ul>"
+  },
+  {
+   "h": "Should, must y have to",
+   "html": "<div class=\"tabla\"><table><tr><th>Forma</th><th>Fuerza</th><th>Ejemplo</th></tr><tr><td>should</td><td>consejo, recomendación</td><td><i>You should wear a helmet.</i></td></tr><tr><td>must / have to</td><td>obligación</td><td><i>You must wear a helmet. It's the law.</i></td></tr></table></div>"
+  },
+  {
+   "h": "Ought to y should have",
+   "html": "<p><b>Ought to</b> = <i>should</i>, algo más formal: <i>You ought to apologise.</i></p><p>Y para lamentar algo del pasado, <b>should have</b> + participio (lo verás a fondo en B2):</p><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">should have</b> studied more.</span> <span class=\"es\">Debería haber estudiado más.</span></li></ul>"
+  }
  ],
  "cuidado": [
-  ["You should to rest.", "You should rest.", "Sin <i>to</i>."],
-  ["He shoulds work less.", "He should work less.", "Sin -s."],
-  ["Do I should go?", "Should I go?", "Sin <i>do</i>."],
-  ["I think you shouldn't go.", "I don't think you should go.", "Más natural."],
-  ["You ought go.", "You ought to go.", "<i>ought to</i>."]
+  [
+   "You should to rest.",
+   "You should rest.",
+   "Sin <i>to</i>."
+  ],
+  [
+   "He shoulds work less.",
+   "He should work less.",
+   "Sin -s."
+  ],
+  [
+   "Do I should go?",
+   "Should I go?",
+   "Sin <i>do</i>."
+  ],
+  [
+   "I think you shouldn't go.",
+   "I don't think you should go.",
+   "Más natural."
+  ],
+  [
+   "You ought go.",
+   "You ought to go.",
+   "<i>ought to</i>."
+  ]
  ],
  "ejercicios": [
-  {"t": "1. Elige la forma", "i": "Consejo u obligación.", "tipo": "elige", "it": [
-   ["You look tired. You ___ go to bed early.", ["should", "must to", "should to"], 0],
-   ["You ___ eat so many sweets. They're bad for you.", ["shouldn't", "don't should", "mustn't to"], 0],
-   ["___ I take an umbrella?", ["Should", "Do I should", "Ought"], 0],
-   ["In Britain you ___ drive on the left. It's the law.", ["have to", "should", "ought"], 0],
-   ["I don't think you ___ tell him.", ["should", "shouldn't", "should to"], 0],
-   ["You ought ___ say sorry.", ["to", "—", "for"], 0]]},
-  {"t": "2. Da un consejo", "i": "Escribe should o shouldn't.", "tipo": "escribe", "it": [
-   ["I have a headache. — You ___ take an aspirin.", ["should"]],
-   ["I'm always tired. — You ___ go to bed so late.", ["shouldn't"]],
-   ["My English is bad. — You ___ practise every day.", ["should"]],
-   ["___ I wear a tie to the interview?", ["Should"]]]},
-  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
-   ["You should visit the museum. It's wonderful.", 0, "Correcta."],
-   ["She should to study more.", 1, "She should study more."],
-   ["I don't think we should wait.", 0, "Correcta."],
-   ["Do we should book a table?", 1, "Should we book a table?"]]}
+  {
+   "t": "1. Elige la forma",
+   "i": "Consejo u obligación.",
+   "tipo": "elige",
+   "it": [
+    [
+     "You look tired. You ___ go to bed early.",
+     [
+      "should",
+      "must to",
+      "should to"
+     ],
+     0
+    ],
+    [
+     "You ___ eat so many sweets. They're bad for you.",
+     [
+      "shouldn't",
+      "don't should",
+      "mustn't to"
+     ],
+     0
+    ],
+    [
+     "___ I take an umbrella?",
+     [
+      "Should",
+      "Do I should",
+      "Ought"
+     ],
+     0
+    ],
+    [
+     "In Britain you ___ drive on the left. It's the law.",
+     [
+      "have to",
+      "should",
+      "ought"
+     ],
+     0
+    ],
+    [
+     "I don't think you ___ tell him.",
+     [
+      "should",
+      "shouldn't",
+      "should to"
+     ],
+     0
+    ],
+    [
+     "You ought ___ say sorry.",
+     [
+      "to",
+      "—",
+      "for"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Da un consejo",
+   "i": "Escribe should o shouldn't.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "I have a headache. — You ___ take an aspirin.",
+     [
+      "should"
+     ]
+    ],
+    [
+     "I'm always tired. — You ___ go to bed so late.",
+     [
+      "shouldn't"
+     ]
+    ],
+    [
+     "My English is bad. — You ___ practise every day.",
+     [
+      "should"
+     ]
+    ],
+    [
+     "___ I wear a tie to the interview?",
+     [
+      "Should"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "You should visit the museum. It's wonderful.",
+     0,
+     "Correcta."
+    ],
+    [
+     "She should to study more.",
+     1,
+     "She should study more."
+    ],
+    [
+     "I don't think we should wait.",
+     0,
+     "Correcta."
+    ],
+    [
+     "Do we should book a table?",
+     1,
+     "Should we book a table?"
+    ]
+   ]
+  }
  ],
  "historia": {
   "titulo": "Should a woman study?",
@@ -51,10 +181,60 @@
    "She passes, and she becomes the first woman with a doctorate from a Spanish university. The year before, the Royal Spanish Academy made her an honorary member. But she can't teach at the university, and in the following decades very few women follow her. In Spain, women can't freely enter university until 1910."
   ],
   "preguntas": [
-   ["How old was María Isidra when she received her degree?", ["Seventeen", "Twenty-five", "Thirty"], 0],
-   ["What did many people think in the eighteenth century?", ["Women shouldn't study at university", "Women should be professors", "Only nobles should study"], 0],
-   ["When could women freely enter Spanish universities?", ["In 1910", "In 1785", "In 1850"], 0]
-  ]
+   [
+    "How old was María Isidra when she received her degree?",
+    [
+     "Seventeen",
+     "Twenty-five",
+     "Thirty"
+    ],
+    0
+   ],
+   [
+    "What did many people think in the eighteenth century?",
+    [
+     "Women shouldn't study at university",
+     "Women should be professors",
+     "Only nobles should study"
+    ],
+    0
+   ],
+   [
+    "When could women freely enter Spanish universities?",
+    [
+     "In 1910",
+     "In 1785",
+     "In 1850"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-should.mp3",
+  "s": 93,
+  "t": [
+   0.0,
+   2.21,
+   9.87,
+   13.98,
+   18.46,
+   20.89,
+   26.71,
+   30.93,
+   39.87,
+   44.18,
+   46.68,
+   57.51,
+   61.73,
+   68.7,
+   74.98,
+   80.44,
+   87.41
+  ],
+  "voz": "Algieba",
+  "acento": "British"
  },
- "escritura": {"tarea": "Día 3: escribe 8 consejos para alguien que empieza a aprender inglés, o para alguien que va a visitar tu ciudad. Usa should, shouldn't, ought to y I don't think you should. Léelo en voz alta.", "ejemplo": "You should listen to English every day, even for ten minutes. You shouldn't translate every word. I don't think you should worry about mistakes. You ought to read short stories..."}
+ "escritura": {
+  "tarea": "Día 3: escribe 8 consejos para alguien que empieza a aprender inglés, o para alguien que va a visitar tu ciudad. Usa should, shouldn't, ought to y I don't think you should. Léelo en voz alta.",
+  "ejemplo": "You should listen to English every day, even for ten minutes. You shouldn't translate every word. I don't think you should worry about mistakes. You ought to read short stories..."
+ }
 }

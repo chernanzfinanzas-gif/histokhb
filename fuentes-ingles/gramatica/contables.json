@@ -5,40 +5,177 @@
  "sub": "a book, two books · water, some water",
  "intro": "En inglés, los nombres se dividen en dos grupos: los que se pueden <b>contar</b> (one apple, two apples) y los que <b>no</b> (water, money, information). De eso depende si llevan <i>a/an</i>, si tienen plural y qué palabras de cantidad los acompañan. Algunos que en castellano se cuentan, en inglés no: <i>information, advice, news, furniture</i>. Pulsa ▶ para oír cada ejemplo.",
  "apartados": [
-  {"h": "Contables: a/an y plural",
-   "html": "<p>Los nombres <b>contables</b> tienen singular y plural. En singular necesitan <i>a/an</i> (o <i>the, my, this…</i>):</p><ul class=\"ej\" data-voz><li><span class=\"en\">I have <b class=\"v\">a</b> brother and two <b class=\"v\">sisters</b>.</span></li><li><span class=\"en\">There's <b class=\"v\">an</b> apple on the table.</span></li><li><span class=\"en\">These <b class=\"v\">chairs</b> are new.</span></li></ul><div class=\"nota\">No se dice <s>I have brother</s>: un contable en singular nunca va solo.</div>"},
-  {"h": "Incontables: sin a/an y sin plural",
-   "html": "<p>Los <b>incontables</b> son sustancias, materiales, ideas o masas: <i>water, milk, rice, bread, money, music, time, iron, love</i>. No llevan <i>a/an</i>, no tienen plural y el verbo va en singular:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Water is</b> important.</span></li><li><span class=\"en\">We need <b class=\"v\">some bread</b>.</span></li><li><span class=\"en\">I don't have <b class=\"v\">much time</b>.</span></li></ul>"},
-  {"h": "Cuidado: incontables en inglés, contables en castellano",
-   "html": "<div class=\"tabla\"><table><tr><th>Inglés (incontable)</th><th>Castellano</th><th>Para contar</th></tr><tr><td>information</td><td>información, datos</td><td>a piece of information</td></tr><tr><td>advice</td><td>consejo(s)</td><td>a piece of advice</td></tr><tr><td>news</td><td>noticia(s)</td><td>a piece of news</td></tr><tr><td>furniture</td><td>muebles</td><td>a piece of furniture</td></tr><tr><td>luggage</td><td>equipaje, maletas</td><td>a suitcase, a bag</td></tr><tr><td>homework</td><td>deberes</td><td>an exercise</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">The <b class=\"v\">news is</b> good.</span> <span class=\"es\">Las noticias son buenas.</span></li><li><span class=\"en\">Can I give you <b class=\"v\">some advice</b>?</span></li></ul>"},
-  {"h": "Para contar lo incontable",
-   "html": "<p>Para poner número a un incontable se usa un recipiente o una medida:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">a glass of</b> water, <b class=\"v\">two cups of</b> coffee</span></li><li><span class=\"en\"><b class=\"v\">a piece of</b> cake, <b class=\"v\">a slice of</b> bread</span></li><li><span class=\"en\"><b class=\"v\">a kilo of</b> rice, <b class=\"v\">a bottle of</b> milk, <b class=\"v\">a tonne of</b> iron</span></li></ul><p>Algunos nombres son de los dos tipos con significado distinto: <i>a coffee</i> (una taza) / <i>coffee</i> (el café en general); <i>a glass</i> (un vaso) / <i>glass</i> (el vidrio); <i>an iron</i> (una plancha) / <i>iron</i> (el hierro).</p>"}
+  {
+   "h": "Contables: a/an y plural",
+   "html": "<p>Los nombres <b>contables</b> tienen singular y plural. En singular necesitan <i>a/an</i> (o <i>the, my, this…</i>):</p><ul class=\"ej\" data-voz><li><span class=\"en\">I have <b class=\"v\">a</b> brother and two <b class=\"v\">sisters</b>.</span></li><li><span class=\"en\">There's <b class=\"v\">an</b> apple on the table.</span></li><li><span class=\"en\">These <b class=\"v\">chairs</b> are new.</span></li></ul><div class=\"nota\">No se dice <s>I have brother</s>: un contable en singular nunca va solo.</div>"
+  },
+  {
+   "h": "Incontables: sin a/an y sin plural",
+   "html": "<p>Los <b>incontables</b> son sustancias, materiales, ideas o masas: <i>water, milk, rice, bread, money, music, time, iron, love</i>. No llevan <i>a/an</i>, no tienen plural y el verbo va en singular:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Water is</b> important.</span></li><li><span class=\"en\">We need <b class=\"v\">some bread</b>.</span></li><li><span class=\"en\">I don't have <b class=\"v\">much time</b>.</span></li></ul>"
+  },
+  {
+   "h": "Cuidado: incontables en inglés, contables en castellano",
+   "html": "<div class=\"tabla\"><table><tr><th>Inglés (incontable)</th><th>Castellano</th><th>Para contar</th></tr><tr><td>information</td><td>información, datos</td><td>a piece of information</td></tr><tr><td>advice</td><td>consejo(s)</td><td>a piece of advice</td></tr><tr><td>news</td><td>noticia(s)</td><td>a piece of news</td></tr><tr><td>furniture</td><td>muebles</td><td>a piece of furniture</td></tr><tr><td>luggage</td><td>equipaje, maletas</td><td>a suitcase, a bag</td></tr><tr><td>homework</td><td>deberes</td><td>an exercise</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">The <b class=\"v\">news is</b> good.</span> <span class=\"es\">Las noticias son buenas.</span></li><li><span class=\"en\">Can I give you <b class=\"v\">some advice</b>?</span></li></ul>"
+  },
+  {
+   "h": "Para contar lo incontable",
+   "html": "<p>Para poner número a un incontable se usa un recipiente o una medida:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">a glass of</b> water, <b class=\"v\">two cups of</b> coffee</span></li><li><span class=\"en\"><b class=\"v\">a piece of</b> cake, <b class=\"v\">a slice of</b> bread</span></li><li><span class=\"en\"><b class=\"v\">a kilo of</b> rice, <b class=\"v\">a bottle of</b> milk, <b class=\"v\">a tonne of</b> iron</span></li></ul><p>Algunos nombres son de los dos tipos con significado distinto: <i>a coffee</i> (una taza) / <i>coffee</i> (el café en general); <i>a glass</i> (un vaso) / <i>glass</i> (el vidrio); <i>an iron</i> (una plancha) / <i>iron</i> (el hierro).</p>"
+  }
  ],
  "cuidado": [
-  ["I need an information.", "I need some information.", "<i>Information</i> es incontable."],
-  ["The news are bad.", "The news is bad.", "<i>News</i> va con verbo en singular."],
-  ["She gave me a good advice.", "She gave me some good advice.", "O bien <i>a piece of advice</i>."],
-  ["We bought new furnitures.", "We bought new furniture.", "Sin plural."],
-  ["I have car.", "I have a car.", "Contable singular: con <i>a</i>."]
+  [
+   "I need an information.",
+   "I need some information.",
+   "<i>Information</i> es incontable."
+  ],
+  [
+   "The news are bad.",
+   "The news is bad.",
+   "<i>News</i> va con verbo en singular."
+  ],
+  [
+   "She gave me a good advice.",
+   "She gave me some good advice.",
+   "O bien <i>a piece of advice</i>."
+  ],
+  [
+   "We bought new furnitures.",
+   "We bought new furniture.",
+   "Sin plural."
+  ],
+  [
+   "I have car.",
+   "I have a car.",
+   "Contable singular: con <i>a</i>."
+  ]
  ],
  "ejercicios": [
-  {"t": "1. ¿A, an o nada?", "i": "Elige lo que va en el hueco.", "tipo": "elige", "it": [
-   ["I'd like ___ glass of milk.", ["a", "an", "—"], 0],
-   ["___ money doesn't make you happy.", ["—", "A", "An"], 0],
-   ["She's ___ engineer.", ["an", "a", "—"], 0],
-   ["We need ___ information about the trains.", ["some", "an", "a"], 0],
-   ["The furniture ___ very old.", ["is", "are", "were"], 0],
-   ["There ___ two bottles of water in the fridge.", ["are", "is", "be"], 0]]},
-  {"t": "2. Para contar", "i": "Escribe la palabra que falta (piece, glass, slice, kilo…).", "tipo": "escribe", "it": [
-   ["a ___ of advice", ["piece"]],
-   ["a ___ of bread", ["slice", "piece", "loaf"]],
-   ["two ___ of rice", ["kilos", "bags", "kilograms"]],
-   ["a ___ of water", ["glass", "bottle", "litre", "liter"]]]},
-  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
-   ["I have a lot of homework today.", 0, "Correcta."],
-   ["Where are my luggages?", 1, "Where is my luggage? / Where are my bags?"],
-   ["Can you give me some information?", 0, "Correcta."],
-   ["I'd like a coffee, please.", 0, "Correcta: una taza de café."]]}
+  {
+   "t": "1. ¿A, an o nada?",
+   "i": "Elige lo que va en el hueco.",
+   "tipo": "elige",
+   "it": [
+    [
+     "I'd like ___ glass of milk.",
+     [
+      "a",
+      "an",
+      "—"
+     ],
+     0
+    ],
+    [
+     "___ money doesn't make you happy.",
+     [
+      "—",
+      "A",
+      "An"
+     ],
+     0
+    ],
+    [
+     "She's ___ engineer.",
+     [
+      "an",
+      "a",
+      "—"
+     ],
+     0
+    ],
+    [
+     "We need ___ information about the trains.",
+     [
+      "some",
+      "an",
+      "a"
+     ],
+     0
+    ],
+    [
+     "The furniture ___ very old.",
+     [
+      "is",
+      "are",
+      "were"
+     ],
+     0
+    ],
+    [
+     "There ___ two bottles of water in the fridge.",
+     [
+      "are",
+      "is",
+      "be"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Para contar",
+   "i": "Escribe la palabra que falta (piece, glass, slice, kilo…).",
+   "tipo": "escribe",
+   "it": [
+    [
+     "a ___ of advice",
+     [
+      "piece"
+     ]
+    ],
+    [
+     "a ___ of bread",
+     [
+      "slice",
+      "piece",
+      "loaf"
+     ]
+    ],
+    [
+     "two ___ of rice",
+     [
+      "kilos",
+      "bags",
+      "kilograms"
+     ]
+    ],
+    [
+     "a ___ of water",
+     [
+      "glass",
+      "bottle",
+      "litre",
+      "liter"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "I have a lot of homework today.",
+     0,
+     "Correcta."
+    ],
+    [
+     "Where are my luggages?",
+     1,
+     "Where is my luggage? / Where are my bags?"
+    ],
+    [
+     "Can you give me some information?",
+     0,
+     "Correcta."
+    ],
+    [
+     "I'd like a coffee, please.",
+     0,
+     "Correcta: una taza de café."
+    ]
+   ]
+  }
  ],
  "historia": {
   "titulo": "A tower of iron",
@@ -51,10 +188,60 @@
    "The tower was only for twenty years. But it became useful for science and radio, so the city kept it. Today it is the symbol of Paris, and every few years it needs about sixty tonnes of paint."
   ],
   "preguntas": [
-   ["Why was there a great exhibition in Paris in 1889?", ["To celebrate one hundred years since the French Revolution", "To open a new railway", "To choose a new king"], 0],
-   ["How did workers join the pieces of iron?", ["With rivets", "With glue", "With wood"], 0],
-   ["Why did the city keep the tower?", ["It became useful for science and radio", "The artists asked for it", "It was too expensive to take down"], 0]
-  ]
+   [
+    "Why was there a great exhibition in Paris in 1889?",
+    [
+     "To celebrate one hundred years since the French Revolution",
+     "To open a new railway",
+     "To choose a new king"
+    ],
+    0
+   ],
+   [
+    "How did workers join the pieces of iron?",
+    [
+     "With rivets",
+     "With glue",
+     "With wood"
+    ],
+    0
+   ],
+   [
+    "Why did the city keep the tower?",
+    [
+     "It became useful for science and radio",
+     "The artists asked for it",
+     "It was too expensive to take down"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-contables.mp3",
+  "s": 87,
+  "t": [
+   0.0,
+   1.37,
+   11.89,
+   17.95,
+   22.3,
+   25.7,
+   32.13,
+   41.01,
+   47.74,
+   51.43,
+   53.46,
+   60.74,
+   62.86,
+   67.69,
+   72.23,
+   74.77,
+   79.45
+  ],
+  "voz": "Vindemiatrix",
+  "acento": "American"
  },
- "escritura": {"tarea": "Día 3: escribe la lista de la compra de la semana y 6 frases sobre ella, mezclando contables (eggs, apples) e incontables (milk, rice, bread). Usa medidas como a bottle of, a kilo of, a packet of. Léelo en voz alta.", "ejemplo": "This week I need a dozen eggs, two kilos of apples and a bottle of olive oil. We have some rice, but there isn't any bread. I also need a packet of coffee..."}
+ "escritura": {
+  "tarea": "Día 3: escribe la lista de la compra de la semana y 6 frases sobre ella, mezclando contables (eggs, apples) e incontables (milk, rice, bread). Usa medidas como a bottle of, a kilo of, a packet of. Léelo en voz alta.",
+  "ejemplo": "This week I need a dozen eggs, two kilos of apples and a bottle of olive oil. We have some rice, but there isn't any bread. I also need a packet of coffee..."
+ }
 }
