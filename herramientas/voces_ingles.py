@@ -121,7 +121,7 @@ def frases_parrafo(p):
 # ---- gasto de la clave de pago: el mismo contador y el mismo tope que los audiolibros ----
 # Contador común (lo usa también libro_audio.py): segundos de audio grabados con la clave de pago por mes.
 GASTO = os.environ.get('GASTO_PAGO') or ('/home/claude/histokhb/herramientas/gasto_pago.json' if os.path.isdir('/home/claude/histokhb/herramientas') else os.path.join(REPO, 'herramientas', 'gasto_pago.json'))
-TOPE = float(os.environ.get('TOPE_PAGO_SEG', '24000'))
+TOPE = float(os.environ.get('TOPE_PAGO_SEG', '0'))  # 17-dic: Carlos no quiere gastar el saldo de pago; solo con su permiso expreso
 PAGO = 'pago' in os.path.basename(os.environ.get('GEMINI_API_KEY_FILE', ''))
 import datetime
 def gasto(add=0):
