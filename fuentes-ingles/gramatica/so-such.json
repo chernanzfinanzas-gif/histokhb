@@ -212,6 +212,50 @@
     ],
     0
    ]
+  ],
+  "audio": "audio/en-u-so-such.mp3",
+  "s": 110,
+  "t": [
+   0.0,
+   6.78,
+   17.92,
+   27.44,
+   33.86,
+   39.79,
+   46.7,
+   57.32,
+   63.02,
+   69.71,
+   81.29,
+   87.57,
+   92.27,
+   102.78
+  ],
+  "voz": "Algieba",
+  "acento": "British",
+  "es": [
+   [
+    "Tahití, 3 de junio de 1769.",
+    "En una punta de arena negra de la costa norte, el teniente James Cook y el astrónomo Charles Green preparan sus telescopios.",
+    "Han navegado tan lejos, doblando el cabo de Hornos y cruzando el Pacífico, para unas pocas horas de observación.",
+    "Los británicos han construido un pequeño fuerte y han llamado al lugar Punta Venus."
+   ],
+   [
+    "Hoy el planeta Venus va a pasar por delante del Sol.",
+    "Es un fenómeno tan raro que solo ocurre dos veces en más de un siglo.",
+    "Si los astrónomos de distintas partes del mundo miden la hora exacta del paso, pueden calcular la distancia entre la Tierra y el Sol."
+   ],
+   [
+    "El día está tan despejado que no hay ni una nube.",
+    "Durante unas seis horas observan una manchita negra que cruza el Sol.",
+    "Pero hay un problema: al principio y al final, el borde del planeta parece pegarse al borde del Sol, así que es difícil decir el segundo exacto.",
+    "Cook y Green apuntan horas que se diferencian en muchos segundos."
+   ],
+   [
+    "Los resultados no son tan precisos como esperaban.",
+    "Aun así, con los datos de Tahití y de muchos otros lugares, los científicos se hacen una idea mucho mejor del tamaño del sistema solar.",
+    "Y el viaje de Cook es un éxito tan grande que la Armada lo envía a otras dos grandes expediciones."
+   ]
   ]
  }
 }

@@ -5,40 +5,177 @@
  "sub": "It may rain · She might come · It could be dangerous",
  "intro": "Cuando no estamos seguros de algo, el inglés usa <b>may</b>, <b>might</b> o <b>could</b>: equivalen a «puede que», «a lo mejor», «quizá». Los tres van seguidos del verbo sin <i>to</i> y no cambian con la persona. Pulsa ▶ para oír cada ejemplo.",
  "apartados": [
-  {"h": "Posibilidad en el presente y el futuro",
-   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">Take an umbrella. It <b class=\"v\">may</b> rain.</span> <span class=\"es\">Puede que llueva.</span></li><li><span class=\"en\">She <b class=\"v\">might</b> come to the party, but she isn't sure.</span></li><li><span class=\"en\">Don't touch it. It <b class=\"v\">could</b> be dangerous.</span></li></ul><p>Los tres significan casi lo mismo. <i>May</i> suena un poco más formal y algo más probable; <i>might</i> es muy frecuente al hablar y suena algo menos seguro.</p>"},
-  {"h": "En negativa: may not, might not",
-   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">may not</b> have time tomorrow.</span> <span class=\"es\">Puede que no tenga tiempo.</span></li><li><span class=\"en\">He <b class=\"v\">might not</b> know the answer.</span></li></ul><div class=\"nota\">¡Cuidado! <b>couldn't</b> no es «puede que no», sino «es imposible»: <i>It couldn't be him</i> (no puede ser él).</div>"},
-  {"h": "Comparado con will y can't",
-   "html": "<div class=\"tabla\"><table><tr><th>Seguridad</th><th>Forma</th><th>Ejemplo</th></tr><tr><td>casi seguro que sí</td><td>will / must</td><td><i>It will rain. It must be him.</i></td></tr><tr><td>posible</td><td>may / might / could</td><td><i>It might rain.</i></td></tr><tr><td>casi seguro que no</td><td>won't / can't</td><td><i>It won't rain. It can't be him.</i></td></tr></table></div>"},
-  {"h": "Maybe o may be",
-   "html": "<p><b>Maybe</b> (una palabra) es un adverbio, «quizás», y va al principio. <b>may be</b> (dos palabras) es el verbo:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Maybe</b> she's at home.</span></li><li><span class=\"en\">She <b class=\"v\">may be</b> at home.</span></li></ul><p>Las dos frases significan lo mismo.</p>"}
+  {
+   "h": "Posibilidad en el presente y el futuro",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">Take an umbrella. It <b class=\"v\">may</b> rain.</span> <span class=\"es\">Puede que llueva.</span></li><li><span class=\"en\">She <b class=\"v\">might</b> come to the party, but she isn't sure.</span></li><li><span class=\"en\">Don't touch it. It <b class=\"v\">could</b> be dangerous.</span></li></ul><p>Los tres significan casi lo mismo. <i>May</i> suena un poco más formal y algo más probable; <i>might</i> es muy frecuente al hablar y suena algo menos seguro.</p>"
+  },
+  {
+   "h": "En negativa: may not, might not",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">may not</b> have time tomorrow.</span> <span class=\"es\">Puede que no tenga tiempo.</span></li><li><span class=\"en\">He <b class=\"v\">might not</b> know the answer.</span></li></ul><div class=\"nota\">¡Cuidado! <b>couldn't</b> no es «puede que no», sino «es imposible»: <i>It couldn't be him</i> (no puede ser él).</div>"
+  },
+  {
+   "h": "Comparado con will y can't",
+   "html": "<div class=\"tabla\"><table><tr><th>Seguridad</th><th>Forma</th><th>Ejemplo</th></tr><tr><td>casi seguro que sí</td><td>will / must</td><td><i>It will rain. It must be him.</i></td></tr><tr><td>posible</td><td>may / might / could</td><td><i>It might rain.</i></td></tr><tr><td>casi seguro que no</td><td>won't / can't</td><td><i>It won't rain. It can't be him.</i></td></tr></table></div>"
+  },
+  {
+   "h": "Maybe o may be",
+   "html": "<p><b>Maybe</b> (una palabra) es un adverbio, «quizás», y va al principio. <b>may be</b> (dos palabras) es el verbo:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Maybe</b> she's at home.</span></li><li><span class=\"en\">She <b class=\"v\">may be</b> at home.</span></li></ul><p>Las dos frases significan lo mismo.</p>"
+  }
  ],
  "cuidado": [
-  ["It might to rain.", "It might rain.", "Sin <i>to</i>."],
-  ["She mights come.", "She might come.", "Sin -s."],
-  ["Maybe she come later.", "Maybe she'll come later. / She may come later.", "Con <i>maybe</i>, el verbo normal."],
-  ["It couldn't rain. (= puede que no llueva)", "It might not rain.", "<i>couldn't</i> = imposible."],
-  ["She may is at home.", "She may be at home.", "Tras <i>may</i>, <i>be</i>."]
+  [
+   "It might to rain.",
+   "It might rain.",
+   "Sin <i>to</i>."
+  ],
+  [
+   "She mights come.",
+   "She might come.",
+   "Sin -s."
+  ],
+  [
+   "Maybe she come later.",
+   "Maybe she'll come later. / She may come later.",
+   "Con <i>maybe</i>, el verbo normal."
+  ],
+  [
+   "It couldn't rain. (= puede que no llueva)",
+   "It might not rain.",
+   "<i>couldn't</i> = imposible."
+  ],
+  [
+   "She may is at home.",
+   "She may be at home.",
+   "Tras <i>may</i>, <i>be</i>."
+  ]
  ],
  "ejercicios": [
-  {"t": "1. Elige la forma", "i": "Piensa cuánta seguridad hay.", "tipo": "elige", "it": [
-   ["Don't wait for me. I ___ be late.", ["might", "will", "can't"], 0],
-   ["___ he's ill. He didn't come to work.", ["Maybe", "May be", "Might"], 0],
-   ["That ___ be Ana. She's in Paris this week.", ["can't", "might", "may"], 0],
-   ["Take a coat. It ___ get cold tonight.", ["could", "can't", "mustn't"], 0],
-   ["I'm not sure, but I ___ go to the gym later.", ["may", "will", "must"], 0],
-   ["They ___ not know about the meeting. Let's call them.", ["might", "can", "could"], 0]]},
-  {"t": "2. Completa", "i": "Escribe may, might o could y el verbo.", "tipo": "escribe", "it": [
-   ["Perhaps she is right. → She ___ right.", ["may be", "might be", "could be"]],
-   ["Perhaps it won't snow. → It ___ snow.", ["may not", "might not"]],
-   ["Perhaps they will come. → They ___ come.", ["may", "might", "could"]],
-   ["Perhaps he knows. → He ___ know.", ["may", "might", "could"]]]},
-  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
-   ["We might go to the beach on Sunday.", 0, "Correcta."],
-   ["She may to call you later.", 1, "She may call you later."],
-   ["Maybe the shop is closed.", 0, "Correcta."],
-   ["It mights be true.", 1, "It might be true."]]}
+  {
+   "t": "1. Elige la forma",
+   "i": "Piensa cuánta seguridad hay.",
+   "tipo": "elige",
+   "it": [
+    [
+     "Don't wait for me. I ___ be late.",
+     [
+      "might",
+      "will",
+      "can't"
+     ],
+     0
+    ],
+    [
+     "___ he's ill. He didn't come to work.",
+     [
+      "Maybe",
+      "May be",
+      "Might"
+     ],
+     0
+    ],
+    [
+     "That ___ be Ana. She's in Paris this week.",
+     [
+      "can't",
+      "might",
+      "may"
+     ],
+     0
+    ],
+    [
+     "Take a coat. It ___ get cold tonight.",
+     [
+      "could",
+      "can't",
+      "mustn't"
+     ],
+     0
+    ],
+    [
+     "I'm not sure, but I ___ go to the gym later.",
+     [
+      "may",
+      "will",
+      "must"
+     ],
+     0
+    ],
+    [
+     "They ___ not know about the meeting. Let's call them.",
+     [
+      "might",
+      "can",
+      "could"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe may, might o could y el verbo.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "Perhaps she is right. → She ___ right.",
+     [
+      "may be",
+      "might be",
+      "could be"
+     ]
+    ],
+    [
+     "Perhaps it won't snow. → It ___ snow.",
+     [
+      "may not",
+      "might not"
+     ]
+    ],
+    [
+     "Perhaps they will come. → They ___ come.",
+     [
+      "may",
+      "might",
+      "could"
+     ]
+    ],
+    [
+     "Perhaps he knows. → He ___ know.",
+     [
+      "may",
+      "might",
+      "could"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "We might go to the beach on Sunday.",
+     0,
+     "Correcta."
+    ],
+    [
+     "She may to call you later.",
+     1,
+     "She may call you later."
+    ],
+    [
+     "Maybe the shop is closed.",
+     0,
+     "Correcta."
+    ],
+    [
+     "It mights be true.",
+     1,
+     "It might be true."
+    ]
+   ]
+  }
  ],
  "historia": {
   "titulo": "It might happen again",
@@ -51,10 +188,91 @@
    "The king's minister, the future Marquis of Pombal, is practical. He organises help and plans a new city with wide, straight streets and buildings that may resist the next earthquake. He also sends questions to every parish: How long did the shaking last? Did the sea rise? These answers may be the first modern study of an earthquake."
   ],
   "preguntas": [
-   ["Why were the churches full of people?", ["It was All Saints' Day", "There was a wedding", "It was raining"], 0],
-   ["What did people see in the river before the wave?", ["The water went back and left the bottom uncovered", "Many ships", "Fish on the bridges"], 0],
-   ["What did the minister send to every parish?", ["Questions about the earthquake", "Money and food", "Soldiers"], 0]
+   [
+    "Why were the churches full of people?",
+    [
+     "It was All Saints' Day",
+     "There was a wedding",
+     "It was raining"
+    ],
+    0
+   ],
+   [
+    "What did people see in the river before the wave?",
+    [
+     "The water went back and left the bottom uncovered",
+     "Many ships",
+     "Fish on the bridges"
+    ],
+    0
+   ],
+   [
+    "What did the minister send to every parish?",
+    [
+     "Questions about the earthquake",
+     "Money and food",
+     "Soldiers"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-may-might.mp3",
+  "s": 81,
+  "t": [
+   0.0,
+   4.11,
+   9.0,
+   12.42,
+   15.35,
+   17.71,
+   21.41,
+   28.53,
+   32.85,
+   37.94,
+   40.94,
+   44.75,
+   47.93,
+   50.31,
+   59.51,
+   60.95,
+   71.0,
+   73.66,
+   75.69
+  ],
+  "voz": "Despina",
+  "acento": "American",
+  "es": [
+   [
+    "Lisboa, 1 de noviembre de 1755, un poco antes de las diez de la mañana.",
+    "Es el Día de Todos los Santos, y las iglesias están llenas de gente con velas.",
+    "De repente el suelo empieza a temblar.",
+    "Tiembla durante varios minutos.",
+    "Se derrumban iglesias, palacios y casas."
+   ],
+   [
+    "Miles de personas corren hacia el río, al espacio abierto junto al puerto.",
+    "Allí ven algo extraño: el agua se retira y deja al descubierto el fondo del río.",
+    "Entonces llega del mar una ola gigante que cubre la parte baja de la ciudad.",
+    "Al mismo tiempo, las velas provocan incendios que arden durante días."
+   ],
+   [
+    "Los supervivientes están aterrados.",
+    "Algunos piensan que el suelo podría volver a temblar en cualquier momento.",
+    "Otros dicen que puede que la ola vuelva.",
+    "Mucha gente cree que el desastre podría ser un castigo de Dios.",
+    "El rey ya no quiere dormir en un edificio, así que vive en tiendas de campaña durante años."
+   ],
+   [
+    "El ministro del rey, el futuro marqués de Pombal, es práctico.",
+    "Organiza la ayuda y planea una ciudad nueva con calles anchas y rectas y edificios que puedan resistir el próximo terremoto.",
+    "También envía preguntas a todas las parroquias: ¿cuánto duró el temblor?",
+    "¿Subió el mar?",
+    "Puede que estas respuestas sean el primer estudio moderno de un terremoto."
+   ]
   ]
  },
- "escritura": {"tarea": "Día 3: escribe 8 frases sobre cosas que podrían pasar el próximo año en tu vida, en tu ciudad o en el mundo, usando may, might, could, may not y maybe. Léelo en voz alta.", "ejemplo": "Next year I might change my car. My daughter may study in another city. Prices could go up again. Maybe we'll travel to Scotland, but we might not have enough time..."}
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases sobre cosas que podrían pasar el próximo año en tu vida, en tu ciudad o en el mundo, usando may, might, could, may not y maybe. Léelo en voz alta.",
+  "ejemplo": "Next year I might change my car. My daughter may study in another city. Prices could go up again. Maybe we'll travel to Scotland, but we might not have enough time..."
+ }
 }

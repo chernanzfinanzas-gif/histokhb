@@ -5,40 +5,171 @@
  "sub": "How much does it cost? · How far is it? · How long did it take?",
  "intro": "Para preguntar por cantidades, distancias, tiempo o tamaño, el inglés usa <b>how</b> + otra palabra. Lo que suele fallar es elegir entre <i>much</i> y <i>many</i>, y no confundir <i>how long</i> (cuánto tiempo, qué longitud) con <i>how far</i> (a qué distancia). Pulsa ▶ para oír cada ejemplo.",
  "apartados": [
-  {"h": "How much y how many",
-   "html": "<p><b>How many</b> + contable en plural; <b>how much</b> + incontable:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">How many</b> brothers have you got?</span></li><li><span class=\"en\"><b class=\"v\">How much</b> water do you drink?</span></li><li><span class=\"en\"><b class=\"v\">How many</b> people came to the party?</span></li></ul><p>Para el precio se usa <b>how much</b>: <i>How much is this? How much does it cost?</i></p>"},
-  {"h": "How long, how far, how often",
-   "html": "<div class=\"tabla\"><table><tr><th>Pregunta</th><th>Pregunta por…</th><th>Ejemplo</th></tr><tr><td>How long…?</td><td>tiempo o longitud</td><td><i>How long did the film last? How long is the river?</i></td></tr><tr><td>How far…?</td><td>distancia</td><td><i>How far is the station?</i></td></tr><tr><td>How often…?</td><td>frecuencia</td><td><i>How often do you swim?</i></td></tr><tr><td>How old…?</td><td>edad</td><td><i>How old is your son?</i></td></tr><tr><td>How fast…?</td><td>velocidad</td><td><i>How fast can it go?</i></td></tr><tr><td>How big / tall / heavy…?</td><td>tamaño, altura, peso</td><td><i>How tall are you?</i></td></tr></table></div>"},
-  {"h": "How long does it take?",
-   "html": "<p>Para preguntar cuánto se tarda en hacer algo: <b>How long does it take (to…)?</b> La respuesta: <b>It takes</b> + tiempo.</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">How long does it take</b> to get to the airport?</span> <span class=\"es\">¿Cuánto se tarda en llegar al aeropuerto?</span></li><li><span class=\"en\"><b class=\"v\">It takes</b> about forty minutes by bus.</span></li><li><span class=\"en\">The journey <b class=\"v\">took</b> three days.</span></li></ul>"},
-  {"h": "El orden en la pregunta",
-   "html": "<p>Detrás de <i>how much / how many</i> va el nombre, y después la pregunta normal con <i>do, did, is, can…</i>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">How many languages <b class=\"v\">do you</b> speak?</span></li><li><span class=\"en\">How much money <b class=\"v\">did she</b> spend?</span></li><li><span class=\"en\">How far <b class=\"v\">is it</b> from here?</span></li></ul><div class=\"nota\">No se dice <s>How much money she spent?</s>: falta <i>did</i>.</div>"}
+  {
+   "h": "How much y how many",
+   "html": "<p><b>How many</b> + contable en plural; <b>how much</b> + incontable:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">How many</b> brothers have you got?</span></li><li><span class=\"en\"><b class=\"v\">How much</b> water do you drink?</span></li><li><span class=\"en\"><b class=\"v\">How many</b> people came to the party?</span></li></ul><p>Para el precio se usa <b>how much</b>: <i>How much is this? How much does it cost?</i></p>"
+  },
+  {
+   "h": "How long, how far, how often",
+   "html": "<div class=\"tabla\"><table><tr><th>Pregunta</th><th>Pregunta por…</th><th>Ejemplo</th></tr><tr><td>How long…?</td><td>tiempo o longitud</td><td><i>How long did the film last? How long is the river?</i></td></tr><tr><td>How far…?</td><td>distancia</td><td><i>How far is the station?</i></td></tr><tr><td>How often…?</td><td>frecuencia</td><td><i>How often do you swim?</i></td></tr><tr><td>How old…?</td><td>edad</td><td><i>How old is your son?</i></td></tr><tr><td>How fast…?</td><td>velocidad</td><td><i>How fast can it go?</i></td></tr><tr><td>How big / tall / heavy…?</td><td>tamaño, altura, peso</td><td><i>How tall are you?</i></td></tr></table></div>"
+  },
+  {
+   "h": "How long does it take?",
+   "html": "<p>Para preguntar cuánto se tarda en hacer algo: <b>How long does it take (to…)?</b> La respuesta: <b>It takes</b> + tiempo.</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">How long does it take</b> to get to the airport?</span> <span class=\"es\">¿Cuánto se tarda en llegar al aeropuerto?</span></li><li><span class=\"en\"><b class=\"v\">It takes</b> about forty minutes by bus.</span></li><li><span class=\"en\">The journey <b class=\"v\">took</b> three days.</span></li></ul>"
+  },
+  {
+   "h": "El orden en la pregunta",
+   "html": "<p>Detrás de <i>how much / how many</i> va el nombre, y después la pregunta normal con <i>do, did, is, can…</i>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">How many languages <b class=\"v\">do you</b> speak?</span></li><li><span class=\"en\">How much money <b class=\"v\">did she</b> spend?</span></li><li><span class=\"en\">How far <b class=\"v\">is it</b> from here?</span></li></ul><div class=\"nota\">No se dice <s>How much money she spent?</s>: falta <i>did</i>.</div>"
+  }
  ],
  "cuidado": [
-  ["How much people live here?", "How many people live here?", "<i>People</i> es contable: <i>many</i>."],
-  ["How many money do you need?", "How much money do you need?", "<i>Money</i> es incontable."],
-  ["How long is the station?", "How far is the station?", "Distancia: <i>how far</i>."],
-  ["How much costs it?", "How much does it cost? / How much is it?", "Falta <i>does</i>."],
-  ["How many years have you?", "How old are you?", "Edad: <i>how old + be</i>."]
+  [
+   "How much people live here?",
+   "How many people live here?",
+   "<i>People</i> es contable: <i>many</i>."
+  ],
+  [
+   "How many money do you need?",
+   "How much money do you need?",
+   "<i>Money</i> es incontable."
+  ],
+  [
+   "How long is the station?",
+   "How far is the station?",
+   "Distancia: <i>how far</i>."
+  ],
+  [
+   "How much costs it?",
+   "How much does it cost? / How much is it?",
+   "Falta <i>does</i>."
+  ],
+  [
+   "How many years have you?",
+   "How old are you?",
+   "Edad: <i>how old + be</i>."
+  ]
  ],
  "ejercicios": [
-  {"t": "1. Elige la pregunta", "i": "Piensa qué quieres saber.", "tipo": "elige", "it": [
-   ["___ sugar do you take in your coffee?", ["How much", "How many", "How often"], 0],
-   ["___ is Madrid from Barcelona? — About 600 km.", ["How far", "How long", "How much"], 0],
-   ["___ did the meeting last? — Two hours.", ["How long", "How far", "How many"], 0],
-   ["___ do you go to the gym? — Twice a week.", ["How often", "How long", "How much"], 0],
-   ["___ children have they got?", ["How many", "How much", "How old"], 0],
-   ["___ does it take to cook rice? — About twenty minutes.", ["How long", "How much", "How far"], 0]]},
-  {"t": "2. Completa la pregunta", "i": "Escribe la palabra que falta.", "tipo": "escribe", "it": [
-   ["How ___ is your grandmother? — She's ninety.", ["old"]],
-   ["How ___ is that mountain? — 3,000 metres.", ["high", "tall"]],
-   ["How much ___ these shoes cost?", ["do"]],
-   ["How long ___ it take you to walk to work?", ["does"]]]},
-  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
-   ["How many time do we have?", 1, "How much time do we have?"],
-   ["How far is the beach from your hotel?", 0, "Correcta."],
-   ["How long did the journey take?", 0, "Correcta."],
-   ["How much rooms are there?", 1, "How many rooms are there?"]]}
+  {
+   "t": "1. Elige la pregunta",
+   "i": "Piensa qué quieres saber.",
+   "tipo": "elige",
+   "it": [
+    [
+     "___ sugar do you take in your coffee?",
+     [
+      "How much",
+      "How many",
+      "How often"
+     ],
+     0
+    ],
+    [
+     "___ is Madrid from Barcelona? — About 600 km.",
+     [
+      "How far",
+      "How long",
+      "How much"
+     ],
+     0
+    ],
+    [
+     "___ did the meeting last? — Two hours.",
+     [
+      "How long",
+      "How far",
+      "How many"
+     ],
+     0
+    ],
+    [
+     "___ do you go to the gym? — Twice a week.",
+     [
+      "How often",
+      "How long",
+      "How much"
+     ],
+     0
+    ],
+    [
+     "___ children have they got?",
+     [
+      "How many",
+      "How much",
+      "How old"
+     ],
+     0
+    ],
+    [
+     "___ does it take to cook rice? — About twenty minutes.",
+     [
+      "How long",
+      "How much",
+      "How far"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa la pregunta",
+   "i": "Escribe la palabra que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "How ___ is your grandmother? — She's ninety.",
+     [
+      "old"
+     ]
+    ],
+    [
+     "How ___ is that mountain? — 3,000 metres.",
+     [
+      "high",
+      "tall"
+     ]
+    ],
+    [
+     "How much ___ these shoes cost?",
+     [
+      "do"
+     ]
+    ],
+    [
+     "How long ___ it take you to walk to work?",
+     [
+      "does"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "How many time do we have?",
+     1,
+     "How much time do we have?"
+    ],
+    [
+     "How far is the beach from your hotel?",
+     0,
+     "Correcta."
+    ],
+    [
+     "How long did the journey take?",
+     0,
+     "Correcta."
+    ],
+    [
+     "How much rooms are there?",
+     1,
+     "How many rooms are there?"
+    ]
+   ]
+  }
  ],
  "historia": {
   "titulo": "How far can a car go?",
@@ -51,10 +182,99 @@
    "How long does the journey take? A whole day. In the evening she arrives in Pforzheim and sends a telegram to Karl. The newspapers write about it, and people start to believe in the car. Today, a tourist road called the Bertha Benz Memorial Route follows every kilometre of her journey."
   ],
   "preguntas": [
-   ["Why did Bertha make the journey?", ["To show that the car worked", "To sell the car to her mother", "Because the train was broken"], 0],
-   ["Where did she buy fuel?", ["At a chemist's shop", "At a petrol station", "At a farm"], 0],
-   ["How long did the journey take?", ["A whole day", "One hour", "A week"], 0]
+   [
+    "Why did Bertha make the journey?",
+    [
+     "To show that the car worked",
+     "To sell the car to her mother",
+     "Because the train was broken"
+    ],
+    0
+   ],
+   [
+    "Where did she buy fuel?",
+    [
+     "At a chemist's shop",
+     "At a petrol station",
+     "At a farm"
+    ],
+    0
+   ],
+   [
+    "How long did the journey take?",
+    [
+     "A whole day",
+     "One hour",
+     "A week"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-how-much-many.mp3",
+  "s": 89,
+  "t": [
+   0.0,
+   2.27,
+   6.08,
+   15.71,
+   18.49,
+   19.65,
+   21.5,
+   23.48,
+   33.3,
+   35.27,
+   36.67,
+   38.06,
+   40.71,
+   44.42,
+   53.8,
+   57.02,
+   58.97,
+   62.64,
+   66.58,
+   69.47,
+   71.35,
+   73.13,
+   82.55
+  ],
+  "voz": "Aoede",
+  "acento": "American",
+  "es": [
+   [
+    "Mannheim, Alemania, una mañana de agosto de 1888.",
+    "Bertha Benz se levanta antes del amanecer.",
+    "Su marido Karl ha construido un coche con motor, uno de los primeros del mundo, pero casi nadie quiere comprarlo.",
+    "La gente pregunta: ¿a qué velocidad puede ir?",
+    "¿Hasta dónde puede llegar?",
+    "¿Es seguro?"
+   ],
+   [
+    "Bertha decide responder ella misma a esas preguntas.",
+    "Sin decírselo a Karl, coge el coche con sus dos hijos adolescentes y conduce hasta el pueblo de su madre, Pforzheim.",
+    "¿A qué distancia está?",
+    "A más de cien kilómetros.",
+    "Nadie ha conducido nunca un coche tan lejos."
+   ],
+   [
+    "El viaje no es fácil.",
+    "¿Cuánto combustible lleva el coche?",
+    "Muy poco, así que en el pueblo de Wiesloch para en una farmacia y compra un líquido de limpieza que sirve de gasolina.",
+    "¿Cuántos problemas tiene?",
+    "Muchos.",
+    "Desatasca un tubo con la aguja de su sombrero, y le pide a un zapatero que ponga cuero nuevo en los frenos.",
+    "En las cuestas, los chicos tienen que empujar."
+   ],
+   [
+    "¿Cuánto dura el viaje?",
+    "Un día entero.",
+    "Por la tarde llega a Pforzheim y manda un telegrama a Karl.",
+    "Los periódicos hablan de ello, y la gente empieza a creer en el coche.",
+    "Hoy una ruta turística, la Ruta Conmemorativa Bertha Benz, sigue cada kilómetro de su viaje."
+   ]
   ]
  },
- "escritura": {"tarea": "Día 3: escribe 8 preguntas con how much, how many, how long, how far y how often para hacerle a un amigo sobre su ciudad o su trabajo. Contesta tú mismo a cuatro de ellas. Léelo en voz alta.", "ejemplo": "How far is your house from the centre? How long does it take you to get to work? How many people work in your office? How often do you eat out? ... It takes me about twenty minutes by bike..."}
+ "escritura": {
+  "tarea": "Día 3: escribe 8 preguntas con how much, how many, how long, how far y how often para hacerle a un amigo sobre su ciudad o su trabajo. Contesta tú mismo a cuatro de ellas. Léelo en voz alta.",
+  "ejemplo": "How far is your house from the centre? How long does it take you to get to work? How many people work in your office? How often do you eat out? ... It takes me about twenty minutes by bike..."
+ }
 }

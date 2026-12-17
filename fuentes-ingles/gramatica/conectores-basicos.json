@@ -5,40 +5,170 @@
  "sub": "y, pero, porque, así que",
  "intro": "Con cuatro palabras pequeñas puedes unir frases y contar mucho más: <b>and</b> (y) suma, <b>but</b> (pero) contrasta, <b>because</b> (porque) da la causa y <b>so</b> (así que) da la consecuencia. Pulsa ▶ para oír cada ejemplo.",
  "apartados": [
-  {"h": "And y but",
-   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">I live in Madrid <b class=\"v\">and</b> I work in a hospital.</span></li><li><span class=\"en\">The streets are empty, <b class=\"v\">but</b> the windows are open.</span></li></ul><p>Con <i>but</i> se suele poner coma delante. Con <i>and</i>, no hace falta si las frases son cortas.</p>"},
-  {"h": "Because: la causa",
-   "html": "<p><b>Because</b> responde a <i>why?</i>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">People stay at home <b class=\"v\">because</b> there is a virus.</span></li><li><span class=\"en\">Why are you happy? — <b class=\"v\">Because</b> it's Friday!</span></li></ul><div class=\"nota\">Ojo: <i>because</i> (porque, en respuestas) y <i>why</i> (por qué, en preguntas) son palabras distintas en inglés.</div>"},
-  {"h": "So: la consecuencia",
-   "html": "<p><b>So</b> va delante del resultado:</p><ul class=\"ej\" data-voz><li><span class=\"en\">There is a virus, <b class=\"v\">so</b> people stay at home.</span></li><li><span class=\"en\">I'm tired, <b class=\"v\">so</b> I'm going to bed.</span></li></ul><p>Fíjate: la misma idea se dice al revés con <i>because</i> y con <i>so</i>.</p>"},
-  {"h": "Or",
-   "html": "<p>Y una quinta: <b>or</b> (o) para elegir. En negativas sustituye a «ni»:</p><ul class=\"ej\" data-voz><li><span class=\"en\">Tea <b class=\"v\">or</b> coffee?</span></li><li><span class=\"en\">I don't drink tea <b class=\"v\">or</b> coffee.</span> <span class=\"es\">No bebo ni té ni café.</span></li></ul>"}
+  {
+   "h": "And y but",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">I live in Madrid <b class=\"v\">and</b> I work in a hospital.</span></li><li><span class=\"en\">The streets are empty, <b class=\"v\">but</b> the windows are open.</span></li></ul><p>Con <i>but</i> se suele poner coma delante. Con <i>and</i>, no hace falta si las frases son cortas.</p>"
+  },
+  {
+   "h": "Because: la causa",
+   "html": "<p><b>Because</b> responde a <i>why?</i>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">People stay at home <b class=\"v\">because</b> there is a virus.</span></li><li><span class=\"en\">Why are you happy? — <b class=\"v\">Because</b> it's Friday!</span></li></ul><div class=\"nota\">Ojo: <i>because</i> (porque, en respuestas) y <i>why</i> (por qué, en preguntas) son palabras distintas en inglés.</div>"
+  },
+  {
+   "h": "So: la consecuencia",
+   "html": "<p><b>So</b> va delante del resultado:</p><ul class=\"ej\" data-voz><li><span class=\"en\">There is a virus, <b class=\"v\">so</b> people stay at home.</span></li><li><span class=\"en\">I'm tired, <b class=\"v\">so</b> I'm going to bed.</span></li></ul><p>Fíjate: la misma idea se dice al revés con <i>because</i> y con <i>so</i>.</p>"
+  },
+  {
+   "h": "Or",
+   "html": "<p>Y una quinta: <b>or</b> (o) para elegir. En negativas sustituye a «ni»:</p><ul class=\"ej\" data-voz><li><span class=\"en\">Tea <b class=\"v\">or</b> coffee?</span></li><li><span class=\"en\">I don't drink tea <b class=\"v\">or</b> coffee.</span> <span class=\"es\">No bebo ni té ni café.</span></li></ul>"
+  }
  ],
  "cuidado": [
-  ["I'm hungry, because I eat.", "I'm hungry, so I eat.", "Consecuencia: <i>so</i>."],
-  ["Why I'm tired.", "Because I'm tired.", "Respuesta: <i>because</i>."],
-  ["I like cats but I like dogs.", "I like cats and I like dogs.", "Sin contraste: <i>and</i>."],
-  ["I don't like tea and coffee.", "I don't like tea or coffee.", "Negativa: <i>or</i>."],
-  ["She is tired so because she works a lot.", "She is tired because she works a lot.", "Uno solo."]
+  [
+   "I'm hungry, because I eat.",
+   "I'm hungry, so I eat.",
+   "Consecuencia: <i>so</i>."
+  ],
+  [
+   "Why I'm tired.",
+   "Because I'm tired.",
+   "Respuesta: <i>because</i>."
+  ],
+  [
+   "I like cats but I like dogs.",
+   "I like cats and I like dogs.",
+   "Sin contraste: <i>and</i>."
+  ],
+  [
+   "I don't like tea and coffee.",
+   "I don't like tea or coffee.",
+   "Negativa: <i>or</i>."
+  ],
+  [
+   "She is tired so because she works a lot.",
+   "She is tired because she works a lot.",
+   "Uno solo."
+  ]
  ],
  "ejercicios": [
-  {"t": "1. Elige el conector", "i": "And, but, because o so.", "tipo": "elige", "it": [
-   ["It's raining, ___ I'm taking an umbrella.", ["so", "because", "but"], 0],
-   ["I'm happy ___ it's my birthday.", ["because", "so", "or"], 0],
-   ["The hotel is old, ___ it's very clean.", ["but", "so", "because"], 0],
-   ["I have a brother ___ a sister.", ["and", "but", "so"], 0],
-   ["Do you want fish ___ meat?", ["or", "and", "so"], 0],
-   ["She's ill, ___ she isn't at work.", ["so", "because", "and"], 0]]},
-  {"t": "2. Completa", "i": "Escribe and, but, because o so.", "tipo": "escribe", "it": [
-   ["I study English ___ I want to travel.", ["because"]],
-   ["The film is long, ___ it's very good.", ["but"]],
-   ["I don't have a car, ___ I go by bus.", ["so"]],
-   ["My father is a doctor ___ my mother is a teacher.", ["and"]]]},
-  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
-   ["I'm tired, so I'm going home.", 0, "Correcta."],
-   ["I'm going home because I'm tired.", 0, "Correcta."],
-   ["It's cold, because I wear a coat.", 1, "It's cold, so I wear a coat."],
-   ["I don't eat meat and fish.", 1, "I don't eat meat or fish."]]}
+  {
+   "t": "1. Elige el conector",
+   "i": "And, but, because o so.",
+   "tipo": "elige",
+   "it": [
+    [
+     "It's raining, ___ I'm taking an umbrella.",
+     [
+      "so",
+      "because",
+      "but"
+     ],
+     0
+    ],
+    [
+     "I'm happy ___ it's my birthday.",
+     [
+      "because",
+      "so",
+      "or"
+     ],
+     0
+    ],
+    [
+     "The hotel is old, ___ it's very clean.",
+     [
+      "but",
+      "so",
+      "because"
+     ],
+     0
+    ],
+    [
+     "I have a brother ___ a sister.",
+     [
+      "and",
+      "but",
+      "so"
+     ],
+     0
+    ],
+    [
+     "Do you want fish ___ meat?",
+     [
+      "or",
+      "and",
+      "so"
+     ],
+     0
+    ],
+    [
+     "She's ill, ___ she isn't at work.",
+     [
+      "so",
+      "because",
+      "and"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe and, but, because o so.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "I study English ___ I want to travel.",
+     [
+      "because"
+     ]
+    ],
+    [
+     "The film is long, ___ it's very good.",
+     [
+      "but"
+     ]
+    ],
+    [
+     "I don't have a car, ___ I go by bus.",
+     [
+      "so"
+     ]
+    ],
+    [
+     "My father is a doctor ___ my mother is a teacher.",
+     [
+      "and"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "I'm tired, so I'm going home.",
+     0,
+     "Correcta."
+    ],
+    [
+     "I'm going home because I'm tired.",
+     0,
+     "Correcta."
+    ],
+    [
+     "It's cold, because I wear a coat.",
+     1,
+     "It's cold, so I wear a coat."
+    ],
+    [
+     "I don't eat meat and fish.",
+     1,
+     "I don't eat meat or fish."
+    ]
+   ]
+  }
  ],
  "historia": {
   "titulo": "Eight o'clock on the balconies",
@@ -51,10 +181,79 @@
    "Soon the applause is every evening at eight o'clock, and it continues for weeks. It is a difficult time, and many people are sad or afraid, but at eight o'clock the streets are full of noise and the cities feel alive."
   ],
   "preguntas": [
-   ["Why do people stay at home?", ["Because there is a new virus", "Because it is very cold", "Because it is a holiday"], 0],
-   ["Who do people clap for?", ["The health workers", "The football team", "The government"], 0],
-   ["When do they clap?", ["At eight o'clock in the evening", "At eight o'clock in the morning", "At midnight"], 0]
+   [
+    "Why do people stay at home?",
+    [
+     "Because there is a new virus",
+     "Because it is very cold",
+     "Because it is a holiday"
+    ],
+    0
+   ],
+   [
+    "Who do people clap for?",
+    [
+     "The health workers",
+     "The football team",
+     "The government"
+    ],
+    0
+   ],
+   [
+    "When do they clap?",
+    [
+     "At eight o'clock in the evening",
+     "At eight o'clock in the morning",
+     "At midnight"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-conectores-basicos.mp3",
+  "s": 67,
+  "t": [
+   0.0,
+   3.1,
+   10.43,
+   17.63,
+   20.52,
+   25.52,
+   29.91,
+   35.29,
+   41.79,
+   44.88,
+   49.43,
+   53.16,
+   58.45
+  ],
+  "voz": "Algieba",
+  "acento": "British",
+  "es": [
+   [
+    "Madrid, 14 de marzo de 2020.",
+    "Las calles están casi vacías, y se oye a los pájaros.",
+    "Hay un virus nuevo en el mundo, así que el Gobierno cierra los colegios, las tiendas y los restaurantes.",
+    "Todo el mundo tiene que quedarse en casa."
+   ],
+   [
+    "Pero algunas personas van a trabajar cada día, porque el país las necesita.",
+    "Los médicos y las enfermeras trabajan muchísimas horas en los hospitales.",
+    "También trabajan los dependientes, el personal de limpieza, los conductores de autobús y los agricultores."
+   ],
+   [
+    "Ese fin de semana, por la tarde, la gente abre las ventanas y sale a los balcones.",
+    "Aplauden a los sanitarios.",
+    "Al día siguiente lo vuelven a hacer, y al otro, y al otro.",
+    "Vecinos que no se conocen se saludan con la mano y se sonríen."
+   ],
+   [
+    "Pronto el aplauso es cada tarde a las ocho, y sigue durante semanas.",
+    "Es una época difícil y mucha gente está triste o tiene miedo, pero a las ocho las calles se llenan de ruido y las ciudades parecen vivas."
+   ]
   ]
  },
- "escritura": {"tarea": "Día 3: escribe 8 frases sobre tu semana uniendo ideas con and, but, because y so. Léelo en voz alta.", "ejemplo": "On Monday I work and in the evening I go to the gym. I like my job, but it's very busy. I study English because I want to travel. I'm tired today, so I'm staying at home..."}
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases sobre tu semana uniendo ideas con and, but, because y so. Léelo en voz alta.",
+  "ejemplo": "On Monday I work and in the evening I go to the gym. I like my job, but it's very busy. I study English because I want to travel. I'm tired today, so I'm staying at home..."
+ }
 }

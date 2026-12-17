@@ -5,40 +5,171 @@
  "sub": "get up · give up · find out · look after · run away · turn off",
  "intro": "Los <b>phrasal verbs</b> son verbos con una partícula (<i>up, down, out, off, away, on…</i>) que cambia su significado: <i>give</i> es «dar», pero <i>give up</i> es «rendirse, dejar de». Son muy frecuentes en el inglés hablado. Lo mejor es aprenderlos de pocos en pocos, con ejemplos. Pulsa ▶ para oír cada ejemplo.",
  "apartados": [
-  {"h": "Veinte muy frecuentes",
-   "html": "<div class=\"tabla\"><table><tr><th>Phrasal verb</th><th>Significado</th></tr><tr><td>get up</td><td>levantarse</td></tr><tr><td>wake up</td><td>despertarse</td></tr><tr><td>go out</td><td>salir</td></tr><tr><td>come back</td><td>volver</td></tr><tr><td>give up</td><td>rendirse, dejar (un hábito)</td></tr><tr><td>find out</td><td>descubrir, enterarse</td></tr><tr><td>look after</td><td>cuidar</td></tr><tr><td>look for</td><td>buscar</td></tr><tr><td>run away</td><td>huir, escaparse</td></tr><tr><td>climb down</td><td>bajar (trepando)</td></tr><tr><td>carry on</td><td>seguir, continuar</td></tr><tr><td>set off</td><td>salir de viaje, ponerse en marcha</td></tr><tr><td>turn on / off</td><td>encender / apagar</td></tr><tr><td>put on / take off</td><td>ponerse / quitarse (ropa)</td></tr><tr><td>pick up</td><td>recoger</td></tr><tr><td>fill in</td><td>rellenar (un impreso)</td></tr><tr><td>break down</td><td>averiarse</td></tr><tr><td>hold on</td><td>esperar; agarrarse</td></tr></table></div>"},
-  {"h": "En la frase",
-   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">get up</b> at seven.</span></li><li><span class=\"en\">She <b class=\"v\">gave up</b> smoking last year.</span></li><li><span class=\"en\">We <b class=\"v\">found out</b> the truth.</span></li><li><span class=\"en\">Who <b class=\"v\">looks after</b> your children?</span></li></ul>"},
-  {"h": "¿Dónde va el objeto?",
-   "html": "<p>Con muchos phrasal verbs el objeto puede ir en medio o detrás: <i>turn off the light</i> o <i>turn the light off</i>. Pero si es un pronombre (<i>it, them, him</i>), va <b>siempre en medio</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">Turn <b class=\"v\">it</b> off.</span> <span class=\"es\">No: <s>Turn off it</s>.</span></li><li><span class=\"en\">Put <b class=\"v\">them</b> on.</span></li></ul><p>Otros no se separan nunca: <i>look after the baby → look after her</i>.</p>"},
-  {"h": "Un truco",
-   "html": "<p>Muchas partículas tienen un sentido de fondo: <b>up</b> = completar o subir (<i>eat up, fill up</i>); <b>out</b> = hacia fuera o hasta el final (<i>go out, find out</i>); <b>off</b> = separar o apagar (<i>take off, turn off</i>); <b>on</b> = continuar o poner (<i>carry on, put on</i>); <b>away</b> = alejarse (<i>run away, go away</i>).</p>"}
+  {
+   "h": "Veinte muy frecuentes",
+   "html": "<div class=\"tabla\"><table><tr><th>Phrasal verb</th><th>Significado</th></tr><tr><td>get up</td><td>levantarse</td></tr><tr><td>wake up</td><td>despertarse</td></tr><tr><td>go out</td><td>salir</td></tr><tr><td>come back</td><td>volver</td></tr><tr><td>give up</td><td>rendirse, dejar (un hábito)</td></tr><tr><td>find out</td><td>descubrir, enterarse</td></tr><tr><td>look after</td><td>cuidar</td></tr><tr><td>look for</td><td>buscar</td></tr><tr><td>run away</td><td>huir, escaparse</td></tr><tr><td>climb down</td><td>bajar (trepando)</td></tr><tr><td>carry on</td><td>seguir, continuar</td></tr><tr><td>set off</td><td>salir de viaje, ponerse en marcha</td></tr><tr><td>turn on / off</td><td>encender / apagar</td></tr><tr><td>put on / take off</td><td>ponerse / quitarse (ropa)</td></tr><tr><td>pick up</td><td>recoger</td></tr><tr><td>fill in</td><td>rellenar (un impreso)</td></tr><tr><td>break down</td><td>averiarse</td></tr><tr><td>hold on</td><td>esperar; agarrarse</td></tr></table></div>"
+  },
+  {
+   "h": "En la frase",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">get up</b> at seven.</span></li><li><span class=\"en\">She <b class=\"v\">gave up</b> smoking last year.</span></li><li><span class=\"en\">We <b class=\"v\">found out</b> the truth.</span></li><li><span class=\"en\">Who <b class=\"v\">looks after</b> your children?</span></li></ul>"
+  },
+  {
+   "h": "¿Dónde va el objeto?",
+   "html": "<p>Con muchos phrasal verbs el objeto puede ir en medio o detrás: <i>turn off the light</i> o <i>turn the light off</i>. Pero si es un pronombre (<i>it, them, him</i>), va <b>siempre en medio</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">Turn <b class=\"v\">it</b> off.</span> <span class=\"es\">No: <s>Turn off it</s>.</span></li><li><span class=\"en\">Put <b class=\"v\">them</b> on.</span></li></ul><p>Otros no se separan nunca: <i>look after the baby → look after her</i>.</p>"
+  },
+  {
+   "h": "Un truco",
+   "html": "<p>Muchas partículas tienen un sentido de fondo: <b>up</b> = completar o subir (<i>eat up, fill up</i>); <b>out</b> = hacia fuera o hasta el final (<i>go out, find out</i>); <b>off</b> = separar o apagar (<i>take off, turn off</i>); <b>on</b> = continuar o poner (<i>carry on, put on</i>); <b>away</b> = alejarse (<i>run away, go away</i>).</p>"
+  }
  ],
  "cuidado": [
-  ["Turn off it, please.", "Turn it off, please.", "Pronombre en medio."],
-  ["I wake at seven.", "I wake up at seven.", "<i>wake up</i>."],
-  ["She left smoking.", "She gave up smoking.", "«Dejar un hábito»: <i>give up</i>."],
-  ["Please put on them.", "Please put them on.", "Pronombre en medio."],
-  ["Can you look the baby?", "Can you look after the baby?", "«Cuidar»: <i>look after</i>."]
+  [
+   "Turn off it, please.",
+   "Turn it off, please.",
+   "Pronombre en medio."
+  ],
+  [
+   "I wake at seven.",
+   "I wake up at seven.",
+   "<i>wake up</i>."
+  ],
+  [
+   "She left smoking.",
+   "She gave up smoking.",
+   "«Dejar un hábito»: <i>give up</i>."
+  ],
+  [
+   "Please put on them.",
+   "Please put them on.",
+   "Pronombre en medio."
+  ],
+  [
+   "Can you look the baby?",
+   "Can you look after the baby?",
+   "«Cuidar»: <i>look after</i>."
+  ]
  ],
  "ejercicios": [
-  {"t": "1. Elige el phrasal verb", "i": "Piensa en el significado.", "tipo": "elige", "it": [
-   ["It's cold. ___ your coat.", ["Put on", "Take off", "Give up"], 0],
-   ["My car ___ on the motorway.", ["broke down", "gave up", "set off"], 0],
-   ["Please ___ the TV. I'm trying to sleep.", ["turn off", "turn on", "carry on"], 0],
-   ["Don't ___! You can do it!", ["give up", "give in up", "look after"], 0],
-   ["We ___ very early to avoid the traffic.", ["set off", "set up", "broke down"], 0],
-   ["How did you ___ about the party?", ["find out", "look for", "pick up"], 0]]},
-  {"t": "2. Completa", "i": "Escribe la partícula (up, out, off, after…).", "tipo": "escribe", "it": [
-   ["Can you pick me ___ at the station?", ["up"]],
-   ["My grandmother looks ___ my children on Fridays.", ["after"]],
-   ["Please fill ___ this form.", ["in", "out"]],
-   ["Carry ___! You're doing very well.", ["on"]]]},
-  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
-   ["I usually get up at seven.", 0, "Correcta."],
-   ["The light is on. Can you turn off it?", 1, "Can you turn it off?"],
-   ["She gave up her job and moved to Ireland.", 0, "Correcta."],
-   ["Take off your shoes, please.", 0, "Correcta."]]}
+  {
+   "t": "1. Elige el phrasal verb",
+   "i": "Piensa en el significado.",
+   "tipo": "elige",
+   "it": [
+    [
+     "It's cold. ___ your coat.",
+     [
+      "Put on",
+      "Take off",
+      "Give up"
+     ],
+     0
+    ],
+    [
+     "My car ___ on the motorway.",
+     [
+      "broke down",
+      "gave up",
+      "set off"
+     ],
+     0
+    ],
+    [
+     "Please ___ the TV. I'm trying to sleep.",
+     [
+      "turn off",
+      "turn on",
+      "carry on"
+     ],
+     0
+    ],
+    [
+     "Don't ___! You can do it!",
+     [
+      "give up",
+      "give in up",
+      "look after"
+     ],
+     0
+    ],
+    [
+     "We ___ very early to avoid the traffic.",
+     [
+      "set off",
+      "set up",
+      "broke down"
+     ],
+     0
+    ],
+    [
+     "How did you ___ about the party?",
+     [
+      "find out",
+      "look for",
+      "pick up"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe la partícula (up, out, off, after…).",
+   "tipo": "escribe",
+   "it": [
+    [
+     "Can you pick me ___ at the station?",
+     [
+      "up"
+     ]
+    ],
+    [
+     "My grandmother looks ___ my children on Fridays.",
+     [
+      "after"
+     ]
+    ],
+    [
+     "Please fill ___ this form.",
+     [
+      "in",
+      "out"
+     ]
+    ],
+    [
+     "Carry ___! You're doing very well.",
+     [
+      "on"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "I usually get up at seven.",
+     0,
+     "Correcta."
+    ],
+    [
+     "The light is on. Can you turn off it?",
+     1,
+     "Can you turn it off?"
+    ],
+    [
+     "She gave up her job and moved to Ireland.",
+     0,
+     "Correcta."
+    ],
+    [
+     "Take off your shoes, please.",
+     0,
+     "Correcta."
+    ]
+   ]
+  }
  ],
  "historia": {
   "titulo": "A friar runs away",
@@ -51,10 +182,85 @@
    "He runs away through the dark streets of Toledo and hides until morning. Then he knocks on the door of a convent of Carmelite nuns, who take him in and hide him. Weak and very thin, he reads them his new poems. The friars find out the next morning that their prisoner has disappeared."
   ],
   "preguntas": [
-   ["Why was John of the Cross locked up?", ["He wanted to reform his order", "He had stolen money", "He was a foreign spy"], 0],
-   ["How did he escape from the convent?", ["He climbed down the wall with a rope of blankets", "He walked out of the door", "A friend opened the window"], 0],
-   ["Who took him in after his escape?", ["A convent of Carmelite nuns", "His family", "The king"], 0]
+   [
+    "Why was John of the Cross locked up?",
+    [
+     "He wanted to reform his order",
+     "He had stolen money",
+     "He was a foreign spy"
+    ],
+    0
+   ],
+   [
+    "How did he escape from the convent?",
+    [
+     "He climbed down the wall with a rope of blankets",
+     "He walked out of the door",
+     "A friend opened the window"
+    ],
+    0
+   ],
+   [
+    "Who took him in after his escape?",
+    [
+     "A convent of Carmelite nuns",
+     "His family",
+     "The king"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-phrasal-verbs.mp3",
+  "s": 92,
+  "t": [
+   0.0,
+   4.95,
+   13.94,
+   23.47,
+   26.73,
+   31.73,
+   38.18,
+   44.61,
+   49.86,
+   55.26,
+   60.02,
+   68.44,
+   73.26,
+   78.5,
+   83.74,
+   88.08
+  ],
+  "voz": "Algieba",
+  "acento": "British",
+  "es": [
+   [
+    "Toledo, diciembre de 1577.",
+    "Un fraile pequeño y delgado, Juan de la Cruz, está encerrado en una celda diminuta de un convento carmelita.",
+    "Algunos frailes de su propia orden están enfadados con él porque quiere reformarla, así que se lo han llevado a la fuerza.",
+    "La celda casi no tiene luz.",
+    "Pasa frío y hambre y está enfermo, pero no se rinde."
+   ],
+   [
+    "En la oscuridad, inventa poemas y se los aprende de memoria, porque no tiene papel.",
+    "Meses después, un carcelero más amable le da papel y tinta, y los pone por escrito.",
+    "Algunos de esos poemas llegarán a ser los más bellos de la lengua castellana."
+   ],
+   [
+    "Una noche de agosto de 1578, decide escapar.",
+    "Ha cortado sus mantas en tiras largas y las ha atado unas a otras.",
+    "Cuando todos duermen, sale de su celda, ata las tiras a una ventana y baja por el muro en la oscuridad.",
+    "La cuerda de mantas es demasiado corta, así que al final tiene que saltar."
+   ],
+   [
+    "Huye por las calles oscuras de Toledo y se esconde hasta la mañana.",
+    "Luego llama a la puerta de un convento de monjas carmelitas, que lo acogen y lo esconden.",
+    "Débil y muy delgado, les lee sus nuevos poemas.",
+    "Los frailes descubren a la mañana siguiente que su prisionero ha desaparecido."
+   ]
   ]
  },
- "escritura": {"tarea": "Día 3: cuenta tu día de ayer en 8-10 frases usando al menos seis phrasal verbs: wake up, get up, set off, pick up, come back, turn off, look after, carry on… Léelo en voz alta.", "ejemplo": "Yesterday I woke up at half past six, but I got up at seven. I set off for work at eight. On the way, the bus broke down, so I walked. In the afternoon I picked up my son from school, and when we came back home..."}
+ "escritura": {
+  "tarea": "Día 3: cuenta tu día de ayer en 8-10 frases usando al menos seis phrasal verbs: wake up, get up, set off, pick up, come back, turn off, look after, carry on… Léelo en voz alta.",
+  "ejemplo": "Yesterday I woke up at half past six, but I got up at seven. I set off for work at eight. On the way, the bus broke down, so I walked. In the afternoon I picked up my son from school, and when we came back home..."
+ }
 }

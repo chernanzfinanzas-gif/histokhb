@@ -5,40 +5,170 @@
  "sub": "I want you to stay · She asked me to help · They told him to leave",
  "intro": "En castellano decimos «quiero <b>que</b> te quedes», con «que» y subjuntivo. En inglés no hay <i>that</i> ni subjuntivo: se dice <b>I want you to stay</b>, con la persona y el infinitivo con <i>to</i>. Es uno de los errores más típicos de los hispanohablantes. Pulsa ▶ para oír cada ejemplo.",
  "apartados": [
-  {"h": "Want / would like + persona + to",
-   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">want you to</b> stay.</span> <span class=\"es\">Quiero que te quedes.</span></li><li><span class=\"en\">They <b class=\"v\">want the king to</b> listen.</span></li><li><span class=\"en\">I<b class=\"v\">'d like you to</b> meet my sister.</span></li></ul><div class=\"nota\">Nunca <s>I want that you stay</s>. Y la persona va en forma de objeto: <i>me, you, him, her, us, them</i>.</div>"},
-  {"h": "Otros verbos con la misma forma",
-   "html": "<div class=\"tabla\"><table><tr><th>Verbo</th><th>Ejemplo</th></tr><tr><td>ask</td><td><i>She asked me to help her.</i> (me pidió que…)</td></tr><tr><td>tell</td><td><i>The doctor told him to rest.</i> (le dijo que…)</td></tr><tr><td>allow</td><td><i>They don't allow us to smoke.</i> (no nos dejan…)</td></tr><tr><td>order</td><td><i>The officer ordered them to stop.</i></td></tr><tr><td>expect</td><td><i>I expect you to be on time.</i></td></tr><tr><td>advise / remind / encourage</td><td><i>She reminded me to call.</i></td></tr></table></div>"},
-  {"h": "En negativa: not to",
-   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">He told me <b class=\"v\">not to</b> worry.</span> <span class=\"es\">Me dijo que no me preocupara.</span></li><li><span class=\"en\">I asked them <b class=\"v\">not to</b> make noise.</span></li></ul>"},
-  {"h": "Make y let: sin to",
-   "html": "<p>Dos verbos importantes van sin <i>to</i>: <b>make</b> (obligar, hacer que) y <b>let</b> (dejar):</p><ul class=\"ej\" data-voz><li><span class=\"en\">My mother <b class=\"v\">made me tidy</b> my room.</span></li><li><span class=\"en\">She <b class=\"v\">let us go</b> home early.</span></li></ul><p>Compara: <i>She let us go</i> = <i>She allowed us to go</i>.</p>"}
+  {
+   "h": "Want / would like + persona + to",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">want you to</b> stay.</span> <span class=\"es\">Quiero que te quedes.</span></li><li><span class=\"en\">They <b class=\"v\">want the king to</b> listen.</span></li><li><span class=\"en\">I<b class=\"v\">'d like you to</b> meet my sister.</span></li></ul><div class=\"nota\">Nunca <s>I want that you stay</s>. Y la persona va en forma de objeto: <i>me, you, him, her, us, them</i>.</div>"
+  },
+  {
+   "h": "Otros verbos con la misma forma",
+   "html": "<div class=\"tabla\"><table><tr><th>Verbo</th><th>Ejemplo</th></tr><tr><td>ask</td><td><i>She asked me to help her.</i> (me pidió que…)</td></tr><tr><td>tell</td><td><i>The doctor told him to rest.</i> (le dijo que…)</td></tr><tr><td>allow</td><td><i>They don't allow us to smoke.</i> (no nos dejan…)</td></tr><tr><td>order</td><td><i>The officer ordered them to stop.</i></td></tr><tr><td>expect</td><td><i>I expect you to be on time.</i></td></tr><tr><td>advise / remind / encourage</td><td><i>She reminded me to call.</i></td></tr></table></div>"
+  },
+  {
+   "h": "En negativa: not to",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">He told me <b class=\"v\">not to</b> worry.</span> <span class=\"es\">Me dijo que no me preocupara.</span></li><li><span class=\"en\">I asked them <b class=\"v\">not to</b> make noise.</span></li></ul>"
+  },
+  {
+   "h": "Make y let: sin to",
+   "html": "<p>Dos verbos importantes van sin <i>to</i>: <b>make</b> (obligar, hacer que) y <b>let</b> (dejar):</p><ul class=\"ej\" data-voz><li><span class=\"en\">My mother <b class=\"v\">made me tidy</b> my room.</span></li><li><span class=\"en\">She <b class=\"v\">let us go</b> home early.</span></li></ul><p>Compara: <i>She let us go</i> = <i>She allowed us to go</i>.</p>"
+  }
  ],
  "cuidado": [
-  ["I want that you come.", "I want you to come.", "Sin <i>that</i>."],
-  ["She told me that I wait.", "She told me to wait.", "<i>tell</i> + persona + <i>to</i>."],
-  ["He asked to me to help.", "He asked me to help.", "Sin <i>to</i> delante de la persona."],
-  ["They let me to go.", "They let me go.", "<i>let</i> sin <i>to</i>."],
-  ["I want he stays.", "I want him to stay.", "Persona: <i>him</i>."]
+  [
+   "I want that you come.",
+   "I want you to come.",
+   "Sin <i>that</i>."
+  ],
+  [
+   "She told me that I wait.",
+   "She told me to wait.",
+   "<i>tell</i> + persona + <i>to</i>."
+  ],
+  [
+   "He asked to me to help.",
+   "He asked me to help.",
+   "Sin <i>to</i> delante de la persona."
+  ],
+  [
+   "They let me to go.",
+   "They let me go.",
+   "<i>let</i> sin <i>to</i>."
+  ],
+  [
+   "I want he stays.",
+   "I want him to stay.",
+   "Persona: <i>him</i>."
+  ]
  ],
  "ejercicios": [
-  {"t": "1. Elige la forma", "i": "Verbo + persona + infinitivo.", "tipo": "elige", "it": [
-   ["My parents want ___ a doctor.", ["me to be", "that I am", "me be"], 0],
-   ["The teacher told us ___ the door.", ["to close", "close", "that we close"], 0],
-   ["She asked me ___ late.", ["not to be", "to not being", "don't be"], 0],
-   ["My boss lets me ___ from home on Fridays.", ["work", "to work", "working"], 0],
-   ["I'd like ___ my new car.", ["you to see", "that you see", "you see"], 0],
-   ["The rain made us ___ at home.", ["stay", "to stay", "staying"], 0]]},
-  {"t": "2. Completa", "i": "Escribe la persona y el verbo (him to…, me to…).", "tipo": "escribe", "it": [
-   ["«Help me, please,» she said to him. → She asked ___ help her.", ["him to"]],
-   ["«Don't touch it,» the guide told us. → The guide told us ___ touch it.", ["not to"]],
-   ["Quiero que vengas. → I want ___ come.", ["you to"]],
-   ["Nos dejaron entrar. → They ___ us come in.", ["let"]]]},
-  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
-   ["The doctor told her to stay in bed.", 0, "Correcta."],
-   ["I want that you listen to me.", 1, "I want you to listen to me."],
-   ["They don't allow people to take photos.", 0, "Correcta."],
-   ["She made me to wait an hour.", 1, "She made me wait an hour."]]}
+  {
+   "t": "1. Elige la forma",
+   "i": "Verbo + persona + infinitivo.",
+   "tipo": "elige",
+   "it": [
+    [
+     "My parents want ___ a doctor.",
+     [
+      "me to be",
+      "that I am",
+      "me be"
+     ],
+     0
+    ],
+    [
+     "The teacher told us ___ the door.",
+     [
+      "to close",
+      "close",
+      "that we close"
+     ],
+     0
+    ],
+    [
+     "She asked me ___ late.",
+     [
+      "not to be",
+      "to not being",
+      "don't be"
+     ],
+     0
+    ],
+    [
+     "My boss lets me ___ from home on Fridays.",
+     [
+      "work",
+      "to work",
+      "working"
+     ],
+     0
+    ],
+    [
+     "I'd like ___ my new car.",
+     [
+      "you to see",
+      "that you see",
+      "you see"
+     ],
+     0
+    ],
+    [
+     "The rain made us ___ at home.",
+     [
+      "stay",
+      "to stay",
+      "staying"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe la persona y el verbo (him to…, me to…).",
+   "tipo": "escribe",
+   "it": [
+    [
+     "«Help me, please,» she said to him. → She asked ___ help her.",
+     [
+      "him to"
+     ]
+    ],
+    [
+     "«Don't touch it,» the guide told us. → The guide told us ___ touch it.",
+     [
+      "not to"
+     ]
+    ],
+    [
+     "Quiero que vengas. → I want ___ come.",
+     [
+      "you to"
+     ]
+    ],
+    [
+     "Nos dejaron entrar. → They ___ us come in.",
+     [
+      "let"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "The doctor told her to stay in bed.",
+     0,
+     "Correcta."
+    ],
+    [
+     "I want that you listen to me.",
+     1,
+     "I want you to listen to me."
+    ],
+    [
+     "They don't allow people to take photos.",
+     0,
+     "Correcta."
+    ],
+    [
+     "She made me to wait an hour.",
+     1,
+     "She made me wait an hour."
+    ]
+   ]
+  }
  ],
  "historia": {
   "titulo": "The people want the king to listen",
@@ -51,10 +181,87 @@
    "Esquilache has to leave Spain and goes back to Italy. The king leaves Madrid for a while, but he doesn't give up his reforms. A few years later, the people of Madrid wear short capes and smaller hats, and nobody needs to order them to do it."
   ],
   "preguntas": [
-   ["What did the new law tell men not to wear?", ["Long capes and wide hats", "Swords", "Coloured shoes"], 0],
-   ["What did the crowd want the king to do?", ["Send the minister away", "Leave Madrid forever", "Build a new palace"], 0],
-   ["Where did the king listen to the people?", ["On a balcony of the Royal Palace", "In a church", "In the Plaza Mayor"], 0]
+   [
+    "What did the new law tell men not to wear?",
+    [
+     "Long capes and wide hats",
+     "Swords",
+     "Coloured shoes"
+    ],
+    0
+   ],
+   [
+    "What did the crowd want the king to do?",
+    [
+     "Send the minister away",
+     "Leave Madrid forever",
+     "Build a new palace"
+    ],
+    0
+   ],
+   [
+    "Where did the king listen to the people?",
+    [
+     "On a balcony of the Royal Palace",
+     "In a church",
+     "In the Plaza Mayor"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-verbo-objeto-infinitivo.mp3",
+  "s": 101,
+  "t": [
+   0.0,
+   5.38,
+   13.16,
+   19.17,
+   24.89,
+   30.54,
+   34.64,
+   43.63,
+   48.95,
+   54.03,
+   58.82,
+   64.11,
+   71.41,
+   77.4,
+   82.88,
+   87.87,
+   93.81
+  ],
+  "voz": "Aoede",
+  "acento": "American",
+  "es": [
+   [
+    "Madrid, marzo de 1766.",
+    "El rey, Carlos III, tiene un ministro italiano, el marqués de Esquilache.",
+    "Esquilache quiere que Madrid sea una ciudad moderna, limpia y segura.",
+    "Ordena a la gente que ilumine las calles de noche y que limpie la basura.",
+    "Pero el pan está muy caro, y mucha gente está enfadada."
+   ],
+   [
+    "Entonces Esquilache va demasiado lejos.",
+    "Una ley nueva dice a los hombres que no lleven capas largas ni sombreros anchos en la ciudad, porque los delincuentes esconden la cara debajo de ellos.",
+    "Los soldados paran a los hombres en la calle y les obligan a cortarse la capa.",
+    "Para muchos madrileños, esto es demasiado."
+   ],
+   [
+    "El Domingo de Ramos, una multitud llena las calles.",
+    "Atacan la casa de Esquilache y rompen las farolas.",
+    "Quieren que el rey eche al ministro, y quieren que el Gobierno baje el precio del pan.",
+    "Al día siguiente, el rey sale a un balcón del Palacio Real.",
+    "Escucha sus peticiones y les permite volver a llevar sus capas."
+   ],
+   [
+    "Esquilache tiene que dejar España y vuelve a Italia.",
+    "El rey se marcha de Madrid durante un tiempo, pero no renuncia a sus reformas.",
+    "Unos años después, los madrileños llevan capas cortas y sombreros más pequeños, y nadie tiene que ordenárselo."
+   ]
   ]
  },
- "escritura": {"tarea": "Día 3: escribe 8 frases sobre lo que la gente de tu casa o de tu trabajo quiere, pide o no deja hacer a los demás. Usa want / ask / tell / allow + persona + to, y una frase con make y otra con let. Léelo en voz alta.", "ejemplo": "My wife wants me to cook more often. My boss asked us to finish the report by Friday. My son never lets me choose the music in the car. My mother always told me not to talk to strangers..."}
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases sobre lo que la gente de tu casa o de tu trabajo quiere, pide o no deja hacer a los demás. Usa want / ask / tell / allow + persona + to, y una frase con make y otra con let. Léelo en voz alta.",
+  "ejemplo": "My wife wants me to cook more often. My boss asked us to finish the report by Friday. My son never lets me choose the music in the car. My mother always told me not to talk to strangers..."
+ }
 }

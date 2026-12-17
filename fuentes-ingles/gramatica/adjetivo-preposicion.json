@@ -5,40 +5,170 @@
  "sub": "afraid of · good at · interested in · proud of · famous for",
  "intro": "Igual que los verbos, muchos adjetivos van siempre con la misma preposición, que no suele coincidir con la castellana: <i>good <b>at</b></i> (bueno <b>en</b>), <i>interested <b>in</b></i> (interesado <b>en</b>), <i>afraid <b>of</b></i> (miedo <b>de</b>). Detrás de la preposición, si va un verbo, va en <b>-ing</b>. Pulsa ▶ para oír cada ejemplo.",
  "apartados": [
-  {"h": "Los más frecuentes",
-   "html": "<div class=\"tabla\"><table><tr><th>Inglés</th><th>Castellano</th></tr><tr><td>afraid <b>of</b> / scared <b>of</b></td><td>tener miedo de</td></tr><tr><td>good / bad <b>at</b></td><td>bueno / malo en, para</td></tr><tr><td>interested <b>in</b></td><td>interesado en</td></tr><tr><td>proud <b>of</b></td><td>orgulloso de</td></tr><tr><td>famous <b>for</b></td><td>famoso por</td></tr><tr><td>tired <b>of</b></td><td>harto de, cansado de</td></tr><tr><td>different <b>from</b></td><td>diferente de</td></tr><tr><td>married <b>to</b></td><td>casado con</td></tr><tr><td>angry <b>with</b> (alguien) / <b>about</b> (algo)</td><td>enfadado con / por</td></tr><tr><td>full <b>of</b></td><td>lleno de</td></tr></table></div>"},
-  {"h": "En la frase",
-   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">She's very <b class=\"v\">good at</b> maths.</span></li><li><span class=\"en\">I'm <b class=\"v\">interested in</b> history.</span></li><li><span class=\"en\">Salamanca is <b class=\"v\">famous for</b> its university.</span></li><li><span class=\"en\">He's <b class=\"v\">married to</b> a Scottish woman.</span></li></ul>"},
-  {"h": "Preposición + -ing",
-   "html": "<p>Si detrás va un verbo, siempre en <b>-ing</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">She's good at <b class=\"v\">playing</b> the piano.</span></li><li><span class=\"en\">I'm tired of <b class=\"v\">waiting</b>.</span></li><li><span class=\"en\">Are you afraid of <b class=\"v\">flying</b>?</span></li></ul>"},
-  {"h": "-ed o -ing",
-   "html": "<p>De paso: <b>interested</b> describe cómo se siente alguien; <b>interesting</b>, cómo es algo:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I'm <b class=\"v\">interested</b> in this book. It's very <b class=\"v\">interesting</b>.</span></li><li><span class=\"en\">The audience was <b class=\"v\">amazed</b>. The concert was <b class=\"v\">amazing</b>.</span></li></ul>"}
+  {
+   "h": "Los más frecuentes",
+   "html": "<div class=\"tabla\"><table><tr><th>Inglés</th><th>Castellano</th></tr><tr><td>afraid <b>of</b> / scared <b>of</b></td><td>tener miedo de</td></tr><tr><td>good / bad <b>at</b></td><td>bueno / malo en, para</td></tr><tr><td>interested <b>in</b></td><td>interesado en</td></tr><tr><td>proud <b>of</b></td><td>orgulloso de</td></tr><tr><td>famous <b>for</b></td><td>famoso por</td></tr><tr><td>tired <b>of</b></td><td>harto de, cansado de</td></tr><tr><td>different <b>from</b></td><td>diferente de</td></tr><tr><td>married <b>to</b></td><td>casado con</td></tr><tr><td>angry <b>with</b> (alguien) / <b>about</b> (algo)</td><td>enfadado con / por</td></tr><tr><td>full <b>of</b></td><td>lleno de</td></tr></table></div>"
+  },
+  {
+   "h": "En la frase",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">She's very <b class=\"v\">good at</b> maths.</span></li><li><span class=\"en\">I'm <b class=\"v\">interested in</b> history.</span></li><li><span class=\"en\">Salamanca is <b class=\"v\">famous for</b> its university.</span></li><li><span class=\"en\">He's <b class=\"v\">married to</b> a Scottish woman.</span></li></ul>"
+  },
+  {
+   "h": "Preposición + -ing",
+   "html": "<p>Si detrás va un verbo, siempre en <b>-ing</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">She's good at <b class=\"v\">playing</b> the piano.</span></li><li><span class=\"en\">I'm tired of <b class=\"v\">waiting</b>.</span></li><li><span class=\"en\">Are you afraid of <b class=\"v\">flying</b>?</span></li></ul>"
+  },
+  {
+   "h": "-ed o -ing",
+   "html": "<p>De paso: <b>interested</b> describe cómo se siente alguien; <b>interesting</b>, cómo es algo:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I'm <b class=\"v\">interested</b> in this book. It's very <b class=\"v\">interesting</b>.</span></li><li><span class=\"en\">The audience was <b class=\"v\">amazed</b>. The concert was <b class=\"v\">amazing</b>.</span></li></ul>"
+  }
  ],
  "cuidado": [
-  ["I'm good in English.", "I'm good at English.", "<i>good at</i>."],
-  ["She's interested on art.", "She's interested in art.", "<i>interested in</i>."],
-  ["He's married with Ana.", "He's married to Ana.", "<i>married to</i>."],
-  ["I'm afraid to the dark.", "I'm afraid of the dark.", "<i>afraid of</i>."],
-  ["She's good at play tennis.", "She's good at playing tennis.", "Tras preposición: -ing."]
+  [
+   "I'm good in English.",
+   "I'm good at English.",
+   "<i>good at</i>."
+  ],
+  [
+   "She's interested on art.",
+   "She's interested in art.",
+   "<i>interested in</i>."
+  ],
+  [
+   "He's married with Ana.",
+   "He's married to Ana.",
+   "<i>married to</i>."
+  ],
+  [
+   "I'm afraid to the dark.",
+   "I'm afraid of the dark.",
+   "<i>afraid of</i>."
+  ],
+  [
+   "She's good at play tennis.",
+   "She's good at playing tennis.",
+   "Tras preposición: -ing."
+  ]
  ],
  "ejercicios": [
-  {"t": "1. Elige la preposición", "i": "Recuerda la pareja.", "tipo": "elige", "it": [
-   ["My son is very good ___ drawing.", ["at", "in", "on"], 0],
-   ["Are you interested ___ football?", ["in", "on", "for"], 0],
-   ["Granada is famous ___ the Alhambra.", ["for", "of", "by"], 0],
-   ["I'm tired ___ this rain.", ["of", "with", "from"], 0],
-   ["Her parents are very proud ___ her.", ["of", "for", "about"], 0],
-   ["This house is different ___ the others.", ["from", "of", "than to"], 0]]},
-  {"t": "2. Completa", "i": "Escribe la preposición.", "tipo": "escribe", "it": [
-   ["My grandmother is afraid ___ dogs.", ["of"]],
-   ["The box was full ___ old photos.", ["of"]],
-   ["She's married ___ a doctor.", ["to"]],
-   ["I'm not very good ___ cooking.", ["at"]]]},
-  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
-   ["I'm interested in learning Japanese.", 0, "Correcta."],
-   ["He's very good in maths.", 1, "He's very good at maths."],
-   ["We were proud of our team.", 0, "Correcta."],
-   ["I'm tired of wait.", 1, "I'm tired of waiting."]]}
+  {
+   "t": "1. Elige la preposición",
+   "i": "Recuerda la pareja.",
+   "tipo": "elige",
+   "it": [
+    [
+     "My son is very good ___ drawing.",
+     [
+      "at",
+      "in",
+      "on"
+     ],
+     0
+    ],
+    [
+     "Are you interested ___ football?",
+     [
+      "in",
+      "on",
+      "for"
+     ],
+     0
+    ],
+    [
+     "Granada is famous ___ the Alhambra.",
+     [
+      "for",
+      "of",
+      "by"
+     ],
+     0
+    ],
+    [
+     "I'm tired ___ this rain.",
+     [
+      "of",
+      "with",
+      "from"
+     ],
+     0
+    ],
+    [
+     "Her parents are very proud ___ her.",
+     [
+      "of",
+      "for",
+      "about"
+     ],
+     0
+    ],
+    [
+     "This house is different ___ the others.",
+     [
+      "from",
+      "of",
+      "than to"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe la preposición.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "My grandmother is afraid ___ dogs.",
+     [
+      "of"
+     ]
+    ],
+    [
+     "The box was full ___ old photos.",
+     [
+      "of"
+     ]
+    ],
+    [
+     "She's married ___ a doctor.",
+     [
+      "to"
+     ]
+    ],
+    [
+     "I'm not very good ___ cooking.",
+     [
+      "at"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "I'm interested in learning Japanese.",
+     0,
+     "Correcta."
+    ],
+    [
+     "He's very good in maths.",
+     1,
+     "He's very good at maths."
+    ],
+    [
+     "We were proud of our team.",
+     0,
+     "Correcta."
+    ],
+    [
+     "I'm tired of wait.",
+     1,
+     "I'm tired of waiting."
+    ]
+   ]
+  }
  ],
  "historia": {
   "titulo": "A boy who wasn't afraid of anything",
@@ -51,10 +181,83 @@
    "The empress is delighted with the children and sends them clothes as a present. For the next years, Leopold takes them on long tours around Europe. The journeys are full of concerts, illnesses and cold roads, but Wolfgang never gets tired of music."
   ],
   "preguntas": [
-   ["What was Wolfgang good at?", ["Playing the harpsichord", "Painting", "Dancing"], 0],
-   ["What did he do after playing for the empress?", ["He jumped onto her lap and kissed her", "He ran away", "He cried"], 0],
-   ["Who helped him when he slipped, according to the story?", ["Marie Antoinette", "His father", "The emperor"], 0]
+   [
+    "What was Wolfgang good at?",
+    [
+     "Playing the harpsichord",
+     "Painting",
+     "Dancing"
+    ],
+    0
+   ],
+   [
+    "What did he do after playing for the empress?",
+    [
+     "He jumped onto her lap and kissed her",
+     "He ran away",
+     "He cried"
+    ],
+    0
+   ],
+   [
+    "Who helped him when he slipped, according to the story?",
+    [
+     "Marie Antoinette",
+     "His father",
+     "The emperor"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-adjetivo-preposicion.mp3",
+  "s": 99,
+  "t": [
+   0.0,
+   4.53,
+   13.85,
+   21.09,
+   26.84,
+   32.31,
+   39.87,
+   47.36,
+   51.83,
+   57.08,
+   65.4,
+   70.52,
+   76.65,
+   82.86,
+   88.85
+  ],
+  "voz": "Despina",
+  "acento": "American",
+  "es": [
+   [
+    "Viena, octubre de 1762.",
+    "Un niño de seis años con un pequeño traje elegante entra en el palacio de Schönbrunn con su padre y su hermana mayor.",
+    "Se llama Wolfgang Amadeus Mozart, y ya es famoso por su música."
+   ],
+   [
+    "Su padre, Leopold, está muy orgulloso de sus dos hijos.",
+    "Wolfgang toca el clave extraordinariamente bien.",
+    "Toca piezas difíciles con un paño sobre las teclas, y sabe decir el nombre de cualquier nota que oye.",
+    "La emperatriz María Teresa y su familia están muy interesadas en este pequeño genio."
+   ],
+   [
+    "A Wolfgang no le da ningún miedo la emperatriz.",
+    "Después de tocar, se le sube al regazo y le da un beso.",
+    "Según una historia de la familia, resbala en el suelo brillante, y una de las jóvenes princesas le ayuda a levantarse.",
+    "Él le da las gracias y le dice que se casará con ella cuando sea mayor.",
+    "Esa princesa es María Antonieta, la futura reina de Francia."
+   ],
+   [
+    "La emperatriz está encantada con los niños y les regala ropa.",
+    "Durante los años siguientes, Leopold los lleva de gira por toda Europa.",
+    "Los viajes están llenos de conciertos, enfermedades y caminos fríos, pero Wolfgang nunca se cansa de la música."
+   ]
   ]
  },
- "escritura": {"tarea": "Día 3: escribe 8 frases sobre ti y tu familia con adjetivos y su preposición: en qué sois buenos o malos, qué os interesa, de qué tenéis miedo, de qué estáis orgullosos o hartos. Léelo en voz alta.", "ejemplo": "I'm quite good at cooking, but I'm bad at singing. My daughter is interested in biology. My father is afraid of flying. I'm proud of my family, but I'm tired of the traffic in Madrid..."}
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases sobre ti y tu familia con adjetivos y su preposición: en qué sois buenos o malos, qué os interesa, de qué tenéis miedo, de qué estáis orgullosos o hartos. Léelo en voz alta.",
+  "ejemplo": "I'm quite good at cooking, but I'm bad at singing. My daughter is interested in biology. My father is afraid of flying. I'm proud of my family, but I'm tired of the traffic in Madrid..."
+ }
 }

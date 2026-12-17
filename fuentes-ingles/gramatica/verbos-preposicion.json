@@ -5,40 +5,170 @@
  "sub": "listen to · wait for · look for · depend on · think about",
  "intro": "Muchos verbos ingleses llevan siempre la misma preposición, y no suele coincidir con la del castellano: <i>depend <b>on</b></i> (depender <b>de</b>), <i>think <b>about</b></i> (pensar <b>en</b>). No hay regla: se aprenden en pareja, como una sola palabra. Pulsa ▶ para oír cada ejemplo.",
  "apartados": [
-  {"h": "Los más frecuentes",
-   "html": "<div class=\"tabla\"><table><tr><th>Inglés</th><th>Castellano</th></tr><tr><td>listen <b>to</b></td><td>escuchar (a)</td></tr><tr><td>wait <b>for</b></td><td>esperar (a)</td></tr><tr><td>look <b>for</b></td><td>buscar</td></tr><tr><td>look <b>at</b></td><td>mirar</td></tr><tr><td>ask <b>for</b></td><td>pedir</td></tr><tr><td>pay <b>for</b></td><td>pagar (algo)</td></tr><tr><td>depend <b>on</b></td><td>depender <b>de</b></td></tr><tr><td>think <b>about / of</b></td><td>pensar <b>en</b></td></tr><tr><td>belong <b>to</b></td><td>pertenecer <b>a</b></td></tr><tr><td>agree <b>with</b></td><td>estar de acuerdo <b>con</b></td></tr><tr><td>talk <b>about</b></td><td>hablar <b>de</b></td></tr></table></div>"},
-  {"h": "En la frase",
-   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">I'm <b class=\"v\">looking for</b> my keys.</span></li><li><span class=\"en\">We <b class=\"v\">waited for</b> the bus for an hour.</span></li><li><span class=\"en\">It <b class=\"v\">depends on</b> the weather.</span> <span class=\"es\">Depende del tiempo.</span></li><li><span class=\"en\">I <b class=\"v\">agree with</b> you.</span></li></ul>"},
-  {"h": "En preguntas, la preposición va al final",
-   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">What are you <b class=\"v\">looking for</b>?</span> <span class=\"es\">¿Qué buscas?</span></li><li><span class=\"en\">Who are you <b class=\"v\">waiting for</b>?</span> <span class=\"es\">¿A quién esperas?</span></li><li><span class=\"en\">What are you <b class=\"v\">thinking about</b>?</span></li></ul>"},
-  {"h": "Sin preposición en inglés",
-   "html": "<p>Y al revés: algunos verbos que en castellano llevan preposición, en inglés no:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">entered</b> the room.</span> <span class=\"es\">Entré en la habitación.</span></li><li><span class=\"en\">She <b class=\"v\">married</b> a pilot.</span> <span class=\"es\">Se casó con un piloto.</span></li><li><span class=\"en\">Can you <b class=\"v\">answer</b> the phone?</span> <span class=\"es\">¿Puedes contestar al teléfono?</span></li></ul>"}
+  {
+   "h": "Los más frecuentes",
+   "html": "<div class=\"tabla\"><table><tr><th>Inglés</th><th>Castellano</th></tr><tr><td>listen <b>to</b></td><td>escuchar (a)</td></tr><tr><td>wait <b>for</b></td><td>esperar (a)</td></tr><tr><td>look <b>for</b></td><td>buscar</td></tr><tr><td>look <b>at</b></td><td>mirar</td></tr><tr><td>ask <b>for</b></td><td>pedir</td></tr><tr><td>pay <b>for</b></td><td>pagar (algo)</td></tr><tr><td>depend <b>on</b></td><td>depender <b>de</b></td></tr><tr><td>think <b>about / of</b></td><td>pensar <b>en</b></td></tr><tr><td>belong <b>to</b></td><td>pertenecer <b>a</b></td></tr><tr><td>agree <b>with</b></td><td>estar de acuerdo <b>con</b></td></tr><tr><td>talk <b>about</b></td><td>hablar <b>de</b></td></tr></table></div>"
+  },
+  {
+   "h": "En la frase",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">I'm <b class=\"v\">looking for</b> my keys.</span></li><li><span class=\"en\">We <b class=\"v\">waited for</b> the bus for an hour.</span></li><li><span class=\"en\">It <b class=\"v\">depends on</b> the weather.</span> <span class=\"es\">Depende del tiempo.</span></li><li><span class=\"en\">I <b class=\"v\">agree with</b> you.</span></li></ul>"
+  },
+  {
+   "h": "En preguntas, la preposición va al final",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">What are you <b class=\"v\">looking for</b>?</span> <span class=\"es\">¿Qué buscas?</span></li><li><span class=\"en\">Who are you <b class=\"v\">waiting for</b>?</span> <span class=\"es\">¿A quién esperas?</span></li><li><span class=\"en\">What are you <b class=\"v\">thinking about</b>?</span></li></ul>"
+  },
+  {
+   "h": "Sin preposición en inglés",
+   "html": "<p>Y al revés: algunos verbos que en castellano llevan preposición, en inglés no:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">entered</b> the room.</span> <span class=\"es\">Entré en la habitación.</span></li><li><span class=\"en\">She <b class=\"v\">married</b> a pilot.</span> <span class=\"es\">Se casó con un piloto.</span></li><li><span class=\"en\">Can you <b class=\"v\">answer</b> the phone?</span> <span class=\"es\">¿Puedes contestar al teléfono?</span></li></ul>"
+  }
  ],
  "cuidado": [
-  ["It depends of the price.", "It depends on the price.", "<i>depend on</i>."],
-  ["I'm thinking in you.", "I'm thinking about / of you.", "<i>think about / of</i>."],
-  ["Listen me!", "Listen to me!", "<i>listen to</i>."],
-  ["I'm waiting the bus.", "I'm waiting for the bus.", "<i>wait for</i>."],
-  ["She married with a pilot.", "She married a pilot.", "<i>marry</i> sin preposición."]
+  [
+   "It depends of the price.",
+   "It depends on the price.",
+   "<i>depend on</i>."
+  ],
+  [
+   "I'm thinking in you.",
+   "I'm thinking about / of you.",
+   "<i>think about / of</i>."
+  ],
+  [
+   "Listen me!",
+   "Listen to me!",
+   "<i>listen to</i>."
+  ],
+  [
+   "I'm waiting the bus.",
+   "I'm waiting for the bus.",
+   "<i>wait for</i>."
+  ],
+  [
+   "She married with a pilot.",
+   "She married a pilot.",
+   "<i>marry</i> sin preposición."
+  ]
  ],
  "ejercicios": [
-  {"t": "1. Elige la preposición", "i": "Recuerda la pareja.", "tipo": "elige", "it": [
-   ["I don't agree ___ you.", ["with", "to", "of"], 0],
-   ["Who does this bag belong ___?", ["to", "of", "for"], 0],
-   ["We're looking ___ a new flat.", ["for", "at", "after"], 0],
-   ["Our plans depend ___ the weather.", ["on", "of", "from"], 0],
-   ["I paid ___ the tickets.", ["for", "—", "to"], 0],
-   ["She entered ___ the room quietly.", ["—", "in", "into to"], 0]]},
-  {"t": "2. Completa", "i": "Escribe la preposición.", "tipo": "escribe", "it": [
-   ["Can you wait ___ me here?", ["for"]],
-   ["Look ___ this photo!", ["at"]],
-   ["What are you talking ___?", ["about"]],
-   ["I always listen ___ the radio in the car.", ["to"]]]},
-  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
-   ["It depends on you.", 0, "Correcta."],
-   ["What are you waiting?", 1, "What are you waiting for?"],
-   ["I asked for the bill.", 0, "Correcta."],
-   ["He's thinking in a new job.", 1, "He's thinking about a new job."]]}
+  {
+   "t": "1. Elige la preposición",
+   "i": "Recuerda la pareja.",
+   "tipo": "elige",
+   "it": [
+    [
+     "I don't agree ___ you.",
+     [
+      "with",
+      "to",
+      "of"
+     ],
+     0
+    ],
+    [
+     "Who does this bag belong ___?",
+     [
+      "to",
+      "of",
+      "for"
+     ],
+     0
+    ],
+    [
+     "We're looking ___ a new flat.",
+     [
+      "for",
+      "at",
+      "after"
+     ],
+     0
+    ],
+    [
+     "Our plans depend ___ the weather.",
+     [
+      "on",
+      "of",
+      "from"
+     ],
+     0
+    ],
+    [
+     "I paid ___ the tickets.",
+     [
+      "for",
+      "—",
+      "to"
+     ],
+     0
+    ],
+    [
+     "She entered ___ the room quietly.",
+     [
+      "—",
+      "in",
+      "into to"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe la preposición.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "Can you wait ___ me here?",
+     [
+      "for"
+     ]
+    ],
+    [
+     "Look ___ this photo!",
+     [
+      "at"
+     ]
+    ],
+    [
+     "What are you talking ___?",
+     [
+      "about"
+     ]
+    ],
+    [
+     "I always listen ___ the radio in the car.",
+     [
+      "to"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "It depends on you.",
+     0,
+     "Correcta."
+    ],
+    [
+     "What are you waiting?",
+     1,
+     "What are you waiting for?"
+    ],
+    [
+     "I asked for the bill.",
+     0,
+     "Correcta."
+    ],
+    [
+     "He's thinking in a new job.",
+     1,
+     "He's thinking about a new job."
+    ]
+   ]
+  }
  ],
  "historia": {
   "titulo": "Halley asks Newton a question",
@@ -51,10 +181,89 @@
    "He insists that Newton should write a complete book. When the Royal Society has no money to print it, Halley pays for it himself. In 1687, Newton's great book, the Principia, is published. Modern physics depends on it, and it all began with one question."
   ],
   "preguntas": [
-   ["What did Halley ask Newton?", ["What shape is a planet's orbit", "How old the Earth is", "Where comets come from"], 0],
-   ["Why couldn't Newton show his calculation?", ["He couldn't find it among his papers", "It was secret", "He had sold it"], 0],
-   ["Who paid for printing the Principia?", ["Halley", "The king", "Cambridge University"], 0]
+   [
+    "What did Halley ask Newton?",
+    [
+     "What shape is a planet's orbit",
+     "How old the Earth is",
+     "Where comets come from"
+    ],
+    0
+   ],
+   [
+    "Why couldn't Newton show his calculation?",
+    [
+     "He couldn't find it among his papers",
+     "It was secret",
+     "He had sold it"
+    ],
+    0
+   ],
+   [
+    "Who paid for printing the Principia?",
+    [
+     "Halley",
+     "The king",
+     "Cambridge University"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-verbos-preposicion.mp3",
+  "s": 92,
+  "t": [
+   0.0,
+   1.14,
+   10.38,
+   19.45,
+   26.16,
+   33.61,
+   40.81,
+   48.41,
+   51.99,
+   55.11,
+   58.01,
+   62.34,
+   65.26,
+   67.22,
+   73.27,
+   76.74,
+   81.99,
+   87.64
+  ],
+  "voz": "Achird",
+  "acento": "British",
+  "es": [
+   [
+    "Londres, 1684.",
+    "Tres miembros de la Royal Society hablan de los planetas.",
+    "Están de acuerdo en una idea: el Sol atrae a los planetas con una fuerza que se debilita con la distancia.",
+    "Pero nadie puede demostrar qué camino sigue un planeta bajo esa fuerza.",
+    "Uno de ellos, el joven astrónomo Edmund Halley, decide pedir ayuda."
+   ],
+   [
+    "En agosto viaja a Cambridge y busca a Isaac Newton, un profesor callado y difícil.",
+    "Halley le hace la pregunta: si el Sol atrae a los planetas de esta manera, ¿qué forma tiene la órbita?",
+    "Newton responde enseguida: una elipse.",
+    "Dice que ya lo ha calculado."
+   ],
+   [
+    "Halley pide ver el cálculo.",
+    "Newton lo busca entre sus papeles, pero no lo encuentra.",
+    "Promete volver a escribirlo y enviárselo.",
+    "Halley espera durante meses.",
+    "En noviembre llega un breve escrito, y Halley comprende que es extraordinario."
+   ],
+   [
+    "Insiste en que Newton escriba un libro completo.",
+    "Cuando la Royal Society no tiene dinero para imprimirlo, Halley lo paga de su bolsillo.",
+    "En 1687 se publica el gran libro de Newton, los Principia.",
+    "La física moderna depende de él, y todo empezó con una pregunta."
+   ]
   ]
  },
- "escritura": {"tarea": "Día 3: escribe 8 frases sobre un día normal usando verbos con preposición: qué escuchas, a quién esperas, qué buscas, de qué depende tu horario, en qué piensas… Léelo en voz alta.", "ejemplo": "In the morning I listen to the news while I make coffee. I usually wait for the bus for ten minutes. My plans for the evening depend on the weather. At night I think about..."}
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases sobre un día normal usando verbos con preposición: qué escuchas, a quién esperas, qué buscas, de qué depende tu horario, en qué piensas… Léelo en voz alta.",
+  "ejemplo": "In the morning I listen to the news while I make coffee. I usually wait for the bus for ten minutes. My plans for the evening depend on the weather. At night I think about..."
+ }
 }
