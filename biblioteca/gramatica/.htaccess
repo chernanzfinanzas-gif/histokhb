@@ -4,5 +4,7 @@ RewriteEngine On
 RewriteRule ^(curso|test)(/.*)?$ - [L]
 RewriteCond %{TIME} >=20261216000000
 RewriteRule ^(verbo-to-be|presente-simple|adverbios-frecuencia|presente-continuo|simple-vs-continuo|have-got|repaso-a1-1|was-were|pasado-simple|irregulares|preguntas-did|pasado-continuo|pasado-simple-continuo|repaso-a2-1)(/.*)?$ - [L]
+RewriteCond %{TIME} >=20261217000000
+RewriteRule ^(perfecto-vs-pasado|for-since-ago|perfecto-continuo|verbos-estado|repaso-b1-1|pasado-perfecto-cont|futuro-perfecto|repaso-b2-1|nominalizacion|matizar|conectores-c1|frases-participio|repaso-c1-1)(/.*)?$ - [L]
 RewriteCond %{TIME} <20300101000000
 RewriteRule ^(.*)$ /api/biblio.php?f=gramatica/$1 [L,QSA]
