@@ -13,7 +13,7 @@ Contenido (json): id, nivel ("A1"…), titulo, sub (opcional, en inglés), intro
 """
 import json, os, re, sys, html
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PLANT = open(os.path.join(R, 'biblioteca/gramatica/perfecto-vs-pasado/index.html'), encoding='utf-8').read()
+PLANT = open(os.path.join(R, 'herramientas/plantilla-unidad.html'), encoding='utf-8').read()   # copia de la unidad 1 hecha a mano (17-dic: la unidad 1 pasa a json)
 HEAD = PLANT[:PLANT.index('<header class="cab">')]
 JS = PLANT[PLANT.index('const $=s=>'):PLANT.index('</script>')]
 JS = JS.replace("x[0].replace(/___ ?(you )?(never |just )?___|___/,", "x[0].replace(/___( [a-z']+){0,2} ___|___/,")
@@ -38,19 +38,31 @@ for f in sys.argv[1:]:
                 Fx = json.load(open(fj, encoding='utf-8'))
                 if H['ficha'] in Fx: lam = Fx[H['ficha']].get('lam'); break
         if not lam and os.path.exists(os.path.join(R, f'img/laminas/{H["ficha"]}.webp')): lam = f'img/laminas/{H["ficha"]}.webp'
+        ES = H.get('es')
+        if ES and (len(ES) != len(H['texto']) or any(len(e) != len(FR(x)) for e, x in zip(ES, H['texto']))):
+            print('AVISO: la traducción no cuadra frase a frase, no se pone', U['id']); ES = None
+        TRJS = ('<style>.hes{display:none;max-width:70ch;font-size:15px;color:var(--suave);font-style:italic;margin:-6px 0 14px;border-left:3px solid var(--linea,#ddd);padding-left:10px}'
+                '.hist.cones .hes,.hes.abierta{display:block}.tres{font:700 11px var(--f-tit,sans-serif);border:1.5px solid var(--linea,#ccc);background:#fff;color:var(--suave);border-radius:12px;padding:2px 7px;cursor:pointer;vertical-align:2px}'
+                '.tres.on,.hist.cones .tres{background:var(--acento,#1f6f78);border-color:var(--acento,#1f6f78);color:#fff}</style>'
+                '<script>(function(){const h=document.querySelector(".hist"),b=document.getElementById("verES");'
+                'b.onclick=()=>{const on=h.classList.toggle("cones");b.textContent=on?"Ocultar traducción":"Ver traducción";h.querySelectorAll(".hes").forEach(e=>e.classList.remove("abierta"));h.querySelectorAll(".tres").forEach(e=>e.classList.remove("on"))};'
+                'h.querySelectorAll(".tres").forEach(t=>t.onclick=e=>{e.stopPropagation();const p=t.parentNode.nextElementSibling;t.classList.toggle("on",p.classList.toggle("abierta"))})})()</script>') if ES else ''
         img = f'<img src="../../../{lam}" alt="" style="width:100%;border-radius:6px;margin:6px 0 10px">' if lam else ''
         pq = json.dumps([[q, o, c] for q, o, c in H.get('preguntas', [])], ensure_ascii=False)
         hist = (f'<section class="pag hist" aria-label="Historia"><h2>Historia · {html.escape(H.get("epoca",""))}</h2>{img}'
                 f'<h3 style="font:600 22px var(--f-tit);margin:0 0 8px">{html.escape(H["titulo"])}</h3>'
-                + ''.join('<p class="hp">' + ' '.join(f'<span class="hf">{html.escape(f)}</span>' for f in FR(x)) + '</p>' for x in H['texto'])
+                + ''.join('<p class="hp">' + ' '.join(f'<span class="hf">{html.escape(f)}</span>' for f in FR(x))
+                          + (f' <button type="button" class="tres" title="Traducción de este párrafo">ES</button></p><p class="hes">' + ' '.join(f'<span class="hs">{html.escape(t)}</span>' for t in ES[i]) if ES else '') + '</p>'
+                          for i, x in enumerate(H['texto']))
                 + f'<div class="pie-ex"><button type="button" class="btn sec" id="oirH">▶ Escuchar la historia</button>'
-                f'<a class="btn sec" style="text-decoration:none" href="../../../#/{"d" if H["ficha"].startswith("des-") else "f"}/{H["ficha"]}">Leer más en castellano ›</a></div>'
-                f'<h3 style="font:600 17px var(--f-tit);margin:16px 0 4px">Comprueba que lo has entendido</h3><div id="hq"></div></section>'
+                + ('<button type="button" class="btn sec" id="verES">Ver traducción</button>' if ES else '')
+                + f'<a class="btn sec" style="text-decoration:none" href="../../../#/{"d" if H["ficha"].startswith("des-") else "f"}/{H["ficha"]}">Leer más en castellano ›</a></div>'
+                f'<h3 style="font:600 17px var(--f-tit);margin:16px 0 4px">Comprueba que lo has entendido</h3><div id="hq"></div></section>' + TRJS +
                 f'<script>(function(){{const Q={pq};const c=document.getElementById("hq");'
                 f'c.innerHTML=Q.map((q,i)=>`<div class="it"><span class="n">${{i+1}}</span><div class="fr">${{q[0]}}<br><span class="hop">${{q[1].map((o,j)=>`<button type="button" data-hq="${{i}}" data-o="${{j}}">${{o}}</button>`).join("")}}</span></div></div>`).join("");'
                 f'c.querySelectorAll("button").forEach(b=>b.onclick=()=>{{b.parentNode.querySelectorAll("button").forEach(z=>z.className="");b.className=(+b.dataset.o===Q[+b.dataset.hq][2])?"si":"no"}});'
-                + (f'const A=new Audio("../../../{H["audio"]}"),B=document.getElementById("oirH"),T={json.dumps(H.get("t",[]))},S=[...document.querySelectorAll(".hf")];A.preload="none";'
-                 f'const pinta=()=>{{let k=-1;T.forEach((x,i)=>{{if(A.currentTime>=x)k=i}});S.forEach((e,i)=>e.style.background=(i===k&&!A.paused)?"var(--marca,#f6e3a1)":"")}};A.ontimeupdate=pinta;A.onpause=pinta;'
+                + (f'const A=new Audio("../../../{H["audio"]}"),B=document.getElementById("oirH"),T={json.dumps(H.get("t",[]))},S=[...document.querySelectorAll(".hf")],SE=[...document.querySelectorAll(".hs")];A.preload="none";'
+                 f'const pinta=()=>{{let k=-1;T.forEach((x,i)=>{{if(A.currentTime>=x)k=i}});S.concat(SE).forEach((e,i)=>e.style.background=(i%S.length===k&&!A.paused)?"var(--marca,#f6e3a1)":"")}};A.ontimeupdate=pinta;A.onpause=pinta;'
                  f'B.onclick=()=>{{if(A.paused){{A.play();B.textContent="⏸ Pausa"}}else{{A.pause();B.textContent="▶ Escuchar la historia"}}}};A.onended=()=>{{B.textContent="▶ Escuchar la historia";pinta()}}}})()</script>'
                  if H.get('audio') else
                  f'document.getElementById("oirH").onclick=()=>{{try{{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance([...document.querySelectorAll(".hp")].map(p=>p.textContent).join(" "));u.lang="en-GB";u.rate=.9;speechSynthesis.speak(u)}}catch(e){{}}}}}})()</script>'))
