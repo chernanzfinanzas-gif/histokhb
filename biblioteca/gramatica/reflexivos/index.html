@@ -1,0 +1,157 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><title>Pronombres reflexivos: myself, itself…</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<style>
+/* Layout: página de libro de gramática — explicación a la izquierda, ejercicios a la derecha (apilado en móvil) */
+:root{
+ --bg:#f6f3ec; --papel:#fffdf8; --tinta:#1f2a37; --suave:#5b6573; --linea:#e2dccd;
+ --acento:#1d6b72; --acento-s:#e3f0ef; --oro:#a5781b; --ok:#2f7d46; --ok-s:#e4f2e7; --mal:#b2412f; --mal-s:#f8e6e2;
+ --f-tit:"Fredoka",system-ui,sans-serif; --f-txt:"Nunito",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+ --bg:#141a21; --papel:#1b232c; --tinta:#e8e4da; --suave:#a3acb7; --linea:#2f3a46;
+ --acento:#5fb7bd; --acento-s:#1f3437; --oro:#d9ae55; --ok:#6cc487; --ok-s:#1d3324; --mal:#ee8a76; --mal-s:#3a221d; color-scheme:dark}}
+:root[data-theme="dark"]{
+ --bg:#141a21; --papel:#1b232c; --tinta:#e8e4da; --suave:#a3acb7; --linea:#2f3a46;
+ --acento:#5fb7bd; --acento-s:#1f3437; --oro:#d9ae55; --ok:#6cc487; --ok-s:#1d3324; --mal:#ee8a76; --mal-s:#3a221d; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--tinta);font:16px/1.6 var(--f-txt);padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.cab{max-width:1180px;margin:0 auto 18px}
+.cab .eti{font:600 12px var(--f-tit);letter-spacing:.14em;text-transform:uppercase;color:var(--acento)}
+.cab h1{font:600 clamp(26px,4vw,38px)/1.15 var(--f-tit);margin:4px 0 6px;text-wrap:balance}
+.cab p{margin:0;color:var(--suave);max-width:70ch}
+.libro{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:start}
+@media(max-width:900px){.libro{grid-template-columns:1fr}}
+.pag{background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:22px clamp(16px,3vw,30px);min-width:0}
+.pag>h2{font:600 15px var(--f-tit);letter-spacing:.12em;text-transform:uppercase;color:var(--oro);margin:0 0 6px}
+.ap{display:grid;grid-template-columns:34px 1fr;gap:4px 12px;padding:16px 0;border-top:1px solid var(--linea)}
+.ap:first-of-type{border-top:0}
+.ap .l{font:600 22px/1.1 var(--f-tit);color:var(--acento)}
+.ap>div{min-width:0}
+.ap h3{font:600 18px/1.3 var(--f-tit);margin:0 0 6px}
+.ap p{margin:0 0 8px}
+ul.ej{list-style:none;padding:0;margin:6px 0 10px;display:grid;gap:4px}
+ul.ej li{display:flex;gap:8px;align-items:baseline}
+ul.ej li .en{font-style:italic}
+ul.ej li .es{color:var(--suave);font-size:14px}
+.oir{flex:none;border:0;background:var(--acento-s);color:var(--acento);width:26px;height:26px;border-radius:50%;cursor:pointer;font-size:12px;line-height:26px;padding:0}
+.oir:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
+b.v{color:var(--acento)}
+.tabla{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;font-size:15px;width:100%;min-width:420px}
+th,td{border:1px solid var(--linea);padding:6px 9px;text-align:left;vertical-align:top}
+th{background:var(--acento-s);font-weight:700}
+.nota{background:var(--acento-s);border-radius:6px;padding:10px 12px;margin:8px 0;font-size:15px}
+.cuidado{margin-top:6px;border:1.5px solid var(--mal);border-radius:6px;padding:14px 16px}
+.cuidado h3{font:600 18px var(--f-tit);color:var(--mal);margin:0 0 8px}
+.cuidado ol{margin:0;padding-left:20px;display:grid;gap:8px}
+.cuidado s{color:var(--mal)}
+.cuidado .bien{color:var(--ok);font-weight:700}
+/* ejercicios */
+.ex{padding:16px 0;border-top:1px solid var(--linea)}
+.ex:first-of-type{border-top:0;padding-top:4px}
+.ex h3{font:600 18px/1.3 var(--f-tit);margin:0 0 4px}
+.ex .ins{color:var(--suave);font-size:15px;margin:0 0 10px}
+.it{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;padding:5px 0}
+.it .n{font:600 14px var(--f-tit);color:var(--suave);width:20px;flex:none}
+.it .fr{flex:1;min-width:0}
+.op{display:inline-flex;gap:6px;flex-wrap:wrap;margin:4px 0 0}
+.op button{font:inherit;font-size:15px;border:1px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:16px;padding:3px 12px;cursor:pointer}
+.op button.si{background:var(--ok-s);border-color:var(--ok);color:var(--ok)}
+.op button.no{background:var(--mal-s);border-color:var(--mal);color:var(--mal)}
+input.h{font:inherit;font-size:15px;border:0;border-bottom:1.5px solid var(--suave);background:transparent;color:var(--tinta);padding:0 4px;width:10em;max-width:100%}
+input.h.ancho{width:14em}
+input.h.si{border-color:var(--ok);color:var(--ok);font-weight:700}
+input.h.no{border-color:var(--mal);color:var(--mal)}
+.sol{display:block;font-size:14px;color:var(--ok);margin-top:2px}
+.pie-ex{display:flex;gap:10px;align-items:center;margin-top:10px;flex-wrap:wrap}
+.btn{font:600 14px var(--f-tit);border:0;border-radius:18px;padding:7px 16px;cursor:pointer;background:var(--acento);color:var(--papel)}
+.btn.sec{background:transparent;color:var(--acento);border:1.5px solid var(--acento)}
+.res{font:600 15px var(--f-tit);color:var(--suave)}
+.marca{font:600 13px var(--f-tit);margin-left:4px}
+.total{margin-top:14px;padding:12px 14px;border-radius:6px;background:var(--acento-s);font:600 16px var(--f-tit);font-variant-numeric:tabular-nums}
+.fin{max-width:1180px;margin:18px auto 0;color:var(--suave);font-size:14px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.hist{grid-column:1/-1}.hist .hp{max-width:70ch;font-size:17px}.hist img{max-height:340px;object-fit:cover}.hop{display:inline-flex;gap:6px;flex-wrap:wrap;margin:4px 0 0}.hop button{font:inherit;font-size:15px;border:1px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:16px;padding:3px 12px;cursor:pointer}.hop button.si{background:var(--ok-s);border-color:var(--ok);color:var(--ok)}.hop button.no{background:var(--mal-s);border-color:var(--mal);color:var(--mal)}</style></head><body><p style="max-width:1180px;margin:0 auto 10px"><a href="../curso/" style="color:var(--acento);font-weight:700;text-decoration:none">‹ Curso de inglés</a></p>
+
+<header class="cab">
+ <div class="eti">Inglés con historia · Gramática · Nivel B1 · Umbral · Unidad 81</div>
+ <h1>Pronombres reflexivos: myself, itself… <span style="font-weight:500;color:var(--suave)">(I hurt myself · she taught herself · by myself · each other)</span></h1>
+ <p>Los reflexivos (<b>myself, yourself, himself, herself, itself, ourselves, yourselves, themselves</b>) se usan cuando quien hace la acción y quien la recibe son la misma persona: <i>I cut myself</i> (me corté). Pero ojo: muchos verbos reflexivos en castellano <b>no</b> lo son en inglés: «me levanto» es <i>I get up</i>. Pulsa ▶ para oír cada ejemplo.</p>
+</header>
+
+<main class="libro">
+<section class="pag hist" aria-label="Historia"><h2>Historia · Edad Moderna</h2><img src="../../../img/laminas/mod3-18.webp" alt="" style="width:100%;border-radius:6px;margin:6px 0 10px"><h3 style="font:600 22px var(--f-tit);margin:0 0 8px">A girl who taught herself</h3><p class="hp"><span class="hf">Frankfurt, around 1660.</span> <span class="hf">In a house of engravers and painters, a girl of thirteen keeps silkworms and caterpillars in boxes in her room.</span> <span class="hf">Her name is Maria Sibylla Merian.</span> <span class="hf">Her stepfather paints flowers, and she learns to draw and paint in his workshop.</span> <span class="hf">But nobody teaches her about insects: she teaches herself.</span> <button type="button" class="tres" title="Traducción de este párrafo">ES</button></p><p class="hes"><span class="hs">Fráncfort, hacia 1660.</span> <span class="hs">En una casa de grabadores y pintores, una niña de trece años tiene gusanos de seda y orugas en cajas en su habitación.</span> <span class="hs">Se llama Maria Sibylla Merian.</span> <span class="hs">Su padrastro pinta flores, y ella aprende a dibujar y a pintar en su taller.</span> <span class="hs">Pero nadie le enseña nada sobre los insectos: aprende ella sola.</span></p><p class="hp"><span class="hf">At that time, many people believe that insects come from mud or rotten food by themselves.</span> <span class="hf">Maria Sibylla watches the caterpillars eat, make their cocoons and turn into butterflies and moths.</span> <span class="hf">She draws every stage herself, with the plants they eat, in very precise watercolours.</span> <button type="button" class="tres" title="Traducción de este párrafo">ES</button></p><p class="hes"><span class="hs">En aquella época, mucha gente cree que los insectos nacen solos del barro o de la comida podrida.</span> <span class="hs">Maria Sibylla observa cómo las orugas comen, hacen sus capullos y se convierten en mariposas y polillas.</span> <span class="hs">Dibuja ella misma cada fase, con las plantas que comen, en acuarelas muy precisas.</span></p><p class="hp"><span class="hf">As an adult, she publishes books about caterpillars, which she engraves and colours herself.</span> <span class="hf">She separates from her husband and moves to Amsterdam with her daughters, where she sees insects and butterflies brought from the colonies.</span> <span class="hf">She wants to see them alive, in their own world.</span> <button type="button" class="tres" title="Traducción de este párrafo">ES</button></p><p class="hes"><span class="hs">Ya adulta, publica libros sobre orugas, que ella misma graba y colorea.</span> <span class="hs">Se separa de su marido y se muda a Ámsterdam con sus hijas, donde ve insectos y mariposas traídos de las colonias.</span> <span class="hs">Quiere verlos vivos, en su propio mundo.</span></p><p class="hp"><span class="hf">In 1699, at the age of fifty-two, she sails to Suriname, in South America, with her daughter Dorothea.</span> <span class="hf">They pay for the journey themselves.</span> <span class="hf">For two years they study and paint the insects and plants of the tropics.</span> <span class="hf">Her great book on the insects of Suriname, published in 1705, amazes the scientists of Europe.</span> <button type="button" class="tres" title="Traducción de este párrafo">ES</button></p><p class="hes"><span class="hs">En 1699, a los cincuenta y dos años, navega hasta Surinam, en Sudamérica, con su hija Dorothea.</span> <span class="hs">Se pagan ellas mismas el viaje.</span> <span class="hs">Durante dos años estudian y pintan los insectos y las plantas del trópico.</span> <span class="hs">Su gran libro sobre los insectos de Surinam, publicado en 1705, asombra a los científicos de Europa.</span></p><div class="pie-ex"><button type="button" class="btn sec" id="oirH">▶ Escuchar la historia</button><button type="button" class="btn sec" id="verES">Ver traducción</button><a class="btn sec" style="text-decoration:none" href="../../../#/f/mod3-18">Leer más en castellano ›</a></div><h3 style="font:600 17px var(--f-tit);margin:16px 0 4px">Comprueba que lo has entendido</h3><div id="hq"></div></section><style>.hes{display:none;max-width:70ch;font-size:15px;color:var(--suave);font-style:italic;margin:-6px 0 14px;border-left:3px solid var(--linea,#ddd);padding-left:10px}.hist.cones .hes,.hes.abierta{display:block}.tres{font:700 11px var(--f-tit,sans-serif);border:1.5px solid var(--linea,#ccc);background:#fff;color:var(--suave);border-radius:12px;padding:2px 7px;cursor:pointer;vertical-align:2px}.tres.on,.hist.cones .tres{background:var(--acento,#1f6f78);border-color:var(--acento,#1f6f78);color:#fff}</style><script>(function(){const h=document.querySelector(".hist"),b=document.getElementById("verES");b.onclick=()=>{const on=h.classList.toggle("cones");b.textContent=on?"Ocultar traducción":"Ver traducción";h.querySelectorAll(".hes").forEach(e=>e.classList.remove("abierta"));h.querySelectorAll(".tres").forEach(e=>e.classList.remove("on"))};h.querySelectorAll(".tres").forEach(t=>t.onclick=e=>{e.stopPropagation();const p=t.parentNode.nextElementSibling;t.classList.toggle("on",p.classList.toggle("abierta"))})})()</script><script>(function(){const Q=[["How did Maria Sibylla learn about insects?", ["She taught herself by watching them", "At university", "From a famous professor"], 0], ["What did many people believe about insects at that time?", ["They came from mud or rotten food by themselves", "They came from the sea", "They were made by birds"], 0], ["Where did she travel in 1699?", ["To Suriname, in South America", "To China", "To Egypt"], 0]];const c=document.getElementById("hq");c.innerHTML=Q.map((q,i)=>`<div class="it"><span class="n">${i+1}</span><div class="fr">${q[0]}<br><span class="hop">${q[1].map((o,j)=>`<button type="button" data-hq="${i}" data-o="${j}">${o}</button>`).join("")}</span></div></div>`).join("");c.querySelectorAll("button").forEach(b=>b.onclick=()=>{b.parentNode.querySelectorAll("button").forEach(z=>z.className="");b.className=(+b.dataset.o===Q[+b.dataset.hq][2])?"si":"no"});const A=new Audio("../../../audio/en-u-reflexivos.mp3"),B=document.getElementById("oirH"),T=[0.0, 3.88, 12.63, 16.07, 21.95, 26.6, 33.52, 41.14, 48.14, 54.88, 63.48, 67.4, 75.94, 78.67, 84.12],S=[...document.querySelectorAll(".hf")],SE=[...document.querySelectorAll(".hs")];A.preload="none";const pinta=()=>{let k=-1;T.forEach((x,i)=>{if(A.currentTime>=x)k=i});S.concat(SE).forEach((e,i)=>e.style.background=(i%S.length===k&&!A.paused)?"var(--marca,#f6e3a1)":"")};A.ontimeupdate=pinta;A.onpause=pinta;B.onclick=()=>{if(A.paused){A.play();B.textContent="⏸ Pausa"}else{A.pause();B.textContent="▶ Escuchar la historia"}};A.onended=()=>{B.textContent="▶ Escuchar la historia";pinta()}})()</script>
+<section class="pag" aria-label="Explicación">
+ <h2>Explicación</h2>
+
+ <div class="ap"><span class="l">A</span><div>
+  <h3>Las formas</h3>
+  <div class="tabla"><table><tr><th>Persona</th><th>Reflexivo</th></tr><tr><td>I</td><td>myself</td></tr><tr><td>you</td><td>yourself / yourselves</td></tr><tr><td>he / she / it</td><td>himself / herself / itself</td></tr><tr><td>we</td><td>ourselves</td></tr><tr><td>they</td><td>themselves</td></tr></table></div><ul class="ej" data-voz><li><span class="en">Be careful! Don't hurt <b class="v">yourself</b>.</span></li><li><span class="en">She taught <b class="v">herself</b> to draw.</span></li></ul>
+ </div></div>
+
+ <div class="ap"><span class="l">B</span><div>
+  <h3>Para dar énfasis: yo mismo</h3>
+  <ul class="ej" data-voz><li><span class="en">I painted the house <b class="v">myself</b>.</span></li><li><span class="en">The king <b class="v">himself</b> came to see her.</span></li></ul>
+ </div></div>
+
+ <div class="ap"><span class="l">C</span><div>
+  <h3>By myself: solo, sin ayuda</h3>
+  <ul class="ej" data-voz><li><span class="en">He lives <b class="v">by himself</b>.</span></li><li><span class="en">I did it <b class="v">by myself</b>.</span></li></ul>
+ </div></div>
+
+ <div class="ap"><span class="l">D</span><div>
+  <h3>No reflexivos en inglés, y each other</h3>
+  <p>Estos verbos son reflexivos en castellano pero <b>no</b> en inglés: <i>get up, wake up, feel, relax, remember, meet, worry, sit down, wash, shave, dress</i> (salvo para dar énfasis):</p><ul class="ej" data-voz><li><span class="en">I get up at seven. (no: <s>I get up myself</s>)</span></li><li><span class="en">Relax! (no: <s>Relax yourself</s>)</span></li></ul><p>Y para una acción mutua, <b>each other</b>: <i>They love each other</i> (se quieren el uno al otro); compara con <i>They love themselves</i> (se quieren a sí mismos).</p>
+ </div></div>
+
+ <div class="cuidado">
+  <h3>¡Cuidado! Errores típicos de hispanohablantes</h3>
+  <ol>
+   <li><s>I got up myself at seven.</s> → <span class="bien">I got up at seven.</span> <i>get up</i> sin reflexivo.</li>
+   <li><s>They looked at themselves and smiled. (= se miraron entre ellos)</s> → <span class="bien">They looked at each other and smiled.</span> Mutuo: <i>each other</i>.</li>
+   <li><s>She did it by her own.</s> → <span class="bien">She did it by herself / on her own.</span> <i>by herself</i>.</li>
+   <li><s>We enjoyed us.</s> → <span class="bien">We enjoyed ourselves.</span> <i>ourselves</i>.</li>
+   <li><s>Relax yourself!</s> → <span class="bien">Relax!</span> <i>relax</i> sin reflexivo.</li>
+  </ol>
+ </div>
+</section>
+
+<section class="pag" aria-label="Ejercicios" id="ejercicios">
+ <h2>Ejercicios</h2>
+ <div id="exs"></div>
+ <div class="total" id="total">Llevas 0 de 14 respuestas correctas.</div>
+</section>
+<section class="pag" aria-label="Escribe y habla"><h2>Día 3 · Escribe y habla</h2><p>Día 3: escribe 8 frases sobre cosas que has aprendido o hecho tú solo (taught myself, by myself, myself), algún accidente pequeño (hurt / cut myself) y algo mutuo (each other). Léelo en voz alta.</p><p style="color:var(--suave)"><b>Para empezar:</b> <i>I taught myself to cook when I was at university. Last year I painted the kitchen myself. My wife and I met each other in 1995. Last week I cut myself while I was cooking...</i></p><textarea rows="7" style="width:100%;box-sizing:border-box;font:inherit;padding:8px" placeholder="Write here…"></textarea></section>
+</main>
+<p class="fin">Los ejemplos suenan con la voz inglesa de tu navegador.</p>
+
+<script>
+const EX=[{"t": "1. Elige la forma", "i": "Reflexivo, each other o nada.", "tipo": "elige", "it": [["Did you make this cake ___?", ["yourself", "you", "yours"], 0], ["The children enjoyed ___ at the party.", ["themselves", "them", "each other"], 0], ["Ana and Luis met at university and fell in love. They love ___.", ["each other", "themselves", "theirselves"], 0], ["I usually get up ___ at six.", ["—", "myself", "me"], 0], ["The machine switches ___ off automatically.", ["itself", "it", "himself"], 0], ["He lives by ___ in a small flat.", ["himself", "his", "him"], 0]]}, {"t": "2. Completa", "i": "Escribe el reflexivo.", "tipo": "escribe", "it": [["Be careful with that knife. You'll cut ___.", ["yourself"]], ["We built the garden wall ___.", ["ourselves"]], ["She taught ___ to play the guitar.", ["herself"]], ["I did all the work by ___.", ["myself"]]]}, {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [["We really enjoyed ourselves.", 0, "Correcta."], ["I shaved myself and dressed myself quickly.", 1, "I shaved and dressed quickly."], ["They talk to each other every day.", 0, "Correcta."], ["He hurt hisself playing football.", 1, "He hurt himself playing football."]]}];
+const $=s=>document.querySelector(s),norm=s=>s.toLowerCase().replace(/[’`]/g,"'").replace(/[.?!,]/g,'').replace(/\s+/g,' ').trim();
+let bien={};const total=()=>{$('#total').textContent='Llevas '+Object.values(bien).filter(Boolean).length+' de 14 respuestas correctas.'};
+function hablar(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=.9;const v=speechSynthesis.getVoices().find(v=>/^en-GB/.test(v.lang))||speechSynthesis.getVoices().find(v=>/^en/.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
+document.querySelectorAll('[data-voz] li').forEach(li=>{const b=document.createElement('button');b.className='oir';b.textContent='▶';b.setAttribute('aria-label','Escuchar');const t=li.querySelector('.en').textContent;b.onclick=()=>hablar(t);li.prepend(b)});
+let h='';EX.forEach((e,ei)=>{h+=`<div class="ex"><h3>${e.t}</h3><p class="ins">${e.i}</p>`;
+ e.it.forEach((x,ii)=>{const id=ei+'-'+ii;h+=`<div class="it" id="it${id}"><span class="n">${ii+1}</span><div class="fr">`;
+  if(e.tipo==='elige'){h+=x[0].replace('___','<b>___</b>')+'<br><span class="op">'+x[1].map((o,oi)=>`<button type="button" data-id="${id}" data-o="${oi}">${o}</button>`).join('')+'</span>'}
+  else if(e.tipo==='escribe'){const largo=x[2]?' ancho':'';h+=x[0].replace(/___( [a-z']+){0,2} ___|___/,`<input class="h${largo}" id="in${id}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="respuesta">`).replace(/ \(([a-z]+)\)/,' <span class="es">($1)</span>')}
+  else{h+=`<i>${x[0]}</i><br><span class="op"><button type="button" data-id="${id}" data-o="0">Bien</button><button type="button" data-id="${id}" data-o="1">Mal</button></span>`}
+  h+=`<span class="sol" id="so${id}" hidden></span></div></div>`});
+ h+=e.tipo==='escribe'?`<div class="pie-ex"><button type="button" class="btn" data-comp="${ei}">Comprobar</button><button type="button" class="btn sec" data-ver="${ei}">Ver soluciones</button></div>`:'';h+='</div>'});
+$('#exs').innerHTML=h;
+document.querySelectorAll('.op button').forEach(b=>b.onclick=()=>{const [ei,ii]=b.dataset.id.split('-').map(Number),e=EX[ei],x=e.it[ii],ok=e.tipo==='elige'?x[2]:x[1],o=+b.dataset.o;
+ b.parentNode.querySelectorAll('button').forEach(z=>z.className='');const id=b.dataset.id;
+ if(o===ok){b.className='si';bien[id]=true}else{b.className='no';bien[id]=false}
+ if(e.tipo==='bienmal'){const s=$('#so'+id);s.hidden=false;s.textContent=(o===ok?'✓ ':'✗ ')+(x[1]?'Mal. Lo correcto: '+x[2]:'Bien: es correcta.')}
+ else if(o!==ok){const s=$('#so'+id);s.hidden=false;s.textContent='Es «'+x[1][ok]+'».'}else $('#so'+id).hidden=true;total()});
+function comp(ei,ver){EX[ei].it.forEach((x,ii)=>{const id=ei+'-'+ii,inp=$('#in'+id),v=norm(inp.value);
+ // en las frases con dos huecos el alumno escribe la parte central (p. ej. «have never read» o «did you visit»)
+ const ok=x[1].some(a=>{const n=norm(a);return v===n||v===n.replace(/^(have|has|did) you /,'$1 you ')});
+ if(ver){inp.value=x[1][0];inp.className=inp.className.replace(/ ?(si|no)/g,'')+' si';bien[id]=bien[id]||false;$('#so'+id).hidden=true;return}
+ if(!v){inp.className=inp.className.replace(/ ?(si|no)/g,'');return}
+ inp.className=inp.className.replace(/ ?(si|no)/g,'')+(ok?' si':' no');bien[id]=ok;const s=$('#so'+id);s.hidden=ok;if(!ok)s.textContent='Es «'+x[1][0]+'».'});total()}
+document.querySelectorAll('[data-comp]').forEach(b=>b.onclick=()=>comp(+b.dataset.comp,false));
+document.querySelectorAll('[data-ver]').forEach(b=>b.onclick=()=>comp(+b.dataset.ver,true));
+</script>
+<!--CURSO-INI--><nav id="cursoNav" style="max-width:1180px;margin:22px auto 0;display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between"></nav><script>(function(){const ID="reflexivos";const hoy=(()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')})();const prev=(()=>{try{return !!JSON.parse(localStorage.getItem('hk_bib_prev')||'0')}catch(e){return false}})();const hecho=()=>{try{return JSON.parse(localStorage.getItem('hk_ing_curso')||'{}')}catch(e){return {}}};const abierta=u=>prev||(u.abre&&u.abre<=hoy);const marca=v=>{try{const H=hecho();if(H[ID]!=='h'){H[ID]=v;localStorage.setItem('hk_ing_curso',JSON.stringify(H));}}catch(e){}};marca('v');const T=document.getElementById('total');if(T){const mira=()=>{const m=T.textContent.match(/(\d+) de (\d+)/);if(m&&+m[2]&&+m[1]/+m[2]>=.7)marca('h')};new MutationObserver(mira).observe(T,{childList:true,characterData:true,subtree:true});}const bt=(u,txt,der)=>u?(abierta(u)?`<a href="../${u.id}/" style="flex:1;min-width:220px;text-decoration:none;border:1.5px solid var(--acento);color:var(--acento);border-radius:14px;padding:10px 14px;text-align:${der?'right':'left'};font-weight:700">${txt}<br><span style="font-weight:400;color:var(--tinta)">${u.t}</span></a>`:`<div style="flex:1;min-width:220px;border:1px dashed var(--linea);border-radius:14px;padding:10px 14px;text-align:${der?'right':'left'};color:var(--suave)">${txt} · 🔒 próximamente<br><span>${u.t}</span></div>`):'<span style="flex:1"></span>';fetch('../../../datos/ingles-plan.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{const U=d.unidades,i=U.findIndex(u=>u.id===ID);if(i<0)return;document.getElementById('cursoNav').innerHTML=bt(U[i-1],'‹ Anterior',0)+`<a href="../curso/#${U[i].niv}" style="align-self:center;color:var(--acento);font-weight:700;text-decoration:none">☰ Curso</a>`+bt(U[i+1],'Siguiente ›',1);}).catch(()=>{});})()</script><!--CURSO-FIN--><!--PAL-INI--><style>.pw{cursor:pointer;border-radius:3px}.pw:hover,.pw.sel{background:var(--acento-s,#e3eef0)}#palPop{position:fixed;z-index:50;max-width:320px;background:var(--papel,#fff);color:var(--tinta,#222);border:1px solid var(--linea,#ccc);border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.18);padding:10px 12px;font-size:15px;line-height:1.4}#palPop b{font-size:16px}#palPop button{font:inherit;border:1px solid var(--linea,#ccc);background:transparent;border-radius:14px;padding:2px 10px;margin-left:6px;cursor:pointer}#palPop .np{color:var(--suave,#666);font-style:italic}</style><script>(function(){let D=null;const R=/[^\W\d_](?:[\w'’-]*[^\W_])?/gu;fetch('../../../datos/ingles-dic.json').then(r=>r.json()).then(d=>{D=d}).catch(()=>{D={}});const busca=w=>{if(!D)return null;for(const c of [w,w.replace(/'s$/,''),w.replace(/ies$/,'y'),w.replace(/es$/,''),w.replace(/s$/,''),w.replace(/ed$/,''),w.replace(/d$/,''),w.replace(/ing$/,''),w.replace(/ing$/,'e'),w.replace(/([a-z])\1(ed|ing)$/,'$1')])if(D[c])return D[c];return null};const envuelve=el=>{const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),ns=[];while(tw.nextNode())ns.push(tw.currentNode);ns.forEach(n=>{const t=n.nodeValue;if(!R.test(t))return;R.lastIndex=0;const f=document.createDocumentFragment();let i=0,m;while((m=R.exec(t))){if(m.index>i)f.appendChild(document.createTextNode(t.slice(i,m.index)));const s=document.createElement('span');s.className='pw';s.textContent=m[0];f.appendChild(s);i=m.index+m[0].length}if(i<t.length)f.appendChild(document.createTextNode(t.slice(i)));n.parentNode.replaceChild(f,n)})};document.querySelectorAll('.hf,.en').forEach(envuelve);const quita=()=>{const p=document.getElementById('palPop');if(p)p.remove();document.querySelectorAll('.pw.sel').forEach(e=>e.classList.remove('sel'))};const di=t=>{if(typeof hablar==='function')hablar(t);else try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';speechSynthesis.speak(u)}catch(e){}};document.addEventListener('click',e=>{const el=e.target.closest&&e.target.closest('.pw');if(!el){if(!(e.target.closest&&e.target.closest('#palPop')))quita();return}e.stopPropagation();quita();el.classList.add('sel');const w=el.textContent,k=w.toLowerCase().replace('’',"'"),m=busca(k),prop=!m&&w[0]!==w[0].toLowerCase();const b=document.createElement('div');b.id='palPop';b.innerHTML='<b></b> <span class="sg"></span><button aria-label="Escuchar">🔊</button>';b.querySelector('b').textContent=w;const sg=b.querySelector('.sg');if(m)sg.textContent='— '+m;else{sg.className='np';sg.textContent=prop?'nombre propio':'sin traducción en el diccionario'}b.querySelector('button').onclick=ev=>{ev.stopPropagation();di(w)};document.body.appendChild(b);di(w);const r=el.getBoundingClientRect(),W=Math.min(320,innerWidth-24);b.style.maxWidth=W+'px';let x=Math.min(Math.max(12,r.left+r.width/2-b.offsetWidth/2),innerWidth-b.offsetWidth-12),y=r.bottom+8;if(y+b.offsetHeight>innerHeight-12)y=r.top-b.offsetHeight-8;b.style.left=x+'px';b.style.top=y+'px'},true);addEventListener('scroll',quita,{passive:true});})()</script><!--PAL-FIN--></body></html>

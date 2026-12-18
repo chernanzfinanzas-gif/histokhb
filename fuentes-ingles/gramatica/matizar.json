@@ -5,41 +5,176 @@
  "sub": "It seems likely that… · may have been · suggests",
  "intro": "Un buen historiador casi nunca dice «fue así». Dice «parece probable», «las pruebas sugieren», «pudo haber sido». En inglés esto se llama <b>hedging</b>, y es imprescindible en cualquier texto académico: muestra cuánta seguridad tienes en lo que afirmas. Sin hedging, un texto suena ingenuo o arrogante; con demasiado, suena a que no te atreves a decir nada. Pulsa ▶ para oír cada ejemplo.",
  "apartados": [
-  {"h": "Los verbos modales: may, might, could",
-   "html": "<p>Son la forma más sencilla de rebajar la seguridad. Para el pasado, se combinan con <b>have</b> + participio:</p><ul class=\"ej\" data-voz><li><span class=\"en\">The fire <b class=\"v\">may have started</b> in the kitchens.</span> <span class=\"es\">Puede que el incendio empezara en las cocinas.</span></li><li><span class=\"en\">The tomb <b class=\"v\">might have belonged</b> to a priest.</span></li><li><span class=\"en\">The wall <b class=\"v\">could have been</b> built for defence, or simply to mark a boundary.</span></li><li><span class=\"en\">He <b class=\"v\">must have known</b> about the plot.</span> <span class=\"es\">Seguro que lo sabía (deducción fuerte).</span></li><li><span class=\"en\">They <b class=\"v\">can't have walked</b> that far in a day.</span> <span class=\"es\">Es imposible que…</span></li></ul><p>De más a menos seguridad: <i>must have → will have → should have → may have → might / could have</i>.</p>"},
-  {"h": "Verbos de prudencia y de evidencia",
-   "html": "<p>Muchos verbos sirven para presentar una afirmación con distancia, atribuyéndola a las pruebas o a otros:</p><div class=\"tabla\"><table><tr><th>Tipo</th><th>Verbos y fórmulas</th></tr><tr><td>Apariencia</td><td>it seems / appears that…, X seems to have…</td></tr><tr><td>Lo que indican las pruebas</td><td>the evidence suggests / indicates / points to…</td></tr><tr><td>Lo que creen otros</td><td>it is thought / believed / estimated that…, X is thought to have…</td></tr><tr><td>Tu propia cautela</td><td>it is possible / likely / unlikely that…, there is some evidence that…</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">The settlement <b class=\"v\">appears to have been</b> abandoned suddenly.</span></li><li><span class=\"en\">The population <b class=\"v\">is estimated to have been</b> around ten thousand.</span></li><li><span class=\"en\">DNA analysis <b class=\"v\">suggests</b> that the two groups mixed.</span></li></ul><div class=\"nota\">La construcción <i>X is thought to have done</i> es muy típica del inglés y no existe igual en castellano («se cree que X hizo»). Aprende bien su forma: <b>be + thought / said / believed + to have + participio</b>.</div>"},
-  {"h": "Adverbios, adjetivos y cuantificadores",
-   "html": "<p>También se matiza con palabras sueltas, sin cambiar la estructura:</p><ul class=\"ej\" data-voz><li><span class=\"en\">This was <b class=\"v\">probably</b> the most important trade route in the region.</span></li><li><span class=\"en\">The figures are <b class=\"v\">approximate</b>, but the trend is <b class=\"v\">fairly</b> clear.</span></li><li><span class=\"en\"><b class=\"v\">Most</b> historians, though <b class=\"v\">not all</b>, accept this date.</span></li><li><span class=\"en\">The text is, <b class=\"v\">to some extent</b>, a work of propaganda.</span></li></ul><p>Palabras útiles: <i>probably, possibly, perhaps, apparently, arguably, largely, partly, relatively, tend to, in general, to some extent, around, roughly</i>.</p>"},
-  {"h": "El equilibrio: ni demasiado ni demasiado poco",
-   "html": "<p>Compara tres versiones de la misma idea:</p><ul class=\"ej\" data-voz><li><span class=\"en\">The plague killed half of Europe.</span> <span class=\"es\">Demasiado tajante.</span></li><li><span class=\"en\">It might possibly be suggested that the plague perhaps killed a large number of people.</span> <span class=\"es\">Demasiado blando: no dice nada.</span></li><li><span class=\"en\">The plague <b class=\"v\">is estimated to have killed</b> between a third and a half of Europe's population.</span> <span class=\"es\">Preciso y prudente.</span></li></ul><p>La regla: matiza cuando la prueba es indirecta o discutida, y di claramente lo que está bien establecido. Un solo matiz por afirmación suele bastar; dos o tres juntos (<s>it might possibly perhaps</s>) es un defecto.</p>"}
+  {
+   "h": "Los verbos modales: may, might, could",
+   "html": "<p>Son la forma más sencilla de rebajar la seguridad. Para el pasado, se combinan con <b>have</b> + participio:</p><ul class=\"ej\" data-voz><li><span class=\"en\">The fire <b class=\"v\">may have started</b> in the kitchens.</span> <span class=\"es\">Puede que el incendio empezara en las cocinas.</span></li><li><span class=\"en\">The tomb <b class=\"v\">might have belonged</b> to a priest.</span></li><li><span class=\"en\">The wall <b class=\"v\">could have been</b> built for defence, or simply to mark a boundary.</span></li><li><span class=\"en\">He <b class=\"v\">must have known</b> about the plot.</span> <span class=\"es\">Seguro que lo sabía (deducción fuerte).</span></li><li><span class=\"en\">They <b class=\"v\">can't have walked</b> that far in a day.</span> <span class=\"es\">Es imposible que…</span></li></ul><p>De más a menos seguridad: <i>must have → will have → should have → may have → might / could have</i>.</p>"
+  },
+  {
+   "h": "Verbos de prudencia y de evidencia",
+   "html": "<p>Muchos verbos sirven para presentar una afirmación con distancia, atribuyéndola a las pruebas o a otros:</p><div class=\"tabla\"><table><tr><th>Tipo</th><th>Verbos y fórmulas</th></tr><tr><td>Apariencia</td><td>it seems / appears that…, X seems to have…</td></tr><tr><td>Lo que indican las pruebas</td><td>the evidence suggests / indicates / points to…</td></tr><tr><td>Lo que creen otros</td><td>it is thought / believed / estimated that…, X is thought to have…</td></tr><tr><td>Tu propia cautela</td><td>it is possible / likely / unlikely that…, there is some evidence that…</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">The settlement <b class=\"v\">appears to have been</b> abandoned suddenly.</span></li><li><span class=\"en\">The population <b class=\"v\">is estimated to have been</b> around ten thousand.</span></li><li><span class=\"en\">DNA analysis <b class=\"v\">suggests</b> that the two groups mixed.</span></li></ul><div class=\"nota\">La construcción <i>X is thought to have done</i> es muy típica del inglés y no existe igual en castellano («se cree que X hizo»). Aprende bien su forma: <b>be + thought / said / believed + to have + participio</b>.</div>"
+  },
+  {
+   "h": "Adverbios, adjetivos y cuantificadores",
+   "html": "<p>También se matiza con palabras sueltas, sin cambiar la estructura:</p><ul class=\"ej\" data-voz><li><span class=\"en\">This was <b class=\"v\">probably</b> the most important trade route in the region.</span></li><li><span class=\"en\">The figures are <b class=\"v\">approximate</b>, but the trend is <b class=\"v\">fairly</b> clear.</span></li><li><span class=\"en\"><b class=\"v\">Most</b> historians, though <b class=\"v\">not all</b>, accept this date.</span></li><li><span class=\"en\">The text is, <b class=\"v\">to some extent</b>, a work of propaganda.</span></li></ul><p>Palabras útiles: <i>probably, possibly, perhaps, apparently, arguably, largely, partly, relatively, tend to, in general, to some extent, around, roughly</i>.</p>"
+  },
+  {
+   "h": "El equilibrio: ni demasiado ni demasiado poco",
+   "html": "<p>Compara tres versiones de la misma idea:</p><ul class=\"ej\" data-voz><li><span class=\"en\">The plague killed half of Europe.</span> <span class=\"es\">Demasiado tajante.</span></li><li><span class=\"en\">It might possibly be suggested that the plague perhaps killed a large number of people.</span> <span class=\"es\">Demasiado blando: no dice nada.</span></li><li><span class=\"en\">The plague <b class=\"v\">is estimated to have killed</b> between a third and a half of Europe's population.</span> <span class=\"es\">Preciso y prudente.</span></li></ul><p>La regla: matiza cuando la prueba es indirecta o discutida, y di claramente lo que está bien establecido. Un solo matiz por afirmación suele bastar; dos o tres juntos (<s>it might possibly perhaps</s>) es un defecto.</p>"
+  }
  ],
  "cuidado": [
-  ["He is thought that he was murdered.", "He is thought to have been murdered. / It is thought that he was murdered.", "Dos estructuras distintas: no las mezcles."],
-  ["The city may was destroyed by fire.", "The city may have been destroyed by fire.", "Para el pasado: <i>may have</i> + participio."],
-  ["It seems that he must have probably known.", "He must have known. / He probably knew.", "Un matiz basta."],
-  ["The evidence suggests us that…", "The evidence suggests that…", "<i>Suggest</i> no lleva objeto de persona."],
-  ["He can't have went there.", "He can't have gone there.", "Después de <i>have</i>, participio."]
+  [
+   "He is thought that he was murdered.",
+   "He is thought to have been murdered. / It is thought that he was murdered.",
+   "Dos estructuras distintas: no las mezcles."
+  ],
+  [
+   "The city may was destroyed by fire.",
+   "The city may have been destroyed by fire.",
+   "Para el pasado: <i>may have</i> + participio."
+  ],
+  [
+   "It seems that he must have probably known.",
+   "He must have known. / He probably knew.",
+   "Un matiz basta."
+  ],
+  [
+   "The evidence suggests us that…",
+   "The evidence suggests that…",
+   "<i>Suggest</i> no lleva objeto de persona."
+  ],
+  [
+   "He can't have went there.",
+   "He can't have gone there.",
+   "Después de <i>have</i>, participio."
+  ]
  ],
  "ejercicios": [
-  {"t": "1. Completa con el modal en pasado", "i": "Escribe modal + have + participio.", "tipo": "escribe", "it": [
-   ["Perhaps the bridge collapsed in the flood. → The bridge ___ (may / collapse) in the flood.", ["may have collapsed"]],
-   ["I'm sure they knew about the danger. → They ___ (must / know) about the danger.", ["must have known"]],
-   ["It's impossible that he wrote it; he couldn't read. → He ___ (can't / write) it.", ["can't have written", "cannot have written"]],
-   ["Maybe the coins were a payment. → The coins ___ (might / be) a payment.", ["might have been"]]]},
-  {"t": "2. Elige la forma más adecuada", "i": "Piensa en la estructura correcta.", "tipo": "elige", "it": [
-   ["The temple ___ to have been built around 500 BC.", ["is believed", "believes", "is believing"], 0],
-   ["It ___ that the village was abandoned in winter.", ["appears", "appears to", "is appearing"], 0],
-   ["The settlers ___ to have arrived by sea.", ["seem", "seem that", "are seemed"], 0],
-   ["The evidence ___ a violent end.", ["points to", "suggests us", "is suggesting to"], 0],
-   ["The population was ___ around five thousand.", ["roughly", "possibly maybe", "surely"], 0],
-   ["Most scholars, ___, accept this interpretation.", ["though not all", "but completely", "absolutely"], 0]]},
-  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
-   ["The king is said to have died of poison.", 0, "Correcta."],
-   ["The soldiers might have been arrived too late.", 1, "The soldiers might have arrived too late."],
-   ["It is estimated that the war cost two million lives.", 0, "Correcta."],
-   ["The castle is thought that it was built by the Moors.", 1, "The castle is thought to have been built by the Moors."],
-   ["This is arguably the most important document of the period.", 0, "Correcta."]]}
+  {
+   "t": "1. Completa con el modal en pasado",
+   "i": "Escribe modal + have + participio.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "Perhaps the bridge collapsed in the flood. → The bridge ___ (may / collapse) in the flood.",
+     [
+      "may have collapsed"
+     ]
+    ],
+    [
+     "I'm sure they knew about the danger. → They ___ (must / know) about the danger.",
+     [
+      "must have known"
+     ]
+    ],
+    [
+     "It's impossible that he wrote it; he couldn't read. → He ___ (can't / write) it.",
+     [
+      "can't have written",
+      "cannot have written"
+     ]
+    ],
+    [
+     "Maybe the coins were a payment. → The coins ___ (might / be) a payment.",
+     [
+      "might have been"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "2. Elige la forma más adecuada",
+   "i": "Piensa en la estructura correcta.",
+   "tipo": "elige",
+   "it": [
+    [
+     "The temple ___ to have been built around 500 BC.",
+     [
+      "is believed",
+      "believes",
+      "is believing"
+     ],
+     0
+    ],
+    [
+     "It ___ that the village was abandoned in winter.",
+     [
+      "appears",
+      "appears to",
+      "is appearing"
+     ],
+     0
+    ],
+    [
+     "The settlers ___ to have arrived by sea.",
+     [
+      "seem",
+      "seem that",
+      "are seemed"
+     ],
+     0
+    ],
+    [
+     "The evidence ___ a violent end.",
+     [
+      "points to",
+      "suggests us",
+      "is suggesting to"
+     ],
+     0
+    ],
+    [
+     "The population was ___ around five thousand.",
+     [
+      "roughly",
+      "possibly maybe",
+      "surely"
+     ],
+     0
+    ],
+    [
+     "Most scholars, ___, accept this interpretation.",
+     [
+      "though not all",
+      "but completely",
+      "absolutely"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "The king is said to have died of poison.",
+     0,
+     "Correcta."
+    ],
+    [
+     "The soldiers might have been arrived too late.",
+     1,
+     "The soldiers might have arrived too late."
+    ],
+    [
+     "It is estimated that the war cost two million lives.",
+     0,
+     "Correcta."
+    ],
+    [
+     "The castle is thought that it was built by the Moors.",
+     1,
+     "The castle is thought to have been built by the Moors."
+    ],
+    [
+     "This is arguably the most important document of the period.",
+     0,
+     "Correcta."
+    ]
+   ]
+  }
  ],
  "historia": {
   "titulo": "What happened to the Iceman?",
@@ -52,10 +187,85 @@
    "Ötzi is arguably the best-studied human being of prehistory. His DNA, his sixty-one tattoos and even the pollen in his gut have been analysed. And yet the more we learn, the more carefully scientists tend to phrase their conclusions: «it appears», «the evidence suggests», «it is likely». That caution is not weakness; it is how good history is written."
   ],
   "preguntas": [
-   ["What was first assumed when the body was found?", ["That it was a recent climber", "That it was 5,300 years old", "That it was a murder victim"], 0],
-   ["What did the X-ray reveal in 2001?", ["An arrowhead in his shoulder", "A copper axe", "Tattoos"], 0],
-   ["Why do experts think robbery was unlikely?", ["He still had his valuable copper axe", "He had no food", "He was too high in the mountains"], 0]
+   [
+    "What was first assumed when the body was found?",
+    [
+     "That it was a recent climber",
+     "That it was 5,300 years old",
+     "That it was a murder victim"
+    ],
+    0
+   ],
+   [
+    "What did the X-ray reveal in 2001?",
+    [
+     "An arrowhead in his shoulder",
+     "A copper axe",
+     "Tattoos"
+    ],
+    0
+   ],
+   [
+    "Why do experts think robbery was unlikely?",
+    [
+     "He still had his valuable copper axe",
+     "He had no food",
+     "He was too high in the mountains"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-matizar.mp3",
+  "s": 105,
+  "t": [
+   0.0,
+   15.59,
+   20.55,
+   29.75,
+   33.75,
+   39.02,
+   44.89,
+   51.79,
+   58.36,
+   67.15,
+   75.24,
+   81.99,
+   83.72,
+   87.97,
+   93.22,
+   101.63
+  ],
+  "voz": "Algieba",
+  "acento": "British",
+  "es": [
+   [
+    "El 19 de septiembre de 1991, dos excursionistas alemanes, Erika y Helmut Simon, vieron un cuerpo que asomaba del hielo cerca de la frontera entre Austria e Italia, a más de tres mil metros.",
+    "Al principio se supuso que era un alpinista muerto en un accidente reciente.",
+    "Solo cuando se examinaron el cuerpo y los objetos que lo rodeaban quedó claro que aquel hombre había muerto hacía unos 5.300 años.",
+    "Le pusieron el apodo de Ötzi, por los Alpes de Ötztal."
+   ],
+   [
+    "Durante años se pensó que había muerto de frío y agotamiento, quizá sorprendido por una tormenta.",
+    "En 2001, sin embargo, una radiografía reveló una punta de flecha de piedra en su hombro izquierdo.",
+    "Parece que la flecha le dañó una arteria, y la mayoría de los investigadores cree ahora que murió desangrado en poco tiempo.",
+    "Puede que también recibiera un golpe en la cabeza, aunque no está claro si lo causó una caída o un atacante."
+   ],
+   [
+    "Su estómago sugiere que su última comida, tomada quizá un par de horas antes de morir, incluía carne de íbice y un tipo de trigo llamado escaña.",
+    "Llevaba un hacha de cobre, un objeto raro y valioso, lo que hace poco probable un simple robo: un ladrón seguramente se la habría llevado.",
+    "Algunos expertos han propuesto que huía tras un conflicto en su poblado; otros piensan que el ataque pudo ser personal.",
+    "Probablemente nunca lo sabremos."
+   ],
+   [
+    "Ötzi es posiblemente el ser humano de la prehistoria mejor estudiado.",
+    "Se han analizado su ADN, sus sesenta y un tatuajes e incluso el polen de sus intestinos.",
+    "Y sin embargo, cuanto más sabemos, con más cuidado suelen formular los científicos sus conclusiones: «parece», «los indicios sugieren», «es probable».",
+    "Esa prudencia no es debilidad; así es como se escribe la buena historia."
+   ]
   ]
  },
- "escritura": {"tarea": "Día 3: elige un misterio histórico que conozcas (Stonehenge, la desaparición de una ciudad, la muerte de un rey) y escribe 120-150 palabras presentando lo que se sabe con seguridad y lo que solo se supone. Usa al menos cuatro recursos distintos de hedging (may have, is thought to have, the evidence suggests, probably…). Léelo en voz alta.", "ejemplo": "Stonehenge was built in several stages, probably between 3000 and 2000 BC. The largest stones are thought to have been brought from about thirty kilometres away, while the smaller bluestones appear to have come from Wales..."}
+ "escritura": {
+  "tarea": "Día 3: elige un misterio histórico que conozcas (Stonehenge, la desaparición de una ciudad, la muerte de un rey) y escribe 120-150 palabras presentando lo que se sabe con seguridad y lo que solo se supone. Usa al menos cuatro recursos distintos de hedging (may have, is thought to have, the evidence suggests, probably…). Léelo en voz alta.",
+  "ejemplo": "Stonehenge was built in several stages, probably between 3000 and 2000 BC. The largest stones are thought to have been brought from about thirty kilometres away, while the smaller bluestones appear to have come from Wales..."
+ }
 }

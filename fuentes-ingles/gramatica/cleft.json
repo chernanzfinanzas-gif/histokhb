@@ -1,0 +1,256 @@
+{
+ "id": "cleft",
+ "nivel": "C1",
+ "titulo": "Frases para destacar: It was… who / What… is",
+ "sub": "It was Kimeu who found it · What surprised them was… · All we need is…",
+ "intro": "Las <b>cleft sentences</b> («frases partidas») reorganizan una frase para poner el foco en una parte: en vez de <i>Kimeu found the skull</i>, se dice <i>It was <b>Kimeu</b> who found the skull</i> (fue Kimeu quien…). Son muy frecuentes en textos de historia, en discursos y al corregir a alguien. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "It is / was + foco + who / that",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">It was</b> Kamoya Kimeu <b class=\"v\">who</b> spotted the bone.</span></li><li><span class=\"en\"><b class=\"v\">It was</b> in 1984 <b class=\"v\">that</b> they found it.</span></li><li><span class=\"en\"><b class=\"v\">It is</b> the teeth <b class=\"v\">that</b> reveal his age.</span></li></ul><p>Para personas, <i>who</i> o <i>that</i>; para lo demás, <i>that</i>. Sirve también para corregir: <i>It wasn't Leakey who found it; it was Kimeu.</i></p>"
+  },
+  {
+   "h": "What… is / was: lo que…",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">What</b> surprised them <b class=\"v\">was</b> the size of the skeleton.</span></li><li><span class=\"en\"><b class=\"v\">What</b> we need <b class=\"v\">is</b> more evidence.</span></li><li><span class=\"en\"><b class=\"v\">What</b> happened <b class=\"v\">was</b> that the bones were washed down the slope.</span></li></ul><p>La parte con <i>what</i> funciona como sujeto, y el verbo <i>be</i> va en singular.</p>"
+  },
+  {
+   "h": "All… is, The thing… is, The reason… is",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">All</b> they had <b class=\"v\">was</b> a fragment of bone.</span></li><li><span class=\"en\"><b class=\"v\">The reason</b> it survived <b class=\"v\">is that</b> it was buried quickly.</span></li><li><span class=\"en\"><b class=\"v\">The place where</b> they found it <b class=\"v\">was</b> a dry riverbed.</span></li></ul>"
+  },
+  {
+   "h": "Do / did para enfatizar el verbo",
+   "html": "<p>Con <i>What… do</i> se pone el foco en la acción:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">What</b> they <b class=\"v\">did</b> <b class=\"v\">was</b> sieve every grain of sand.</span></li><li><span class=\"en\"><b class=\"v\">What</b> you should <b class=\"v\">do</b> <b class=\"v\">is</b> check the dates.</span></li></ul>"
+  }
+ ],
+ "cuidado": [
+  [
+   "It was Kimeu which found it.",
+   "It was Kimeu who found it.",
+   "Persona: <i>who</i>."
+  ],
+  [
+   "What surprised them were the size.",
+   "What surprised them was the size.",
+   "<i>What…</i> + singular."
+  ],
+  [
+   "Is the teeth that reveal his age.",
+   "It is the teeth that reveal his age.",
+   "Falta <i>it</i>."
+  ],
+  [
+   "The reason is because it was buried.",
+   "The reason is that it was buried.",
+   "<i>The reason is that</i>."
+  ],
+  [
+   "What they did was they sieved the sand.",
+   "What they did was (to) sieve the sand.",
+   "Infinitivo tras <i>What… did was</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Construye la frase de énfasis.",
+   "tipo": "elige",
+   "it": [
+    [
+     "It was my sister ___ told me the news.",
+     [
+      "who",
+      "which",
+      "what"
+     ],
+     0
+    ],
+    [
+     "___ I really need is a holiday.",
+     [
+      "What",
+      "That",
+      "Which"
+     ],
+     0
+    ],
+    [
+     "It was in Paris ___ they first met.",
+     [
+      "that",
+      "where",
+      "when it"
+     ],
+     0
+    ],
+    [
+     "All he wanted ___ to sleep.",
+     [
+      "was",
+      "were",
+      "is that"
+     ],
+     0
+    ],
+    [
+     "The reason I'm late is ___ the train was cancelled.",
+     [
+      "that",
+      "because of",
+      "why"
+     ],
+     0
+    ],
+    [
+     "What they did ___ call the police.",
+     [
+      "was",
+      "is that",
+      "were"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Reescribe",
+   "i": "Escribe la palabra que falta para destacar lo indicado.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "Mary broke the vase. → It was Mary ___ broke the vase.",
+     [
+      "who",
+      "that"
+     ]
+    ],
+    [
+     "I need a coffee. → What I need ___ a coffee.",
+     [
+      "is"
+     ]
+    ],
+    [
+     "They found it in 1984. → It was in 1984 ___ they found it.",
+     [
+      "that"
+     ]
+    ],
+    [
+     "The noise annoyed me. → What annoyed me ___ the noise.",
+     [
+      "was"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "It was the dog that ate the cake, not me!",
+     0,
+     "Correcta."
+    ],
+    [
+     "What I don't understand are why he left.",
+     1,
+     "What I don't understand is why he left."
+    ],
+    [
+     "All I want is some peace and quiet.",
+     0,
+     "Correcta."
+    ],
+    [
+     "Was in Rome that I learned Italian.",
+     1,
+     "It was in Rome that I learned Italian."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases sobre momentos clave de tu vida usando frases de énfasis: It was… who / that, What… was, All I…, The reason… is that. Léelo en voz alta.",
+  "ejemplo": "It was my grandfather who taught me to love history. What I remember best about my childhood is the summers in the village. All I wanted at eighteen was to travel. The reason I study English now is that..."
+ },
+ "historia": {
+  "titulo": "It was a tiny fragment that changed everything",
+  "epoca": "Prehistoria",
+  "ficha": "paleolitico-4",
+  "texto": [
+   "West of Lake Turkana, northern Kenya, August 1984. The team led by Richard Leakey and Alan Walker is exploring the dry slopes near the Nariokotome riverbed. It is the expedition's most experienced fossil hunter, Kamoya Kimeu, who notices something among the pebbles: a fragment of skull no bigger than a matchbox.",
+   "What follows is years of patient work. The team sieves tonnes of sediment and gradually recovers more than a hundred bones of a single individual. What makes the find extraordinary is not its age, about one and a half million years, but its completeness: never before had so much of one early human been recovered.",
+   "It is the skeleton of a boy, an early member of the genus Homo, often classified as Homo erectus. The first estimates suggested he was around twelve, but it was the study of his teeth, decades later, that revealed he was probably only eight or nine. What surprised researchers most was his body: long legs, narrow hips and a height of around one and a half metres.",
+   "The reason the Turkana Boy matters is that he shows an ancestor whose body was built for walking and running across open landscapes. It was not only Leakey's name that became famous; Kimeu, who found more important fossils than almost anyone of his generation, is today recognised as one of the great figures of palaeoanthropology."
+  ],
+  "preguntas": [
+   [
+    "Who first noticed the skull fragment?",
+    [
+     "Kamoya Kimeu",
+     "Richard Leakey",
+     "Alan Walker"
+    ],
+    0
+   ],
+   [
+    "What made the find extraordinary?",
+    [
+     "Its completeness",
+     "Its age alone",
+     "Its colour"
+    ],
+    0
+   ],
+   [
+    "What did the study of his teeth reveal?",
+    [
+     "He was probably only eight or nine",
+     "He was an adult",
+     "He was a girl"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-cleft.mp3",
+  "s": 105,
+  "t": [
+   0.0,
+   7.84,
+   17.28,
+   29.64,
+   34.8,
+   43.22,
+   55.87,
+   64.37,
+   75.22,
+   84.56,
+   94.07
+  ],
+  "voz": "Iapetus",
+  "acento": "British",
+  "es": [
+   [
+    "Al oeste del lago Turkana, norte de Kenia, agosto de 1984.",
+    "El equipo dirigido por Richard Leakey y Alan Walker explora las laderas secas cerca del cauce del río Nariokotome.",
+    "Es el buscador de fósiles más experto de la expedición, Kamoya Kimeu, quien ve algo entre los guijarros: un fragmento de cráneo no mayor que una caja de cerillas."
+   ],
+   [
+    "Lo que sigue son años de trabajo paciente.",
+    "El equipo criba toneladas de sedimento y va recuperando más de cien huesos de un solo individuo.",
+    "Lo que hace extraordinario el hallazgo no es su edad, alrededor de un millón y medio de años, sino lo completo que está: nunca antes se había recuperado tanto de un solo humano primitivo."
+   ],
+   [
+    "Es el esqueleto de un niño, uno de los primeros miembros del género Homo, a menudo clasificado como Homo erectus.",
+    "Las primeras estimaciones decían que tenía unos doce años, pero fue el estudio de sus dientes, décadas después, lo que reveló que probablemente solo tenía ocho o nueve.",
+    "Lo que más sorprendió a los investigadores fue su cuerpo: piernas largas, caderas estrechas y una estatura de alrededor de metro y medio."
+   ],
+   [
+    "La razón por la que importa el niño de Turkana es que muestra a un antepasado cuyo cuerpo estaba hecho para caminar y correr por paisajes abiertos.",
+    "No fue solo el nombre de Leakey el que se hizo famoso; Kimeu, que encontró más fósiles importantes que casi nadie de su generación, está hoy reconocido como una de las grandes figuras de la paleoantropología."
+   ]
+  ]
+ }
+}

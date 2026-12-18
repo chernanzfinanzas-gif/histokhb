@@ -5,39 +5,163 @@
  "sub": "We were going to sail, but…",
  "intro": "<b>Was / were going to</b> cuenta lo que alguien <b>iba a hacer</b>, tenía pensado o esperaba en el pasado, y muy a menudo que al final <b>no pasó</b>. Es el «iba a llamarte, pero se me olvidó». La historia está llena de planes que salieron mal, como el de la Gran Armada de 1588. Pulsa ▶ para oír cada ejemplo.",
  "apartados": [
-  {"h": "La forma: was / were going to + verbo",
-   "html": "<div class=\"tabla\"><table><tr><th></th><th>Afirmativa</th><th>Negativa</th><th>Pregunta</th></tr><tr><td>I / he / she / it</td><td>was going to call</td><td>wasn't going to call</td><td>Was she going to call?</td></tr><tr><td>you / we / they</td><td>were going to call</td><td>weren't going to call</td><td>Were they going to call?</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">was going to</b> phone you, but I forgot.</span> <span class=\"es\">Iba a llamarte, pero se me olvidó.</span></li><li><span class=\"en\">We <b class=\"v\">were going to</b> go to the beach, but it rained.</span></li><li><span class=\"en\"><b class=\"v\">Were</b> you <b class=\"v\">going to</b> say something?</span> <span class=\"es\">¿Ibas a decir algo?</span></li></ul>"},
-  {"h": "Planes que no se cumplieron",
-   "html": "<p>Es el uso más frecuente: el plan existía, pero algo lo cambió. Por eso suele ir seguido de <b>but</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">They <b class=\"v\">were going to</b> get married in June, <b class=\"v\">but</b> they postponed the wedding.</span></li><li><span class=\"en\">The bridge <b class=\"v\">was going to</b> be finished in 2020, <b class=\"v\">but</b> the work stopped.</span></li></ul><p>También expresa algo que <b>estaba a punto</b> de pasar o se veía venir:</p><ul class=\"ej\" data-voz><li><span class=\"en\">The sky was black. It <b class=\"v\">was going to</b> rain.</span> <span class=\"es\">Iba a llover.</span></li></ul>"},
-  {"h": "Was going to, would y was about to",
-   "html": "<p>Tres formas cercanas, con matices:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">was going to</b> tell you. (era mi intención)</span></li><li><span class=\"en\">I knew he <b class=\"v\">would</b> tell you. (predicción desde el pasado)</span></li><li><span class=\"en\">I <b class=\"v\">was about to</b> tell you when you came in. (estaba a punto, en ese mismo instante)</span></li></ul><p>Y no confundas <i>was going to</i> con <b>was going</b> (iba a un sitio): <i>I <b>was going</b> to the bank</i> = «iba al banco»; <i>I <b>was going to go</b> to the bank</i> = «iba a ir al banco».</p>"},
-  {"h": "Para reaccionar y disculparse",
-   "html": "<p>En la conversación es muy útil para explicar por qué algo no pasó o para cortésmente interrumpir:</p><ul class=\"ej\" data-voz><li><span class=\"en\">Sorry, I <b class=\"v\">was going to</b> answer your email, but I've been so busy.</span></li><li><span class=\"en\">I <b class=\"v\">wasn't going to</b> say anything, but… that dress is beautiful!</span></li><li><span class=\"en\">Oh! I <b class=\"v\">was just going to</b> call you!</span></li></ul>"}
+  {
+   "h": "La forma: was / were going to + verbo",
+   "html": "<div class=\"tabla\"><table><tr><th></th><th>Afirmativa</th><th>Negativa</th><th>Pregunta</th></tr><tr><td>I / he / she / it</td><td>was going to call</td><td>wasn't going to call</td><td>Was she going to call?</td></tr><tr><td>you / we / they</td><td>were going to call</td><td>weren't going to call</td><td>Were they going to call?</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">was going to</b> phone you, but I forgot.</span> <span class=\"es\">Iba a llamarte, pero se me olvidó.</span></li><li><span class=\"en\">We <b class=\"v\">were going to</b> go to the beach, but it rained.</span></li><li><span class=\"en\"><b class=\"v\">Were</b> you <b class=\"v\">going to</b> say something?</span> <span class=\"es\">¿Ibas a decir algo?</span></li></ul>"
+  },
+  {
+   "h": "Planes que no se cumplieron",
+   "html": "<p>Es el uso más frecuente: el plan existía, pero algo lo cambió. Por eso suele ir seguido de <b>but</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">They <b class=\"v\">were going to</b> get married in June, <b class=\"v\">but</b> they postponed the wedding.</span></li><li><span class=\"en\">The bridge <b class=\"v\">was going to</b> be finished in 2020, <b class=\"v\">but</b> the work stopped.</span></li></ul><p>También expresa algo que <b>estaba a punto</b> de pasar o se veía venir:</p><ul class=\"ej\" data-voz><li><span class=\"en\">The sky was black. It <b class=\"v\">was going to</b> rain.</span> <span class=\"es\">Iba a llover.</span></li></ul>"
+  },
+  {
+   "h": "Was going to, would y was about to",
+   "html": "<p>Tres formas cercanas, con matices:</p><ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">was going to</b> tell you. (era mi intención)</span></li><li><span class=\"en\">I knew he <b class=\"v\">would</b> tell you. (predicción desde el pasado)</span></li><li><span class=\"en\">I <b class=\"v\">was about to</b> tell you when you came in. (estaba a punto, en ese mismo instante)</span></li></ul><p>Y no confundas <i>was going to</i> con <b>was going</b> (iba a un sitio): <i>I <b>was going</b> to the bank</i> = «iba al banco»; <i>I <b>was going to go</b> to the bank</i> = «iba a ir al banco».</p>"
+  },
+  {
+   "h": "Para reaccionar y disculparse",
+   "html": "<p>En la conversación es muy útil para explicar por qué algo no pasó o para cortésmente interrumpir:</p><ul class=\"ej\" data-voz><li><span class=\"en\">Sorry, I <b class=\"v\">was going to</b> answer your email, but I've been so busy.</span></li><li><span class=\"en\">I <b class=\"v\">wasn't going to</b> say anything, but… that dress is beautiful!</span></li><li><span class=\"en\">Oh! I <b class=\"v\">was just going to</b> call you!</span></li></ul>"
+  }
  ],
  "cuidado": [
-  ["I was going to call you but I forget.", "I was going to call you, but I forgot.", "Todo en pasado."],
-  ["They was going to come.", "They were going to come.", "<i>They</i> va con <i>were</i>."],
-  ["I was going to the cinema, but I stayed at home.", "I was going to go to the cinema, but I stayed at home.", "Plan: <i>going to</i> + verbo."],
-  ["She was going to called me.", "She was going to call me.", "Tras <i>going to</i>, verbo básico."]
+  [
+   "I was going to call you but I forget.",
+   "I was going to call you, but I forgot.",
+   "Todo en pasado."
+  ],
+  [
+   "They was going to come.",
+   "They were going to come.",
+   "<i>They</i> va con <i>were</i>."
+  ],
+  [
+   "I was going to the cinema, but I stayed at home.",
+   "I was going to go to the cinema, but I stayed at home.",
+   "Plan: <i>going to</i> + verbo."
+  ],
+  [
+   "She was going to called me.",
+   "She was going to call me.",
+   "Tras <i>going to</i>, verbo básico."
+  ]
  ],
  "ejercicios": [
-  {"t": "1. Completa con was / were going to", "i": "Escribe la forma correcta.", "tipo": "escribe", "it": [
-   ["I ___ (buy) the tickets, but they were sold out.", ["was going to buy"]],
-   ["We ___ (visit) Granada, but the car broke down.", ["were going to visit"]],
-   ["___ you ___ (tell) me about it?", ["were you going to tell"]],
-   ["She ___ (not / come), but she changed her mind.", ["wasn't going to come", "was not going to come"]],
-   ["Look at those clouds. It ___ (snow).", ["was going to snow"]]]},
-  {"t": "2. Elige la forma correcta", "i": "Was going to, was about to, was going o would.", "tipo": "elige", "it": [
-   ["I ___ leave when the phone rang.", ["was about to", "would", "was going"], 0],
-   ["We ___ to the market when we met Ana.", ["were going", "were going to", "would"], 0],
-   ["He promised he ___ help us.", ["would", "was going", "was about"], 0],
-   ["I ___ study medicine, but I chose history.", ["was going to", "was going", "would to"], 0],
-   ["Sorry, I ___ answer, but I didn't have time.", ["was going to", "was about", "went to"], 0]]},
-  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
-   ["We were going to have a party, but nobody came.", 0, "Correcta."],
-   ["I was going to phoned you.", 1, "I was going to phone you."],
-   ["They was going to move to Chile.", 1, "They were going to move to Chile."],
-   ["I was just about to go to bed when you called.", 0, "Correcta."]]}
+  {
+   "t": "1. Completa con was / were going to",
+   "i": "Escribe la forma correcta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "I ___ (buy) the tickets, but they were sold out.",
+     [
+      "was going to buy"
+     ]
+    ],
+    [
+     "We ___ (visit) Granada, but the car broke down.",
+     [
+      "were going to visit"
+     ]
+    ],
+    [
+     "___ you ___ (tell) me about it?",
+     [
+      "were you going to tell"
+     ]
+    ],
+    [
+     "She ___ (not / come), but she changed her mind.",
+     [
+      "wasn't going to come",
+      "was not going to come"
+     ]
+    ],
+    [
+     "Look at those clouds. It ___ (snow).",
+     [
+      "was going to snow"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "2. Elige la forma correcta",
+   "i": "Was going to, was about to, was going o would.",
+   "tipo": "elige",
+   "it": [
+    [
+     "I ___ leave when the phone rang.",
+     [
+      "was about to",
+      "would",
+      "was going"
+     ],
+     0
+    ],
+    [
+     "We ___ to the market when we met Ana.",
+     [
+      "were going",
+      "were going to",
+      "would"
+     ],
+     0
+    ],
+    [
+     "He promised he ___ help us.",
+     [
+      "would",
+      "was going",
+      "was about"
+     ],
+     0
+    ],
+    [
+     "I ___ study medicine, but I chose history.",
+     [
+      "was going to",
+      "was going",
+      "would to"
+     ],
+     0
+    ],
+    [
+     "Sorry, I ___ answer, but I didn't have time.",
+     [
+      "was going to",
+      "was about",
+      "went to"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "We were going to have a party, but nobody came.",
+     0,
+     "Correcta."
+    ],
+    [
+     "I was going to phoned you.",
+     1,
+     "I was going to phone you."
+    ],
+    [
+     "They was going to move to Chile.",
+     1,
+     "They were going to move to Chile."
+    ],
+    [
+     "I was just about to go to bed when you called.",
+     0,
+     "Correcta."
+    ]
+   ]
+  }
  ],
  "historia": {
   "titulo": "The invasion that never happened",
@@ -50,10 +174,97 @@
    "The next day, at Gravelines, the English attacked. Then a strong wind pushed the Armada north into the North Sea. The ships were going to return home through the Channel, but they couldn't. They had to sail around Scotland and Ireland, where autumn storms wrecked dozens of them. Thousands of men never came back. The invasion was never going to happen."
   ],
   "preguntas": [
-   ["What was the Armada going to do?", ["Protect Parma's barges while they crossed to England", "Attack the Dutch rebels", "Bring silver from America"], 0],
-   ["Who was going to lead the Armada at first?", ["The Marquis of Santa Cruz", "The Duke of Medina Sidonia", "Francis Drake"], 0],
-   ["Why did the ships sail around Scotland and Ireland?", ["The wind pushed them north", "They wanted to attack Scotland", "Parma ordered it"], 0]
+   [
+    "What was the Armada going to do?",
+    [
+     "Protect Parma's barges while they crossed to England",
+     "Attack the Dutch rebels",
+     "Bring silver from America"
+    ],
+    0
+   ],
+   [
+    "Who was going to lead the Armada at first?",
+    [
+     "The Marquis of Santa Cruz",
+     "The Duke of Medina Sidonia",
+     "Francis Drake"
+    ],
+    0
+   ],
+   [
+    "Why did the ships sail around Scotland and Ireland?",
+    [
+     "The wind pushed them north",
+     "They wanted to attack Scotland",
+     "Parma ordered it"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-was-going-to.mp3",
+  "s": 116,
+  "t": [
+   0.0,
+   7.18,
+   18.84,
+   21.11,
+   25.78,
+   32.64,
+   37.05,
+   39.18,
+   49.77,
+   57.21,
+   65.78,
+   71.9,
+   77.6,
+   82.86,
+   88.29,
+   93.39,
+   96.18,
+   99.56,
+   103.38,
+   107.02,
+   111.93,
+   114.13
+  ],
+  "voz": "Vindemiatrix",
+  "acento": "American",
+  "es": [
+   [
+    "En 1587 Felipe II de España decidió que iba a invadir Inglaterra.",
+    "La reina Isabel I había ayudado a los rebeldes holandeses contra él, los corsarios ingleses atacaban sus barcos del tesoro, y ella acababa de ejecutar a la reina católica de Escocia, María Estuardo.",
+    "Sobre el papel, el plan era sencillo.",
+    "Una gran flota iba a salir de Lisboa y subir por el canal de la Mancha.",
+    "En Flandes, el duque de Parma esperaba con un ejército de soldados veteranos y cientos de barcazas.",
+    "La flota iba a proteger las barcazas mientras cruzaban a Inglaterra."
+   ],
+   [
+    "Nada salió según lo previsto.",
+    "La flota iba a zarpar en 1587, pero en abril de ese año el capitán inglés Francis Drake atacó Cádiz y destruyó muchos barcos y provisiones.",
+    "El famoso almirante que iba a mandar la Armada, el marqués de Santa Cruz, murió en febrero de 1588.",
+    "Felipe eligió al duque de Medina Sidonia, un noble rico con poca experiencia en el mar, que escribió al rey que él no era el hombre adecuado."
+   ],
+   [
+    "La Armada salió por fin de Lisboa a finales de mayo de 1588 con unos 130 barcos.",
+    "Una tormenta la obligó a parar en La Coruña, y no llegó al canal hasta finales de julio.",
+    "Subió por el canal en una cerrada formación de media luna, y los ingleses no pudieron romperla.",
+    "Pero las barcazas de Parma no estaban listas, y su ejército no podía dejar la costa poco profunda sin protección.",
+    "Mientras la Armada esperaba cerca de Calais, los ingleses lanzaron contra ella brulotes de noche.",
+    "Los barcos españoles cortaron las anclas y se dispersaron."
+   ],
+   [
+    "Al día siguiente, en Gravelinas, los ingleses atacaron.",
+    "Luego un viento fuerte empujó la Armada hacia el norte, al mar del Norte.",
+    "Los barcos iban a volver a casa por el canal, pero no pudieron.",
+    "Tuvieron que rodear Escocia e Irlanda, donde las tormentas de otoño destrozaron decenas de ellos.",
+    "Miles de hombres no volvieron nunca.",
+    "La invasión nunca llegó a producirse."
+   ]
   ]
  },
- "escritura": {"tarea": "Día 3: escribe 8 frases sobre planes tuyos que no salieron como pensabas: un viaje, unos estudios, un trabajo, una fiesta. Usa was / were going to + but, y alguna vez was about to. Léelo en voz alta.", "ejemplo": "Last summer we were going to travel to Scotland, but my son broke his leg. I was going to study engineering, but in the end I chose..."}
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases sobre planes tuyos que no salieron como pensabas: un viaje, unos estudios, un trabajo, una fiesta. Usa was / were going to + but, y alguna vez was about to. Léelo en voz alta.",
+  "ejemplo": "Last summer we were going to travel to Scotland, but my son broke his leg. I was going to study engineering, but in the end I chose..."
+ }
 }

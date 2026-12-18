@@ -1,0 +1,216 @@
+{
+ "id": "repaso-b1-4",
+ "nivel": "B1",
+ "titulo": "Repaso: verbos que piden algo detrás",
+ "sub": "-ing / to, want someone to, preposiciones, phrasal verbs, make / do, get",
+ "intro": "Fin del bloque. Esta unidad no trae teoría nueva: reúne lo esencial de las siete anteriores y te pone a prueba con ejercicios mezclados. En este bloque casi nada se deduce: se aprende en pareja (verbo + forma, verbo + preposición).",
+ "apartados": [
+  {
+   "h": "Lo esencial de un vistazo",
+   "html": "<div class=\"tabla\"><table><tr><th>Tema</th><th>Regla</th><th>Ejemplo</th></tr><tr><td>-ing o to</td><td>según el primer verbo</td><td><i>enjoy reading, decide to go</i></td></tr><tr><td>persona + to</td><td>sin <i>that</i></td><td><i>I want you to stay.</i></td></tr><tr><td>make / let</td><td>sin <i>to</i></td><td><i>She let me go.</i></td></tr><tr><td>verbo + preposición</td><td>pareja fija</td><td><i>depend on, wait for</i></td></tr><tr><td>adjetivo + preposición</td><td>pareja fija; luego -ing</td><td><i>good at playing</i></td></tr><tr><td>phrasal verbs</td><td>pronombre en medio</td><td><i>Turn it off.</i></td></tr><tr><td>make / do</td><td>crear / tarea</td><td><i>make a mistake, do homework</i></td></tr><tr><td>get</td><td>recibir, llegar, ponerse</td><td><i>get home, get tired</i></td></tr></table></div>"
+  },
+  {
+   "h": "Las cinco trampas del bloque",
+   "html": "<ul><li><i>I want you to come</i>, nunca <s>I want that you come</s>.</li><li><i>depend on</i>, <i>think about</i>, <i>good at</i>, <i>interested in</i>.</li><li>Tras preposición, siempre -ing: <i>tired of waiting</i>.</li><li><i>make a mistake / a decision</i>; <i>do homework / a favour</i>.</li><li><i>get home</i>, sin <i>to</i>.</li></ul>"
+  }
+ ],
+ "cuidado": [
+  [
+   "I want that you help me.",
+   "I want you to help me.",
+   "Persona + to."
+  ],
+  [
+   "It depends of you.",
+   "It depends on you.",
+   "<i>depend on</i>."
+  ],
+  [
+   "I'm good in drawing.",
+   "I'm good at drawing.",
+   "<i>good at</i>."
+  ],
+  [
+   "I did a mistake.",
+   "I made a mistake.",
+   "<i>make a mistake</i>."
+  ],
+  [
+   "Turn off it.",
+   "Turn it off.",
+   "Pronombre en medio."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma correcta",
+   "i": "Mezclamos todo el bloque.",
+   "tipo": "elige",
+   "it": [
+    [
+     "I really enjoy ___ in the sea.",
+     [
+      "swimming",
+      "to swim",
+      "swim"
+     ],
+     0
+    ],
+    [
+     "They agreed ___ us.",
+     [
+      "to help",
+      "helping",
+      "help"
+     ],
+     0
+    ],
+    [
+     "My parents want ___ a doctor.",
+     [
+      "me to be",
+      "that I am",
+      "me being"
+     ],
+     0
+    ],
+    [
+     "The teacher let us ___ early.",
+     [
+      "leave",
+      "to leave",
+      "leaving"
+     ],
+     0
+    ],
+    [
+     "We waited ___ the bus for an hour.",
+     [
+      "for",
+      "—",
+      "to"
+     ],
+     0
+    ],
+    [
+     "She's interested ___ photography.",
+     [
+      "in",
+      "on",
+      "at"
+     ],
+     0
+    ],
+    [
+     "The plane took ___ at six.",
+     [
+      "off",
+      "up",
+      "on"
+     ],
+     0
+    ],
+    [
+     "Can you ___ me a favour?",
+     [
+      "do",
+      "make",
+      "get"
+     ],
+     0
+    ],
+    [
+     "We ___ home very late.",
+     [
+      "got",
+      "got to",
+      "arrived"
+     ],
+     0
+    ],
+    [
+     "It's getting ___.",
+     [
+      "dark",
+      "darkly",
+      "to dark"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe la palabra que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "I'm tired ___ waiting.",
+     [
+      "of"
+     ]
+    ],
+    [
+     "She asked me ___ to be late.",
+     [
+      "not"
+     ]
+    ],
+    [
+     "Please put your coat ___. It's cold.",
+     [
+      "on"
+     ]
+    ],
+    [
+     "I always ___ my bed in the morning. (make / do)",
+     [
+      "make"
+     ]
+    ],
+    [
+     "Do you mind ___ (open) the window?",
+     [
+      "opening"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "I stopped smoking two years ago.",
+     0,
+     "Correcta."
+    ],
+    [
+     "Listen me, please.",
+     1,
+     "Listen to me, please."
+    ],
+    [
+     "He's afraid of flying.",
+     0,
+     "Correcta."
+    ],
+    [
+     "They made me to sign the paper.",
+     1,
+     "They made me sign the paper."
+    ],
+    [
+     "We got married in 2005.",
+     0,
+     "Correcta."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: escribe un texto de 10-12 frases sobre un cambio importante en tu vida (una mudanza, un trabajo, un hábito que dejaste): qué decidiste hacer, quién te pidió o animó a hacerlo, de qué tenías miedo, qué te costó dejar y cómo te sientes ahora (get + adjetivo). Léelo en voz alta.",
+  "ejemplo": "Ten years ago I decided to leave my job in Bilbao. My wife encouraged me to try something new. I was afraid of failing, and I missed living near the sea. At first I got very tired, but little by little things got better..."
+ }
+}

@@ -1,0 +1,263 @@
+{
+ "id": "make-do",
+ "nivel": "B1",
+ "titulo": "Make o do",
+ "sub": "make a cake · do the dishes · make a mistake · do your best",
+ "intro": "Los dos se traducen por «hacer», pero no son iguales. En general, <b>make</b> es <b>crear o fabricar</b> algo que antes no existía, y <b>do</b> es <b>realizar una actividad o un trabajo</b>. Aun así, muchas combinaciones son fijas y hay que aprenderlas. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Make: crear, fabricar, producir",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">She <b class=\"v\">made</b> a cake.</span></li><li><span class=\"en\">They <b class=\"v\">make</b> ships in this town.</span></li><li><span class=\"en\">Don't <b class=\"v\">make</b> a noise.</span></li></ul><p>Expresiones fijas con <b>make</b>: <i>make a mistake, make a decision, make a plan, make money, make friends, make a phone call, make an effort, make the bed, make progress, make an excuse</i>.</p>"
+  },
+  {
+   "h": "Do: actividades, tareas y trabajo",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">What do you <b class=\"v\">do</b>? — I'm a nurse.</span></li><li><span class=\"en\">I <b class=\"v\">do</b> the shopping on Saturdays.</span></li><li><span class=\"en\"><b class=\"v\">Do</b> your best!</span> <span class=\"es\">¡Haz lo que puedas!</span></li></ul><p>Expresiones fijas con <b>do</b>: <i>do homework, do the dishes, do the washing, do exercise, do a job, do business, do someone a favour, do your best, do well / badly, do something / nothing</i>.</p>"
+  },
+  {
+   "h": "Comparación",
+   "html": "<div class=\"tabla\"><table><tr><th>make</th><th>do</th></tr><tr><td>make a cake (crear)</td><td>do the cooking (tarea)</td></tr><tr><td>make a mistake</td><td>do an exercise</td></tr><tr><td>make money</td><td>do business</td></tr><tr><td>make the bed</td><td>do the housework</td></tr><tr><td>make a decision</td><td>do your best</td></tr></table></div>"
+  },
+  {
+   "h": "Make + persona + verbo",
+   "html": "<p>Recuerda de la unidad anterior: <b>make</b> también significa «obligar» u «hacer que», sin <i>to</i>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">The film <b class=\"v\">made me cry</b>.</span> <span class=\"es\">La película me hizo llorar.</span></li></ul>"
+  }
+ ],
+ "cuidado": [
+  [
+   "I did a mistake.",
+   "I made a mistake.",
+   "<i>make a mistake</i>."
+  ],
+  [
+   "Can you make me a favour?",
+   "Can you do me a favour?",
+   "<i>do a favour</i>."
+  ],
+  [
+   "I have to make my homework.",
+   "I have to do my homework.",
+   "<i>do homework</i>."
+  ],
+  [
+   "She does a lot of money.",
+   "She makes a lot of money.",
+   "<i>make money</i>."
+  ],
+  [
+   "We must do a decision.",
+   "We must make a decision.",
+   "<i>make a decision</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Make o do",
+   "i": "Elige el verbo.",
+   "tipo": "elige",
+   "it": [
+    [
+     "Who's going to ___ the dishes tonight?",
+     [
+      "do",
+      "make",
+      "made"
+     ],
+     0
+    ],
+    [
+     "I'm sorry, I ___ a mistake.",
+     [
+      "made",
+      "did",
+      "done"
+     ],
+     0
+    ],
+    [
+     "She ___ a lot of exercise.",
+     [
+      "does",
+      "makes",
+      "do"
+     ],
+     0
+    ],
+    [
+     "Can you ___ me a favour?",
+     [
+      "do",
+      "make",
+      "give"
+     ],
+     0
+    ],
+    [
+     "We need to ___ a decision today.",
+     [
+      "make",
+      "do",
+      "take do"
+     ],
+     0
+    ],
+    [
+     "He ___ friends easily.",
+     [
+      "makes",
+      "does",
+      "do"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe make, makes, made, do, does o did.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "I always ___ the bed after breakfast.",
+     [
+      "make"
+     ]
+    ],
+    [
+     "What did you ___ at the weekend?",
+     [
+      "do"
+     ]
+    ],
+    [
+     "The children ___ their homework yesterday.",
+     [
+      "did"
+     ]
+    ],
+    [
+     "This factory ___ cars.",
+     [
+      "makes"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "Don't worry, just do your best.",
+     0,
+     "Correcta."
+    ],
+    [
+     "I have to make the shopping.",
+     1,
+     "I have to do the shopping."
+    ],
+    [
+     "She made a cake for my birthday.",
+     0,
+     "Correcta."
+    ],
+    [
+     "He does a lot of noise at night.",
+     1,
+     "He makes a lot of noise at night."
+    ]
+   ]
+  }
+ ],
+ "historia": {
+  "titulo": "A tsar who wanted to make ships",
+  "epoca": "Edad Moderna",
+  "ficha": "mod3-10",
+  "texto": [
+   "Zaandam, near Amsterdam, August 1697. In this small Dutch town, the shipyards make many ships every year. One day a very tall young man arrives in simple workman's clothes. He says his name is Pyotr Mikhailov and that he wants to learn how to make ships.",
+   "He is not really a carpenter. He is Peter, the tsar of Russia. He is travelling around Europe with a large group of diplomats, but he doesn't want to do only official visits. He wants to do the work with his own hands, because Russia has almost no navy and he wants to change that.",
+   "But it is difficult to hide a man who is more than two metres tall. People soon find out who he is, and crowds follow him in the street. After a few days he goes on to Amsterdam, where he works for months in a big shipyard. He does hard work, makes mistakes, asks questions about everything and makes notes in a little book.",
+   "When he goes back to Russia, he makes big decisions. He invites foreign engineers, builds a navy and, a few years later, founds a new city on the sea, Saint Petersburg. In Zaandam, people still visit the little wooden house where he stayed."
+  ],
+  "preguntas": [
+   [
+    "What name did Peter use in Zaandam?",
+    [
+     "Pyotr Mikhailov",
+     "Peter Amsterdam",
+     "John Smith"
+    ],
+    0
+   ],
+   [
+    "Why was it difficult for him to hide?",
+    [
+     "He was more than two metres tall",
+     "He wore a crown",
+     "He spoke no Dutch"
+    ],
+    0
+   ],
+   [
+    "What city did he found later?",
+    [
+     "Saint Petersburg",
+     "Moscow",
+     "Amsterdam"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-make-do.mp3",
+  "s": 82,
+  "t": [
+   0.0,
+   5.64,
+   7.62,
+   11.35,
+   16.83,
+   22.79,
+   25.05,
+   31.95,
+   42.8,
+   47.32,
+   52.27,
+   58.09,
+   65.42,
+   68.94,
+   77.46
+  ],
+  "voz": "Leda",
+  "acento": "American",
+  "es": [
+   [
+    "Zaandam, cerca de Ámsterdam, agosto de 1697.",
+    "En esta pequeña ciudad holandesa, los astilleros fabrican muchos barcos cada año.",
+    "Un día llega un joven altísimo con ropa sencilla de obrero.",
+    "Dice que se llama Piotr Mijáilov y que quiere aprender a construir barcos."
+   ],
+   [
+    "En realidad no es carpintero.",
+    "Es Pedro, el zar de Rusia.",
+    "Viaja por Europa con un gran grupo de diplomáticos, pero no quiere hacer solo visitas oficiales.",
+    "Quiere hacer el trabajo con sus propias manos, porque Rusia casi no tiene marina y él quiere cambiar eso."
+   ],
+   [
+    "Pero es difícil esconder a un hombre que mide más de dos metros.",
+    "La gente pronto descubre quién es, y las multitudes lo siguen por la calle.",
+    "A los pocos días se marcha a Ámsterdam, donde trabaja durante meses en un gran astillero.",
+    "Hace trabajos duros, comete errores, pregunta por todo y toma notas en una libretita."
+   ],
+   [
+    "Cuando vuelve a Rusia, toma grandes decisiones.",
+    "Invita a ingenieros extranjeros, crea una marina y, unos años después, funda una ciudad nueva junto al mar, San Petersburgo.",
+    "En Zaandam, la gente todavía visita la casita de madera donde se alojó."
+   ]
+  ]
+ },
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases sobre las tareas de tu casa y tu trabajo: quién hace qué (do the shopping, make dinner, do the washing…) y algún error o decisión reciente (make a mistake, make a decision). Léelo en voz alta.",
+  "ejemplo": "At home I usually make dinner and my wife does the shopping. My son never makes his bed! At work I do a lot of meetings, and last week I made a big mistake in a report..."
+ }
+}

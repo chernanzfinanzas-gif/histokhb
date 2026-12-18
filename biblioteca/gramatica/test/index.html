@@ -72,7 +72,7 @@ th{background:var(--acento-s);font-weight:700}
 .tabla{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid var(--linea);padding:6px 8px;text-align:left}
 </style>
 <div class="w">
-<p style="margin:0 0 10px"><a href="../../../#/ingles/gramatica" style="color:var(--acento);font-weight:700;text-decoration:none">‹ Clases de gramática</a></p>
+<p style="margin:0 0 10px"><a href="../curso/" style="color:var(--acento);font-weight:700;text-decoration:none">‹ Curso de inglés</a></p>
 <header class="cab"><div class="eti">Inglés con historia · Test de nivel</div><h1>¿Cuál es tu nivel de inglés?</h1>
 <p>100 preguntas de gramática, 20 por cada nivel, de A1 a C1. Empiezas por el más fácil; si aciertas 15 de 20 pasas al siguiente, y si no, el test para ahí. Tardarás entre 15 y 30 minutos, según hasta dónde llegues.</p>
 <p class="aviso">Mide la gramática, no cómo hablas ni cómo escuchas: el nivel es orientativo, para saber por dónde empezar.</p></header>
@@ -99,7 +99,7 @@ function corregir(qs){const n=NIV[niv];let a=0;$('#corr').dataset.hecho=1;
  $('.pie').innerHTML=`<b>${a} de 20 en ${n}.</b> ${opcional?'Has superado B2: tu punto de partida es C1, el último nivel. Si quieres, comprueba si también lo dominas; si no, ve directo a tu resultado.':sigue?'Pasas al siguiente nivel.':a>=PASA?'Has superado todos los niveles.':'Aquí está tu nivel de trabajo.'}<button class="btn" id="sig">${opcional?'Comprobar C1 (20 preguntas)':sigue?'Seguir con '+NIV[niv+1]:'Ver mi resultado'}</button>${opcional?'<button class="btn sec" id="ya">Ver mi resultado</button>':''}`;
  $('#sig').onclick=()=>{if(sigue){niv++;nivel()}else final()};if(opcional)$('#ya').onclick=()=>final(true)}
 function titulo(id){const u=PLAN&&PLAN.unidades.find(x=>x.id===id);return u?u.t:id}
-function enlace(id){const g=GR[id];return g&&g.u?`<a href="../${id}/">${esc(titulo(id))}</a>`:esc(titulo(id))}
+function enlace(id){const u=PLAN&&PLAN.unidades.find(x=>x.id===id),d=new Date(),hoy=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');let pv=false;try{pv=!!JSON.parse(localStorage.getItem('hk_bib_prev')||'0')}catch(e){}return u&&(pv||(u.abre&&u.abre<=hoy))?`<a href="../${id}/">${esc(titulo(id))}</a>`:esc(titulo(id))+' <span style="color:var(--suave)">(próximamente)</span>'}
 function final(salta){const hechos=NIV.filter(n=>res[n]!==undefined),ult=hechos[hechos.length-1],todo=!salta&&ult==='C1'&&res[ult]>=PASA;
  const trabajo=salta?'C1':todo?'C1':ult,fallos=Q.filter(q=>q.ok===false);
  const prim=PLAN?PLAN.unidades.find(u=>u.niv===trabajo&&u.est!=='repaso'):null;

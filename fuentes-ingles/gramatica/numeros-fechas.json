@@ -5,40 +5,170 @@
  "sub": "twenty-seven · the fourth · 4 July 2012 · nineteen sixty-four",
  "intro": "Los números son de lo primero que se necesita: para la edad, el precio, la hora, el teléfono o una fecha. En inglés hay dos trucos: los <b>años</b> se leen de dos en dos (<i>1964 = nineteen sixty-four</i>) y las <b>fechas</b> usan ordinales (<i>the fourth of July</i>). Pulsa ▶ para oír cada ejemplo.",
  "apartados": [
-  {"h": "Del 1 al 100",
-   "html": "<div class=\"tabla\"><table><tr><th>1-12</th><th>13-19 (-teen)</th><th>Decenas (-ty)</th></tr><tr><td>one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve</td><td>thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen</td><td>twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">twenty-seven, forty-eight, ninety-nine</span></li><li><span class=\"en\">thirteen / thirty, fifteen / fifty</span></li></ul><div class=\"nota\">Ojo: <i>forty</i> se escribe sin <i>u</i> (aunque <i>four</i> la lleva). Y <i>-teen</i> se acentúa al final (thir<b>teen</b>), <i>-ty</i> al principio (<b>thir</b>ty).</div>"},
-  {"h": "Cientos, miles y millones",
-   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">a hundred, three hundred <b class=\"v\">and</b> fifty</span> <span class=\"es\">(350)</span></li><li><span class=\"en\">a thousand, twenty-seven thousand</span> <span class=\"es\">(27.000)</span></li><li><span class=\"en\">two million, a billion</span> <span class=\"es\">(2.000.000; mil millones)</span></li></ul><p>En inglés los miles se separan con coma y los decimales con punto: <i>27,000</i> y <i>3.5</i> (three point five). Y <i>a billion</i> son <b>mil millones</b>, no un billón español.</p>"},
-  {"h": "Ordinales: first, second, third…",
-   "html": "<div class=\"tabla\"><table><tr><th></th><th></th></tr><tr><td>1st first</td><td>2nd second</td></tr><tr><td>3rd third</td><td>4th fourth</td></tr><tr><td>5th fifth</td><td>9th ninth</td></tr><tr><td>12th twelfth</td><td>20th twentieth</td></tr><tr><td>21st twenty-first</td><td>100th hundredth</td></tr></table></div><p>A partir de <i>fourth</i>, casi todos se forman con <b>-th</b>.</p><ul class=\"ej\" data-voz><li><span class=\"en\">It's my <b class=\"v\">first</b> day at work.</span></li><li><span class=\"en\">We live on the <b class=\"v\">third</b> floor.</span></li></ul>"},
-  {"h": "Fechas y años",
-   "html": "<p>Se escribe <i>4 July 2012</i> (británico) o <i>July 4, 2012</i> (americano), pero se lee con ordinal:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">the fourth of July</b>, twenty twelve</span></li><li><span class=\"en\">My birthday is on <b class=\"v\">the twelfth of May</b>.</span></li><li><span class=\"en\">1964: <b class=\"v\">nineteen sixty-four</b></span></li><li><span class=\"en\">2008: <b class=\"v\">two thousand and eight</b></span></li><li><span class=\"en\">1900: <b class=\"v\">nineteen hundred</b></span></li></ul><div class=\"nota\">Cuidado con 4/7/2012: en Reino Unido es el 4 de julio; en Estados Unidos, el 7 de abril.</div>"}
+  {
+   "h": "Del 1 al 100",
+   "html": "<div class=\"tabla\"><table><tr><th>1-12</th><th>13-19 (-teen)</th><th>Decenas (-ty)</th></tr><tr><td>one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve</td><td>thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen</td><td>twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">twenty-seven, forty-eight, ninety-nine</span></li><li><span class=\"en\">thirteen / thirty, fifteen / fifty</span></li></ul><div class=\"nota\">Ojo: <i>forty</i> se escribe sin <i>u</i> (aunque <i>four</i> la lleva). Y <i>-teen</i> se acentúa al final (thir<b>teen</b>), <i>-ty</i> al principio (<b>thir</b>ty).</div>"
+  },
+  {
+   "h": "Cientos, miles y millones",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">a hundred, three hundred <b class=\"v\">and</b> fifty</span> <span class=\"es\">(350)</span></li><li><span class=\"en\">a thousand, twenty-seven thousand</span> <span class=\"es\">(27.000)</span></li><li><span class=\"en\">two million, a billion</span> <span class=\"es\">(2.000.000; mil millones)</span></li></ul><p>En inglés los miles se separan con coma y los decimales con punto: <i>27,000</i> y <i>3.5</i> (three point five). Y <i>a billion</i> son <b>mil millones</b>, no un billón español.</p>"
+  },
+  {
+   "h": "Ordinales: first, second, third…",
+   "html": "<div class=\"tabla\"><table><tr><th></th><th></th></tr><tr><td>1st first</td><td>2nd second</td></tr><tr><td>3rd third</td><td>4th fourth</td></tr><tr><td>5th fifth</td><td>9th ninth</td></tr><tr><td>12th twelfth</td><td>20th twentieth</td></tr><tr><td>21st twenty-first</td><td>100th hundredth</td></tr></table></div><p>A partir de <i>fourth</i>, casi todos se forman con <b>-th</b>.</p><ul class=\"ej\" data-voz><li><span class=\"en\">It's my <b class=\"v\">first</b> day at work.</span></li><li><span class=\"en\">We live on the <b class=\"v\">third</b> floor.</span></li></ul>"
+  },
+  {
+   "h": "Fechas y años",
+   "html": "<p>Se escribe <i>4 July 2012</i> (británico) o <i>July 4, 2012</i> (americano), pero se lee con ordinal:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">the fourth of July</b>, twenty twelve</span></li><li><span class=\"en\">My birthday is on <b class=\"v\">the twelfth of May</b>.</span></li><li><span class=\"en\">1964: <b class=\"v\">nineteen sixty-four</b></span></li><li><span class=\"en\">2008: <b class=\"v\">two thousand and eight</b></span></li><li><span class=\"en\">1900: <b class=\"v\">nineteen hundred</b></span></li></ul><div class=\"nota\">Cuidado con 4/7/2012: en Reino Unido es el 4 de julio; en Estados Unidos, el 7 de abril.</div>"
+  }
  ],
  "cuidado": [
-  ["fourty", "forty", "Sin <i>u</i>."],
-  ["The four of July", "The fourth of July", "Fechas con ordinal."],
-  ["one thousand nine hundred sixty-four (1964)", "nineteen sixty-four", "Los años, de dos en dos."],
-  ["two millions people", "two million people", "Sin -s tras un número."],
-  ["a billion = un billón", "a billion = mil millones", "Billón español = a trillion."]
+  [
+   "fourty",
+   "forty",
+   "Sin <i>u</i>."
+  ],
+  [
+   "The four of July",
+   "The fourth of July",
+   "Fechas con ordinal."
+  ],
+  [
+   "one thousand nine hundred sixty-four (1964)",
+   "nineteen sixty-four",
+   "Los años, de dos en dos."
+  ],
+  [
+   "two millions people",
+   "two million people",
+   "Sin -s tras un número."
+  ],
+  [
+   "a billion = un billón",
+   "a billion = mil millones",
+   "Billón español = a trillion."
+  ]
  ],
  "ejercicios": [
-  {"t": "1. Elige la forma correcta", "i": "Números, ordinales y fechas.", "tipo": "elige", "it": [
-   ["40 = ___", ["forty", "fourty", "fourteen"], 0],
-   ["We live on the ___ floor. (3.º)", ["third", "three", "threeth"], 0],
-   ["1995 = ___", ["nineteen ninety-five", "one nine nine five", "nineteen hundred ninety-five"], 0],
-   ["Christmas Day is on the ___ of December.", ["twenty-fifth", "twenty-five", "twentieth-five"], 0],
-   ["The city has three ___ people.", ["million", "millions", "millions of"], 0],
-   ["It's my ___ visit to London. (1.ª)", ["first", "one", "oneth"], 0]]},
-  {"t": "2. Escribe el ordinal", "i": "En letra.", "tipo": "escribe", "it": [
-   ["2nd → ___", ["second"]],
-   ["5th → ___", ["fifth"]],
-   ["9th → ___", ["ninth"]],
-   ["12th → ___", ["twelfth"]]]},
-  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
-   ["My birthday is on the tenth of March.", 0, "Correcta."],
-   ["There are five hundreds students.", 1, "There are five hundred students."],
-   ["She was born in two thousand and five.", 0, "Correcta."],
-   ["Today is the twenty-one of June.", 1, "Today is the twenty-first of June."]]}
+  {
+   "t": "1. Elige la forma correcta",
+   "i": "Números, ordinales y fechas.",
+   "tipo": "elige",
+   "it": [
+    [
+     "40 = ___",
+     [
+      "forty",
+      "fourty",
+      "fourteen"
+     ],
+     0
+    ],
+    [
+     "We live on the ___ floor. (3.º)",
+     [
+      "third",
+      "three",
+      "threeth"
+     ],
+     0
+    ],
+    [
+     "1995 = ___",
+     [
+      "nineteen ninety-five",
+      "one nine nine five",
+      "nineteen hundred ninety-five"
+     ],
+     0
+    ],
+    [
+     "Christmas Day is on the ___ of December.",
+     [
+      "twenty-fifth",
+      "twenty-five",
+      "twentieth-five"
+     ],
+     0
+    ],
+    [
+     "The city has three ___ people.",
+     [
+      "million",
+      "millions",
+      "millions of"
+     ],
+     0
+    ],
+    [
+     "It's my ___ visit to London. (1.ª)",
+     [
+      "first",
+      "one",
+      "oneth"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Escribe el ordinal",
+   "i": "En letra.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "2nd → ___",
+     [
+      "second"
+     ]
+    ],
+    [
+     "5th → ___",
+     [
+      "fifth"
+     ]
+    ],
+    [
+     "9th → ___",
+     [
+      "ninth"
+     ]
+    ],
+    [
+     "12th → ___",
+     [
+      "twelfth"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "My birthday is on the tenth of March.",
+     0,
+     "Correcta."
+    ],
+    [
+     "There are five hundreds students.",
+     1,
+     "There are five hundred students."
+    ],
+    [
+     "She was born in two thousand and five.",
+     0,
+     "Correcta."
+    ],
+    [
+     "Today is the twenty-one of June.",
+     1,
+     "Today is the twenty-first of June."
+    ]
+   ]
+  }
  ],
  "historia": {
   "titulo": "The fourth of July, 2012",
@@ -51,10 +181,85 @@
    "Peter Higgs is in the room. He is eighty-three years old. When he hears the news, he cries. In 2013, he gets the Nobel Prize in Physics with the Belgian scientist François Englert."
   ],
   "preguntas": [
-   ["What is the date of the big news?", ["The fourth of July, 2012", "The twenty-fourth of June, 2012", "The fourth of July, 1964"], 0],
-   ["How long is the machine?", ["Twenty-seven kilometres", "Seven kilometres", "Two hundred kilometres"], 0],
-   ["How old is Peter Higgs in 2012?", ["Eighty-three", "Forty-eight", "Sixty-four"], 0]
+   [
+    "What is the date of the big news?",
+    [
+     "The fourth of July, 2012",
+     "The twenty-fourth of June, 2012",
+     "The fourth of July, 1964"
+    ],
+    0
+   ],
+   [
+    "How long is the machine?",
+    [
+     "Twenty-seven kilometres",
+     "Seven kilometres",
+     "Two hundred kilometres"
+    ],
+    0
+   ],
+   [
+    "How old is Peter Higgs in 2012?",
+    [
+     "Eighty-three",
+     "Forty-eight",
+     "Sixty-four"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-numeros-fechas.mp3",
+  "s": 99,
+  "t": [
+   0.0,
+   4.36,
+   12.41,
+   19.27,
+   25.82,
+   30.91,
+   36.96,
+   44.78,
+   51.65,
+   55.88,
+   61.85,
+   71.47,
+   77.9,
+   81.88,
+   86.13,
+   90.76
+  ],
+  "voz": "Aoede",
+  "acento": "American",
+  "es": [
+   [
+    "Ginebra, Suiza.",
+    "Es el 4 de julio de 2012, a las nueve de la mañana.",
+    "La sala principal del CERN, un gran laboratorio científico, está llena.",
+    "Algunos científicos jóvenes han dormido toda la noche en el suelo para conseguir un asiento."
+   ],
+   [
+    "Bajo tierra hay una máquina gigante.",
+    "Es un círculo de veintisiete kilómetros.",
+    "Dentro, unas partículas diminutas viajan casi a la velocidad de la luz y chocan.",
+    "Miles de científicos de más de cien países trabajan con esta máquina."
+   ],
+   [
+    "Hoy tienen una gran noticia.",
+    "Pueden ver una partícula nueva: el bosón de Higgs.",
+    "En 1964, un científico británico, Peter Higgs, y otros científicos dijeron que esta partícula existe.",
+    "Ahora, cuarenta y ocho años después, los científicos pueden verla."
+   ],
+   [
+    "Peter Higgs está en la sala.",
+    "Tiene ochenta y tres años.",
+    "Cuando oye la noticia, llora.",
+    "En 2013 recibe el Premio Nobel de Física junto con el científico belga François Englert."
+   ]
   ]
  },
- "escritura": {"tarea": "Día 3: escribe 8 frases con números y fechas de tu vida: cuándo naciste, cuántos años tienes, en qué piso vives, tu número de teléfono favorito (inventado), cuántas personas viven en tu ciudad… Léelo en voz alta.", "ejemplo": "I was born on the twelfth of May, nineteen seventy-one. I live on the fourth floor. My town has about two hundred thousand people. My first car was a..."}
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases con números y fechas de tu vida: cuándo naciste, cuántos años tienes, en qué piso vives, tu número de teléfono favorito (inventado), cuántas personas viven en tu ciudad… Léelo en voz alta.",
+  "ejemplo": "I was born on the twelfth of May, nineteen seventy-one. I live on the fourth floor. My town has about two hundred thousand people. My first car was a..."
+ }
 }

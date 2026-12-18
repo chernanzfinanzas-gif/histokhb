@@ -1,0 +1,257 @@
+{
+ "id": "formacion-palabras",
+ "nivel": "B2",
+ "titulo": "Formación de palabras: prefijos y sufijos",
+ "sub": "happy → unhappy → happiness · translate → translation → translator",
+ "intro": "Con una sola raíz se pueden formar muchas palabras: <i>use → useful, useless, misuse, reuse</i>. Conocer los prefijos y sufijos más frecuentes multiplica tu vocabulario y te ayuda a entender palabras que nunca has visto. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Prefijos que dan lo contrario",
+   "html": "<div class=\"tabla\"><table><tr><th>Prefijo</th><th>Ejemplos</th></tr><tr><td>un-</td><td>unknown, unhappy, unusual</td></tr><tr><td>in- / im- / il- / ir-</td><td>incorrect, impossible, illegal, irregular</td></tr><tr><td>dis-</td><td>disagree, dishonest, disappear</td></tr></table></div><div class=\"nota\"><i>im-</i> delante de p/m, <i>il-</i> delante de l, <i>ir-</i> delante de r.</div>"
+  },
+  {
+   "h": "Otros prefijos",
+   "html": "<div class=\"tabla\"><table><tr><th>Prefijo</th><th>Significa</th><th>Ejemplos</th></tr><tr><td>re-</td><td>otra vez</td><td>rewrite, rebuild</td></tr><tr><td>mis-</td><td>mal</td><td>misunderstand, misuse</td></tr><tr><td>over- / under-</td><td>demasiado / poco</td><td>overcook, underpaid</td></tr><tr><td>pre- / post-</td><td>antes / después</td><td>prehistoric, postwar</td></tr></table></div>"
+  },
+  {
+   "h": "Sufijos para nombres",
+   "html": "<div class=\"tabla\"><table><tr><th>Sufijo</th><th>Ejemplos</th></tr><tr><td>-tion / -sion</td><td>translation, decision</td></tr><tr><td>-ment</td><td>development, payment</td></tr><tr><td>-ness</td><td>happiness, darkness</td></tr><tr><td>-ity</td><td>ability, possibility</td></tr><tr><td>-er / -or / -ist / -ian</td><td>teacher, translator, scientist, mathematician</td></tr></table></div>"
+  },
+  {
+   "h": "Sufijos para adjetivos y verbos",
+   "html": "<div class=\"tabla\"><table><tr><th>Sufijo</th><th>Ejemplos</th></tr><tr><td>-ful / -less</td><td>useful, useless</td></tr><tr><td>-able / -ible</td><td>readable, possible</td></tr><tr><td>-ous / -al / -ive</td><td>famous, national, creative</td></tr><tr><td>-ise / -ify / -en</td><td>modernise, simplify, widen</td></tr></table></div>"
+  }
+ ],
+ "cuidado": [
+  [
+   "He is very unpolite.",
+   "He is very impolite.",
+   "<i>im-</i>, no <i>un-</i>."
+  ],
+  [
+   "It's inlegal.",
+   "It's illegal.",
+   "<i>il-</i> delante de l."
+  ],
+  [
+   "I need more informations.",
+   "I need more information.",
+   "Incontable."
+  ],
+  [
+   "She is a famous scientic.",
+   "She is a famous scientist.",
+   "-ist."
+  ],
+  [
+   "The film was very bored.",
+   "The film was very boring.",
+   "-ing describe la cosa."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Elige la opción correcta.",
+   "tipo": "elige",
+   "it": [
+    [
+     "It's ___ to park here.",
+     [
+      "illegal",
+      "inlegal",
+      "unlegal"
+     ],
+     0
+    ],
+    [
+     "She showed great ___.",
+     [
+      "kindness",
+      "kindment",
+      "kindity"
+     ],
+     0
+    ],
+    [
+     "This tool is completely ___. It doesn't work.",
+     [
+      "useless",
+      "unuseful",
+      "useful"
+     ],
+     0
+    ],
+    [
+     "I think you ___ me. I said Tuesday.",
+     [
+      "misunderstood",
+      "disunderstood",
+      "ununderstood"
+     ],
+     0
+    ],
+    [
+     "We need to make a ___ today.",
+     [
+      "decision",
+      "decidement",
+      "decidity"
+     ],
+     0
+    ],
+    [
+     "He's a very ___ painter.",
+     [
+      "creative",
+      "creatful",
+      "creation"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe lo que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "honest → dis___",
+     [
+      "honest"
+     ]
+    ],
+    [
+     "develop → develop___",
+     [
+      "ment"
+     ]
+    ],
+    [
+     "possible → ___possible",
+     [
+      "im"
+     ]
+    ],
+    [
+     "write again → ___write",
+     [
+      "re"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "The answer was incorrect.",
+     0,
+     "Correcta."
+    ],
+    [
+     "Their relationship is unregular.",
+     1,
+     "Their relationship is irregular."
+    ],
+    [
+     "She's a talented musician.",
+     0,
+     "Correcta."
+    ],
+    [
+     "His explication was clear.",
+     1,
+     "His explanation was clear."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: elige 4 palabras raíz (por ejemplo use, happy, act, create) y escribe 8 frases con palabras formadas a partir de ellas con prefijos y sufijos: useful, useless, unhappy, happiness, actor, activity, creative, creation… Léelo en voz alta.",
+  "ejemplo": "My old phone is useless now, but my new one is very useful. Last year was an unhappy time for my family, but now we have found happiness again. My cousin is an actor and does a lot of activities with children..."
+ },
+ "historia": {
+  "titulo": "The man who gave us «algebra» and «algorithm»",
+  "epoca": "Edad Media",
+  "ficha": "med2-10",
+  "texto": [
+   "Baghdad, around 825. In the House of Wisdom, a great library founded by the caliphs, scholars were busy with the translation of Greek, Persian and Indian books into Arabic. Among them worked a brilliant mathematician called Muhammad ibn Musa al-Khwarizmi, whose family probably came from Khwarazm, in Central Asia.",
+   "Al-Khwarizmi was interested in practical problems: the division of inheritances, the measurement of land, the calculations of merchants. He wrote a book that explained, step by step, how to find an unknown number. Its title contained the Arabic word al-jabr, which means «restoring» or «putting back together». From that word comes our word algebra.",
+   "He also wrote a book about the Indian way of writing numbers, with nine figures and a sign for zero. The Arabic original has been lost, but in the twelfth century it was translated into Latin, and his name was written as Algoritmi. From this unusual name comes the word algorithm, a set of instructions to solve a problem, which today is essential in every computer.",
+   "Thanks to these translations, European students slowly abandoned the difficult Roman numerals and adopted the numbers we use today. It is a remarkable achievement: a man from the ninth century is still present in the vocabulary of modern science and technology."
+  ],
+  "preguntas": [
+   [
+    "What was the House of Wisdom?",
+    [
+     "A great library in Baghdad",
+     "A royal palace",
+     "A school for merchants"
+    ],
+    0
+   ],
+   [
+    "Which English word comes from al-jabr?",
+    [
+     "Algebra",
+     "Alcohol",
+     "Algorithm"
+    ],
+    0
+   ],
+   [
+    "How did his book on numbers reach Europe?",
+    [
+     "Through a Latin translation",
+     "It was never translated",
+     "Through a Greek copy"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-formacion-palabras.mp3",
+  "s": 99,
+  "t": [
+   0.0,
+   3.94,
+   15.71,
+   26.78,
+   36.92,
+   43.27,
+   51.05,
+   55.32,
+   62.76,
+   72.11,
+   82.02,
+   91.65
+  ],
+  "voz": "Aoede",
+  "acento": "American",
+  "es": [
+   [
+    "Bagdad, hacia 825.",
+    "En la Casa de la Sabiduría, una gran biblioteca fundada por los califas, los sabios se dedicaban a traducir al árabe libros griegos, persas e indios.",
+    "Entre ellos trabajaba un brillante matemático llamado Muhammad ibn Musa al-Juarismi, cuya familia probablemente procedía de Corasmia, en Asia central."
+   ],
+   [
+    "A al-Juarismi le interesaban los problemas prácticos: el reparto de herencias, la medición de tierras, las cuentas de los comerciantes.",
+    "Escribió un libro que explicaba, paso a paso, cómo encontrar un número desconocido.",
+    "Su título contenía la palabra árabe al-yabr, que significa «restaurar» o «recomponer».",
+    "De esa palabra viene nuestra palabra álgebra."
+   ],
+   [
+    "También escribió un libro sobre la forma india de escribir los números, con nueve cifras y un signo para el cero.",
+    "El original árabe se ha perdido, pero en el siglo XII se tradujo al latín, y su nombre se escribió Algoritmi.",
+    "De ese nombre tan curioso viene la palabra algoritmo, un conjunto de instrucciones para resolver un problema, que hoy es imprescindible en todos los ordenadores."
+   ],
+   [
+    "Gracias a estas traducciones, los estudiantes europeos fueron abandonando poco a poco los difíciles números romanos y adoptaron los números que usamos hoy.",
+    "Es un logro extraordinario: un hombre del siglo IX sigue presente en el vocabulario de la ciencia y la tecnología modernas."
+   ]
+  ]
+ }
+}

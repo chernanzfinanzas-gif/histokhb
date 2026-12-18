@@ -1,0 +1,157 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><title>Too y enough</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<style>
+/* Layout: página de libro de gramática — explicación a la izquierda, ejercicios a la derecha (apilado en móvil) */
+:root{
+ --bg:#f6f3ec; --papel:#fffdf8; --tinta:#1f2a37; --suave:#5b6573; --linea:#e2dccd;
+ --acento:#1d6b72; --acento-s:#e3f0ef; --oro:#a5781b; --ok:#2f7d46; --ok-s:#e4f2e7; --mal:#b2412f; --mal-s:#f8e6e2;
+ --f-tit:"Fredoka",system-ui,sans-serif; --f-txt:"Nunito",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+ --bg:#141a21; --papel:#1b232c; --tinta:#e8e4da; --suave:#a3acb7; --linea:#2f3a46;
+ --acento:#5fb7bd; --acento-s:#1f3437; --oro:#d9ae55; --ok:#6cc487; --ok-s:#1d3324; --mal:#ee8a76; --mal-s:#3a221d; color-scheme:dark}}
+:root[data-theme="dark"]{
+ --bg:#141a21; --papel:#1b232c; --tinta:#e8e4da; --suave:#a3acb7; --linea:#2f3a46;
+ --acento:#5fb7bd; --acento-s:#1f3437; --oro:#d9ae55; --ok:#6cc487; --ok-s:#1d3324; --mal:#ee8a76; --mal-s:#3a221d; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--tinta);font:16px/1.6 var(--f-txt);padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.cab{max-width:1180px;margin:0 auto 18px}
+.cab .eti{font:600 12px var(--f-tit);letter-spacing:.14em;text-transform:uppercase;color:var(--acento)}
+.cab h1{font:600 clamp(26px,4vw,38px)/1.15 var(--f-tit);margin:4px 0 6px;text-wrap:balance}
+.cab p{margin:0;color:var(--suave);max-width:70ch}
+.libro{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:start}
+@media(max-width:900px){.libro{grid-template-columns:1fr}}
+.pag{background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:22px clamp(16px,3vw,30px);min-width:0}
+.pag>h2{font:600 15px var(--f-tit);letter-spacing:.12em;text-transform:uppercase;color:var(--oro);margin:0 0 6px}
+.ap{display:grid;grid-template-columns:34px 1fr;gap:4px 12px;padding:16px 0;border-top:1px solid var(--linea)}
+.ap:first-of-type{border-top:0}
+.ap .l{font:600 22px/1.1 var(--f-tit);color:var(--acento)}
+.ap>div{min-width:0}
+.ap h3{font:600 18px/1.3 var(--f-tit);margin:0 0 6px}
+.ap p{margin:0 0 8px}
+ul.ej{list-style:none;padding:0;margin:6px 0 10px;display:grid;gap:4px}
+ul.ej li{display:flex;gap:8px;align-items:baseline}
+ul.ej li .en{font-style:italic}
+ul.ej li .es{color:var(--suave);font-size:14px}
+.oir{flex:none;border:0;background:var(--acento-s);color:var(--acento);width:26px;height:26px;border-radius:50%;cursor:pointer;font-size:12px;line-height:26px;padding:0}
+.oir:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
+b.v{color:var(--acento)}
+.tabla{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;font-size:15px;width:100%;min-width:420px}
+th,td{border:1px solid var(--linea);padding:6px 9px;text-align:left;vertical-align:top}
+th{background:var(--acento-s);font-weight:700}
+.nota{background:var(--acento-s);border-radius:6px;padding:10px 12px;margin:8px 0;font-size:15px}
+.cuidado{margin-top:6px;border:1.5px solid var(--mal);border-radius:6px;padding:14px 16px}
+.cuidado h3{font:600 18px var(--f-tit);color:var(--mal);margin:0 0 8px}
+.cuidado ol{margin:0;padding-left:20px;display:grid;gap:8px}
+.cuidado s{color:var(--mal)}
+.cuidado .bien{color:var(--ok);font-weight:700}
+/* ejercicios */
+.ex{padding:16px 0;border-top:1px solid var(--linea)}
+.ex:first-of-type{border-top:0;padding-top:4px}
+.ex h3{font:600 18px/1.3 var(--f-tit);margin:0 0 4px}
+.ex .ins{color:var(--suave);font-size:15px;margin:0 0 10px}
+.it{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;padding:5px 0}
+.it .n{font:600 14px var(--f-tit);color:var(--suave);width:20px;flex:none}
+.it .fr{flex:1;min-width:0}
+.op{display:inline-flex;gap:6px;flex-wrap:wrap;margin:4px 0 0}
+.op button{font:inherit;font-size:15px;border:1px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:16px;padding:3px 12px;cursor:pointer}
+.op button.si{background:var(--ok-s);border-color:var(--ok);color:var(--ok)}
+.op button.no{background:var(--mal-s);border-color:var(--mal);color:var(--mal)}
+input.h{font:inherit;font-size:15px;border:0;border-bottom:1.5px solid var(--suave);background:transparent;color:var(--tinta);padding:0 4px;width:10em;max-width:100%}
+input.h.ancho{width:14em}
+input.h.si{border-color:var(--ok);color:var(--ok);font-weight:700}
+input.h.no{border-color:var(--mal);color:var(--mal)}
+.sol{display:block;font-size:14px;color:var(--ok);margin-top:2px}
+.pie-ex{display:flex;gap:10px;align-items:center;margin-top:10px;flex-wrap:wrap}
+.btn{font:600 14px var(--f-tit);border:0;border-radius:18px;padding:7px 16px;cursor:pointer;background:var(--acento);color:var(--papel)}
+.btn.sec{background:transparent;color:var(--acento);border:1.5px solid var(--acento)}
+.res{font:600 15px var(--f-tit);color:var(--suave)}
+.marca{font:600 13px var(--f-tit);margin-left:4px}
+.total{margin-top:14px;padding:12px 14px;border-radius:6px;background:var(--acento-s);font:600 16px var(--f-tit);font-variant-numeric:tabular-nums}
+.fin{max-width:1180px;margin:18px auto 0;color:var(--suave);font-size:14px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.hist{grid-column:1/-1}.hist .hp{max-width:70ch;font-size:17px}.hist img{max-height:340px;object-fit:cover}.hop{display:inline-flex;gap:6px;flex-wrap:wrap;margin:4px 0 0}.hop button{font:inherit;font-size:15px;border:1px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:16px;padding:3px 12px;cursor:pointer}.hop button.si{background:var(--ok-s);border-color:var(--ok);color:var(--ok)}.hop button.no{background:var(--mal-s);border-color:var(--mal);color:var(--mal)}</style></head><body><p style="max-width:1180px;margin:0 auto 10px"><a href="../curso/" style="color:var(--acento);font-weight:700;text-decoration:none">‹ Curso de inglés</a></p>
+
+<header class="cab">
+ <div class="eti">Inglés con historia · Gramática · Nivel B1 · Umbral · Unidad 75</div>
+ <h1>Too y enough <span style="font-weight:500;color:var(--suave)">(too cold · not warm enough · too much food · enough time)</span></h1>
+ <p><b>Too</b> significa «demasiado» (más de lo que conviene) y <b>enough</b>, «suficiente» o «bastante». Lo importante es su posición: <i>too</i> va <b>delante</b> del adjetivo, y <i>enough</i> va <b>detrás</b> del adjetivo pero <b>delante</b> del nombre. Pulsa ▶ para oír cada ejemplo.</p>
+</header>
+
+<main class="libro">
+<section class="pag hist" aria-label="Historia"><h2>Historia · Edad Moderna</h2><img src="../../../img/laminas/mod3-6.webp" alt="" style="width:100%;border-radius:6px;margin:6px 0 10px"><h3 style="font:600 22px var(--f-tit);margin:0 0 8px">Too cold, not enough food</h3><p class="hp"><span class="hf">The North Pacific, November 1741.</span> <span class="hf">A Russian ship, the St.</span> <span class="hf">Peter, is trying to get back to Kamchatka after exploring the coast of Alaska.</span> <span class="hf">The captain is the Danish explorer Vitus Bering.</span> <span class="hf">The weather is too bad to sail safely, and many sailors are too ill to work.</span> <span class="hf">They don&#x27;t have enough fresh food, and scurvy is killing them.</span> <button type="button" class="tres" title="Traducción de este párrafo">ES</button></p><p class="hes"><span class="hs">Pacífico Norte, noviembre de 1741.</span> <span class="hs">Un barco ruso, el San</span> <span class="hs">Pedro, intenta volver a Kamchatka después de explorar la costa de Alaska.</span> <span class="hs">El capitán es el explorador danés Vitus Bering.</span> <span class="hs">Hace demasiado mal tiempo para navegar con seguridad, y muchos marineros están demasiado enfermos para trabajar.</span> <span class="hs">No tienen suficiente comida fresca, y el escorbuto los está matando.</span></p><p class="hp"><span class="hf">Finally, they see land.</span> <span class="hf">They think it is Kamchatka, but it is an unknown island.</span> <span class="hf">A storm destroys the ship on the rocks.</span> <span class="hf">The survivors dig holes in the sand and cover them with sails, because there is not enough wood to build huts.</span> <button type="button" class="tres" title="Traducción de este párrafo">ES</button></p><p class="hes"><span class="hs">Por fin ven tierra.</span> <span class="hs">Creen que es Kamchatka, pero es una isla desconocida.</span> <span class="hs">Una tormenta destroza el barco contra las rocas.</span> <span class="hs">Los supervivientes cavan hoyos en la arena y los cubren con velas, porque no hay madera suficiente para hacer cabañas.</span></p><p class="hp"><span class="hf">Bering is too weak to survive.</span> <span class="hf">He dies in December, and the island takes his name.</span> <span class="hf">But the naturalist Georg Steller helps the others.</span> <span class="hf">He looks for plants that cure scurvy, and the men hunt sea otters and a giant sea cow, which is big enough to feed many people for weeks.</span> <button type="button" class="tres" title="Traducción de este párrafo">ES</button></p><p class="hes"><span class="hs">Bering está demasiado débil para sobrevivir.</span> <span class="hs">Muere en diciembre, y la isla toma su nombre.</span> <span class="hs">Pero el naturalista Georg Steller ayuda a los demás.</span> <span class="hs">Busca plantas que curan el escorbuto, y los hombres cazan nutrias marinas y una vaca marina gigante, lo bastante grande para alimentar a mucha gente durante semanas.</span></p><p class="hp"><span class="hf">In spring, the men decide that the wreck is too damaged to repair, but there is enough wood in it to build a smaller boat.</span> <span class="hf">In August 1742, forty-six survivors sail away and reach Kamchatka.</span> <span class="hf">They carry thousands of otter skins, and soon Russian hunters begin to sail to Alaska.</span> <button type="button" class="tres" title="Traducción de este párrafo">ES</button></p><p class="hes"><span class="hs">En primavera, los hombres deciden que el barco naufragado está demasiado dañado para repararlo, pero tiene madera suficiente para construir uno más pequeño.</span> <span class="hs">En agosto de 1742, cuarenta y seis supervivientes zarpan y llegan a Kamchatka.</span> <span class="hs">Llevan miles de pieles de nutria, y pronto los cazadores rusos empiezan a navegar hacia Alaska.</span></p><div class="pie-ex"><button type="button" class="btn sec" id="oirH">▶ Escuchar la historia</button><button type="button" class="btn sec" id="verES">Ver traducción</button><a class="btn sec" style="text-decoration:none" href="../../../#/f/mod3-6">Leer más en castellano ›</a></div><h3 style="font:600 17px var(--f-tit);margin:16px 0 4px">Comprueba que lo has entendido</h3><div id="hq"></div></section><style>.hes{display:none;max-width:70ch;font-size:15px;color:var(--suave);font-style:italic;margin:-6px 0 14px;border-left:3px solid var(--linea,#ddd);padding-left:10px}.hist.cones .hes,.hes.abierta{display:block}.tres{font:700 11px var(--f-tit,sans-serif);border:1.5px solid var(--linea,#ccc);background:#fff;color:var(--suave);border-radius:12px;padding:2px 7px;cursor:pointer;vertical-align:2px}.tres.on,.hist.cones .tres{background:var(--acento,#1f6f78);border-color:var(--acento,#1f6f78);color:#fff}</style><script>(function(){const h=document.querySelector(".hist"),b=document.getElementById("verES");b.onclick=()=>{const on=h.classList.toggle("cones");b.textContent=on?"Ocultar traducción":"Ver traducción";h.querySelectorAll(".hes").forEach(e=>e.classList.remove("abierta"));h.querySelectorAll(".tres").forEach(e=>e.classList.remove("on"))};h.querySelectorAll(".tres").forEach(t=>t.onclick=e=>{e.stopPropagation();const p=t.parentNode.nextElementSibling;t.classList.toggle("on",p.classList.toggle("abierta"))})})()</script><script>(function(){const Q=[["Why couldn't many sailors work?", ["They were too ill", "They were too young", "They were asleep"], 0], ["Why did they live in holes in the sand?", ["There was not enough wood to build huts", "It was warmer than a ship", "The island had no trees but many houses"], 0], ["What did they build in spring?", ["A smaller boat from the wreck", "A house", "A bridge"], 0]];const c=document.getElementById("hq");c.innerHTML=Q.map((q,i)=>`<div class="it"><span class="n">${i+1}</span><div class="fr">${q[0]}<br><span class="hop">${q[1].map((o,j)=>`<button type="button" data-hq="${i}" data-o="${j}">${o}</button>`).join("")}</span></div></div>`).join("");c.querySelectorAll("button").forEach(b=>b.onclick=()=>{b.parentNode.querySelectorAll("button").forEach(z=>z.className="");b.className=(+b.dataset.o===Q[+b.dataset.hq][2])?"si":"no"});const A=new Audio("../../../audio/en-u-too-enough.mp3"),B=document.getElementById("oirH"),T=[0.0, 5.1, 6.4, 13.03, 18.12, 25.03, 29.97, 32.67, 37.68, 41.89, 49.71, 53.32, 57.94, 62.39, 71.8, 79.95, 86.74],S=[...document.querySelectorAll(".hf")],SE=[...document.querySelectorAll(".hs")];A.preload="none";const pinta=()=>{let k=-1;T.forEach((x,i)=>{if(A.currentTime>=x)k=i});S.concat(SE).forEach((e,i)=>e.style.background=(i%S.length===k&&!A.paused)?"var(--marca,#f6e3a1)":"")};A.ontimeupdate=pinta;A.onpause=pinta;B.onclick=()=>{if(A.paused){A.play();B.textContent="⏸ Pausa"}else{A.pause();B.textContent="▶ Escuchar la historia"}};A.onended=()=>{B.textContent="▶ Escuchar la historia";pinta()}})()</script>
+<section class="pag" aria-label="Explicación">
+ <h2>Explicación</h2>
+
+ <div class="ap"><span class="l">A</span><div>
+  <h3>Too + adjetivo</h3>
+  <p><b>Too</b> + adjetivo o adverbio = más de lo necesario, con resultado negativo:</p><ul class="ej" data-voz><li><span class="en">The coffee is <b class="v">too hot</b>. I can't drink it.</span></li><li><span class="en">You drive <b class="v">too fast</b>.</span></li></ul><div class="nota">No confundas <i>too</i> con <i>very</i>: <i>It's very hot</i> (hace mucho calor) / <i>It's too hot to go out</i> (hace demasiado calor para salir).</div>
+ </div></div>
+
+ <div class="ap"><span class="l">B</span><div>
+  <h3>Too much / too many</h3>
+  <p>Con nombres: <b>too much</b> + incontable, <b>too many</b> + plural:</p><ul class="ej" data-voz><li><span class="en">There's <b class="v">too much</b> sugar in this cake.</span></li><li><span class="en">There were <b class="v">too many</b> people.</span></li></ul>
+ </div></div>
+
+ <div class="ap"><span class="l">C</span><div>
+  <h3>Enough: detrás del adjetivo, delante del nombre</h3>
+  <ul class="ej" data-voz><li><span class="en">He isn't <b class="v">old enough</b> to drive.</span></li><li><span class="en">We have <b class="v">enough time</b>.</span></li><li><span class="en">Is the room <b class="v">big enough</b>?</span></li></ul><p>Y al final de la frase, solo: <i>I've eaten enough.</i></p>
+ </div></div>
+
+ <div class="ap"><span class="l">D</span><div>
+  <h3>Con to + verbo</h3>
+  <p>Los dos se combinan a menudo con <b>(for someone) to + verbo</b>:</p><ul class="ej" data-voz><li><span class="en">It's <b class="v">too cold to swim</b>.</span></li><li><span class="en">The box is <b class="v">too heavy for me to carry</b>.</span></li><li><span class="en">She's <b class="v">tall enough to reach</b> the shelf.</span></li></ul>
+ </div></div>
+
+ <div class="cuidado">
+  <h3>¡Cuidado! Errores típicos de hispanohablantes</h3>
+  <ol>
+   <li><s>The soup is enough hot.</s> → <span class="bien">The soup is hot enough.</span> <i>enough</i> detrás del adjetivo.</li>
+   <li><s>We don&#x27;t have time enough.</s> → <span class="bien">We don&#x27;t have enough time.</span> <i>enough</i> delante del nombre.</li>
+   <li><s>There are too much cars.</s> → <span class="bien">There are too many cars.</span> Plural: <i>too many</i>.</li>
+   <li><s>It&#x27;s too much expensive.</s> → <span class="bien">It&#x27;s too expensive.</span> Con adjetivo, solo <i>too</i>.</li>
+   <li><s>I&#x27;m very tired to walk.</s> → <span class="bien">I&#x27;m too tired to walk.</span> Resultado negativo: <i>too</i>.</li>
+  </ol>
+ </div>
+</section>
+
+<section class="pag" aria-label="Ejercicios" id="ejercicios">
+ <h2>Ejercicios</h2>
+ <div id="exs"></div>
+ <div class="total" id="total">Llevas 0 de 14 respuestas correctas.</div>
+</section>
+<section class="pag" aria-label="Escribe y habla"><h2>Día 3 · Escribe y habla</h2><p>Día 3: escribe 8 frases sobre tu casa, tu ciudad o tu trabajo con too, too much, too many y enough: qué sobra y qué falta. Léelo en voz alta.</p><p style="color:var(--suave)"><b>Para empezar:</b> <i>My flat is big enough for the three of us, but the kitchen is too small. There are too many cars in my street and there isn&#x27;t enough parking. I have too much work this month...</i></p><textarea rows="7" style="width:100%;box-sizing:border-box;font:inherit;padding:8px" placeholder="Write here…"></textarea></section>
+</main>
+<p class="fin">Los ejemplos suenan con la voz inglesa de tu navegador.</p>
+
+<script>
+const EX=[{"t": "1. Elige la forma", "i": "Too, too much, too many o enough.", "tipo": "elige", "it": [["This jacket is ___ small for me.", ["too", "enough", "too much"], 0], ["I can't come. I have ___ work.", ["too much", "too many", "enough"], 0], ["Is the water warm ___ to swim?", ["enough", "too", "too much"], 0], ["There are ___ cars in the city centre.", ["too many", "too much", "enough of"], 0], ["We haven't got ___ chairs for everybody.", ["enough", "too", "too many"], 0], ["He's ___ young to vote.", ["too", "enough", "very much"], 0]]}, {"t": "2. Ordena", "i": "Escribe la palabra que va en el hueco (too o enough).", "tipo": "escribe", "it": [["She isn't strong ___ to lift it.", ["enough"]], ["It's ___ late to call him now.", ["too"]], ["Have you got ___ money for the ticket?", ["enough"]], ["You're working ___ hard. Have a rest.", ["too"]]]}, {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [["The film was too long and I fell asleep.", 0, "Correcta."], ["We have food enough for three days.", 1, "We have enough food for three days."], ["There was too much noise.", 0, "Correcta."], ["My son isn't enough old to drive.", 1, "My son isn't old enough to drive."]]}];
+const $=s=>document.querySelector(s),norm=s=>s.toLowerCase().replace(/[’`]/g,"'").replace(/[.?!,]/g,'').replace(/\s+/g,' ').trim();
+let bien={};const total=()=>{$('#total').textContent='Llevas '+Object.values(bien).filter(Boolean).length+' de 14 respuestas correctas.'};
+function hablar(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=.9;const v=speechSynthesis.getVoices().find(v=>/^en-GB/.test(v.lang))||speechSynthesis.getVoices().find(v=>/^en/.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
+document.querySelectorAll('[data-voz] li').forEach(li=>{const b=document.createElement('button');b.className='oir';b.textContent='▶';b.setAttribute('aria-label','Escuchar');const t=li.querySelector('.en').textContent;b.onclick=()=>hablar(t);li.prepend(b)});
+let h='';EX.forEach((e,ei)=>{h+=`<div class="ex"><h3>${e.t}</h3><p class="ins">${e.i}</p>`;
+ e.it.forEach((x,ii)=>{const id=ei+'-'+ii;h+=`<div class="it" id="it${id}"><span class="n">${ii+1}</span><div class="fr">`;
+  if(e.tipo==='elige'){h+=x[0].replace('___','<b>___</b>')+'<br><span class="op">'+x[1].map((o,oi)=>`<button type="button" data-id="${id}" data-o="${oi}">${o}</button>`).join('')+'</span>'}
+  else if(e.tipo==='escribe'){const largo=x[2]?' ancho':'';h+=x[0].replace(/___( [a-z']+){0,2} ___|___/,`<input class="h${largo}" id="in${id}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="respuesta">`).replace(/ \(([a-z]+)\)/,' <span class="es">($1)</span>')}
+  else{h+=`<i>${x[0]}</i><br><span class="op"><button type="button" data-id="${id}" data-o="0">Bien</button><button type="button" data-id="${id}" data-o="1">Mal</button></span>`}
+  h+=`<span class="sol" id="so${id}" hidden></span></div></div>`});
+ h+=e.tipo==='escribe'?`<div class="pie-ex"><button type="button" class="btn" data-comp="${ei}">Comprobar</button><button type="button" class="btn sec" data-ver="${ei}">Ver soluciones</button></div>`:'';h+='</div>'});
+$('#exs').innerHTML=h;
+document.querySelectorAll('.op button').forEach(b=>b.onclick=()=>{const [ei,ii]=b.dataset.id.split('-').map(Number),e=EX[ei],x=e.it[ii],ok=e.tipo==='elige'?x[2]:x[1],o=+b.dataset.o;
+ b.parentNode.querySelectorAll('button').forEach(z=>z.className='');const id=b.dataset.id;
+ if(o===ok){b.className='si';bien[id]=true}else{b.className='no';bien[id]=false}
+ if(e.tipo==='bienmal'){const s=$('#so'+id);s.hidden=false;s.textContent=(o===ok?'✓ ':'✗ ')+(x[1]?'Mal. Lo correcto: '+x[2]:'Bien: es correcta.')}
+ else if(o!==ok){const s=$('#so'+id);s.hidden=false;s.textContent='Es «'+x[1][ok]+'».'}else $('#so'+id).hidden=true;total()});
+function comp(ei,ver){EX[ei].it.forEach((x,ii)=>{const id=ei+'-'+ii,inp=$('#in'+id),v=norm(inp.value);
+ // en las frases con dos huecos el alumno escribe la parte central (p. ej. «have never read» o «did you visit»)
+ const ok=x[1].some(a=>{const n=norm(a);return v===n||v===n.replace(/^(have|has|did) you /,'$1 you ')});
+ if(ver){inp.value=x[1][0];inp.className=inp.className.replace(/ ?(si|no)/g,'')+' si';bien[id]=bien[id]||false;$('#so'+id).hidden=true;return}
+ if(!v){inp.className=inp.className.replace(/ ?(si|no)/g,'');return}
+ inp.className=inp.className.replace(/ ?(si|no)/g,'')+(ok?' si':' no');bien[id]=ok;const s=$('#so'+id);s.hidden=ok;if(!ok)s.textContent='Es «'+x[1][0]+'».'});total()}
+document.querySelectorAll('[data-comp]').forEach(b=>b.onclick=()=>comp(+b.dataset.comp,false));
+document.querySelectorAll('[data-ver]').forEach(b=>b.onclick=()=>comp(+b.dataset.ver,true));
+</script>
+<!--CURSO-INI--><nav id="cursoNav" style="max-width:1180px;margin:22px auto 0;display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between"></nav><script>(function(){const ID="too-enough";const hoy=(()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')})();const prev=(()=>{try{return !!JSON.parse(localStorage.getItem('hk_bib_prev')||'0')}catch(e){return false}})();const hecho=()=>{try{return JSON.parse(localStorage.getItem('hk_ing_curso')||'{}')}catch(e){return {}}};const abierta=u=>prev||(u.abre&&u.abre<=hoy);const marca=v=>{try{const H=hecho();if(H[ID]!=='h'){H[ID]=v;localStorage.setItem('hk_ing_curso',JSON.stringify(H));}}catch(e){}};marca('v');const T=document.getElementById('total');if(T){const mira=()=>{const m=T.textContent.match(/(\d+) de (\d+)/);if(m&&+m[2]&&+m[1]/+m[2]>=.7)marca('h')};new MutationObserver(mira).observe(T,{childList:true,characterData:true,subtree:true});}const bt=(u,txt,der)=>u?(abierta(u)?`<a href="../${u.id}/" style="flex:1;min-width:220px;text-decoration:none;border:1.5px solid var(--acento);color:var(--acento);border-radius:14px;padding:10px 14px;text-align:${der?'right':'left'};font-weight:700">${txt}<br><span style="font-weight:400;color:var(--tinta)">${u.t}</span></a>`:`<div style="flex:1;min-width:220px;border:1px dashed var(--linea);border-radius:14px;padding:10px 14px;text-align:${der?'right':'left'};color:var(--suave)">${txt} · 🔒 próximamente<br><span>${u.t}</span></div>`):'<span style="flex:1"></span>';fetch('../../../datos/ingles-plan.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{const U=d.unidades,i=U.findIndex(u=>u.id===ID);if(i<0)return;document.getElementById('cursoNav').innerHTML=bt(U[i-1],'‹ Anterior',0)+`<a href="../curso/#${U[i].niv}" style="align-self:center;color:var(--acento);font-weight:700;text-decoration:none">☰ Curso</a>`+bt(U[i+1],'Siguiente ›',1);}).catch(()=>{});})()</script><!--CURSO-FIN--><!--PAL-INI--><style>.pw{cursor:pointer;border-radius:3px}.pw:hover,.pw.sel{background:var(--acento-s,#e3eef0)}#palPop{position:fixed;z-index:50;max-width:320px;background:var(--papel,#fff);color:var(--tinta,#222);border:1px solid var(--linea,#ccc);border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.18);padding:10px 12px;font-size:15px;line-height:1.4}#palPop b{font-size:16px}#palPop button{font:inherit;border:1px solid var(--linea,#ccc);background:transparent;border-radius:14px;padding:2px 10px;margin-left:6px;cursor:pointer}#palPop .np{color:var(--suave,#666);font-style:italic}</style><script>(function(){let D=null;const R=/[^\W\d_](?:[\w'’-]*[^\W_])?/gu;fetch('../../../datos/ingles-dic.json').then(r=>r.json()).then(d=>{D=d}).catch(()=>{D={}});const busca=w=>{if(!D)return null;for(const c of [w,w.replace(/'s$/,''),w.replace(/ies$/,'y'),w.replace(/es$/,''),w.replace(/s$/,''),w.replace(/ed$/,''),w.replace(/d$/,''),w.replace(/ing$/,''),w.replace(/ing$/,'e'),w.replace(/([a-z])\1(ed|ing)$/,'$1')])if(D[c])return D[c];return null};const envuelve=el=>{const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),ns=[];while(tw.nextNode())ns.push(tw.currentNode);ns.forEach(n=>{const t=n.nodeValue;if(!R.test(t))return;R.lastIndex=0;const f=document.createDocumentFragment();let i=0,m;while((m=R.exec(t))){if(m.index>i)f.appendChild(document.createTextNode(t.slice(i,m.index)));const s=document.createElement('span');s.className='pw';s.textContent=m[0];f.appendChild(s);i=m.index+m[0].length}if(i<t.length)f.appendChild(document.createTextNode(t.slice(i)));n.parentNode.replaceChild(f,n)})};document.querySelectorAll('.hf,.en').forEach(envuelve);const quita=()=>{const p=document.getElementById('palPop');if(p)p.remove();document.querySelectorAll('.pw.sel').forEach(e=>e.classList.remove('sel'))};const di=t=>{if(typeof hablar==='function')hablar(t);else try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';speechSynthesis.speak(u)}catch(e){}};document.addEventListener('click',e=>{const el=e.target.closest&&e.target.closest('.pw');if(!el){if(!(e.target.closest&&e.target.closest('#palPop')))quita();return}e.stopPropagation();quita();el.classList.add('sel');const w=el.textContent,k=w.toLowerCase().replace('’',"'"),m=busca(k),prop=!m&&w[0]!==w[0].toLowerCase();const b=document.createElement('div');b.id='palPop';b.innerHTML='<b></b> <span class="sg"></span><button aria-label="Escuchar">🔊</button>';b.querySelector('b').textContent=w;const sg=b.querySelector('.sg');if(m)sg.textContent='— '+m;else{sg.className='np';sg.textContent=prop?'nombre propio':'sin traducción en el diccionario'}b.querySelector('button').onclick=ev=>{ev.stopPropagation();di(w)};document.body.appendChild(b);di(w);const r=el.getBoundingClientRect(),W=Math.min(320,innerWidth-24);b.style.maxWidth=W+'px';let x=Math.min(Math.max(12,r.left+r.width/2-b.offsetWidth/2),innerWidth-b.offsetWidth-12),y=r.bottom+8;if(y+b.offsetHeight>innerHeight-12)y=r.top-b.offsetHeight-8;b.style.left=x+'px';b.style.top=y+'px'},true);addEventListener('scroll',quita,{passive:true});})()</script><!--PAL-FIN--></body></html>

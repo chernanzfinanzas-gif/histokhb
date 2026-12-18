@@ -1,0 +1,257 @@
+{
+ "id": "ed-ing",
+ "nivel": "B1",
+ "titulo": "Adjetivos en -ed y en -ing",
+ "sub": "bored / boring · interested / interesting · surprised / surprising",
+ "intro": "Muchos adjetivos tienen dos formas: <b>-ed</b> dice cómo <b>se siente</b> una persona (<i>I'm bored</i>, estoy aburrido) y <b>-ing</b> dice cómo <b>es</b> algo o alguien que provoca ese sentimiento (<i>The film is boring</i>, la película es aburrida). Confundirlas cambia mucho el sentido: <i>I'm boring</i> significa «soy aburrido». Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "-ed: cómo me siento",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">I'm <b class=\"v\">tired</b>.</span></li><li><span class=\"en\">She was <b class=\"v\">surprised</b> by the news.</span></li><li><span class=\"en\">We were <b class=\"v\">amazed</b>.</span></li></ul>"
+  },
+  {
+   "h": "-ing: cómo es lo que lo provoca",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">The journey was <b class=\"v\">tiring</b>.</span></li><li><span class=\"en\">The news was <b class=\"v\">surprising</b>.</span></li><li><span class=\"en\">The view was <b class=\"v\">amazing</b>.</span></li></ul>"
+  },
+  {
+   "h": "Las parejas más frecuentes",
+   "html": "<div class=\"tabla\"><table><tr><th>-ed (persona)</th><th>-ing (cosa o persona que lo causa)</th></tr><tr><td>bored</td><td>boring</td></tr><tr><td>interested</td><td>interesting</td></tr><tr><td>tired</td><td>tiring</td></tr><tr><td>surprised</td><td>surprising</td></tr><tr><td>excited</td><td>exciting</td></tr><tr><td>worried</td><td>worrying</td></tr><tr><td>frightened</td><td>frightening</td></tr><tr><td>disappointed</td><td>disappointing</td></tr><tr><td>confused</td><td>confusing</td></tr><tr><td>embarrassed</td><td>embarrassing</td></tr></table></div>"
+  },
+  {
+   "h": "Una persona puede ser -ing",
+   "html": "<p>Si una persona provoca el sentimiento en otros, también lleva <b>-ing</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">My teacher is very <b class=\"v\">interesting</b>.</span></li><li><span class=\"en\">He's so <b class=\"v\">boring</b>! He always talks about his car.</span></li></ul>"
+  }
+ ],
+ "cuidado": [
+  [
+   "I'm very interesting in history.",
+   "I'm very interested in history.",
+   "Lo que siento: <i>-ed</i>."
+  ],
+  [
+   "The film was bored.",
+   "The film was boring.",
+   "Cómo es: <i>-ing</i>."
+  ],
+  [
+   "I was very exciting about the trip.",
+   "I was very excited about the trip.",
+   "Lo que siento: <i>-ed</i>."
+  ],
+  [
+   "It was a tired day.",
+   "It was a tiring day.",
+   "Cómo es el día: <i>-ing</i>."
+  ],
+  [
+   "I'm boring. Let's do something.",
+   "I'm bored. Let's do something.",
+   "«Estoy aburrido»: <i>bored</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. -ed o -ing",
+   "i": "¿Sentimiento o causa?",
+   "tipo": "elige",
+   "it": [
+    [
+     "The lesson was really ___.",
+     [
+      "interesting",
+      "interested",
+      "interest"
+     ],
+     0
+    ],
+    [
+     "I was ___ when I heard the news.",
+     [
+      "surprised",
+      "surprising",
+      "surprise"
+     ],
+     0
+    ],
+    [
+     "The children were ___ about Christmas.",
+     [
+      "excited",
+      "exciting",
+      "excite"
+     ],
+     0
+    ],
+    [
+     "Walking up that mountain is very ___.",
+     [
+      "tiring",
+      "tired",
+      "tire"
+     ],
+     0
+    ],
+    [
+     "Don't be ___. It's only a small dog.",
+     [
+      "frightened",
+      "frightening",
+      "fright"
+     ],
+     0
+    ],
+    [
+     "The results were ___. We expected more.",
+     [
+      "disappointing",
+      "disappointed",
+      "disappoint"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe el adjetivo en -ed o -ing.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "I'm ___ (bore). There's nothing to do.",
+     [
+      "bored"
+     ]
+    ],
+    [
+     "These instructions are very ___ (confuse).",
+     [
+      "confusing"
+     ]
+    ],
+    [
+     "She was ___ (embarrass) when she fell.",
+     [
+      "embarrassed"
+     ]
+    ],
+    [
+     "The situation is quite ___ (worry).",
+     [
+      "worrying"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "The museum was really interesting.",
+     0,
+     "Correcta."
+    ],
+    [
+     "I'm very boring at work today.",
+     1,
+     "I'm very bored at work today."
+    ],
+    [
+     "We were amazed by the view.",
+     0,
+     "Correcta."
+    ],
+    [
+     "The news was very shocked.",
+     1,
+     "The news was very shocking."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases sobre un viaje o una experiencia reciente: cómo te sentiste (-ed) y cómo fue (-ing). Usa al menos cuatro parejas distintas. Léelo en voz alta.",
+  "ejemplo": "Last summer we went to Scotland. The landscapes were amazing and we were amazed every day. The long drives were tiring, and sometimes I was really tired. One museum was a bit boring, but the castles were fascinating..."
+ },
+ "historia": {
+  "titulo": "An amazing head for a bronze horse",
+  "epoca": "Edad Moderna",
+  "ficha": "mod2-10",
+  "texto": [
+   "Madrid, 1636. A man of about sixty-eight, with a white beard, works with clay in a room of the royal palace. He is Juan Martínez Montañés, the most famous sculptor of Seville, known as «the god of wood» for his religious images. He has travelled to Madrid for a surprising job.",
+   "In Florence, the Italian sculptor Pietro Tacca is making a huge bronze statue of King Philip IV on a horse. But Tacca has never seen the king, so Martínez Montañés has to model the king's head from life and send it to Italy. The king is interested in the work and sits for him.",
+   "The court painter, Diego Velázquez, paints a portrait of Martínez Montañés while he is working on the head. In the picture, the old sculptor looks tired but very concentrated, with the clay head of the king in front of him.",
+   "The statue is an amazing technical challenge: the horse stands only on its back legs, and the whole weight of the bronze must rest on them. According to a famous story, Galileo himself advised Tacca how to balance it. Visitors to the Plaza de Oriente in Madrid are still surprised to see a horse of bronze in that position."
+  ],
+  "preguntas": [
+   [
+    "Why did Martínez Montañés go to Madrid?",
+    [
+     "To model the king's head for a statue",
+     "To paint the palace",
+     "To meet Galileo"
+    ],
+    0
+   ],
+   [
+    "Who painted a portrait of the sculptor while he worked?",
+    [
+     "Velázquez",
+     "Tacca",
+     "The king"
+    ],
+    0
+   ],
+   [
+    "What is surprising about the statue?",
+    [
+     "The horse stands only on its back legs",
+     "It is made of wood",
+     "It has no rider"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-ed-ing.mp3",
+  "s": 94,
+  "t": [
+   0.0,
+   4.73,
+   13.28,
+   24.1,
+   28.7,
+   38.62,
+   48.33,
+   52.98,
+   61.28,
+   69.7,
+   79.33,
+   86.12
+  ],
+  "voz": "Iapetus",
+  "acento": "British",
+  "es": [
+   [
+    "Madrid, 1636.",
+    "Un hombre de unos sesenta y ocho años, de barba blanca, trabaja el barro en una sala del palacio real.",
+    "Es Juan Martínez Montañés, el escultor más famoso de Sevilla, conocido como «el dios de la madera» por sus imágenes religiosas.",
+    "Ha viajado a Madrid para un encargo sorprendente."
+   ],
+   [
+    "En Florencia, el escultor italiano Pietro Tacca está haciendo una enorme estatua de bronce del rey Felipe IV a caballo.",
+    "Pero Tacca nunca ha visto al rey, así que Martínez Montañés tiene que modelar del natural la cabeza del rey y enviarla a Italia.",
+    "Al rey le interesa el trabajo y posa para él."
+   ],
+   [
+    "El pintor de la corte, Diego Velázquez, pinta un retrato de Martínez Montañés mientras trabaja en la cabeza.",
+    "En el cuadro, el viejo escultor parece cansado pero muy concentrado, con la cabeza de barro del rey delante."
+   ],
+   [
+    "La estatua es un reto técnico asombroso: el caballo se apoya solo en las patas traseras, y todo el peso del bronce tiene que descansar sobre ellas.",
+    "Según una historia famosa, el propio Galileo aconsejó a Tacca cómo equilibrarla.",
+    "Los visitantes de la plaza de Oriente de Madrid todavía se sorprenden al ver un caballo de bronce en esa postura."
+   ]
+  ]
+ }
+}

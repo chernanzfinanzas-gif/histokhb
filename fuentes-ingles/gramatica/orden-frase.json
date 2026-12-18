@@ -5,40 +5,170 @@
  "sub": "Sujeto + verbo + objeto · She runs fast every day",
  "intro": "En castellano podemos mover mucho las palabras («Corre Cathy», «Cathy corre»). En inglés, el orden es mucho más fijo: <b>sujeto + verbo + complemento</b>, y casi siempre hace falta el sujeto, aunque sea <i>it</i>. Si aprendes el orden, la mitad de los errores desaparecen. Pulsa ▶ para oír cada ejemplo.",
  "apartados": [
-  {"h": "Sujeto + verbo + objeto",
-   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Cathy</b> wins <b class=\"v\">the race</b>.</span></li><li><span class=\"en\"><b class=\"v\">I</b> like <b class=\"v\">coffee</b>.</span></li></ul><p>El sujeto no se puede quitar. Para el tiempo o las horas se usa <b>it</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">It</b> is cold. <b class=\"v\">It</b> is ten o'clock.</span> <span class=\"es\">Hace frío. Son las diez.</span></li></ul>"},
-  {"h": "Después: cómo, dónde, cuándo",
-   "html": "<p>Detrás del objeto, el orden normal es <b>cómo + dónde + cuándo</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">She runs <b class=\"v\">fast</b> <b class=\"v\">in the stadium</b> <b class=\"v\">every day</b>.</span></li><li><span class=\"en\">We go <b class=\"v\">to the beach</b> <b class=\"v\">in summer</b>.</span></li></ul><p>El «cuándo» también puede ir al principio: <i>Every day she runs in the stadium.</i></p>"},
-  {"h": "El adjetivo va delante del nombre",
-   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">a <b class=\"v\">green</b> suit</span> <span class=\"es\">un traje verde</span></li><li><span class=\"en\">a <b class=\"v\">big</b> stadium</span></li></ul><p>Y no cambia en plural: <i>green suits</i>, no <s>greens suits</s>.</p>"},
-  {"h": "Never, always, often: delante del verbo",
-   "html": "<p>Las palabras de frecuencia van <b>delante del verbo principal</b>, pero <b>detrás de be</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">She <b class=\"v\">always</b> trains in the morning.</span></li><li><span class=\"en\">She is <b class=\"v\">always</b> calm.</span></li></ul><div class=\"nota\">Entre el verbo y el objeto no se mete nada: <i>I like coffee very much</i>, no <s>I like very much coffee</s>.</div>"}
+  {
+   "h": "Sujeto + verbo + objeto",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Cathy</b> wins <b class=\"v\">the race</b>.</span></li><li><span class=\"en\"><b class=\"v\">I</b> like <b class=\"v\">coffee</b>.</span></li></ul><p>El sujeto no se puede quitar. Para el tiempo o las horas se usa <b>it</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">It</b> is cold. <b class=\"v\">It</b> is ten o'clock.</span> <span class=\"es\">Hace frío. Son las diez.</span></li></ul>"
+  },
+  {
+   "h": "Después: cómo, dónde, cuándo",
+   "html": "<p>Detrás del objeto, el orden normal es <b>cómo + dónde + cuándo</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">She runs <b class=\"v\">fast</b> <b class=\"v\">in the stadium</b> <b class=\"v\">every day</b>.</span></li><li><span class=\"en\">We go <b class=\"v\">to the beach</b> <b class=\"v\">in summer</b>.</span></li></ul><p>El «cuándo» también puede ir al principio: <i>Every day she runs in the stadium.</i></p>"
+  },
+  {
+   "h": "El adjetivo va delante del nombre",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">a <b class=\"v\">green</b> suit</span> <span class=\"es\">un traje verde</span></li><li><span class=\"en\">a <b class=\"v\">big</b> stadium</span></li></ul><p>Y no cambia en plural: <i>green suits</i>, no <s>greens suits</s>.</p>"
+  },
+  {
+   "h": "Never, always, often: delante del verbo",
+   "html": "<p>Las palabras de frecuencia van <b>delante del verbo principal</b>, pero <b>detrás de be</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">She <b class=\"v\">always</b> trains in the morning.</span></li><li><span class=\"en\">She is <b class=\"v\">always</b> calm.</span></li></ul><div class=\"nota\">Entre el verbo y el objeto no se mete nada: <i>I like coffee very much</i>, no <s>I like very much coffee</s>.</div>"
+  }
  ],
  "cuidado": [
-  ["Is very cold today.", "It is very cold today.", "Hace falta el sujeto <i>it</i>."],
-  ["I like very much football.", "I like football very much.", "Nada entre verbo y objeto."],
-  ["She has a car red.", "She has a red car.", "Adjetivo delante."],
-  ["I go every day to work.", "I go to work every day.", "Dónde antes que cuándo."],
-  ["He plays always tennis.", "He always plays tennis.", "<i>always</i> delante del verbo."]
+  [
+   "Is very cold today.",
+   "It is very cold today.",
+   "Hace falta el sujeto <i>it</i>."
+  ],
+  [
+   "I like very much football.",
+   "I like football very much.",
+   "Nada entre verbo y objeto."
+  ],
+  [
+   "She has a car red.",
+   "She has a red car.",
+   "Adjetivo delante."
+  ],
+  [
+   "I go every day to work.",
+   "I go to work every day.",
+   "Dónde antes que cuándo."
+  ],
+  [
+   "He plays always tennis.",
+   "He always plays tennis.",
+   "<i>always</i> delante del verbo."
+  ]
  ],
  "ejercicios": [
-  {"t": "1. Elige la frase bien ordenada", "i": "Solo una tiene el orden correcto.", "tipo": "elige", "it": [
-   ["¿Cuál es correcta?", ["It is raining.", "Is raining.", "Raining is."], 0],
-   ["¿Cuál es correcta?", ["She speaks English very well.", "She speaks very well English.", "She very well speaks English."], 0],
-   ["¿Cuál es correcta?", ["They have a big house.", "They have a house big.", "They have big a house."], 0],
-   ["¿Cuál es correcta?", ["I usually walk to work.", "I walk usually to work.", "Usually I to work walk."], 0],
-   ["¿Cuál es correcta?", ["We play football in the park on Sundays.", "We play on Sundays football in the park.", "We in the park play football on Sundays."], 0],
-   ["¿Cuál es correcta?", ["He is never late.", "He never is late.", "Never he is late."], 0]]},
-  {"t": "2. Completa", "i": "Escribe la palabra que falta.", "tipo": "escribe", "it": [
-   ["___ is nine o'clock. (son las nueve)", ["It"]],
-   ["I drink coffee every morning. → I ___ drink coffee in the morning. (siempre)", ["always"]],
-   ["She has a ___ dog. (negro)", ["black"]],
-   ["___ is very hot in August. (hace)", ["It"]]]},
-  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
-   ["I like very much this song.", 1, "I like this song very much."],
-   ["She always runs in the morning.", 0, "Correcta."],
-   ["Is a beautiful day.", 1, "It is a beautiful day."],
-   ["We go to the gym three times a week.", 0, "Correcta."]]}
+  {
+   "t": "1. Elige la frase bien ordenada",
+   "i": "Solo una tiene el orden correcto.",
+   "tipo": "elige",
+   "it": [
+    [
+     "¿Cuál es correcta?",
+     [
+      "It is raining.",
+      "Is raining.",
+      "Raining is."
+     ],
+     0
+    ],
+    [
+     "¿Cuál es correcta?",
+     [
+      "She speaks English very well.",
+      "She speaks very well English.",
+      "She very well speaks English."
+     ],
+     0
+    ],
+    [
+     "¿Cuál es correcta?",
+     [
+      "They have a big house.",
+      "They have a house big.",
+      "They have big a house."
+     ],
+     0
+    ],
+    [
+     "¿Cuál es correcta?",
+     [
+      "I usually walk to work.",
+      "I walk usually to work.",
+      "Usually I to work walk."
+     ],
+     0
+    ],
+    [
+     "¿Cuál es correcta?",
+     [
+      "We play football in the park on Sundays.",
+      "We play on Sundays football in the park.",
+      "We in the park play football on Sundays."
+     ],
+     0
+    ],
+    [
+     "¿Cuál es correcta?",
+     [
+      "He is never late.",
+      "He never is late.",
+      "Never he is late."
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe la palabra que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "___ is nine o'clock. (son las nueve)",
+     [
+      "It"
+     ]
+    ],
+    [
+     "I drink coffee every morning. → I ___ drink coffee in the morning. (siempre)",
+     [
+      "always"
+     ]
+    ],
+    [
+     "She has a ___ dog. (negro)",
+     [
+      "black"
+     ]
+    ],
+    [
+     "___ is very hot in August. (hace)",
+     [
+      "It"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "I like very much this song.",
+     1,
+     "I like this song very much."
+    ],
+    [
+     "She always runs in the morning.",
+     0,
+     "Correcta."
+    ],
+    [
+     "Is a beautiful day.",
+     1,
+     "It is a beautiful day."
+    ],
+    [
+     "We go to the gym three times a week.",
+     0,
+     "Correcta."
+    ]
+   ]
+  }
  ],
  "historia": {
   "titulo": "Cathy runs for everyone",
@@ -51,10 +181,85 @@
    "After the race, she sits on the track. Then she runs around the stadium with two flags: the Australian flag and the Aboriginal flag. For many people in Australia, it is a very important moment."
   ],
   "preguntas": [
-   ["What does Cathy do at the opening?", ["She lights the Olympic flame", "She sings a song", "She wins a race"], 0],
-   ["Which race does she win?", ["The 400 metres", "The marathon", "The 100 metres"], 0],
-   ["What does she carry after the race?", ["Two flags", "The torch", "A big cup"], 0]
+   [
+    "What does Cathy do at the opening?",
+    [
+     "She lights the Olympic flame",
+     "She sings a song",
+     "She wins a race"
+    ],
+    0
+   ],
+   [
+    "Which race does she win?",
+    [
+     "The 400 metres",
+     "The marathon",
+     "The 100 metres"
+    ],
+    0
+   ],
+   [
+    "What does she carry after the race?",
+    [
+     "Two flags",
+     "The torch",
+     "A big cup"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-orden-frase.mp3",
+  "s": 62,
+  "t": [
+   0.0,
+   5.11,
+   6.51,
+   6.91,
+   13.84,
+   16.77,
+   20.19,
+   22.67,
+   25.93,
+   28.62,
+   33.88,
+   38.03,
+   41.32,
+   46.91,
+   49.23,
+   58.3
+  ],
+  "voz": "Despina",
+  "acento": "American",
+  "es": [
+   [
+    "Sídney, Australia, 15 de septiembre de 2000.",
+    "Es de noche.",
+    "Un gran estadio está lleno.",
+    "Más de cien mil personas ven la inauguración de los Juegos Olímpicos."
+   ],
+   [
+    "Una mujer joven sostiene la antorcha olímpica.",
+    "Se llama Cathy Freeman.",
+    "Es aborigen australiana.",
+    "Los primeros australianos son su pueblo.",
+    "Se pone de pie en un estanque de agua y enciende el gran pebetero olímpico."
+   ],
+   [
+    "Diez días después, Cathy corre la final de los 400 metros.",
+    "Lleva un traje especial de cuerpo entero con capucha.",
+    "El estadio es muy ruidoso.",
+    "Corre muy rápido en la última parte de la carrera y gana la medalla de oro."
+   ],
+   [
+    "Después de la carrera, se sienta en la pista.",
+    "Luego da la vuelta al estadio con dos banderas: la australiana y la aborigen.",
+    "Para mucha gente en Australia, es un momento muy importante."
+   ]
   ]
  },
- "escritura": {"tarea": "Día 3: escribe 8 frases sobre tu rutina con el orden completo: sujeto + verbo + objeto + cómo + dónde + cuándo. Usa también always, usually y never. Léelo en voz alta.", "ejemplo": "I usually have breakfast in the kitchen at seven. I never drink coffee after six. My wife walks quickly to work every morning. It is very cold in January..."}
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases sobre tu rutina con el orden completo: sujeto + verbo + objeto + cómo + dónde + cuándo. Usa también always, usually y never. Léelo en voz alta.",
+  "ejemplo": "I usually have breakfast in the kitchen at seven. I never drink coffee after six. My wife walks quickly to work every morning. It is very cold in January..."
+ }
 }

@@ -1,0 +1,266 @@
+{
+ "id": "concesivas",
+ "nivel": "B2",
+ "titulo": "Although, despite, in spite of, however",
+ "sub": "Although it rained, we went out · Despite the rain · It rained. However, …",
+ "intro": "Las concesivas presentan un obstáculo que no impide algo: <i>aunque llovía, salimos</i>. En inglés hay varias formas y la trampa está en qué va detrás de cada una: una frase completa, un nombre o un <i>-ing</i>. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Although / even though + frase",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Although</b> he was tired, he kept walking.</span></li><li><span class=\"en\">She went to work <b class=\"v\">even though</b> she was ill.</span></li></ul><div class=\"nota\"><i>even though</i> es más fuerte que <i>although</i>. <i>though</i> es más coloquial.</div>"
+  },
+  {
+   "h": "Despite / in spite of + nombre o -ing",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Despite the rain</b>, we went out.</span></li><li><span class=\"en\"><b class=\"v\">In spite of being</b> tired, he kept walking.</span></li><li><span class=\"en\"><b class=\"v\">Despite the fact that</b> it rained, we went out.</span></li></ul><p>Para poner una frase completa detrás: <b>despite the fact that</b>.</p>"
+  },
+  {
+   "h": "However / nevertheless entre dos frases",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">The plan was risky. <b class=\"v\">However</b>, it worked.</span></li><li><span class=\"en\">It was expensive. <b class=\"v\">Nevertheless</b>, they bought it.</span></li></ul><p>Van al principio de la segunda frase, seguidos de coma.</p>"
+  },
+  {
+   "h": "While / whereas para contrastar",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">While</b> I love the sea, my brother prefers the mountains.</span></li><li><span class=\"en\">Spain is hot in summer, <b class=\"v\">whereas</b> Norway is cool.</span></li></ul>"
+  }
+ ],
+ "cuidado": [
+  [
+   "Despite it was raining, we went out.",
+   "Although it was raining, we went out. / Despite the rain, we went out.",
+   "<i>despite</i> no lleva frase."
+  ],
+  [
+   "In spite of he was tired, …",
+   "In spite of being tired, … / Although he was tired, …",
+   "Lo mismo."
+  ],
+  [
+   "Despite of the rain…",
+   "Despite the rain…",
+   "<i>despite</i> sin <i>of</i>."
+  ],
+  [
+   "Although it was late, but we stayed.",
+   "Although it was late, we stayed.",
+   "No se repite con <i>but</i>."
+  ],
+  [
+   "It was cold, however we swam.",
+   "It was cold. However, we swam.",
+   "Punto (o punto y coma) y coma."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Elige la opción correcta.",
+   "tipo": "elige",
+   "it": [
+    [
+     "___ it was late, we stayed at the party.",
+     [
+      "Although",
+      "Despite",
+      "However"
+     ],
+     0
+    ],
+    [
+     "___ the traffic, we arrived on time.",
+     [
+      "Despite",
+      "Although",
+      "Even though"
+     ],
+     0
+    ],
+    [
+     "In spite of ___ hard, he failed.",
+     [
+      "studying",
+      "he studied",
+      "study"
+     ],
+     0
+    ],
+    [
+     "The hotel was cheap. ___, it was very clean.",
+     [
+      "However",
+      "Although",
+      "Despite"
+     ],
+     0
+    ],
+    [
+     "He bought the car ___ he couldn't afford it.",
+     [
+      "even though",
+      "despite",
+      "in spite of"
+     ],
+     0
+    ],
+    [
+     "Despite ___ that she was ill, she came.",
+     [
+      "the fact",
+      "of the fact",
+      "it"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe lo que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "___ she was tired, she finished the race.",
+     [
+      "Although",
+      "Though",
+      "Even though"
+     ]
+    ],
+    [
+     "We enjoyed the trip in spite ___ the bad weather.",
+     [
+      "of"
+     ]
+    ],
+    [
+     "___ feeling ill, he went to work.",
+     [
+      "Despite"
+     ]
+    ],
+    [
+     "It's a small flat. ___, it's very bright.",
+     [
+      "However",
+      "Nevertheless"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "Despite the noise, I slept well.",
+     0,
+     "Correcta."
+    ],
+    [
+     "Although it was cold, but we went swimming.",
+     1,
+     "Although it was cold, we went swimming."
+    ],
+    [
+     "In spite of having little money, they were happy.",
+     0,
+     "Correcta."
+    ],
+    [
+     "Despite of his age, he runs marathons.",
+     1,
+     "Despite his age, he runs marathons."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases sobre dificultades que no te detuvieron: un viaje, un examen, un trabajo, un deporte. Usa although, even though, despite, in spite of + -ing, despite the fact that y however. Léelo en voz alta.",
+  "ejemplo": "Although I was very nervous, I passed my driving test the first time. Despite the rain, we climbed the mountain last summer. In spite of having a cold, I went to the concert. The job was badly paid. However, I learned a lot..."
+ },
+ "historia": {
+  "titulo": "A young man who left alone",
+  "epoca": "Edad Media",
+  "ficha": "med4-14",
+  "texto": [
+   "On 14 June 1325, a young man left the city of Tangier, in Morocco, to make the pilgrimage to Mecca. His name was Ibn Battuta and he was about twenty-one years old. Although he had a family who loved him, he set out alone, without a friend to travel with and without a caravan to join.",
+   "Years later he remembered that moment. Even though he was full of hope, he wrote, he left his home as birds leave their nests, and parting from his parents was very painful for him and for them. Despite his sadness, he did not turn back.",
+   "The journey was hard from the start. On the way to Tunis he fell ill with a fever. In spite of being so weak, he refused to stop and wait in a town; instead, he tied himself to the saddle with his turban so that he would not fall off. He reached Mecca the following year. However, he did not go home. He decided to keep travelling.",
+   "In the end he travelled for almost thirty years, across Africa, Arabia, Persia, India and China, perhaps more than 100,000 kilometres. When he finally returned to Morocco in 1349, both his parents had died. Although some historians doubt parts of his story, the book he dictated, the Rihla, is still one of the most important descriptions of the medieval world."
+  ],
+  "preguntas": [
+   [
+    "How did Ibn Battuta start his journey?",
+    [
+     "Alone",
+     "With his father",
+     "With a large caravan"
+    ],
+    0
+   ],
+   [
+    "What did he do when he had a fever?",
+    [
+     "He tied himself to the saddle",
+     "He went back to Tangier",
+     "He stayed in Tunis for a year"
+    ],
+    0
+   ],
+   [
+    "What had happened when he returned in 1349?",
+    [
+     "His parents had died",
+     "His city had disappeared",
+     "He had become king"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-concesivas.mp3",
+  "s": 94,
+  "t": [
+   0.0,
+   10.35,
+   15.84,
+   24.39,
+   27.83,
+   38.38,
+   42.41,
+   44.82,
+   48.62,
+   59.31,
+   62.47,
+   64.67,
+   67.64,
+   78.87,
+   85.36
+  ],
+  "voz": "Despina",
+  "acento": "American",
+  "es": [
+   [
+    "El 14 de junio de 1325, un joven salió de la ciudad de Tánger, en Marruecos, para peregrinar a La Meca.",
+    "Se llamaba Ibn Battuta y tenía unos veintiún años.",
+    "Aunque tenía una familia que lo quería, partió solo, sin un amigo con quien viajar y sin una caravana a la que unirse."
+   ],
+   [
+    "Años después recordaba aquel momento.",
+    "Aunque estaba lleno de esperanza, escribió, dejó su casa como los pájaros dejan sus nidos, y separarse de sus padres fue muy doloroso para él y para ellos.",
+    "A pesar de su tristeza, no dio marcha atrás."
+   ],
+   [
+    "El viaje fue duro desde el principio.",
+    "Camino de Túnez enfermó de fiebre.",
+    "Pese a estar tan débil, se negó a parar y esperar en una ciudad; en lugar de eso, se ató a la silla con el turbante para no caerse.",
+    "Llegó a La Meca al año siguiente.",
+    "Sin embargo, no volvió a casa.",
+    "Decidió seguir viajando."
+   ],
+   [
+    "Al final viajó durante casi treinta años, por África, Arabia, Persia, la India y China, quizá más de 100.000 kilómetros.",
+    "Cuando por fin volvió a Marruecos en 1349, sus padres ya habían muerto.",
+    "Aunque algunos historiadores dudan de partes de su relato, el libro que dictó, la Rihla, sigue siendo una de las descripciones más importantes del mundo medieval."
+   ]
+  ]
+ }
+}

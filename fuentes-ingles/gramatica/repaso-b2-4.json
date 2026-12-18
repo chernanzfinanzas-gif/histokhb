@@ -1,0 +1,176 @@
+{
+ "id": "repaso-b2-4",
+ "nivel": "B2",
+ "titulo": "Repaso: la pasiva y la causativa",
+ "sub": "pasiva en todos los tiempos, it is said that, have something done",
+ "intro": "Fin del bloque. Esta unidad no trae teoría nueva: reúne lo esencial de las tres anteriores y te pone a prueba con ejercicios mezclados.",
+ "apartados": [
+  {
+   "h": "Lo esencial de un vistazo",
+   "html": "<div class=\"tabla\"><table><tr><th>Estructura</th><th>Forma</th><th>Ejemplo</th></tr><tr><td>pasiva</td><td>be (cualquier tiempo) + participio</td><td><i>It has been restored.</i></td></tr><tr><td>pasiva de opinión</td><td>It is said that… / X is said to…</td><td><i>He is believed to have died here.</i></td></tr><tr><td>causativa</td><td>have / get + objeto + participio</td><td><i>She had her car repaired.</i></td></tr></table></div>"
+  },
+  {
+   "h": "Las trampas del bloque",
+   "html": "<ul><li>Continuo pasivo: <i>is being + participio</i>.</li><li>Opinión sobre el pasado: <i>to have + participio</i>.</li><li>Causativa: objeto <b>antes</b> del participio.</li></ul>"
+  }
+ ],
+ "cuidado": [
+  [
+   "The road is repaired now. (en este momento)",
+   "The road is being repaired now.",
+   "Continuo."
+  ],
+  [
+   "He is said to be born here.",
+   "He is said to have been born here.",
+   "Pasado."
+  ],
+  [
+   "I had cut my hair.",
+   "I had my hair cut.",
+   "Causativa."
+  ],
+  [
+   "It will built next year.",
+   "It will be built next year.",
+   "<i>be</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Elige la opción correcta.",
+   "tipo": "elige",
+   "it": [
+    [
+     "The new hospital ___ at the moment.",
+     [
+      "is being built",
+      "is built",
+      "has built"
+     ],
+     0
+    ],
+    [
+     "All the tickets ___ already.",
+     [
+      "have been sold",
+      "have sold",
+      "are selling"
+     ],
+     0
+    ],
+    [
+     "The thief ___ by the police yesterday.",
+     [
+      "was arrested",
+      "has been arrested",
+      "is arrested"
+     ],
+     0
+    ],
+    [
+     "She is believed ___ the country last year.",
+     [
+      "to have left",
+      "to leave",
+      "that left"
+     ],
+     0
+    ],
+    [
+     "___ that the island was once inhabited.",
+     [
+      "It is thought",
+      "They think it",
+      "Is thought"
+     ],
+     0
+    ],
+    [
+     "I must ___ before the wedding.",
+     [
+      "have my suit cleaned",
+      "clean my suit by someone",
+      "have cleaned my suit"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe lo que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "They are painting the school. → The school ___ painted.",
+     [
+      "is being"
+     ]
+    ],
+    [
+     "People say the house is haunted. → The house is said ___ haunted.",
+     [
+      "to be"
+     ]
+    ],
+    [
+     "A mechanic repaired my car. → I ___ my car repaired.",
+     [
+      "had",
+      "got"
+     ]
+    ],
+    [
+     "They will announce the winner tomorrow. → The winner ___ announced tomorrow.",
+     [
+      "will be"
+     ]
+    ],
+    [
+     "Experts think the coins were hidden in 1500. → The coins are thought to ___ been hidden in 1500.",
+     [
+      "have"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "The letter had been opened before I got it.",
+     0,
+     "Correcta."
+    ],
+    [
+     "The painting is believed to be painted in 1600.",
+     1,
+     "The painting is believed to have been painted in 1600."
+    ],
+    [
+     "We had our windows cleaned yesterday.",
+     0,
+     "Correcta."
+    ],
+    [
+     "The museum is being renovate.",
+     1,
+     "The museum is being renovated."
+    ],
+    [
+     "It is said that the king loved music.",
+     0,
+     "Correcta."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: escribe un texto de 10-12 frases sobre un monumento que conozcas: cuándo y por quién fue construido, qué se dice de él (It is said that…), qué se está haciendo ahora (is being restored) y qué te gustaría hacerte o hacer allí (have something done, por ejemplo una foto profesional). Léelo en voz alta.",
+  "ejemplo": "The Alhambra was built by the Nasrid kings in the thirteenth and fourteenth centuries. It is said that the last king cried when he left it. Some parts are being restored at the moment, and new areas will be opened soon. Last time I went, I had a photo taken in front of the Court of the Lions..."
+ }
+}

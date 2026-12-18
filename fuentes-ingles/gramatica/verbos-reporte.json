@@ -1,0 +1,272 @@
+{
+ "id": "verbos-reporte",
+ "nivel": "B2",
+ "titulo": "Verbos para contar lo que se dijo",
+ "sub": "She suggested going · He denied taking it · They warned us not to swim",
+ "intro": "Para contar lo que alguien dijo no basta con <i>say</i> y <i>tell</i>. Verbos como <b>admit, deny, promise, warn, suggest</b> o <b>refuse</b> resumen la intención en una palabra, pero cada uno exige su propia construcción. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Verbo + to + infinitivo",
+   "html": "<div class=\"tabla\"><table><tr><th>Verbo</th><th>Ejemplo</th></tr><tr><td>agree</td><td>She agreed to help us.</td></tr><tr><td>promise</td><td>He promised to call.</td></tr><tr><td>refuse</td><td>They refused to pay.</td></tr><tr><td>offer</td><td>I offered to drive.</td></tr><tr><td>threaten</td><td>He threatened to leave.</td></tr></table></div>"
+  },
+  {
+   "h": "Verbo + persona + to + infinitivo",
+   "html": "<div class=\"tabla\"><table><tr><th>Verbo</th><th>Ejemplo</th></tr><tr><td>advise</td><td>She advised me to rest.</td></tr><tr><td>warn</td><td>He warned us not to swim.</td></tr><tr><td>remind</td><td>Remind me to buy bread.</td></tr><tr><td>persuade</td><td>They persuaded him to stay.</td></tr><tr><td>order</td><td>The officer ordered them to stop.</td></tr></table></div>"
+  },
+  {
+   "h": "Verbo + -ing",
+   "html": "<div class=\"tabla\"><table><tr><th>Verbo</th><th>Ejemplo</th></tr><tr><td>admit</td><td>He admitted taking the money.</td></tr><tr><td>deny</td><td>She denied breaking it.</td></tr><tr><td>suggest</td><td>I suggested going by train.</td></tr><tr><td>recommend</td><td>They recommend booking early.</td></tr></table></div><div class=\"nota\">También con <i>that</i>: <i>He admitted <b>that he had taken</b> it. I suggested <b>that we went</b> by train.</i></div>"
+  },
+  {
+   "h": "Verbo + preposición + -ing",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">She <b class=\"v\">apologised for being</b> late.</span></li><li><span class=\"en\">They <b class=\"v\">accused him of lying</b>.</span></li><li><span class=\"en\">He <b class=\"v\">insisted on paying</b>.</span></li><li><span class=\"en\">I <b class=\"v\">congratulated her on passing</b>.</span></li></ul>"
+  }
+ ],
+ "cuidado": [
+  [
+   "She suggested me to go.",
+   "She suggested going. / She suggested that I go.",
+   "<i>suggest</i> no lleva persona + <i>to</i>."
+  ],
+  [
+   "He denied to take it.",
+   "He denied taking it.",
+   "<i>deny</i> + -ing."
+  ],
+  [
+   "They refused paying.",
+   "They refused to pay.",
+   "<i>refuse</i> + <i>to</i>."
+  ],
+  [
+   "He apologised to be late.",
+   "He apologised for being late.",
+   "<i>for</i> + -ing."
+  ],
+  [
+   "She warned me to not go.",
+   "She warned me not to go.",
+   "<i>not to</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Elige la opción correcta.",
+   "tipo": "elige",
+   "it": [
+    [
+     "He admitted ___ the window.",
+     [
+      "breaking",
+      "to break",
+      "break"
+     ],
+     0
+    ],
+    [
+     "She promised ___ us a postcard.",
+     [
+      "to send",
+      "sending",
+      "send"
+     ],
+     0
+    ],
+    [
+     "They accused the manager ___ the money.",
+     [
+      "of stealing",
+      "to steal",
+      "for stealing"
+     ],
+     0
+    ],
+    [
+     "The doctor advised me ___ more water.",
+     [
+      "to drink",
+      "drinking",
+      "drink"
+     ],
+     0
+    ],
+    [
+     "I suggested ___ a taxi.",
+     [
+      "taking",
+      "to take",
+      "us to take"
+     ],
+     0
+    ],
+    [
+     "He insisted ___ the bill.",
+     [
+      "on paying",
+      "to pay",
+      "paying"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe lo que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "She refused ___ answer my question.",
+     [
+      "to"
+     ]
+    ],
+    [
+     "He denied ___ the email. (send)",
+     [
+      "sending"
+     ]
+    ],
+    [
+     "They warned us ___ to touch the wires.",
+     [
+      "not"
+     ]
+    ],
+    [
+     "I apologised ___ forgetting her birthday.",
+     [
+      "for"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "He offered to carry my bag.",
+     0,
+     "Correcta."
+    ],
+    [
+     "She suggested us to wait.",
+     1,
+     "She suggested that we wait. / She suggested waiting."
+    ],
+    [
+     "They congratulated me on getting the job.",
+     0,
+     "Correcta."
+    ],
+    [
+     "He denied to know her.",
+     1,
+     "He denied knowing her."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: resume en 8 frases una discusión o una reunión (real o inventada) sin copiar las palabras: quién admitió, negó, prometió, sugirió, se negó o se disculpó. Usa al menos seis verbos distintos con su construcción correcta. Léelo en voz alta.",
+  "ejemplo": "At the meeting, Ana suggested changing the timetable. Pedro refused to work on Saturdays. The manager reminded us to send the reports. Luis admitted forgetting the client's call and apologised for causing problems. In the end everybody agreed to try the new plan..."
+ },
+ "historia": {
+  "epoca": "Edad Contemporánea",
+  "ficha": "des-garbo",
+  "titulo": "Garbo: The Spy Who Fooled Hitler",
+  "lam": "img/laminas/des-garbo.webp",
+  "texto": [
+   "Juan Pujol García, a Barcelona-born chicken farmer and cinema manager with no military training, emerged from the Spanish Civil War convinced that Nazism and Communism were two faces of the same tyranny.",
+   "Turned down twice by the British embassy in Madrid in 1941, he approached the Abwehr instead, claiming to be a fervent admirer of the Reich.",
+   "Sent to build a spy ring in Britain, he settled in Lisbon and made up his reports from guidebooks, maps and newsreels.",
+   "His mistakes, such as counting British money as if it were decimal, should have given him away, yet the Germans accepted every word.",
+   "Once MI5 realised who he was, they brought him to London in April 1942 and code-named him Garbo, insisting that he was the best actor in the world.",
+   "Together with his case officer, Tomás Harris, he wrote some 1,300 letters, each in the voice of one of twenty-seven imaginary agents.",
+   "When one of them had to disappear, Garbo reported that the man had died of an illness, and Berlin even paid a pension to his invented widow.",
+   "On 9 June 1944, three days after D-Day, he warned that Normandy was merely a diversion and claimed that the main blow would fall at Calais.",
+   "The German high command believed him, halting armoured divisions already on their way to Normandy.",
+   "He received both the Iron Cross and an MBE, and MI5's official historian later admitted that he had been the greatest double agent of the war."
+  ],
+  "audio": "audio/en-garbo-hard.mp3",
+  "s": 90,
+  "t": [
+   0.0,
+   14.44,
+   23.82,
+   31.4,
+   39.35,
+   49.56,
+   58.27,
+   66.31,
+   75.53,
+   81.41
+  ],
+  "voz": "Charon",
+  "acento": "American",
+  "preguntas": [
+   [
+    "Who was Tomás Harris?",
+    [
+     "A German officer",
+     "Garbo's case officer",
+     "One of the imaginary agents"
+    ],
+    1
+   ],
+   [
+    "Which mistake should have given him away?",
+    [
+     "Counting British money as if it were decimal",
+     "Writing in Spanish",
+     "Signing with his real name"
+    ],
+    0
+   ],
+   [
+    "What did the Germans halt after his message?",
+    [
+     "Their submarines",
+     "Armoured divisions on their way to Normandy",
+     "Their trains to Paris"
+    ],
+    1
+   ]
+  ],
+  "es": [
+   [
+    "Juan Pujol García, un granjero de pollos y gerente de cine nacido en Barcelona y sin formación militar, salió de la Guerra Civil española convencido de que el nazismo y el comunismo eran dos caras de la misma tiranía."
+   ],
+   [
+    "Rechazado dos veces por la embajada británica en Madrid en 1941, acudió en su lugar a la Abwehr, haciéndose pasar por un ferviente admirador del Reich."
+   ],
+   [
+    "Enviado a montar una red de espías en Gran Bretaña, se instaló en Lisboa e inventó sus informes a partir de guías, mapas y noticiarios."
+   ],
+   [
+    "Sus errores, como contar el dinero británico como si fuera decimal, deberían haberlo delatado, pero los alemanes aceptaban cada palabra."
+   ],
+   [
+    "Cuando el MI5 se dio cuenta de quién era, lo llevaron a Londres en abril de 1942 y le dieron el nombre en clave de Garbo, asegurando que era el mejor actor del mundo."
+   ],
+   [
+    "Junto con su oficial de enlace, Tomás Harris, escribió unas 1.300 cartas, cada una con la voz de uno de veintisiete agentes imaginarios."
+   ],
+   [
+    "Cuando uno de ellos tuvo que desaparecer, Garbo informó de que había muerto de una enfermedad, y Berlín llegó a pagar una pensión a su viuda inventada."
+   ],
+   [
+    "El 9 de junio de 1944, tres días después del Día D, avisó de que Normandía era solo una maniobra de distracción y aseguró que el golpe principal llegaría por Calais."
+   ],
+   [
+    "El alto mando alemán le creyó y detuvo divisiones acorazadas que ya iban camino de Normandía."
+   ],
+   [
+    "Recibió la Cruz de Hierro y también la medalla de la Orden del Imperio Británico, y el historiador oficial del MI5 reconoció después que había sido el mejor agente doble de la guerra."
+   ]
+  ]
+ }
+}

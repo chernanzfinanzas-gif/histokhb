@@ -1,0 +1,282 @@
+{
+ "id": "pasiva-simple",
+ "nivel": "B1",
+ "titulo": "La pasiva sencilla",
+ "sub": "The ship was built in Cuba · English is spoken here",
+ "intro": "La <b>pasiva</b> pone en primer lugar la cosa que recibe la acción, no quién la hace: <i>The ship was built in Havana</i> (el barco fue construido en La Habana). Se usa mucho cuando no sabemos o no importa quién hace algo, y en noticias, ciencia e historia. Se forma con <b>be + participio</b>. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Presente y pasado",
+   "html": "<div class=\"tabla\"><table><tr><th>Tiempo</th><th>Forma</th><th>Ejemplo</th></tr><tr><td>presente</td><td>am / is / are + participio</td><td><i>English <b>is spoken</b> here.</i></td></tr><tr><td>pasado</td><td>was / were + participio</td><td><i>The ship <b>was built</b> in 1769.</i></td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">Cars <b class=\"v\">are made</b> in this factory.</span></li><li><span class=\"en\">The letters <b class=\"v\">were sent</b> yesterday.</span></li></ul>"
+  },
+  {
+   "h": "Activa y pasiva",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">Activa: Cervantes <b class=\"v\">wrote</b> Don Quixote.</span></li><li><span class=\"en\">Pasiva: Don Quixote <b class=\"v\">was written</b> by Cervantes.</span></li></ul><p>Quien hace la acción aparece con <b>by</b>, solo si es importante. A menudo no se dice: <i>My bike was stolen</i> (no sé quién).</p>"
+  },
+  {
+   "h": "Negativas y preguntas",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">The windows <b class=\"v\">weren't cleaned</b>.</span></li><li><span class=\"en\"><b class=\"v\">Was</b> the ship <b class=\"v\">damaged</b>?</span></li><li><span class=\"en\">Where <b class=\"v\">are</b> these phones <b class=\"v\">made</b>?</span></li></ul>"
+  },
+  {
+   "h": "En castellano, a menudo con «se»",
+   "html": "<p>Muchas pasivas inglesas se traducen mejor con «se»: <i>English is spoken here</i> → «Aquí se habla inglés»; <i>The museum was opened in 1819</i> → «El museo se inauguró en 1819».</p><div class=\"nota\">Ojo con el participio irregular: <i>built, made, written, sent, sunk, taken</i>.</div>"
+  }
+ ],
+ "cuidado": [
+  [
+   "The house was build in 1900.",
+   "The house was built in 1900.",
+   "Participio: <i>built</i>."
+  ],
+  [
+   "The bridge built in 1890.",
+   "The bridge was built in 1890.",
+   "Falta <i>was</i>."
+  ],
+  [
+   "This cars are made in Spain.",
+   "These cars are made in Spain.",
+   "Plural: <i>these</i>."
+  ],
+  [
+   "Was written by Lorca.",
+   "It was written by Lorca.",
+   "Hace falta sujeto."
+  ],
+  [
+   "The letter was sent from my sister.",
+   "The letter was sent by my sister.",
+   "Quien lo hace: <i>by</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Presente o pasado pasivo.",
+   "tipo": "elige",
+   "it": [
+    [
+     "Rice ___ in many parts of Asia.",
+     [
+      "is grown",
+      "grows by",
+      "was grow"
+     ],
+     0
+    ],
+    [
+     "The Alhambra ___ by the Nasrid kings.",
+     [
+      "was built",
+      "is built",
+      "built"
+     ],
+     0
+    ],
+    [
+     "These shoes ___ in Italy.",
+     [
+      "are made",
+      "is made",
+      "made"
+     ],
+     0
+    ],
+    [
+     "Two people ___ in the accident.",
+     [
+      "were injured",
+      "was injured",
+      "injured"
+     ],
+     0
+    ],
+    [
+     "When ___ the telephone invented?",
+     [
+      "was",
+      "is",
+      "did"
+     ],
+     0
+    ],
+    [
+     "My car ___ last night!",
+     [
+      "was stolen",
+      "stole",
+      "is stealing"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Pasa a pasiva",
+   "i": "Escribe la forma pasiva del verbo.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "They clean the offices every day. → The offices ___ every day.",
+     [
+      "are cleaned"
+     ]
+    ],
+    [
+     "Picasso painted Guernica. → Guernica ___ by Picasso.",
+     [
+      "was painted"
+     ]
+    ],
+    [
+     "They speak Portuguese in Brazil. → Portuguese ___ in Brazil.",
+     [
+      "is spoken"
+     ]
+    ],
+    [
+     "Somebody sent the email at ten. → The email ___ at ten.",
+     [
+      "was sent"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "The museum was opened in 1819.",
+     0,
+     "Correcta."
+    ],
+    [
+     "This book was wrote in 1605.",
+     1,
+     "This book was written in 1605."
+    ],
+    [
+     "Spanish is spoken in twenty countries.",
+     0,
+     "Correcta."
+    ],
+    [
+     "The windows was broken.",
+     1,
+     "The windows were broken."
+    ]
+   ]
+  }
+ ],
+ "historia": {
+  "titulo": "Trafalgar: The Battle for the Seas",
+  "epoca": "Edad Contemporánea",
+  "ficha": "des-trafalgar",
+  "texto": [
+   "In October 1805, a combined fleet of French and Spanish ships was waiting in the port of Cádiz.",
+   "It was commanded by the French admiral Villeneuve, together with the Spanish admiral Federico Gravina.",
+   "Napoleon ordered them to sail, even though the weather was bad and many crews were poorly trained.",
+   "Several Spanish officers were against it, but they obeyed.",
+   "On 21 October, their thirty-three ships met Admiral Nelson's twenty-seven off Cape Trafalgar.",
+   "Instead of fighting in parallel lines, Nelson attacked in two columns and broke the enemy line.",
+   "The British gunners could fire much faster, and that decided the battle.",
+   "Nelson was hit by a French marksman and died a few hours later, knowing that he had won.",
+   "Cosme Damián Churruca, a famous Spanish scientist and captain, was killed while he was still giving orders.",
+   "The Santísima Trinidad, the largest warship of its time, was captured.",
+   "Then a storm hit the coast for several days, and many damaged ships were destroyed.",
+   "The people of Cádiz rescued sailors of every nation from the sea."
+  ],
+  "preguntas": [
+   [
+    "Who commanded the combined fleet?",
+    [
+     "Villeneuve",
+     "Nelson",
+     "Churruca"
+    ],
+    0
+   ],
+   [
+    "How many British ships were there?",
+    [
+     "Twenty-seven",
+     "Thirty-three",
+     "Fifteen"
+    ],
+    0
+   ],
+   [
+    "Who helped the sailors after the storm?",
+    [
+     "The people of Cádiz",
+     "The British navy",
+     "Napoleon"
+    ],
+    0
+   ]
+  ],
+  "lam": "img/laminas/des-trafalgar.webp",
+  "audio": "audio/en-trafalgar-medium.mp3",
+  "s": 80,
+  "t": [
+   0.0,
+   9.19,
+   16.87,
+   24.35,
+   29.27,
+   37.03,
+   44.59,
+   49.79,
+   56.66,
+   64.44,
+   70.15,
+   76.47
+  ],
+  "voz": "Aoede",
+  "acento": "American",
+  "es": [
+   [
+    "En octubre de 1805, una flota combinada de barcos franceses y españoles esperaba en el puerto de Cádiz."
+   ],
+   [
+    "La mandaba el almirante francés Villeneuve, junto con el almirante español Federico Gravina."
+   ],
+   [
+    "Napoleón les ordenó zarpar, aunque hacía mal tiempo y muchas tripulaciones estaban mal entrenadas."
+   ],
+   [
+    "Varios oficiales españoles estaban en contra, pero obedecieron."
+   ],
+   [
+    "El 21 de octubre, sus treinta y tres barcos se encontraron con los veintisiete del almirante Nelson frente al cabo de Trafalgar."
+   ],
+   [
+    "En lugar de combatir en líneas paralelas, Nelson atacó en dos columnas y rompió la línea enemiga."
+   ],
+   [
+    "Los artilleros británicos disparaban mucho más rápido, y eso decidió la batalla."
+   ],
+   [
+    "Nelson fue alcanzado por un tirador francés y murió unas horas después, sabiendo que había ganado."
+   ],
+   [
+    "Cosme Damián Churruca, un famoso científico y capitán español, murió mientras todavía daba órdenes."
+   ],
+   [
+    "El Santísima Trinidad, el mayor buque de guerra de su época, fue capturado."
+   ],
+   [
+    "Después, una tormenta azotó la costa durante varios días, y muchos barcos dañados quedaron destruidos."
+   ],
+   [
+    "La gente de Cádiz rescató del mar a marineros de todas las naciones."
+   ]
+  ]
+ },
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases en pasiva sobre tu ciudad o tu país: qué se produce, qué se habla, cuándo se construyeron sus monumentos y por quién. Léelo en voz alta.",
+  "ejemplo": "My city was founded by the Romans. The cathedral was built in the thirteenth century. Wine and olive oil are produced near here. The old bridge was destroyed in the war and it was rebuilt in 1950..."
+ }
+}

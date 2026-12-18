@@ -1,0 +1,261 @@
+{
+ "id": "so-such",
+ "nivel": "B1",
+ "titulo": "So y such",
+ "sub": "so beautiful · such a beautiful day · so much · such a lot",
+ "intro": "<b>So</b> y <b>such</b> intensifican, como «tan» y «tal / tanto»: <i>It was so cold!</i> / <i>It was such a cold day!</i> La diferencia está en lo que viene detrás: <b>so + adjetivo</b>, <b>such (a) + adjetivo + nombre</b>. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "So + adjetivo o adverbio",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">The sky was <b class=\"v\">so</b> clear!</span></li><li><span class=\"en\">She speaks <b class=\"v\">so</b> fast.</span></li></ul>"
+  },
+  {
+   "h": "Such + (a) + adjetivo + nombre",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">It was <b class=\"v\">such a</b> clear sky!</span></li><li><span class=\"en\">They are <b class=\"v\">such</b> nice people.</span></li><li><span class=\"en\">We had <b class=\"v\">such</b> good weather.</span></li></ul><p>Con contable singular, <b>such a</b>; con plural o incontable, solo <b>such</b>.</p>"
+  },
+  {
+   "h": "So… that / such… that: resultado",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">It was <b class=\"v\">so</b> hot <b class=\"v\">that</b> we stayed inside.</span></li><li><span class=\"en\">It was <b class=\"v\">such</b> a hot day <b class=\"v\">that</b> we stayed inside.</span></li></ul>"
+  },
+  {
+   "h": "So much / so many / such a lot",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">I've got <b class=\"v\">so much</b> work!</span></li><li><span class=\"en\">There were <b class=\"v\">so many</b> people.</span></li><li><span class=\"en\">We had <b class=\"v\">such a lot of</b> fun.</span></li></ul>"
+  }
+ ],
+ "cuidado": [
+  [
+   "It was such cold.",
+   "It was so cold.",
+   "Solo adjetivo: <i>so</i>."
+  ],
+  [
+   "She is so a nice person.",
+   "She is such a nice person.",
+   "Con nombre: <i>such a</i>."
+  ],
+  [
+   "They are such a kind people.",
+   "They are such kind people.",
+   "Plural: sin <i>a</i>."
+  ],
+  [
+   "I was so tired as I slept.",
+   "I was so tired that I slept.",
+   "Resultado: <i>that</i>."
+  ],
+  [
+   "There were so much people.",
+   "There were so many people.",
+   "Plural: <i>many</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. So o such",
+   "i": "Mira lo que viene detrás.",
+   "tipo": "elige",
+   "it": [
+    [
+     "The film was ___ boring!",
+     [
+      "so",
+      "such",
+      "such a"
+     ],
+     0
+    ],
+    [
+     "It was ___ boring film!",
+     [
+      "such a",
+      "so",
+      "such"
+     ],
+     0
+    ],
+    [
+     "They have ___ beautiful children.",
+     [
+      "such",
+      "such a",
+      "so"
+     ],
+     0
+    ],
+    [
+     "I'm ___ hungry that I could eat a horse.",
+     [
+      "so",
+      "such",
+      "such a"
+     ],
+     0
+    ],
+    [
+     "There were ___ many mistakes.",
+     [
+      "so",
+      "such",
+      "such a"
+     ],
+     0
+    ],
+    [
+     "We had ___ good time!",
+     [
+      "such a",
+      "so",
+      "so a"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe so, such o such a.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "It was ___ nice weather that we went to the beach.",
+     [
+      "such"
+     ]
+    ],
+    [
+     "He's ___ good teacher.",
+     [
+      "such a"
+     ]
+    ],
+    [
+     "Why are you ___ angry?",
+     [
+      "so"
+     ]
+    ],
+    [
+     "I've never seen ___ many birds.",
+     [
+      "so"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "It was such a long journey.",
+     0,
+     "Correcta."
+    ],
+    [
+     "The exam was such difficult.",
+     1,
+     "The exam was so difficult."
+    ],
+    [
+     "She was so tired that she fell asleep.",
+     0,
+     "Correcta."
+    ],
+    [
+     "They are such a friendly people.",
+     1,
+     "They are such friendly people."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases sobre el mejor viaje o el mejor día de tu vida con so, such, such a y so… that. Léelo en voz alta.",
+  "ejemplo": "Our trip to Norway was amazing. The fjords were so beautiful that I took hundreds of photos. We stayed in such a lovely little hotel. The people were so friendly, and the salmon was such good food..."
+ },
+ "historia": {
+  "titulo": "Such a small black spot",
+  "epoca": "Edad Moderna",
+  "ficha": "mod4-9",
+  "texto": [
+   "Tahiti, 3 June 1769. On a point of black sand on the north coast, Lieutenant James Cook and the astronomer Charles Green prepare their telescopes. They have sailed so far, around Cape Horn and across the Pacific, for a few hours of observation. The British have built a small fort and named the place Point Venus.",
+   "Today the planet Venus is going to pass in front of the Sun. It is such a rare event that it happens only twice in more than a century. If astronomers in different parts of the world measure the exact time of the passage, they can calculate the distance between the Earth and the Sun.",
+   "The day is so clear that there is not a single cloud. For about six hours they watch a small black spot moving across the Sun. But there is a problem: at the beginning and at the end, the edge of the planet seems to stick to the edge of the Sun, so it is difficult to say the exact second. Cook and Green write down times that are different by many seconds.",
+   "The results are not as precise as they hoped. Even so, with data from Tahiti and many other places, scientists get a much better idea of the size of the solar system. And Cook's voyage is such a success that the navy sends him on two more great expeditions."
+  ],
+  "preguntas": [
+   [
+    "Why did Cook go to Tahiti?",
+    [
+     "To observe Venus passing in front of the Sun",
+     "To find gold",
+     "To meet the king of Tahiti"
+    ],
+    0
+   ],
+   [
+    "What problem did they have?",
+    [
+     "The edge of the planet seemed to stick to the Sun",
+     "The sky was cloudy",
+     "Their telescopes broke"
+    ],
+    0
+   ],
+   [
+    "What could scientists calculate with the measurements?",
+    [
+     "The distance between the Earth and the Sun",
+     "The age of the Earth",
+     "The size of the Moon"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-so-such.mp3",
+  "s": 110,
+  "t": [
+   0.0,
+   6.78,
+   17.92,
+   27.44,
+   33.86,
+   39.79,
+   46.7,
+   57.32,
+   63.02,
+   69.71,
+   81.29,
+   87.57,
+   92.27,
+   102.78
+  ],
+  "voz": "Algieba",
+  "acento": "British",
+  "es": [
+   [
+    "Tahití, 3 de junio de 1769.",
+    "En una punta de arena negra de la costa norte, el teniente James Cook y el astrónomo Charles Green preparan sus telescopios.",
+    "Han navegado tan lejos, doblando el cabo de Hornos y cruzando el Pacífico, para unas pocas horas de observación.",
+    "Los británicos han construido un pequeño fuerte y han llamado al lugar Punta Venus."
+   ],
+   [
+    "Hoy el planeta Venus va a pasar por delante del Sol.",
+    "Es un fenómeno tan raro que solo ocurre dos veces en más de un siglo.",
+    "Si los astrónomos de distintas partes del mundo miden la hora exacta del paso, pueden calcular la distancia entre la Tierra y el Sol."
+   ],
+   [
+    "El día está tan despejado que no hay ni una nube.",
+    "Durante unas seis horas observan una manchita negra que cruza el Sol.",
+    "Pero hay un problema: al principio y al final, el borde del planeta parece pegarse al borde del Sol, así que es difícil decir el segundo exacto.",
+    "Cook y Green apuntan horas que se diferencian en muchos segundos."
+   ],
+   [
+    "Los resultados no son tan precisos como esperaban.",
+    "Aun así, con los datos de Tahití y de muchos otros lugares, los científicos se hacen una idea mucho mejor del tamaño del sistema solar.",
+    "Y el viaje de Cook es un éxito tan grande que la Armada lo envía a otras dos grandes expediciones."
+   ]
+  ]
+ }
+}

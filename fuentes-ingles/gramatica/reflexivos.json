@@ -1,0 +1,263 @@
+{
+ "id": "reflexivos",
+ "nivel": "B1",
+ "titulo": "Pronombres reflexivos: myself, itself…",
+ "sub": "I hurt myself · she taught herself · by myself · each other",
+ "intro": "Los reflexivos (<b>myself, yourself, himself, herself, itself, ourselves, yourselves, themselves</b>) se usan cuando quien hace la acción y quien la recibe son la misma persona: <i>I cut myself</i> (me corté). Pero ojo: muchos verbos reflexivos en castellano <b>no</b> lo son en inglés: «me levanto» es <i>I get up</i>. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Las formas",
+   "html": "<div class=\"tabla\"><table><tr><th>Persona</th><th>Reflexivo</th></tr><tr><td>I</td><td>myself</td></tr><tr><td>you</td><td>yourself / yourselves</td></tr><tr><td>he / she / it</td><td>himself / herself / itself</td></tr><tr><td>we</td><td>ourselves</td></tr><tr><td>they</td><td>themselves</td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">Be careful! Don't hurt <b class=\"v\">yourself</b>.</span></li><li><span class=\"en\">She taught <b class=\"v\">herself</b> to draw.</span></li></ul>"
+  },
+  {
+   "h": "Para dar énfasis: yo mismo",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">I painted the house <b class=\"v\">myself</b>.</span></li><li><span class=\"en\">The king <b class=\"v\">himself</b> came to see her.</span></li></ul>"
+  },
+  {
+   "h": "By myself: solo, sin ayuda",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">He lives <b class=\"v\">by himself</b>.</span></li><li><span class=\"en\">I did it <b class=\"v\">by myself</b>.</span></li></ul>"
+  },
+  {
+   "h": "No reflexivos en inglés, y each other",
+   "html": "<p>Estos verbos son reflexivos en castellano pero <b>no</b> en inglés: <i>get up, wake up, feel, relax, remember, meet, worry, sit down, wash, shave, dress</i> (salvo para dar énfasis):</p><ul class=\"ej\" data-voz><li><span class=\"en\">I get up at seven. (no: <s>I get up myself</s>)</span></li><li><span class=\"en\">Relax! (no: <s>Relax yourself</s>)</span></li></ul><p>Y para una acción mutua, <b>each other</b>: <i>They love each other</i> (se quieren el uno al otro); compara con <i>They love themselves</i> (se quieren a sí mismos).</p>"
+  }
+ ],
+ "cuidado": [
+  [
+   "I got up myself at seven.",
+   "I got up at seven.",
+   "<i>get up</i> sin reflexivo."
+  ],
+  [
+   "They looked at themselves and smiled. (= se miraron entre ellos)",
+   "They looked at each other and smiled.",
+   "Mutuo: <i>each other</i>."
+  ],
+  [
+   "She did it by her own.",
+   "She did it by herself / on her own.",
+   "<i>by herself</i>."
+  ],
+  [
+   "We enjoyed us.",
+   "We enjoyed ourselves.",
+   "<i>ourselves</i>."
+  ],
+  [
+   "Relax yourself!",
+   "Relax!",
+   "<i>relax</i> sin reflexivo."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Reflexivo, each other o nada.",
+   "tipo": "elige",
+   "it": [
+    [
+     "Did you make this cake ___?",
+     [
+      "yourself",
+      "you",
+      "yours"
+     ],
+     0
+    ],
+    [
+     "The children enjoyed ___ at the party.",
+     [
+      "themselves",
+      "them",
+      "each other"
+     ],
+     0
+    ],
+    [
+     "Ana and Luis met at university and fell in love. They love ___.",
+     [
+      "each other",
+      "themselves",
+      "theirselves"
+     ],
+     0
+    ],
+    [
+     "I usually get up ___ at six.",
+     [
+      "—",
+      "myself",
+      "me"
+     ],
+     0
+    ],
+    [
+     "The machine switches ___ off automatically.",
+     [
+      "itself",
+      "it",
+      "himself"
+     ],
+     0
+    ],
+    [
+     "He lives by ___ in a small flat.",
+     [
+      "himself",
+      "his",
+      "him"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe el reflexivo.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "Be careful with that knife. You'll cut ___.",
+     [
+      "yourself"
+     ]
+    ],
+    [
+     "We built the garden wall ___.",
+     [
+      "ourselves"
+     ]
+    ],
+    [
+     "She taught ___ to play the guitar.",
+     [
+      "herself"
+     ]
+    ],
+    [
+     "I did all the work by ___.",
+     [
+      "myself"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "We really enjoyed ourselves.",
+     0,
+     "Correcta."
+    ],
+    [
+     "I shaved myself and dressed myself quickly.",
+     1,
+     "I shaved and dressed quickly."
+    ],
+    [
+     "They talk to each other every day.",
+     0,
+     "Correcta."
+    ],
+    [
+     "He hurt hisself playing football.",
+     1,
+     "He hurt himself playing football."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases sobre cosas que has aprendido o hecho tú solo (taught myself, by myself, myself), algún accidente pequeño (hurt / cut myself) y algo mutuo (each other). Léelo en voz alta.",
+  "ejemplo": "I taught myself to cook when I was at university. Last year I painted the kitchen myself. My wife and I met each other in 1995. Last week I cut myself while I was cooking..."
+ },
+ "historia": {
+  "titulo": "A girl who taught herself",
+  "epoca": "Edad Moderna",
+  "ficha": "mod3-18",
+  "texto": [
+   "Frankfurt, around 1660. In a house of engravers and painters, a girl of thirteen keeps silkworms and caterpillars in boxes in her room. Her name is Maria Sibylla Merian. Her stepfather paints flowers, and she learns to draw and paint in his workshop. But nobody teaches her about insects: she teaches herself.",
+   "At that time, many people believe that insects come from mud or rotten food by themselves. Maria Sibylla watches the caterpillars eat, make their cocoons and turn into butterflies and moths. She draws every stage herself, with the plants they eat, in very precise watercolours.",
+   "As an adult, she publishes books about caterpillars, which she engraves and colours herself. She separates from her husband and moves to Amsterdam with her daughters, where she sees insects and butterflies brought from the colonies. She wants to see them alive, in their own world.",
+   "In 1699, at the age of fifty-two, she sails to Suriname, in South America, with her daughter Dorothea. They pay for the journey themselves. For two years they study and paint the insects and plants of the tropics. Her great book on the insects of Suriname, published in 1705, amazes the scientists of Europe."
+  ],
+  "preguntas": [
+   [
+    "How did Maria Sibylla learn about insects?",
+    [
+     "She taught herself by watching them",
+     "At university",
+     "From a famous professor"
+    ],
+    0
+   ],
+   [
+    "What did many people believe about insects at that time?",
+    [
+     "They came from mud or rotten food by themselves",
+     "They came from the sea",
+     "They were made by birds"
+    ],
+    0
+   ],
+   [
+    "Where did she travel in 1699?",
+    [
+     "To Suriname, in South America",
+     "To China",
+     "To Egypt"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-reflexivos.mp3",
+  "s": 92,
+  "t": [
+   0.0,
+   3.88,
+   12.63,
+   16.07,
+   21.95,
+   26.6,
+   33.52,
+   41.14,
+   48.14,
+   54.88,
+   63.48,
+   67.4,
+   75.94,
+   78.67,
+   84.12
+  ],
+  "voz": "Aoede",
+  "acento": "American",
+  "es": [
+   [
+    "Fráncfort, hacia 1660.",
+    "En una casa de grabadores y pintores, una niña de trece años tiene gusanos de seda y orugas en cajas en su habitación.",
+    "Se llama Maria Sibylla Merian.",
+    "Su padrastro pinta flores, y ella aprende a dibujar y a pintar en su taller.",
+    "Pero nadie le enseña nada sobre los insectos: aprende ella sola."
+   ],
+   [
+    "En aquella época, mucha gente cree que los insectos nacen solos del barro o de la comida podrida.",
+    "Maria Sibylla observa cómo las orugas comen, hacen sus capullos y se convierten en mariposas y polillas.",
+    "Dibuja ella misma cada fase, con las plantas que comen, en acuarelas muy precisas."
+   ],
+   [
+    "Ya adulta, publica libros sobre orugas, que ella misma graba y colorea.",
+    "Se separa de su marido y se muda a Ámsterdam con sus hijas, donde ve insectos y mariposas traídos de las colonias.",
+    "Quiere verlos vivos, en su propio mundo."
+   ],
+   [
+    "En 1699, a los cincuenta y dos años, navega hasta Surinam, en Sudamérica, con su hija Dorothea.",
+    "Se pagan ellas mismas el viaje.",
+    "Durante dos años estudian y pintan los insectos y las plantas del trópico.",
+    "Su gran libro sobre los insectos de Surinam, publicado en 1705, asombra a los científicos de Europa."
+   ]
+  ]
+ }
+}

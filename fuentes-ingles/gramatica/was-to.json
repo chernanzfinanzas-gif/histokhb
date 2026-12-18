@@ -1,0 +1,277 @@
+{
+ "id": "was-to",
+ "nivel": "C1",
+ "titulo": "Was to: el destino en el pasado",
+ "sub": "He was to become… · They were never to return · was to have + participio",
+ "intro": "En los textos de historia aparece a menudo <b>was / were to + verbo</b> para contar lo que <b>iba a pasar después</b>, desde el punto de vista del pasado: <i>Malaspina <b>was to spend</b> years in prison</i> (pasaría años en prisión). Es como mirar al futuro desde un momento del pasado, con un aire de destino. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Destino: lo que ocurriría después",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">The young officer <b class=\"v\">was to become</b> one of Spain's great explorers.</span></li><li><span class=\"en\">They left Cádiz in 1789. They <b class=\"v\">were not to return</b> for five years.</span></li><li><span class=\"en\">It <b class=\"v\">was to be</b> his last voyage.</span></li></ul><p>Equivale al condicional narrativo castellano: «se convertiría», «no volverían».</p>"
+  },
+  {
+   "h": "Planes u órdenes en el pasado",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">The ships <b class=\"v\">were to sail</b> at dawn.</span></li><li><span class=\"en\">She <b class=\"v\">was to meet</b> the king the next day.</span></li></ul><p>Aquí indica un plan previsto o una orden: «debían zarpar», «tenía que reunirse».</p>"
+  },
+  {
+   "h": "Was to have + participio: plan que no se cumplió",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">The report <b class=\"v\">was to have been</b> published in 1795, but it was banned.</span></li><li><span class=\"en\">He <b class=\"v\">was to have sailed</b> on that ship.</span></li></ul><div class=\"nota\">«Iba a publicarse (pero no ocurrió)».</div>"
+  },
+  {
+   "h": "Comparación con would",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">He <b class=\"v\">would</b> later <b class=\"v\">regret</b> it. / He <b class=\"v\">was to regret</b> it.</span></li></ul><p>Los dos cuentan el futuro desde el pasado; <i>was to</i> suena más formal y subraya el destino.</p>"
+  }
+ ],
+ "cuidado": [
+  [
+   "He was to became famous.",
+   "He was to become famous.",
+   "Forma básica tras <i>to</i>."
+  ],
+  [
+   "They were not return.",
+   "They were not to return.",
+   "Falta <i>to</i>."
+  ],
+  [
+   "It was to been his last trip.",
+   "It was to be his last trip.",
+   "<i>to be</i>."
+  ],
+  [
+   "The book was to be published but it was banned.",
+   "The book was to have been published, but it was banned.",
+   "Plan frustrado: <i>to have been</i>."
+  ],
+  [
+   "She were to meet him.",
+   "She was to meet him.",
+   "<i>she was</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Futuro visto desde el pasado.",
+   "tipo": "elige",
+   "it": [
+    [
+     "In 1492 Columbus set sail. He ___ change the world.",
+     [
+      "was to",
+      "was going",
+      "would to"
+     ],
+     0
+    ],
+    [
+     "They said goodbye. They ___ see each other again.",
+     [
+      "were never to",
+      "never were",
+      "weren't to never"
+     ],
+     0
+    ],
+    [
+     "The ceremony ___ at noon, but it rained.",
+     [
+      "was to have started",
+      "was to start",
+      "started to"
+     ],
+     0
+    ],
+    [
+     "That meeting ___ the most important of his career.",
+     [
+      "was to be",
+      "was to been",
+      "was being to"
+     ],
+     0
+    ],
+    [
+     "The troops ___ leave the next morning.",
+     [
+      "were to",
+      "was to",
+      "would to"
+     ],
+     0
+    ],
+    [
+     "The bridge ___ in 1990, but the money ran out.",
+     [
+      "was to have been built",
+      "was to build",
+      "was built to"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe la forma con was / were to.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "She left the village at sixteen. She ___ (never / return).",
+     [
+      "was never to return"
+     ]
+    ],
+    [
+     "He ___ (become) president twenty years later.",
+     [
+      "was to become"
+     ]
+    ],
+    [
+     "The plan ___ (be) a disaster.",
+     [
+      "was to be"
+     ]
+    ],
+    [
+     "They ___ (meet) at the station at eight. (plan)",
+     [
+      "were to meet"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "The boy who played in that garden was to become a famous painter.",
+     0,
+     "Correcta."
+    ],
+    [
+     "They were to returned the next year.",
+     1,
+     "They were to return the next year."
+    ],
+    [
+     "The concert was to have taken place in May, but it was cancelled.",
+     0,
+     "Correcta."
+    ],
+    [
+     "He was to be his last journey.",
+     1,
+     "It was to be his last journey."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: escribe la biografía breve (8-10 frases) de un personaje histórico o de alguien de tu familia, contando su juventud y anticipando su destino con was / were to y was to have + participio. Léelo en voz alta.",
+  "ejemplo": "My grandfather left his village in 1950 with only a suitcase. He was to spend the next forty years in Madrid. There he met my grandmother, who was to become a teacher. They were to have travelled to Argentina, but..."
+ },
+ "historia": {
+  "epoca": "Edad Moderna",
+  "ficha": "des-malaspina",
+  "titulo": "Malaspina: From Hero to Prisoner",
+  "lam": "img/laminas/des-malaspina.webp",
+  "texto": [
+   "While Britain and France were sending Cook and La Pérouse round the globe, Spain, ruler of the largest empire of the age, wanted a voyage of its own.",
+   "It was proposed by two naval officers: Alejandro Malaspina, born in Tuscany but in Spanish service since his youth, and José de Bustamante y Guerra.",
+   "Its aim was twofold: to chart coasts and study nature, and to find out what the real state of the colonies was.",
+   "The twin corvettes Descubierta and Atrevida sailed from Cádiz on 30 July 1789, barely two weeks after the storming of the Bastille.",
+   "In 1791, on the King's orders, they searched the coast of Alaska for the legendary Northwest Passage between the Pacific and the Atlantic.",
+   "They never found it, but they charted the shore and lived alongside the Tlingit people at Yakutat Bay; today a vast glacier bears Malaspina's name.",
+   "After crossing the Pacific to the Philippines, New Zealand, Sydney and Tonga, they were back in Cádiz on 21 September 1794.",
+   "They brought nautical charts of thousands of kilometres of coast, thousands of dried plants and hundreds of drawings of the peoples they had met.",
+   "Nobody on board could have imagined that, within a year, their commander was to end up in a prison cell.",
+   "In 1795, caught up in a plot against the powerful minister Godoy, Malaspina was arrested and sentenced to ten years in a castle in La Coruña.",
+   "Released in 1802 and exiled to Italy, he was to die there in 1810, and the account of his voyage was not to appear until 1885."
+  ],
+  "audio": "audio/en-malaspina-hard.mp3",
+  "s": 111,
+  "t": [
+   0.0,
+   11.62,
+   23.66,
+   32.36,
+   44.15,
+   54.22,
+   64.7,
+   74.46,
+   83.94,
+   90.77,
+   101.53
+  ],
+  "voz": "Algieba",
+  "acento": "British",
+  "preguntas": [
+   [
+    "Where was Malaspina born?",
+    [
+     "In Cádiz",
+     "In Tuscany",
+     "In La Coruña"
+    ],
+    1
+   ],
+   [
+    "Whom did the crew live alongside at Yakutat Bay?",
+    [
+     "The Tlingit",
+     "The Tehuelche",
+     "The Maori"
+    ],
+    0
+   ],
+   [
+    "When was the account of the voyage finally published?",
+    [
+     "In 1802",
+     "In 1810",
+     "In 1885"
+    ],
+    2
+   ]
+  ],
+  "es": [
+   [
+    "Mientras Gran Bretaña y Francia enviaban a Cook y a La Pérouse alrededor del mundo, España, dueña del mayor imperio de la época, quería un viaje propio."
+   ],
+   [
+    "Lo propusieron dos oficiales de la Armada: Alejandro Malaspina, nacido en la Toscana pero al servicio de España desde joven, y José de Bustamante y Guerra."
+   ],
+   [
+    "Su objetivo era doble: cartografiar costas y estudiar la naturaleza, y averiguar cuál era el estado real de las colonias."
+   ],
+   [
+    "Las corbetas gemelas Descubierta y Atrevida zarparon de Cádiz el 30 de julio de 1789, apenas dos semanas después de la toma de la Bastilla."
+   ],
+   [
+    "En 1791, por orden del rey, buscaron en la costa de Alaska el legendario paso del Noroeste entre el Pacífico y el Atlántico."
+   ],
+   [
+    "Nunca lo encontraron, pero cartografiaron la costa y convivieron con el pueblo tlingit en la bahía de Yakutat; hoy un enorme glaciar lleva el nombre de Malaspina."
+   ],
+   [
+    "Después de cruzar el Pacífico hasta Filipinas, Nueva Zelanda, Sídney y Tonga, volvieron a Cádiz el 21 de septiembre de 1794."
+   ],
+   [
+    "Traían cartas náuticas de miles de kilómetros de costa, miles de plantas secas y cientos de dibujos de los pueblos que habían conocido."
+   ],
+   [
+    "Nadie a bordo podía imaginar que, en menos de un año, su comandante acabaría en la celda de una prisión."
+   ],
+   [
+    "En 1795, implicado en una conspiración contra el poderoso ministro Godoy, Malaspina fue detenido y condenado a diez años en un castillo de La Coruña."
+   ],
+   [
+    "Liberado en 1802 y desterrado a Italia, moriría allí en 1810, y el relato de su viaje no se publicaría hasta 1885."
+   ]
+  ]
+ }
+}

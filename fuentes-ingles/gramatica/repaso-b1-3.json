@@ -1,0 +1,46 @@
+{
+ "id": "repaso-b1-3",
+ "nivel": "B1",
+ "titulo": "Repaso: modales y condicionales",
+ "sub": "may / might / could, should, if…, la pasiva",
+ "intro": "Fin del bloque. Esta unidad no trae teoría nueva: reúne lo esencial de las cuatro anteriores y te pone a prueba con ejercicios mezclados. La clave del bloque es medir la seguridad (might, will, can't), aconsejar (should) e imaginar (if + pasado).",
+ "apartados": [
+  {"h": "Lo esencial de un vistazo",
+   "html": "<div class=\"tabla\"><table><tr><th>Forma</th><th>Para qué</th><th>Ejemplo</th></tr><tr><td><b>may / might / could</b></td><td>posibilidad</td><td><i>It might rain.</i></td></tr><tr><td><b>should / ought to</b></td><td>consejo, opinión</td><td><i>You should rest.</i></td></tr><tr><td><b>if + presente, will</b></td><td>condición posible</td><td><i>If it rains, we'll stay.</i></td></tr><tr><td><b>if + pasado, would</b></td><td>condición imaginaria</td><td><i>If I had time, I'd go.</i></td></tr><tr><td><b>be + participio</b></td><td>pasiva</td><td><i>It was built in 1769.</i></td></tr></table></div>"},
+  {"h": "Las cinco trampas del bloque",
+   "html": "<ul><li>Modales sin <i>to</i> y sin -s: <i>She might come. You should go.</i></li><li><i>couldn't</i> = imposible, no «puede que no».</li><li>Nunca <i>will</i> ni <i>would</i> detrás de <i>if</i>.</li><li><i>If I were you…</i></li><li>Pasiva con <i>be</i> y participio: <i>was built</i>, no <s>was build</s>.</li></ul>"}
+ ],
+ "cuidado": [
+  ["It might to snow.", "It might snow.", "Sin <i>to</i>."],
+  ["You should to call her.", "You should call her.", "Sin <i>to</i>."],
+  ["If I will see him, I'll tell him.", "If I see him, I'll tell him.", "Tras <i>if</i>, presente."],
+  ["If I would have a car, I would drive.", "If I had a car, I would drive.", "Tras <i>if</i>, pasado."],
+  ["The tower built in 1889.", "The tower was built in 1889.", "Falta <i>was</i>."]
+ ],
+ "ejercicios": [
+  {"t": "1. Elige la forma correcta", "i": "Mezclamos todo el bloque.", "tipo": "elige", "it": [
+   ["I'm not sure. I ___ go out tonight.", ["might", "will", "must"], 0],
+   ["That ___ be true. It's impossible.", ["can't", "might", "may"], 0],
+   ["You look ill. You ___ see a doctor.", ["should", "should to", "ought"], 0],
+   ["I don't think you ___ buy that car.", ["should", "shouldn't", "ought"], 0],
+   ["If you ___ hungry, there's soup in the fridge.", ["are", "will be", "were"], 0],
+   ["If I ___ you, I'd take the job.", ["were", "am", "would be"], 0],
+   ["What would you do if you ___ lost?", ["got", "get", "will get"], 0],
+   ["The Prado ___ in 1819.", ["was opened", "opened by", "is opened"], 0],
+   ["Coffee ___ in Colombia and Brazil.", ["is grown", "grows by", "was grow"], 0],
+   ["___ the letter sent yesterday?", ["Was", "Did", "Is"], 0]]},
+  {"t": "2. Completa", "i": "Escribe la forma correcta.", "tipo": "escribe", "it": [
+   ["If it ___ (snow), the school will close.", ["snows"]],
+   ["If I ___ (know) her number, I would call her.", ["knew"]],
+   ["The bridge ___ (build) in 1920.", ["was built"]],
+   ["You ___ (not / should) eat so much sugar.", ["shouldn't", "should not"]],
+   ["Perhaps he is at home. → He ___ at home.", ["may be", "might be", "could be"]]]},
+  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
+   ["If I had more money, I would travel more.", 0, "Correcta."],
+   ["She mights be late.", 1, "She might be late."],
+   ["You ought to apologise.", 0, "Correcta."],
+   ["The paintings was stolen last night.", 1, "The paintings were stolen last night."],
+   ["We'll miss the train if we don't hurry.", 0, "Correcta."]]}
+ ],
+ "escritura": {"tarea": "Día 3: escribe un texto de 10-12 frases sobre tu ciudad: algo de su historia en pasiva (was built, was founded), lo que podría cambiar en el futuro (might, could), lo que debería hacer el ayuntamiento (should) y qué harías tú si fueras el alcalde (If I were…). Léelo en voz alta.", "ejemplo": "My city was founded by the Romans and its walls were built in the third century. In the future, the centre might become a pedestrian area. The council should plant more trees. If I were the mayor, I would..."}
+}

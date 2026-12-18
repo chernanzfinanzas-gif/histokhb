@@ -1,0 +1,157 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><title>Comparaciones con as… as</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<style>
+/* Layout: página de libro de gramática — explicación a la izquierda, ejercicios a la derecha (apilado en móvil) */
+:root{
+ --bg:#f6f3ec; --papel:#fffdf8; --tinta:#1f2a37; --suave:#5b6573; --linea:#e2dccd;
+ --acento:#1d6b72; --acento-s:#e3f0ef; --oro:#a5781b; --ok:#2f7d46; --ok-s:#e4f2e7; --mal:#b2412f; --mal-s:#f8e6e2;
+ --f-tit:"Fredoka",system-ui,sans-serif; --f-txt:"Nunito",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+ --bg:#141a21; --papel:#1b232c; --tinta:#e8e4da; --suave:#a3acb7; --linea:#2f3a46;
+ --acento:#5fb7bd; --acento-s:#1f3437; --oro:#d9ae55; --ok:#6cc487; --ok-s:#1d3324; --mal:#ee8a76; --mal-s:#3a221d; color-scheme:dark}}
+:root[data-theme="dark"]{
+ --bg:#141a21; --papel:#1b232c; --tinta:#e8e4da; --suave:#a3acb7; --linea:#2f3a46;
+ --acento:#5fb7bd; --acento-s:#1f3437; --oro:#d9ae55; --ok:#6cc487; --ok-s:#1d3324; --mal:#ee8a76; --mal-s:#3a221d; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--tinta);font:16px/1.6 var(--f-txt);padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.cab{max-width:1180px;margin:0 auto 18px}
+.cab .eti{font:600 12px var(--f-tit);letter-spacing:.14em;text-transform:uppercase;color:var(--acento)}
+.cab h1{font:600 clamp(26px,4vw,38px)/1.15 var(--f-tit);margin:4px 0 6px;text-wrap:balance}
+.cab p{margin:0;color:var(--suave);max-width:70ch}
+.libro{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:start}
+@media(max-width:900px){.libro{grid-template-columns:1fr}}
+.pag{background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:22px clamp(16px,3vw,30px);min-width:0}
+.pag>h2{font:600 15px var(--f-tit);letter-spacing:.12em;text-transform:uppercase;color:var(--oro);margin:0 0 6px}
+.ap{display:grid;grid-template-columns:34px 1fr;gap:4px 12px;padding:16px 0;border-top:1px solid var(--linea)}
+.ap:first-of-type{border-top:0}
+.ap .l{font:600 22px/1.1 var(--f-tit);color:var(--acento)}
+.ap>div{min-width:0}
+.ap h3{font:600 18px/1.3 var(--f-tit);margin:0 0 6px}
+.ap p{margin:0 0 8px}
+ul.ej{list-style:none;padding:0;margin:6px 0 10px;display:grid;gap:4px}
+ul.ej li{display:flex;gap:8px;align-items:baseline}
+ul.ej li .en{font-style:italic}
+ul.ej li .es{color:var(--suave);font-size:14px}
+.oir{flex:none;border:0;background:var(--acento-s);color:var(--acento);width:26px;height:26px;border-radius:50%;cursor:pointer;font-size:12px;line-height:26px;padding:0}
+.oir:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
+b.v{color:var(--acento)}
+.tabla{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;font-size:15px;width:100%;min-width:420px}
+th,td{border:1px solid var(--linea);padding:6px 9px;text-align:left;vertical-align:top}
+th{background:var(--acento-s);font-weight:700}
+.nota{background:var(--acento-s);border-radius:6px;padding:10px 12px;margin:8px 0;font-size:15px}
+.cuidado{margin-top:6px;border:1.5px solid var(--mal);border-radius:6px;padding:14px 16px}
+.cuidado h3{font:600 18px var(--f-tit);color:var(--mal);margin:0 0 8px}
+.cuidado ol{margin:0;padding-left:20px;display:grid;gap:8px}
+.cuidado s{color:var(--mal)}
+.cuidado .bien{color:var(--ok);font-weight:700}
+/* ejercicios */
+.ex{padding:16px 0;border-top:1px solid var(--linea)}
+.ex:first-of-type{border-top:0;padding-top:4px}
+.ex h3{font:600 18px/1.3 var(--f-tit);margin:0 0 4px}
+.ex .ins{color:var(--suave);font-size:15px;margin:0 0 10px}
+.it{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;padding:5px 0}
+.it .n{font:600 14px var(--f-tit);color:var(--suave);width:20px;flex:none}
+.it .fr{flex:1;min-width:0}
+.op{display:inline-flex;gap:6px;flex-wrap:wrap;margin:4px 0 0}
+.op button{font:inherit;font-size:15px;border:1px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:16px;padding:3px 12px;cursor:pointer}
+.op button.si{background:var(--ok-s);border-color:var(--ok);color:var(--ok)}
+.op button.no{background:var(--mal-s);border-color:var(--mal);color:var(--mal)}
+input.h{font:inherit;font-size:15px;border:0;border-bottom:1.5px solid var(--suave);background:transparent;color:var(--tinta);padding:0 4px;width:10em;max-width:100%}
+input.h.ancho{width:14em}
+input.h.si{border-color:var(--ok);color:var(--ok);font-weight:700}
+input.h.no{border-color:var(--mal);color:var(--mal)}
+.sol{display:block;font-size:14px;color:var(--ok);margin-top:2px}
+.pie-ex{display:flex;gap:10px;align-items:center;margin-top:10px;flex-wrap:wrap}
+.btn{font:600 14px var(--f-tit);border:0;border-radius:18px;padding:7px 16px;cursor:pointer;background:var(--acento);color:var(--papel)}
+.btn.sec{background:transparent;color:var(--acento);border:1.5px solid var(--acento)}
+.res{font:600 15px var(--f-tit);color:var(--suave)}
+.marca{font:600 13px var(--f-tit);margin-left:4px}
+.total{margin-top:14px;padding:12px 14px;border-radius:6px;background:var(--acento-s);font:600 16px var(--f-tit);font-variant-numeric:tabular-nums}
+.fin{max-width:1180px;margin:18px auto 0;color:var(--suave);font-size:14px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.hist{grid-column:1/-1}.hist .hp{max-width:70ch;font-size:17px}.hist img{max-height:340px;object-fit:cover}.hop{display:inline-flex;gap:6px;flex-wrap:wrap;margin:4px 0 0}.hop button{font:inherit;font-size:15px;border:1px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:16px;padding:3px 12px;cursor:pointer}.hop button.si{background:var(--ok-s);border-color:var(--ok);color:var(--ok)}.hop button.no{background:var(--mal-s);border-color:var(--mal);color:var(--mal)}</style></head><body><p style="max-width:1180px;margin:0 auto 10px"><a href="../curso/" style="color:var(--acento);font-weight:700;text-decoration:none">‹ Curso de inglés</a></p>
+
+<header class="cab">
+ <div class="eti">Inglés con historia · Gramática · Nivel B1 · Umbral · Unidad 78</div>
+ <h1>Comparaciones con as… as <span style="font-weight:500;color:var(--suave)">(as tall as · not as fast as · twice as long as · the same as)</span></h1>
+ <p>Con <b>as + adjetivo + as</b> decimos que dos cosas son iguales en algo: <i>She's as tall as her mother</i> (tan alta como). En negativa, <b>not as… as</b> = «no tan… como». Es muy frecuente y a menudo suena más natural que un comparativo. Pulsa ▶ para oír cada ejemplo.</p>
+</header>
+
+<main class="libro">
+<section class="pag hist" aria-label="Historia"><h2>Historia · Edad Moderna</h2><img src="../../../img/laminas/mod3-13.webp" alt="" style="width:100%;border-radius:6px;margin:6px 0 10px"><h3 style="font:600 22px var(--f-tit);margin:0 0 8px">As light as a traveller can be</h3><p class="hp"><span class="hf">Edo, the old name of Tokyo, spring 1689.</span> <span class="hf">A man of forty-five, thin, with a shaved head and simple clothes, leaves his small house near the river.</span> <span class="hf">He is Matsuo Bashō, the most famous haiku poet in Japan.</span> <span class="hf">He sells his house and sets off on a long walk to the north with his friend and student, Sora.</span> <button type="button" class="tres" title="Traducción de este párrafo">ES</button></p><p class="hes"><span class="hs">Edo, el antiguo nombre de Tokio, primavera de 1689.</span> <span class="hs">Un hombre de cuarenta y cinco años, delgado, con la cabeza rapada y ropa sencilla, sale de su casita junto al río.</span> <span class="hs">Es Matsuo Bashō, el poeta de haikus más famoso de Japón.</span> <span class="hs">Vende su casa y emprende una larga caminata hacia el norte con su amigo y discípulo, Sora.</span></p><p class="hp"><span class="hf">Bashō wants to travel as lightly as possible: a paper coat, a straw hat, a little bag with a brush and ink.</span> <span class="hf">His body is not as strong as it was when he was young, and the roads to the north are not as safe as the roads around Edo.</span> <span class="hf">But he wants to visit the places that the old poets wrote about.</span> <button type="button" class="tres" title="Traducción de este párrafo">ES</button></p><p class="hes"><span class="hs">Bashō quiere viajar con el menor peso posible: un abrigo de papel, un sombrero de paja, una bolsita con un pincel y tinta.</span> <span class="hs">Su cuerpo no es tan fuerte como cuando era joven, y los caminos del norte no son tan seguros como los de los alrededores de Edo.</span> <span class="hs">Pero quiere visitar los lugares sobre los que escribieron los antiguos poetas.</span></p><p class="hp"><span class="hf">They walk for about five months and more than two thousand kilometres.</span> <span class="hf">They see temples, mountains, rivers and small villages.</span> <span class="hf">At each place Bashō writes short notes and haiku.</span> <span class="hf">A haiku is as short as a breath: only three lines and seventeen syllables, but it can describe a whole moment.</span> <button type="button" class="tres" title="Traducción de este párrafo">ES</button></p><p class="hes"><span class="hs">Caminan unos cinco meses y más de dos mil kilómetros.</span> <span class="hs">Ven templos, montañas, ríos y pueblecitos.</span> <span class="hs">En cada lugar Bashō escribe notas breves y haikus.</span> <span class="hs">Un haiku es tan breve como un suspiro: solo tres versos y diecisiete sílabas, pero puede describir todo un momento.</span></p><p class="hp"><span class="hf">Some years later, Bashō turns his notes into a book: «The Narrow Road to the Deep North».</span> <span class="hf">It is one of the most famous books in Japanese literature.</span> <span class="hf">Today, many Japanese and foreign travellers follow his route, step by step.</span> <button type="button" class="tres" title="Traducción de este párrafo">ES</button></p><p class="hes"><span class="hs">Unos años después, Bashō convierte sus notas en un libro: «Sendas de Oku».</span> <span class="hs">Es uno de los libros más famosos de la literatura japonesa.</span> <span class="hs">Hoy, muchos viajeros japoneses y extranjeros siguen su ruta, paso a paso.</span></p><div class="pie-ex"><button type="button" class="btn sec" id="oirH">▶ Escuchar la historia</button><button type="button" class="btn sec" id="verES">Ver traducción</button><a class="btn sec" style="text-decoration:none" href="../../../#/f/mod3-13">Leer más en castellano ›</a></div><h3 style="font:600 17px var(--f-tit);margin:16px 0 4px">Comprueba que lo has entendido</h3><div id="hq"></div></section><style>.hes{display:none;max-width:70ch;font-size:15px;color:var(--suave);font-style:italic;margin:-6px 0 14px;border-left:3px solid var(--linea,#ddd);padding-left:10px}.hist.cones .hes,.hes.abierta{display:block}.tres{font:700 11px var(--f-tit,sans-serif);border:1.5px solid var(--linea,#ccc);background:#fff;color:var(--suave);border-radius:12px;padding:2px 7px;cursor:pointer;vertical-align:2px}.tres.on,.hist.cones .tres{background:var(--acento,#1f6f78);border-color:var(--acento,#1f6f78);color:#fff}</style><script>(function(){const h=document.querySelector(".hist"),b=document.getElementById("verES");b.onclick=()=>{const on=h.classList.toggle("cones");b.textContent=on?"Ocultar traducción":"Ver traducción";h.querySelectorAll(".hes").forEach(e=>e.classList.remove("abierta"));h.querySelectorAll(".tres").forEach(e=>e.classList.remove("on"))};h.querySelectorAll(".tres").forEach(t=>t.onclick=e=>{e.stopPropagation();const p=t.parentNode.nextElementSibling;t.classList.toggle("on",p.classList.toggle("abierta"))})})()</script><script>(function(){const Q=[["Who travelled with Bashō?", ["His friend and student Sora", "His wife", "A group of soldiers"], 0], ["How long is a haiku?", ["Three lines and seventeen syllables", "Fourteen lines", "A whole book"], 0], ["What is the name of his famous book?", ["The Narrow Road to the Deep North", "The Road to Edo", "The Book of Rivers"], 0]];const c=document.getElementById("hq");c.innerHTML=Q.map((q,i)=>`<div class="it"><span class="n">${i+1}</span><div class="fr">${q[0]}<br><span class="hop">${q[1].map((o,j)=>`<button type="button" data-hq="${i}" data-o="${j}">${o}</button>`).join("")}</span></div></div>`).join("");c.querySelectorAll("button").forEach(b=>b.onclick=()=>{b.parentNode.querySelectorAll("button").forEach(z=>z.className="");b.className=(+b.dataset.o===Q[+b.dataset.hq][2])?"si":"no"});const A=new Audio("../../../audio/en-u-as-as.mp3"),B=document.getElementById("oirH"),T=[0.0, 3.18, 10.29, 14.52, 20.17, 30.29, 38.72, 43.04, 47.28, 53.61, 56.64, 68.34, 72.14, 77.76],S=[...document.querySelectorAll(".hf")],SE=[...document.querySelectorAll(".hs")];A.preload="none";const pinta=()=>{let k=-1;T.forEach((x,i)=>{if(A.currentTime>=x)k=i});S.concat(SE).forEach((e,i)=>e.style.background=(i%S.length===k&&!A.paused)?"var(--marca,#f6e3a1)":"")};A.ontimeupdate=pinta;A.onpause=pinta;B.onclick=()=>{if(A.paused){A.play();B.textContent="⏸ Pausa"}else{A.pause();B.textContent="▶ Escuchar la historia"}};A.onended=()=>{B.textContent="▶ Escuchar la historia";pinta()}})()</script>
+<section class="pag" aria-label="Explicación">
+ <h2>Explicación</h2>
+
+ <div class="ap"><span class="l">A</span><div>
+  <h3>As… as: igual de</h3>
+  <ul class="ej" data-voz><li><span class="en">My son is <b class="v">as tall as</b> me now.</span></li><li><span class="en">This book is <b class="v">as interesting as</b> the film.</span></li></ul>
+ </div></div>
+
+ <div class="ap"><span class="l">B</span><div>
+  <h3>Not as… as: no tan… como</h3>
+  <ul class="ej" data-voz><li><span class="en">The train is<b class="v">n</b>'t <b class="v">as fast as</b> the plane.</span></li><li><span class="en">It's <b class="v">not as</b> cold <b class="v">as</b> yesterday.</span></li></ul><p>Es una forma suave de decir que algo es <i>menos</i>: <i>not as expensive as</i> = más barato.</p>
+ </div></div>
+
+ <div class="ap"><span class="l">C</span><div>
+  <h3>Con adverbios y cantidades</h3>
+  <ul class="ej" data-voz><li><span class="en">Come <b class="v">as soon as</b> you can.</span></li><li><span class="en">He doesn't work <b class="v">as hard as</b> his sister.</span></li><li><span class="en">I don't have <b class="v">as much</b> time <b class="v">as</b> you.</span></li><li><span class="en">There weren't <b class="v">as many</b> people <b class="v">as</b> last year.</span></li></ul>
+ </div></div>
+
+ <div class="ap"><span class="l">D</span><div>
+  <h3>Twice as… as, the same as</h3>
+  <ul class="ej" data-voz><li><span class="en">Her house is <b class="v">twice as big as</b> mine.</span></li><li><span class="en">Your phone is <b class="v">the same as</b> mine.</span></li></ul><div class="nota">Detrás de <i>the same</i> va <b>as</b>, no <s>that</s>: <i>the same as</i>.</div>
+ </div></div>
+
+ <div class="cuidado">
+  <h3>¡Cuidado! Errores típicos de hispanohablantes</h3>
+  <ol>
+   <li><s>She&#x27;s as tall than me.</s> → <span class="bien">She&#x27;s as tall as me.</span> <i>as… as</i>.</li>
+   <li><s>It&#x27;s not so expensive like this one.</s> → <span class="bien">It&#x27;s not as expensive as this one.</span> <i>as… as</i>.</li>
+   <li><s>My phone is the same that yours.</s> → <span class="bien">My phone is the same as yours.</span> <i>the same as</i>.</li>
+   <li><s>He&#x27;s two times as tall as his son.</s> → <span class="bien">He&#x27;s twice as tall as his son.</span> «El doble»: <i>twice</i>.</li>
+   <li><s>I don&#x27;t have as many time as you.</s> → <span class="bien">I don&#x27;t have as much time as you.</span> Incontable: <i>much</i>.</li>
+  </ol>
+ </div>
+</section>
+
+<section class="pag" aria-label="Ejercicios" id="ejercicios">
+ <h2>Ejercicios</h2>
+ <div id="exs"></div>
+ <div class="total" id="total">Llevas 0 de 14 respuestas correctas.</div>
+</section>
+<section class="pag" aria-label="Escribe y habla"><h2>Día 3 · Escribe y habla</h2><p>Día 3: compara en 8 frases tu vida de ahora con la de hace veinte años usando as… as, not as… as, as much / as many… as y the same as. Léelo en voz alta.</p><p style="color:var(--suave)"><b>Para empezar:</b> <i>I&#x27;m not as fit as I was twenty years ago, but I&#x27;m as curious as ever. I don&#x27;t have as much free time as before. My street is the same as it was, but the shops aren&#x27;t as small...</i></p><textarea rows="7" style="width:100%;box-sizing:border-box;font:inherit;padding:8px" placeholder="Write here…"></textarea></section>
+</main>
+<p class="fin">Los ejemplos suenan con la voz inglesa de tu navegador.</p>
+
+<script>
+const EX=[{"t": "1. Elige la forma", "i": "As… as y sus variantes.", "tipo": "elige", "it": [["The new car is ___ the old one.", ["as fast as", "as fast than", "so fast like"], 0], ["It isn't ___ it was yesterday.", ["as hot as", "as hot than", "hot as"], 0], ["Call me ___ you arrive.", ["as soon as", "so soon as", "as soon than"], 0], ["Your bag is ___ mine.", ["the same as", "the same that", "same as"], 0], ["This flat is ___ big as our old one.", ["twice as", "two times as", "twice than"], 0], ["I don't earn ___ money as my brother.", ["as much", "as many", "so many"], 0]]}, {"t": "2. Completa", "i": "Escribe la palabra que falta.", "tipo": "escribe", "it": [["She swims as well ___ a fish.", ["as"]], ["The test was ___ as difficult as I expected. (no tan)", ["not"]], ["I'm not ___ tall as my father.", ["as"]], ["There weren't as ___ tourists as in summer.", ["many"]]]}, {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [["My English isn't as good as yours.", 0, "Correcta."], ["She's as old than her husband.", 1, "She's as old as her husband."], ["Come as quickly as possible.", 0, "Correcta."], ["This shirt is the same that mine.", 1, "This shirt is the same as mine."]]}];
+const $=s=>document.querySelector(s),norm=s=>s.toLowerCase().replace(/[’`]/g,"'").replace(/[.?!,]/g,'').replace(/\s+/g,' ').trim();
+let bien={};const total=()=>{$('#total').textContent='Llevas '+Object.values(bien).filter(Boolean).length+' de 14 respuestas correctas.'};
+function hablar(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=.9;const v=speechSynthesis.getVoices().find(v=>/^en-GB/.test(v.lang))||speechSynthesis.getVoices().find(v=>/^en/.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
+document.querySelectorAll('[data-voz] li').forEach(li=>{const b=document.createElement('button');b.className='oir';b.textContent='▶';b.setAttribute('aria-label','Escuchar');const t=li.querySelector('.en').textContent;b.onclick=()=>hablar(t);li.prepend(b)});
+let h='';EX.forEach((e,ei)=>{h+=`<div class="ex"><h3>${e.t}</h3><p class="ins">${e.i}</p>`;
+ e.it.forEach((x,ii)=>{const id=ei+'-'+ii;h+=`<div class="it" id="it${id}"><span class="n">${ii+1}</span><div class="fr">`;
+  if(e.tipo==='elige'){h+=x[0].replace('___','<b>___</b>')+'<br><span class="op">'+x[1].map((o,oi)=>`<button type="button" data-id="${id}" data-o="${oi}">${o}</button>`).join('')+'</span>'}
+  else if(e.tipo==='escribe'){const largo=x[2]?' ancho':'';h+=x[0].replace(/___( [a-z']+){0,2} ___|___/,`<input class="h${largo}" id="in${id}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="respuesta">`).replace(/ \(([a-z]+)\)/,' <span class="es">($1)</span>')}
+  else{h+=`<i>${x[0]}</i><br><span class="op"><button type="button" data-id="${id}" data-o="0">Bien</button><button type="button" data-id="${id}" data-o="1">Mal</button></span>`}
+  h+=`<span class="sol" id="so${id}" hidden></span></div></div>`});
+ h+=e.tipo==='escribe'?`<div class="pie-ex"><button type="button" class="btn" data-comp="${ei}">Comprobar</button><button type="button" class="btn sec" data-ver="${ei}">Ver soluciones</button></div>`:'';h+='</div>'});
+$('#exs').innerHTML=h;
+document.querySelectorAll('.op button').forEach(b=>b.onclick=()=>{const [ei,ii]=b.dataset.id.split('-').map(Number),e=EX[ei],x=e.it[ii],ok=e.tipo==='elige'?x[2]:x[1],o=+b.dataset.o;
+ b.parentNode.querySelectorAll('button').forEach(z=>z.className='');const id=b.dataset.id;
+ if(o===ok){b.className='si';bien[id]=true}else{b.className='no';bien[id]=false}
+ if(e.tipo==='bienmal'){const s=$('#so'+id);s.hidden=false;s.textContent=(o===ok?'✓ ':'✗ ')+(x[1]?'Mal. Lo correcto: '+x[2]:'Bien: es correcta.')}
+ else if(o!==ok){const s=$('#so'+id);s.hidden=false;s.textContent='Es «'+x[1][ok]+'».'}else $('#so'+id).hidden=true;total()});
+function comp(ei,ver){EX[ei].it.forEach((x,ii)=>{const id=ei+'-'+ii,inp=$('#in'+id),v=norm(inp.value);
+ // en las frases con dos huecos el alumno escribe la parte central (p. ej. «have never read» o «did you visit»)
+ const ok=x[1].some(a=>{const n=norm(a);return v===n||v===n.replace(/^(have|has|did) you /,'$1 you ')});
+ if(ver){inp.value=x[1][0];inp.className=inp.className.replace(/ ?(si|no)/g,'')+' si';bien[id]=bien[id]||false;$('#so'+id).hidden=true;return}
+ if(!v){inp.className=inp.className.replace(/ ?(si|no)/g,'');return}
+ inp.className=inp.className.replace(/ ?(si|no)/g,'')+(ok?' si':' no');bien[id]=ok;const s=$('#so'+id);s.hidden=ok;if(!ok)s.textContent='Es «'+x[1][0]+'».'});total()}
+document.querySelectorAll('[data-comp]').forEach(b=>b.onclick=()=>comp(+b.dataset.comp,false));
+document.querySelectorAll('[data-ver]').forEach(b=>b.onclick=()=>comp(+b.dataset.ver,true));
+</script>
+<!--CURSO-INI--><nav id="cursoNav" style="max-width:1180px;margin:22px auto 0;display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between"></nav><script>(function(){const ID="as-as";const hoy=(()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')})();const prev=(()=>{try{return !!JSON.parse(localStorage.getItem('hk_bib_prev')||'0')}catch(e){return false}})();const hecho=()=>{try{return JSON.parse(localStorage.getItem('hk_ing_curso')||'{}')}catch(e){return {}}};const abierta=u=>prev||(u.abre&&u.abre<=hoy);const marca=v=>{try{const H=hecho();if(H[ID]!=='h'){H[ID]=v;localStorage.setItem('hk_ing_curso',JSON.stringify(H));}}catch(e){}};marca('v');const T=document.getElementById('total');if(T){const mira=()=>{const m=T.textContent.match(/(\d+) de (\d+)/);if(m&&+m[2]&&+m[1]/+m[2]>=.7)marca('h')};new MutationObserver(mira).observe(T,{childList:true,characterData:true,subtree:true});}const bt=(u,txt,der)=>u?(abierta(u)?`<a href="../${u.id}/" style="flex:1;min-width:220px;text-decoration:none;border:1.5px solid var(--acento);color:var(--acento);border-radius:14px;padding:10px 14px;text-align:${der?'right':'left'};font-weight:700">${txt}<br><span style="font-weight:400;color:var(--tinta)">${u.t}</span></a>`:`<div style="flex:1;min-width:220px;border:1px dashed var(--linea);border-radius:14px;padding:10px 14px;text-align:${der?'right':'left'};color:var(--suave)">${txt} · 🔒 próximamente<br><span>${u.t}</span></div>`):'<span style="flex:1"></span>';fetch('../../../datos/ingles-plan.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{const U=d.unidades,i=U.findIndex(u=>u.id===ID);if(i<0)return;document.getElementById('cursoNav').innerHTML=bt(U[i-1],'‹ Anterior',0)+`<a href="../curso/#${U[i].niv}" style="align-self:center;color:var(--acento);font-weight:700;text-decoration:none">☰ Curso</a>`+bt(U[i+1],'Siguiente ›',1);}).catch(()=>{});})()</script><!--CURSO-FIN--><!--PAL-INI--><style>.pw{cursor:pointer;border-radius:3px}.pw:hover,.pw.sel{background:var(--acento-s,#e3eef0)}#palPop{position:fixed;z-index:50;max-width:320px;background:var(--papel,#fff);color:var(--tinta,#222);border:1px solid var(--linea,#ccc);border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.18);padding:10px 12px;font-size:15px;line-height:1.4}#palPop b{font-size:16px}#palPop button{font:inherit;border:1px solid var(--linea,#ccc);background:transparent;border-radius:14px;padding:2px 10px;margin-left:6px;cursor:pointer}#palPop .np{color:var(--suave,#666);font-style:italic}</style><script>(function(){let D=null;const R=/[^\W\d_](?:[\w'’-]*[^\W_])?/gu;fetch('../../../datos/ingles-dic.json').then(r=>r.json()).then(d=>{D=d}).catch(()=>{D={}});const busca=w=>{if(!D)return null;for(const c of [w,w.replace(/'s$/,''),w.replace(/ies$/,'y'),w.replace(/es$/,''),w.replace(/s$/,''),w.replace(/ed$/,''),w.replace(/d$/,''),w.replace(/ing$/,''),w.replace(/ing$/,'e'),w.replace(/([a-z])\1(ed|ing)$/,'$1')])if(D[c])return D[c];return null};const envuelve=el=>{const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),ns=[];while(tw.nextNode())ns.push(tw.currentNode);ns.forEach(n=>{const t=n.nodeValue;if(!R.test(t))return;R.lastIndex=0;const f=document.createDocumentFragment();let i=0,m;while((m=R.exec(t))){if(m.index>i)f.appendChild(document.createTextNode(t.slice(i,m.index)));const s=document.createElement('span');s.className='pw';s.textContent=m[0];f.appendChild(s);i=m.index+m[0].length}if(i<t.length)f.appendChild(document.createTextNode(t.slice(i)));n.parentNode.replaceChild(f,n)})};document.querySelectorAll('.hf,.en').forEach(envuelve);const quita=()=>{const p=document.getElementById('palPop');if(p)p.remove();document.querySelectorAll('.pw.sel').forEach(e=>e.classList.remove('sel'))};const di=t=>{if(typeof hablar==='function')hablar(t);else try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';speechSynthesis.speak(u)}catch(e){}};document.addEventListener('click',e=>{const el=e.target.closest&&e.target.closest('.pw');if(!el){if(!(e.target.closest&&e.target.closest('#palPop')))quita();return}e.stopPropagation();quita();el.classList.add('sel');const w=el.textContent,k=w.toLowerCase().replace('’',"'"),m=busca(k),prop=!m&&w[0]!==w[0].toLowerCase();const b=document.createElement('div');b.id='palPop';b.innerHTML='<b></b> <span class="sg"></span><button aria-label="Escuchar">🔊</button>';b.querySelector('b').textContent=w;const sg=b.querySelector('.sg');if(m)sg.textContent='— '+m;else{sg.className='np';sg.textContent=prop?'nombre propio':'sin traducción en el diccionario'}b.querySelector('button').onclick=ev=>{ev.stopPropagation();di(w)};document.body.appendChild(b);di(w);const r=el.getBoundingClientRect(),W=Math.min(320,innerWidth-24);b.style.maxWidth=W+'px';let x=Math.min(Math.max(12,r.left+r.width/2-b.offsetWidth/2),innerWidth-b.offsetWidth-12),y=r.bottom+8;if(y+b.offsetHeight>innerHeight-12)y=r.top-b.offsetHeight-8;b.style.left=x+'px';b.style.top=y+'px'},true);addEventListener('scroll',quita,{passive:true});})()</script><!--PAL-FIN--></body></html>

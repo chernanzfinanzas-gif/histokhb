@@ -5,40 +5,171 @@
  "sub": "some-, any-, no-, every- + body / one / thing / where",
  "intro": "Con cuatro inicios (<b>some, any, no, every</b>) y cuatro finales (<b>-body / -one, -thing, -where</b>) el inglés forma palabras para personas, cosas y lugares: <i>somebody</i> (alguien), <i>nothing</i> (nada), <i>everywhere</i> (en todas partes)… Lo difícil para un hispanohablante es que en inglés no se ponen dos negaciones juntas: <i>I didn't see anybody</i>, no <s>I didn't see nobody</s>. Pulsa ▶ para oír cada ejemplo.",
  "apartados": [
-  {"h": "La tabla",
-   "html": "<div class=\"tabla\"><table><tr><th></th><th>personas</th><th>cosas</th><th>lugares</th></tr><tr><td><b>some-</b></td><td>somebody / someone (alguien)</td><td>something (algo)</td><td>somewhere (en algún sitio)</td></tr><tr><td><b>any-</b></td><td>anybody / anyone</td><td>anything</td><td>anywhere</td></tr><tr><td><b>no-</b></td><td>nobody / no one (nadie)</td><td>nothing (nada)</td><td>nowhere (en ningún sitio)</td></tr><tr><td><b>every-</b></td><td>everybody / everyone (todos)</td><td>everything (todo)</td><td>everywhere (en todas partes)</td></tr></table></div><p><i>-body</i> y <i>-one</i> significan lo mismo.</p>"},
-  {"h": "Some- en afirmativas, any- en preguntas y negativas",
-   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">There's <b class=\"v\">somebody</b> at the door.</span></li><li><span class=\"en\">Is there <b class=\"v\">anybody</b> at home?</span></li><li><span class=\"en\">I didn't buy <b class=\"v\">anything</b>.</span></li></ul><p>Igual que con <i>some</i> y <i>any</i>. Para ofrecer o pedir algo se usa <i>some-</i> también en preguntas: <i>Would you like something to drink?</i></p>"},
-  {"h": "No- con el verbo en afirmativa",
-   "html": "<p><b>Nobody, nothing, nowhere</b> ya son negativos, así que el verbo va en afirmativa. Es lo mismo que <i>not … anybody / anything / anywhere</i>:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Nobody</b> called.</span> <span class=\"es\">No llamó nadie.</span></li><li><span class=\"en\">I saw <b class=\"v\">nothing</b>. = I didn't see <b class=\"v\">anything</b>.</span></li><li><span class=\"en\">We went <b class=\"v\">nowhere</b>. = We didn't go <b class=\"v\">anywhere</b>.</span></li></ul><div class=\"nota\">En castellano decimos «no vi nada», con dos negaciones. En inglés, solo una: <s>I didn't see nothing</s>.</div>"},
-  {"h": "Every- va con el verbo en singular",
-   "html": "<p>Aunque signifiquen «todos», <b>everybody, everything</b> van con el verbo en singular:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Everybody is</b> here.</span> <span class=\"es\">Están todos.</span></li><li><span class=\"en\"><b class=\"v\">Everything was</b> perfect.</span></li></ul><p>Y se les puede añadir <i>else</i>: <i>somebody else</i> (otra persona), <i>something else</i> (otra cosa), <i>everywhere else</i> (en todos los demás sitios).</p>"}
+  {
+   "h": "La tabla",
+   "html": "<div class=\"tabla\"><table><tr><th></th><th>personas</th><th>cosas</th><th>lugares</th></tr><tr><td><b>some-</b></td><td>somebody / someone (alguien)</td><td>something (algo)</td><td>somewhere (en algún sitio)</td></tr><tr><td><b>any-</b></td><td>anybody / anyone</td><td>anything</td><td>anywhere</td></tr><tr><td><b>no-</b></td><td>nobody / no one (nadie)</td><td>nothing (nada)</td><td>nowhere (en ningún sitio)</td></tr><tr><td><b>every-</b></td><td>everybody / everyone (todos)</td><td>everything (todo)</td><td>everywhere (en todas partes)</td></tr></table></div><p><i>-body</i> y <i>-one</i> significan lo mismo.</p>"
+  },
+  {
+   "h": "Some- en afirmativas, any- en preguntas y negativas",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">There's <b class=\"v\">somebody</b> at the door.</span></li><li><span class=\"en\">Is there <b class=\"v\">anybody</b> at home?</span></li><li><span class=\"en\">I didn't buy <b class=\"v\">anything</b>.</span></li></ul><p>Igual que con <i>some</i> y <i>any</i>. Para ofrecer o pedir algo se usa <i>some-</i> también en preguntas: <i>Would you like something to drink?</i></p>"
+  },
+  {
+   "h": "No- con el verbo en afirmativa",
+   "html": "<p><b>Nobody, nothing, nowhere</b> ya son negativos, así que el verbo va en afirmativa. Es lo mismo que <i>not … anybody / anything / anywhere</i>:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Nobody</b> called.</span> <span class=\"es\">No llamó nadie.</span></li><li><span class=\"en\">I saw <b class=\"v\">nothing</b>. = I didn't see <b class=\"v\">anything</b>.</span></li><li><span class=\"en\">We went <b class=\"v\">nowhere</b>. = We didn't go <b class=\"v\">anywhere</b>.</span></li></ul><div class=\"nota\">En castellano decimos «no vi nada», con dos negaciones. En inglés, solo una: <s>I didn't see nothing</s>.</div>"
+  },
+  {
+   "h": "Every- va con el verbo en singular",
+   "html": "<p>Aunque signifiquen «todos», <b>everybody, everything</b> van con el verbo en singular:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Everybody is</b> here.</span> <span class=\"es\">Están todos.</span></li><li><span class=\"en\"><b class=\"v\">Everything was</b> perfect.</span></li></ul><p>Y se les puede añadir <i>else</i>: <i>somebody else</i> (otra persona), <i>something else</i> (otra cosa), <i>everywhere else</i> (en todos los demás sitios).</p>"
+  }
  ],
  "cuidado": [
-  ["I didn't see nobody.", "I didn't see anybody. / I saw nobody.", "Una sola negación."],
-  ["Everybody are tired.", "Everybody is tired.", "Verbo en singular."],
-  ["Nobody didn't come.", "Nobody came.", "<i>Nobody</i> ya es negativo."],
-  ["Is there somebody here? (pregunta normal)", "Is there anybody here?", "Pregunta normal: <i>any-</i>."],
-  ["I want to go to other place.", "I want to go somewhere else.", "«Otro sitio»: <i>somewhere else</i>."]
+  [
+   "I didn't see nobody.",
+   "I didn't see anybody. / I saw nobody.",
+   "Una sola negación."
+  ],
+  [
+   "Everybody are tired.",
+   "Everybody is tired.",
+   "Verbo en singular."
+  ],
+  [
+   "Nobody didn't come.",
+   "Nobody came.",
+   "<i>Nobody</i> ya es negativo."
+  ],
+  [
+   "Is there somebody here? (pregunta normal)",
+   "Is there anybody here?",
+   "Pregunta normal: <i>any-</i>."
+  ],
+  [
+   "I want to go to other place.",
+   "I want to go somewhere else.",
+   "«Otro sitio»: <i>somewhere else</i>."
+  ]
  ],
  "ejercicios": [
-  {"t": "1. Elige la palabra", "i": "Fíjate si la frase es afirmativa, negativa o pregunta.", "tipo": "elige", "it": [
-   ["I'm hungry. I want ___ to eat.", ["something", "anything", "nothing"], 0],
-   ["Did you meet ___ interesting at the party?", ["anybody", "nobody", "somebody else"], 0],
-   ["I looked for my keys, but they weren't ___.", ["anywhere", "nowhere", "somewhere"], 0],
-   ["___ knows the answer. It's a mystery.", ["Nobody", "Anybody", "Somebody"], 0],
-   ["___ was happy at the end of the film.", ["Everybody", "Anybody", "Nowhere"], 0],
-   ["There's ___ in the fridge. It's empty.", ["nothing", "anything", "something"], 0]]},
-  {"t": "2. Completa", "i": "Escribe la palabra que falta.", "tipo": "escribe", "it": [
-   ["I didn't say ___. (nada)", ["anything"]],
-   ["___ is at the door. Can you open it? (alguien)", ["Somebody", "Someone"]],
-   ["My cat follows me ___. (a todas partes)", ["everywhere"]],
-   ["This hotel is full. Let's go somewhere ___. (otro sitio)", ["else"]]]},
-  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
-   ["Nobody knows where he lives.", 0, "Correcta."],
-   ["I don't know nothing about it.", 1, "I don't know anything about it."],
-   ["Everything is ready.", 0, "Correcta."],
-   ["Would you like something to drink?", 0, "Correcta: ofrecimiento."]]}
+  {
+   "t": "1. Elige la palabra",
+   "i": "Fíjate si la frase es afirmativa, negativa o pregunta.",
+   "tipo": "elige",
+   "it": [
+    [
+     "I'm hungry. I want ___ to eat.",
+     [
+      "something",
+      "anything",
+      "nothing"
+     ],
+     0
+    ],
+    [
+     "Did you meet ___ interesting at the party?",
+     [
+      "anybody",
+      "nobody",
+      "somebody else"
+     ],
+     0
+    ],
+    [
+     "I looked for my keys, but they weren't ___.",
+     [
+      "anywhere",
+      "nowhere",
+      "somewhere"
+     ],
+     0
+    ],
+    [
+     "___ knows the answer. It's a mystery.",
+     [
+      "Nobody",
+      "Anybody",
+      "Somebody"
+     ],
+     0
+    ],
+    [
+     "___ was happy at the end of the film.",
+     [
+      "Everybody",
+      "Anybody",
+      "Nowhere"
+     ],
+     0
+    ],
+    [
+     "There's ___ in the fridge. It's empty.",
+     [
+      "nothing",
+      "anything",
+      "something"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe la palabra que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "I didn't say ___. (nada)",
+     [
+      "anything"
+     ]
+    ],
+    [
+     "___ is at the door. Can you open it? (alguien)",
+     [
+      "Somebody",
+      "Someone"
+     ]
+    ],
+    [
+     "My cat follows me ___. (a todas partes)",
+     [
+      "everywhere"
+     ]
+    ],
+    [
+     "This hotel is full. Let's go somewhere ___. (otro sitio)",
+     [
+      "else"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "Nobody knows where he lives.",
+     0,
+     "Correcta."
+    ],
+    [
+     "I don't know nothing about it.",
+     1,
+     "I don't know anything about it."
+    ],
+    [
+     "Everything is ready.",
+     0,
+     "Correcta."
+    ],
+    [
+     "Would you like something to drink?",
+     0,
+     "Correcta: ofrecimiento."
+    ]
+   ]
+  }
  ],
  "historia": {
   "titulo": "Nobody had tried it on a person",
@@ -51,10 +182,97 @@
    "Nothing bad happens. Joseph doesn't get sick. A few months later, people come from everywhere, even from Russia and America, to get the vaccine. Joseph grows up, and as an adult he works as a caretaker at the Pasteur Institute in Paris."
   ],
   "preguntas": [
-   ["Why did Joseph's mother go to Paris?", ["A mad dog had bitten her son", "She wanted to meet a famous scientist", "Joseph wanted to study there"], 0],
-   ["What was new about the treatment?", ["Nobody had tried the vaccine on a person", "It was very cheap", "It only took one day"], 0],
-   ["What did Joseph do as an adult?", ["He worked at the Pasteur Institute", "He became a doctor in Russia", "He trained dogs"], 0]
+   [
+    "Why did Joseph's mother go to Paris?",
+    [
+     "A mad dog had bitten her son",
+     "She wanted to meet a famous scientist",
+     "Joseph wanted to study there"
+    ],
+    0
+   ],
+   [
+    "What was new about the treatment?",
+    [
+     "Nobody had tried the vaccine on a person",
+     "It was very cheap",
+     "It only took one day"
+    ],
+    0
+   ],
+   [
+    "What did Joseph do as an adult?",
+    [
+     "He worked at the Pasteur Institute",
+     "He became a doctor in Russia",
+     "He trained dogs"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-indefinidos.mp3",
+  "s": 96,
+  "t": [
+   0.0,
+   1.12,
+   5.4,
+   11.17,
+   13.94,
+   21.33,
+   25.49,
+   29.68,
+   34.55,
+   40.0,
+   43.51,
+   48.73,
+   52.53,
+   58.35,
+   61.9,
+   64.81,
+   69.13,
+   73.81,
+   75.84,
+   78.88,
+   80.95,
+   90.64
+  ],
+  "voz": "Achird",
+  "acento": "British",
+  "es": [
+   [
+    "París, 6 de julio de 1885.",
+    "Una madre llega de Alsacia con su hijo, Joseph Meister.",
+    "Tiene nueve años.",
+    "Dos días antes, un perro rabioso lo atacó cuando iba al colegio y le mordió muchas veces.",
+    "Todo el mundo sabe lo que eso significa: la rabia.",
+    "En aquella época nadie sobrevivía a la rabia."
+   ],
+   [
+    "La madre va a ver a Louis Pasteur, un científico famoso.",
+    "Desde hace años, Pasteur y su equipo trabajan en una vacuna contra la rabia.",
+    "La han probado en perros, y funciona.",
+    "Pero nadie la ha probado nunca en una persona, y Pasteur no es médico.",
+    "Si algo sale mal, todos le echarán la culpa."
+   ],
+   [
+    "Pasteur habla con dos médicos.",
+    "Examinan al niño y dicen lo mismo: sin tratamiento, no hay nada que hacer.",
+    "Así que Pasteur decide intentarlo.",
+    "Esa tarde, un médico le pone a Joseph la primera inyección.",
+    "En once días recibe trece inyecciones en total.",
+    "Pasteur no puede dormir.",
+    "Piensa en el niño todo el tiempo."
+   ],
+   [
+    "No pasa nada malo.",
+    "Joseph no enferma.",
+    "Unos meses después llega gente de todas partes, incluso de Rusia y de América, para vacunarse.",
+    "Joseph se hace mayor, y de adulto trabaja como conserje en el Instituto Pasteur de París."
+   ]
   ]
  },
- "escritura": {"tarea": "Día 3: escribe 8 frases sobre un día perfecto y un día horrible usando somebody, nothing, everybody, anywhere, nowhere… Léelo en voz alta.", "ejemplo": "On my perfect day, nobody calls me from work and I don't have to go anywhere. Everybody in my family is at home... On my horrible day, everything goes wrong and nothing works..."}
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases sobre un día perfecto y un día horrible usando somebody, nothing, everybody, anywhere, nowhere… Léelo en voz alta.",
+  "ejemplo": "On my perfect day, nobody calls me from work and I don't have to go anywhere. Everybody in my family is at home... On my horrible day, everything goes wrong and nothing works..."
+ }
 }

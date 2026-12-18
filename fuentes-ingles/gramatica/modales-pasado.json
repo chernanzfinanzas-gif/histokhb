@@ -1,0 +1,278 @@
+{
+ "id": "modales-pasado",
+ "nivel": "B2",
+ "titulo": "Must have, could have, should have",
+ "sub": "must have been · can't have known · should have told · might have lost",
+ "intro": "Para deducir o lamentar algo del <b>pasado</b>, los modales van con <b>have + participio</b>: <i>They <b>must have</b> painted it by firelight</i> (seguro que lo pintaron…). Con <i>should have</i> expresamos que algo debería haberse hecho y no se hizo. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Deducción sobre el pasado",
+   "html": "<div class=\"tabla\"><table><tr><th>Seguridad</th><th>Forma</th><th>Ejemplo</th></tr><tr><td>seguro que sí</td><td>must have + part.</td><td><i>They must have used torches.</i></td></tr><tr><td>posible</td><td>might / may / could have + part.</td><td><i>It might have been a ritual.</i></td></tr><tr><td>seguro que no</td><td>can't / couldn't have + part.</td><td><i>They can't have reached the ceiling without help.</i></td></tr></table></div>"
+  },
+  {
+   "h": "Should have: crítica o lamento",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">You <b class=\"v\">should have told</b> me.</span></li><li><span class=\"en\">I <b class=\"v\">shouldn</b>'t <b class=\"v\">have eaten</b> so much.</span></li></ul><p>Equivale a «deberías haber…» / «no debería haber…».</p>"
+  },
+  {
+   "h": "Could have: posibilidad no realizada",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">You <b class=\"v\">could have</b> <b class=\"v\">called</b> me. I would have helped.</span></li><li><span class=\"en\">He <b class=\"v\">could have won</b>, but he fell.</span></li></ul>"
+  },
+  {
+   "h": "Pronunciación",
+   "html": "<p>Al hablar, <i>have</i> se reduce: <i>must've</i> («mástov»), <i>should've</i>, <i>could've</i>. Por eso algunos nativos escriben mal <s>should of</s>: es <i>should have</i>.</p>"
+  }
+ ],
+ "cuidado": [
+  [
+   "He must have went home.",
+   "He must have gone home.",
+   "Participio: <i>gone</i>."
+  ],
+  [
+   "You should told me.",
+   "You should have told me.",
+   "Falta <i>have</i>."
+  ],
+  [
+   "She mustn't have seen us. (deducción)",
+   "She can't have seen us.",
+   "Negativa: <i>can't have</i>."
+  ],
+  [
+   "I should of called.",
+   "I should have called.",
+   "<i>have</i>, no <i>of</i>."
+  ],
+  [
+   "They might have be lost.",
+   "They might have been lost.",
+   "<i>have been</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Elige la opción correcta.",
+   "tipo": "elige",
+   "it": [
+    [
+     "The streets are wet. It ___ rained last night.",
+     [
+      "must have",
+      "should have",
+      "can't have"
+     ],
+     0
+    ],
+    [
+     "She ___ the letter. She was in Japan.",
+     [
+      "can't have written",
+      "must have written",
+      "should have written"
+     ],
+     0
+    ],
+    [
+     "You ___ me! I would have come with you.",
+     [
+      "should have told",
+      "must have told",
+      "can't have told"
+     ],
+     0
+    ],
+    [
+     "I'm not sure where it is. I ___ left it on the bus.",
+     [
+      "might have",
+      "must",
+      "should have"
+     ],
+     0
+    ],
+    [
+     "He looks exhausted. He ___ slept well.",
+     [
+      "can't have",
+      "must have",
+      "should"
+     ],
+     0
+    ],
+    [
+     "You ___ more careful. Now it's broken.",
+     [
+      "should have been",
+      "must have been",
+      "might be"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe lo que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "The door was open. Someone ___ have left it open. (seguro)",
+     [
+      "must"
+     ]
+    ],
+    [
+     "I ___ have studied more for the exam. (lamento)",
+     [
+      "should"
+     ]
+    ],
+    [
+     "She ___ have known the answer. She's an expert. (seguro)",
+     [
+      "must"
+     ]
+    ],
+    [
+     "They ___ have arrived yet. It's too early. (imposible)",
+     [
+      "can't",
+      "couldn't"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "You should have seen her face!",
+     0,
+     "Correcta."
+    ],
+    [
+     "He must have forget his keys.",
+     1,
+     "He must have forgotten his keys."
+    ],
+    [
+     "They can't have finished already.",
+     0,
+     "Correcta."
+    ],
+    [
+     "We should of left earlier.",
+     1,
+     "We should have left earlier."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases sobre un pequeño misterio de tu vida (algo que perdiste, alguien que no vino) con deducciones en pasado (must have, might have, can't have) y 3 frases sobre cosas que deberías haber hecho (should have). Léelo en voz alta.",
+  "ejemplo": "Last week my keys disappeared. I must have left them at the office, or I might have dropped them in the street. My son can't have taken them because he was at school. I should have put them in my bag..."
+ },
+ "historia": {
+  "epoca": "Prehistoria",
+  "ficha": "des-altamira",
+  "titulo": "Altamira: The Cave Nobody Believed",
+  "lam": "img/laminas/des-altamira.webp",
+  "texto": [
+   "When eight-year-old María looked up at a low ceiling in the cave of Altamira in 1879, she saw something that nobody had seen for thousands of years.",
+   "A landslide had sealed the entrance about 13,000 years earlier, which is why the red and black bison still looked so fresh.",
+   "Her father, a lawyer and amateur scholar from Santander, was convinced that they must have been painted by the people who had carved the bone objects he had seen in Paris.",
+   "Most specialists, however, insisted that Ice Age hunters couldn't have painted with such skill, and that colors so bright must have been applied quite recently.",
+   "In 1881 the engineer Édouard Harlé examined the cave and concluded that the paintings were modern; it was even hinted that a painter who was a friend of the family might have produced them.",
+   "Prejudice played its part too: the influential Gabriel de Mortillet is said to have suspected a trap set by Spanish clergymen to ridicule the evolutionists.",
+   "Sautuola died in 1888 with his reputation in doubt, and his ally, the geologist Juan Vilanova, died in 1893.",
+   "The turning point came in the 1890s, when caves were discovered in France whose engravings were covered by layers of sediment and calcite containing Stone Age tools.",
+   "Nobody could argue any longer that such art was a modern forgery: the paintings had turned out to be genuine.",
+   "In 1902 Émile Cartailhac, the leading skeptic, published an article whose title was itself a confession: \"Mea culpa of a skeptic\".",
+   "The apology came fourteen years after Sautuola's death."
+  ],
+  "audio": "audio/en-altamira-hard.mp3",
+  "s": 113,
+  "t": [
+   0.0,
+   12.68,
+   22.91,
+   34.85,
+   45.75,
+   58.63,
+   69.74,
+   80.06,
+   91.11,
+   98.83,
+   109.63
+  ],
+  "voz": "Despina",
+  "acento": "American",
+  "preguntas": [
+   [
+    "When had a landslide sealed the cave?",
+    [
+     "About 1,300 years earlier",
+     "About 13,000 years earlier",
+     "About 130,000 years earlier"
+    ],
+    1
+   ],
+   [
+    "Who examined the cave in 1881 and called the paintings modern?",
+    [
+     "Gabriel de Mortillet",
+     "Juan Vilanova",
+     "Édouard Harlé"
+    ],
+    2
+   ],
+   [
+    "What was Sautuola's profession?",
+    [
+     "Engineer",
+     "Lawyer",
+     "Priest"
+    ],
+    1
+   ]
+  ],
+  "es": [
+   [
+    "Cuando María, de ocho años, miró en 1879 al techo bajo de una sala de la cueva de Altamira, vio algo que nadie había visto en miles de años."
+   ],
+   [
+    "Un desprendimiento había sellado la entrada unos 13.000 años antes, y por eso los bisontes rojos y negros todavía parecían tan frescos."
+   ],
+   [
+    "Su padre, un abogado y estudioso aficionado de Santander, estaba convencido de que debían de haberlos pintado las mismas personas que habían tallado los objetos de hueso que él había visto en París."
+   ],
+   [
+    "Sin embargo, la mayoría de los especialistas insistía en que los cazadores de la Edad de Hielo no podían haber pintado con tanta habilidad, y en que unos colores tan vivos debían de haberse aplicado hacía muy poco."
+   ],
+   [
+    "En 1881 el ingeniero Édouard Harlé examinó la cueva y concluyó que las pinturas eran modernas; hasta se insinuó que podría haberlas hecho un pintor amigo de la familia."
+   ],
+   [
+    "Los prejuicios también influyeron: se dice que el influyente Gabriel de Mortillet sospechaba de una trampa de clérigos españoles para ridiculizar a los evolucionistas."
+   ],
+   [
+    "Sautuola murió en 1888 con su reputación en entredicho, y su aliado, el geólogo Juan Vilanova, murió en 1893."
+   ],
+   [
+    "El cambio llegó en la década de 1890, cuando se descubrieron en Francia cuevas cuyos grabados estaban cubiertos por capas de sedimento y calcita con herramientas de la Edad de Piedra."
+   ],
+   [
+    "Ya nadie podía sostener que aquel arte fuera una falsificación moderna: las pinturas habían resultado ser auténticas."
+   ],
+   [
+    "En 1902 Émile Cartailhac, el principal escéptico, publicó un artículo cuyo título era ya una confesión: «Mea culpa de un escéptico»."
+   ],
+   [
+    "La disculpa llegó catorce años después de la muerte de Sautuola."
+   ]
+  ]
+ }
+}

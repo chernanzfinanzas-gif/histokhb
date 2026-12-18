@@ -1,0 +1,216 @@
+{
+ "id": "repaso-b1-5",
+ "nivel": "B1",
+ "titulo": "Repaso: unir y matizar frases",
+ "sub": "relativos, finalidad, conectores, too / enough, so / such, both / either, as… as, grado, -ed / -ing, reflexivos",
+ "intro": "Fin del bloque. Esta unidad no trae teoría nueva: reúne lo esencial de las diez anteriores y te pone a prueba con ejercicios mezclados. Con este bloque tus frases dejan de ser cortas y sueltas: ahora puedes unirlas, compararlas y matizarlas.",
+ "apartados": [
+  {
+   "h": "Lo esencial de un vistazo",
+   "html": "<div class=\"tabla\"><table><tr><th>Tema</th><th>Regla</th><th>Ejemplo</th></tr><tr><td>Relativos</td><td>who personas, which cosas, where lugares, whose posesión</td><td><i>the cave where they dug</i></td></tr><tr><td>Finalidad</td><td>to + verbo, nunca for + verbo</td><td><i>I came to help.</i></td></tr><tr><td>Contraste</td><td>although + frase; however, frase nueva; despite + nombre</td><td><i>Despite the rain…</i></td></tr><tr><td>too / enough</td><td>too + adj.; adj. + enough; enough + nombre</td><td><i>old enough, enough time</i></td></tr><tr><td>so / such</td><td>so + adj.; such (a) + adj. + nombre</td><td><i>such a long day</i></td></tr><tr><td>both / either / neither</td><td>dos cosas; neither sin otra negación</td><td><i>Neither of them came.</i></td></tr><tr><td>as… as</td><td>igual; not as… as = menos</td><td><i>not as fast as</i></td></tr><tr><td>grado</td><td>quite a + adj. + nombre; absolutely + extremos</td><td><i>absolutely amazing</i></td></tr><tr><td>-ed / -ing</td><td>-ed siento; -ing causa</td><td><i>I'm bored. It's boring.</i></td></tr><tr><td>reflexivos</td><td>myself…; each other mutuo</td><td><i>They helped each other.</i></td></tr></table></div>"
+  },
+  {
+   "h": "Las cinco trampas del bloque",
+   "html": "<ul><li>«Para» + verbo es <i>to</i>, no <i>for</i>.</li><li><i>Although</i> sin <i>but</i>; <i>despite</i> sin frase con verbo.</li><li><i>old enough</i>, pero <i>enough money</i>.</li><li><i>I'm bored</i> (estoy aburrido) frente a <i>I'm boring</i> (soy aburrido).</li><li><i>get up, relax, meet</i> no son reflexivos en inglés.</li></ul>"
+  }
+ ],
+ "cuidado": [
+  [
+   "I went there for buy bread.",
+   "I went there to buy bread.",
+   "Finalidad: <i>to</i>."
+  ],
+  [
+   "Although it was late, but we stayed.",
+   "Although it was late, we stayed.",
+   "Sin <i>but</i>."
+  ],
+  [
+   "She isn't enough old.",
+   "She isn't old enough.",
+   "<i>enough</i> detrás."
+  ],
+  [
+   "It was such hot.",
+   "It was so hot.",
+   "Adjetivo solo: <i>so</i>."
+  ],
+  [
+   "I'm very interesting in art.",
+   "I'm very interested in art.",
+   "Lo que siento: <i>-ed</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma correcta",
+   "i": "Mezclamos todo el bloque.",
+   "tipo": "elige",
+   "it": [
+    [
+     "The woman ___ lives next door is a nurse.",
+     [
+      "who",
+      "which",
+      "whose"
+     ],
+     0
+    ],
+    [
+     "I came here ___ you.",
+     [
+      "to see",
+      "for see",
+      "for to see"
+     ],
+     0
+    ],
+    [
+     "___ the noise, I slept well.",
+     [
+      "Despite",
+      "Although",
+      "However"
+     ],
+     0
+    ],
+    [
+     "The tea is ___ hot to drink.",
+     [
+      "too",
+      "enough",
+      "so much"
+     ],
+     0
+    ],
+    [
+     "It was ___ beautiful day!",
+     [
+      "such a",
+      "so",
+      "so a"
+     ],
+     0
+    ],
+    [
+     "___ of my parents speaks English. Both speak only Spanish.",
+     [
+      "Neither",
+      "Either",
+      "Both"
+     ],
+     0
+    ],
+    [
+     "My car isn't ___ fast as yours.",
+     [
+      "as",
+      "so much",
+      "than"
+     ],
+     0
+    ],
+    [
+     "The view was ___ amazing.",
+     [
+      "absolutely",
+      "very",
+      "fairly"
+     ],
+     0
+    ],
+    [
+     "The lesson was really ___.",
+     [
+      "interesting",
+      "interested",
+      "interest"
+     ],
+     0
+    ],
+    [
+     "We enjoyed ___ at the party.",
+     [
+      "ourselves",
+      "us",
+      "each other"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe la palabra que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "That's the hotel ___ we stayed last year.",
+     [
+      "where"
+     ]
+    ],
+    [
+     "The film was long. ___, it was very good.",
+     [
+      "However"
+     ]
+    ],
+    [
+     "Do we have ___ chairs for everybody?",
+     [
+      "enough"
+     ]
+    ],
+    [
+     "Both my brother ___ my sister are teachers.",
+     [
+      "and"
+     ]
+    ],
+    [
+     "She taught ___ to play the guitar.",
+     [
+      "herself"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "The man whose car was stolen called the police.",
+     0,
+     "Correcta."
+    ],
+    [
+     "I saved money for buy a bike.",
+     1,
+     "I saved money to buy a bike."
+    ],
+    [
+     "It was quite a long journey.",
+     0,
+     "Correcta."
+    ],
+    [
+     "I'm so boring today. Let's go out.",
+     1,
+     "I'm so bored today. Let's go out."
+    ],
+    [
+     "They looked at each other and laughed.",
+     0,
+     "Correcta."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: escribe un texto de 12 frases sobre la ciudad donde vives para alguien que va a visitarla: lugares donde ir (where), gente que conoces (who), por qué merece la pena (to, although, however), comparaciones (as… as, too, enough) y cómo te sientes allí (-ed / -ing). Léelo en voz alta.",
+  "ejemplo": "Madrid is a city which never sleeps. The Retiro, where I walk every Sunday, is absolutely beautiful. Although the summers are too hot, the autumn is lovely. It's not as cheap as it was, but it's such an exciting place..."
+ }
+}

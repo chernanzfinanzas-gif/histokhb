@@ -2084,6 +2084,7 @@ async function renderIngles(id){lastScreen='ingles';show('ingles');const D=await
  if(id==='gramatica'){ingGramPag(D);return;}
  if(!id){const GG=D.gram||{},vis=new Set();D.temas.forEach(t=>Object.values(t.niveles).forEach(n=>n.gram&&vis.add(n.gram.id)));
   $('#ingBox').innerHTML='<img class="ammo-der" src="img/ammo/ammo-ingles.webp" alt="" width="96" height="110"><div class="sec-t" style="margin-top:6px">🎧 Inglés con historia</div><p class="rt">Repasa inglés con la historia de España: escucha, contesta, repite y cuéntalo tú. Cada historia tiene tres niveles; entra por el que te apetezca hoy.</p>'+
+  `<a class="big" href="biblioteca/gramatica/curso/" style="text-decoration:none;color:inherit"><span class="bi">🎓</span><div><h3>Curso de inglés, de A1 a C1</h3><p>Unidades en orden, con explicación, ejercicios e historia. ¿No sabes tu nivel? Empieza por el test.</p></div></a>`+
   `<button class="big" onclick="go('#/ingles/gramatica')"><span class="bi">📚</span><div><h3>Clases de gramática</h3><p>${vis.size} de ${Object.keys(GG).length} clases vistas en las historias</p></div></button>`+
    D.temas.slice().reverse().map(t=>{const P=ingPtsTodo(),pt=['easy','medium','hard'].reduce((a,k)=>a+Object.values(P[t.id+'-'+k]||{}).reduce((x,y)=>x+y,0),0),med=['easy','medium','hard'].map(k=>{const N=ingNota(P[t.id+'-'+k]||{},ingMax(t,t.niveles[k]));return N.med?N.med[0]:'';}).join('');return `<button class="big" onclick="go('#/ingles/${t.id}')">${t.lam?`<img class="ingmini" src="${t.lam}" alt="" loading="lazy">`:'<span class="bi">🎧</span>'}<div><h3>${esc(t.tEN)}</h3><p>${esc(t.tES)}${t.fecha?' · '+esc(t.fecha):''}${pt?` · ⭐ ${pt} puntos`:''}${med?' · '+med:''}</p></div></button>`;}).join('')||'<p class="empty-st">Pronto habrá historias.</p>';return;}
  const T=D.temas.find(t=>t.id===id); if(!T){go('#/ingles');return;}
@@ -2145,12 +2146,11 @@ function ingCuaderno(){const T=ingT(),n=ingN(),GC=n.gram&&(ING.gram||{})[n.gram.
  const preg=(L)=>(L||[]).map((q,i)=>`<li>${esc(q.q)}<ol type="a">${q.o.map(o=>`<li>${esc(o)}</li>`).join('')}</ol></li>`).join('');
  const sol=[...(n.gist||[]),...(n.det||[]),...((n.gram&&n.gram.q)||[]),...(PV?[PV.q]:[])].map((q,i)=>`${i+1}: ${'abcd'[q.ok]}`).join(' · ');
  const lin=k=>'<div class="lin"></div>'.repeat(k);
- const w=window.open('','_blank');if(!w){return;}
- w.document.write(`<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cuaderno · ${esc(T.tEN)}</title><style>
+ const H=(`<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cuaderno · ${esc(T.tEN)}</title><style>
  body{font:15px/1.5 Georgia,serif;color:#222;max-width:760px;margin:24px auto;padding:0 16px;background:#fff}h1{font-size:22px;margin:0}h2{font-size:17px;border-bottom:2px solid #b8860b;padding-bottom:3px;margin-top:26px}
- .sub{color:#666;margin:2px 0 14px}.lin{border-bottom:1px solid #999;height:26px}.glos div{display:inline-block;width:48%;margin:2px 0}ol ol{margin:4px 0 8px}li{margin:4px 0}
+ .sub{color:#666;margin:2px 0 14px}.lin{border-bottom:1px solid #999;height:26px}.glos{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px}.glos div{margin:0}@media(max-width:560px){.glos{grid-template-columns:1fr}body{margin-top:12px}}.no button{font:15px system-ui,sans-serif;padding:10px 16px;border-radius:10px;border:1px solid #b8860b;background:#fff8e6;margin:0 8px 8px 0}ol ol{margin:4px 0 8px}li{margin:4px 0}
  .ej p{margin:4px 0;padding-left:10px;border-left:3px solid #ddd}.sol{font-size:12px;color:#666;margin-top:30px;transform:rotate(180deg);text-align:right}.no{margin:14px 0}@media print{.no{display:none}h2{break-after:avoid}}
- </style></head><body><p class="no"><button onclick="print()">🖨 Imprimir o guardar en PDF</button></p>
+ </style></head><body><p class="no"><button onclick="print()">🖨 Imprimir o guardar en PDF</button><button onclick="close()">✕ Cerrar</button></p>
  <h1>${esc(T.tEN)}</h1><p class="sub">${esc(T.tES)} · ${esc(n.et)} · historiatotal.es</p>
  <h2>Día 1 · Escuchar y entender</h2><p><b>Key words</b></p><div class="glos">${n.glos.map(([a,b])=>`<div><b>${esc(a)}</b> — ${esc(b)}</div>`).join('')}</div>
  <p><b>What was it about?</b></p><ol>${preg(n.gist)}</ol><p><b>Now the details</b></p><ol start="${(n.gist||[]).length+1}">${preg(n.det)}</ol>
@@ -2158,7 +2158,8 @@ function ingCuaderno(){const T=ingT(),n=ingN(),GC=n.gram&&(ING.gram||{})[n.gram.
  ${PV?`<p><b>Phrasal verb: ${esc(PV.v)}</b> — ${esc(PV.es)}</p><div>${PV.ex}</div><div class="ej">${PV.ej.map(x=>`<p>${x}</p>`).join('')}</div><ol start="${(n.gist||[]).length+(n.det||[]).length+((n.gram&&n.gram.q)||[]).length+1}">${preg([PV.q])}</ol>`:''}
  <h2>Día 3 · Escribir y hablar</h2><p><b>Translate into English</b></p>${(n.trad||[]).map((t,j)=>`<p>${j+1}. ${esc(t[0])}</p>${lin(2)}`).join('')}
  <p><b>Tell the story in your own words</b> (lee después tu texto en voz alta en la app y mira cuánto te entiende)</p>${lin(10)}
- <p class="sol">Soluciones · ${sol}</p></body></html>`);w.document.close();}
+ <p class="sol">Soluciones · ${sol}</p></body></html>`);
+ const url=URL.createObjectURL(new Blob([H],{type:'text/html;charset=utf-8'}));const w=window.open(url,'_blank');if(!w)location.href=url;setTimeout(()=>URL.revokeObjectURL(url),60000);}
 // ---- lo que escribe el alumno: se guarda solo (en el aparato y, si tiene código, en el hosting con su código) ----
 function ingTxtCarga(){const c=IG.t+'-'+IG.k,g=(LS.get('hk_ing_txt',{})[c])||{},minP=$('#ingCuenta')?+($('#ingCuenta').textContent.match(/de (\d+)/)||[0,0])[1]:0;
  document.querySelectorAll('#ingBox textarea.ingta').forEach(a=>{const id=a.id.replace('ingMio','')||'m';if(g[id]){a.value=g[id];if(id==='m'&&minP)ingCuenta(minP);}
@@ -2192,7 +2193,7 @@ function ingRep(abrir,extra,cierre){const n=ingN();
 function ingGramPag(D){if(typeof bibPrev==='function'&&!bibPrevP)bibPrev().then(ok=>{if(ok&&!$('.inguni')&&location.hash==='#/ingles/gramatica')ingGramPag(D)});const GG=D.gram||{},uso={};D.temas.forEach(t=>Object.entries(t.niveles).forEach(([k,n])=>{if(n.gram)(uso[n.gram.id]=uso[n.gram.id]||[]).push([t,k]);}));
  const P=ingPtsTodo();
  $('#ingBox').innerHTML=`<div class="sec-t" style="margin-top:6px"><a href="#/ingles" style="color:inherit">🎧 Inglés con historia</a> › Gramática</div><p class="rt">El temario de gramática. Cada historia da una clase de cada nivel, sacada de su propio texto; con el tiempo se completan todas.</p>`+
- ('2030-01-01'<=bibHoy()||LS.get('hk_bib_prev',0)?`<a class="inguni" style="font-size:15px;margin:2px 0 10px" href="biblioteca/gramatica/test/">📝 Test de nivel: ¿por dónde empiezo?</a>`:'')+
+ `<a class="inguni" style="font-size:15px;margin:2px 0 6px" href="biblioteca/gramatica/curso/">🎓 Curso de inglés en orden, de A1 a C1</a><br><a class="inguni" style="font-size:15px;margin:2px 0 10px" href="biblioteca/gramatica/test/">📝 Test de nivel: ¿por dónde empiezo?</a>`+
  (()=>{const H=LS.get('hk_ing_hechas',{g:{},pv:{}}),g=Object.entries(H.g||{}),v=Object.entries(H.pv||{});
   return `<div class="sec-t">✅ Tus clases hechas</div>`+(g.length||v.length?`<div class="inghechas">${g.sort((a,b)=>a[1]<b[1]?1:-1).map(([id,f])=>`<p>📘 ${esc((GG[id]||{}).t||id)} <span>${ingFecha(f)}</span></p>`).join('')}${v.sort((a,b)=>a[1]<b[1]?1:-1).map(([w,f])=>`<p>🔗 ${esc(w)} <span>${ingFecha(f)}</span></p>`).join('')}<p class="ingnota">${g.length} de ${Object.keys(GG).length} clases de gramática · ${v.length} phrasal verbs. Se guardan en este móvil y viajan con tu código.</p></div>`:'<p class="rt">Todavía ninguna. Cuando aciertes las preguntas de un rincón de gramática o de un phrasal verb, aparecerá aquí.</p>');})()+
  `<div class="sec-t">🔗 Phrasal verbs</div>`+(D.temas.filter(t=>t.pv).map(t=>{const hecho=['easy','medium','hard'].some(k=>(P[t.id+'-'+k]||{}).Gp);return `<div class="inggc" onclick="IG.t=null;go('#/ingles/${t.id}');setTimeout(()=>{const e=$('#ipG');if(e)e.scrollIntoView({block:'start'})},400)"><b>${hecho?'✓ ':''}${esc(t.pv.v)}</b><span>${esc(t.pv.es)}</span><span class="inggu">En: ${esc(t.tEN)}</span></div>`;}).join('')||'<p class="rt">Cada historia trae uno.</p>')+

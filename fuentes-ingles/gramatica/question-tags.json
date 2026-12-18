@@ -1,0 +1,262 @@
+{
+ "id": "question-tags",
+ "nivel": "B1",
+ "titulo": "Las coletillas: isn't it?, didn't he?",
+ "sub": "It's cold, isn't it? · You don't speak Chinese, do you?",
+ "intro": "Las <b>question tags</b> son las coletillas que añadimos al final de una frase para pedir confirmación, como «¿verdad?» o «¿no?». En inglés no hay una sola: se construyen con el <b>auxiliar</b> de la frase y el <b>pronombre</b> del sujeto, y cambian de afirmativo a negativo. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "La regla: al revés",
+   "html": "<div class=\"tabla\"><table><tr><th>Frase</th><th>Coletilla</th></tr><tr><td>afirmativa</td><td>negativa: <i>It's cold, <b>isn't it</b>?</i></td></tr><tr><td>negativa</td><td>afirmativa: <i>You aren't tired, <b>are you</b>?</i></td></tr></table></div><ul class=\"ej\" data-voz><li><span class=\"en\">She can swim, <b class=\"v\">can</b>'t <b class=\"v\">she</b>?</span></li><li><span class=\"en\">They haven't arrived, <b class=\"v\">have they</b>?</span></li></ul>"
+  },
+  {
+   "h": "Con do, does, did",
+   "html": "<p>Si la frase no tiene auxiliar, se usa <i>do / does / did</i>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">You live here, <b class=\"v\">don</b>'t <b class=\"v\">you</b>?</span></li><li><span class=\"en\">He works in a bank, <b class=\"v\">doesn</b>'t <b class=\"v\">he</b>?</span></li><li><span class=\"en\">They came yesterday, <b class=\"v\">didn</b>'t <b class=\"v\">they</b>?</span></li></ul>"
+  },
+  {
+   "h": "Casos especiales",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">I'm late, <b class=\"v\">aren</b>'t <b class=\"v\">I</b>?</span></li><li><span class=\"en\">Let's go, <b class=\"v\">shall we</b>?</span></li><li><span class=\"en\">Open the door, <b class=\"v\">will you</b>?</span></li><li><span class=\"en\">Nobody called, <b class=\"v\">did they</b>?</span></li></ul><p><i>nobody, never, nothing</i> hacen la frase negativa, así que la coletilla va en afirmativa.</p>"
+  },
+  {
+   "h": "La entonación",
+   "html": "<p>Si la voz <b>baja</b> al final, solo pedimos que nos den la razón (estamos casi seguros). Si <b>sube</b>, es una pregunta de verdad (no estamos seguros).</p>"
+  }
+ ],
+ "cuidado": [
+  [
+   "You are Spanish, no?",
+   "You're Spanish, aren't you?",
+   "Coletilla con auxiliar."
+  ],
+  [
+   "He likes tea, isn't it?",
+   "He likes tea, doesn't he?",
+   "Auxiliar <i>does</i>."
+  ],
+  [
+   "You didn't call, didn't you?",
+   "You didn't call, did you?",
+   "Negativa → afirmativa."
+  ],
+  [
+   "I'm right, am not I?",
+   "I'm right, aren't I?",
+   "<i>aren't I</i>."
+  ],
+  [
+   "Nobody came, didn't they?",
+   "Nobody came, did they?",
+   "<i>nobody</i> ya es negativo."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la coletilla",
+   "i": "Auxiliar y pronombre.",
+   "tipo": "elige",
+   "it": [
+    [
+     "It's a beautiful day, ___?",
+     [
+      "isn't it",
+      "is it",
+      "doesn't it"
+     ],
+     0
+    ],
+    [
+     "You don't eat meat, ___?",
+     [
+      "do you",
+      "don't you",
+      "are you"
+     ],
+     0
+    ],
+    [
+     "She went to Rome last year, ___?",
+     [
+      "didn't she",
+      "wasn't she",
+      "doesn't she"
+     ],
+     0
+    ],
+    [
+     "They've finished, ___?",
+     [
+      "haven't they",
+      "didn't they",
+      "aren't they"
+     ],
+     0
+    ],
+    [
+     "Let's have a coffee, ___?",
+     [
+      "shall we",
+      "don't we",
+      "will we"
+     ],
+     0
+    ],
+    [
+     "Nobody knows the answer, ___?",
+     [
+      "do they",
+      "don't they",
+      "does nobody"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe la coletilla completa.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "You can drive, ___?",
+     [
+      "can't you",
+      "cannot you"
+     ]
+    ],
+    [
+     "He isn't coming, ___?",
+     [
+      "is he"
+     ]
+    ],
+    [
+     "Your sister lives in Paris, ___?",
+     [
+      "doesn't she"
+     ]
+    ],
+    [
+     "I'm late again, ___?",
+     [
+      "aren't I"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "You've been to London, haven't you?",
+     0,
+     "Correcta."
+    ],
+    [
+     "They work here, aren't they?",
+     1,
+     "They work here, don't they?"
+    ],
+    [
+     "She won't be late, will she?",
+     0,
+     "Correcta."
+    ],
+    [
+     "You didn't see him, didn't you?",
+     1,
+     "You didn't see him, did you?"
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: escribe un diálogo de 10 líneas entre dos vecinos que se encuentran en el ascensor, usando muchas coletillas: It's cold today, isn't it? You're the new neighbour, aren't you? You don't have a dog, do you? Léelo en voz alta con dos voces.",
+  "ejemplo": "— It's freezing today, isn't it? — Yes, it is. You're the new neighbour on the fourth floor, aren't you? — That's right. You've lived here for years, haven't you? — Twenty years! You don't have children, do you?..."
+ },
+ "historia": {
+  "titulo": "These clocks ring by themselves, don't they?",
+  "epoca": "Edad Moderna",
+  "ficha": "mod2-18",
+  "texto": [
+   "Beijing, January 1601. Two foreigners dressed as Chinese scholars enter the city through one of its great gates. One of them is the Italian Jesuit Matteo Ricci. He has lived in China for almost twenty years, he speaks and writes Chinese, and he has finally received permission to come to the capital.",
+   "Ricci brings gifts for the Wanli Emperor: paintings, a book of maps, a harpsichord and, above all, two mechanical clocks. The emperor's officials examine them with curiosity. We can imagine their conversation. «This one rings the hours by itself, doesn't it?» one of them asks. «It does,» answers Ricci. «But it won't work for long without care, will it?» «No, it needs someone to look after it.»",
+   "The emperor is fascinated by the clocks. He never receives Ricci in person, but he allows him to stay in Beijing and to enter the palace from time to time to wind and repair them. Ricci teaches some eunuchs how to look after the clocks, and he even writes Chinese songs for the harpsichord.",
+   "Ricci spends his last nine years in Beijing. He translates Euclid's geometry into Chinese with the scholar Xu Guangqi and prints a famous map of the world with China near the centre. When he dies in 1610, the emperor gives land for his grave, something that no foreigner had received before. He was a remarkable man, wasn't he?"
+  ],
+  "preguntas": [
+   [
+    "What gifts did the officials find most interesting?",
+    [
+     "The mechanical clocks",
+     "The paintings",
+     "The maps"
+    ],
+    0
+   ],
+   [
+    "Did the emperor meet Ricci in person?",
+    [
+     "No, never",
+     "Yes, every week",
+     "Only once"
+    ],
+    0
+   ],
+   [
+    "What did Ricci translate with Xu Guangqi?",
+    [
+     "Euclid's geometry",
+     "The Bible",
+     "A book of poems"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-question-tags.mp3",
+  "s": 93,
+  "t": [
+   0.0,
+   1.35,
+   7.73,
+   11.28,
+   20.92,
+   30.12,
+   34.71,
+   50.6,
+   53.59,
+   64.75,
+   71.23,
+   74.72,
+   83.3,
+   90.73
+  ],
+  "voz": "Despina",
+  "acento": "American",
+  "es": [
+   [
+    "Pekín, enero de 1601.",
+    "Dos extranjeros vestidos como letrados chinos entran en la ciudad por una de sus grandes puertas.",
+    "Uno de ellos es el jesuita italiano Matteo Ricci.",
+    "Lleva casi veinte años viviendo en China, habla y escribe chino, y por fin ha recibido permiso para ir a la capital."
+   ],
+   [
+    "Ricci trae regalos para el emperador Wanli: cuadros, un libro de mapas, un clave y, sobre todo, dos relojes mecánicos.",
+    "Los funcionarios del emperador los examinan con curiosidad.",
+    "Podemos imaginar su conversación. «Este da las horas solo, ¿verdad?», pregunta uno de ellos. «Así es», responde Ricci. «Pero no funcionará mucho tiempo sin cuidados, ¿no?» «No, necesita a alguien que lo cuide»."
+   ],
+   [
+    "Al emperador le fascinan los relojes.",
+    "Nunca recibe a Ricci en persona, pero le permite quedarse en Pekín y entrar en el palacio de vez en cuando para darles cuerda y repararlos.",
+    "Ricci enseña a algunos eunucos a cuidar de los relojes, y hasta escribe canciones chinas para el clave."
+   ],
+   [
+    "Ricci pasa sus últimos nueve años en Pekín.",
+    "Traduce al chino la geometría de Euclides con el letrado Xu Guangqi e imprime un famoso mapa del mundo con China cerca del centro.",
+    "Cuando muere en 1610, el emperador le da tierra para su tumba, algo que ningún extranjero había recibido antes.",
+    "Fue un hombre extraordinario, ¿verdad?"
+   ]
+  ]
+ }
+}

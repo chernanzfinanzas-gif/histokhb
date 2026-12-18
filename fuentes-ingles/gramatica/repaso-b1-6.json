@@ -1,0 +1,217 @@
+{
+ "id": "repaso-b1-6",
+ "nivel": "B1",
+ "titulo": "Repaso: preguntar y contar lo que otros dicen",
+ "sub": "question tags, preguntas indirectas, estilo indirecto",
+ "intro": "Fin del bloque y del nivel B1. Esta unidad no trae teoría nueva: reúne lo esencial de las tres anteriores y te pone a prueba con ejercicios mezclados. La clave del bloque es el orden de las palabras: en las preguntas indirectas y en el estilo indirecto vuelve el orden normal.",
+ "apartados": [
+  {
+   "h": "Lo esencial de un vistazo",
+   "html": "<div class=\"tabla\"><table><tr><th>Tema</th><th>Regla</th><th>Ejemplo</th></tr><tr><td>Question tags</td><td>auxiliar + pronombre, al revés</td><td><i>It's cold, isn't it?</i></td></tr><tr><td>Preguntas indirectas</td><td>introducción + orden normal</td><td><i>Do you know where it is?</i></td></tr><tr><td>Sí / no indirecta</td><td>if / whether</td><td><i>I wonder if he'll come.</i></td></tr><tr><td>Estilo indirecto</td><td>say / tell + un paso atrás</td><td><i>She said she was tired.</i></td></tr></table></div>"
+  },
+  {
+   "h": "Las cinco trampas del bloque",
+   "html": "<ul><li><i>He likes it, doesn't he?</i>, no <s>isn't it</s>.</li><li><i>I'm right, aren't I?</i></li><li><i>Could you tell me where the station is?</i>, sin inversión.</li><li><i>She told me</i>, <i>she said</i>: nunca <s>said me</s>.</li><li><i>will</i> → <i>would</i>, <i>can</i> → <i>could</i>.</li></ul>"
+  }
+ ],
+ "cuidado": [
+  [
+   "She speaks French, isn't it?",
+   "She speaks French, doesn't she?",
+   "Auxiliar <i>does</i>."
+  ],
+  [
+   "Do you know where is the bank?",
+   "Do you know where the bank is?",
+   "Orden normal."
+  ],
+  [
+   "He said me he was ill.",
+   "He told me he was ill.",
+   "<i>tell</i> + persona."
+  ],
+  [
+   "She said she will come.",
+   "She said she would come.",
+   "<i>would</i>."
+  ],
+  [
+   "I wonder what does he want.",
+   "I wonder what he wants.",
+   "Sin <i>does</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma correcta",
+   "i": "Mezclamos todo el bloque.",
+   "tipo": "elige",
+   "it": [
+    [
+     "You've met my brother, ___?",
+     [
+      "haven't you",
+      "didn't you",
+      "don't you"
+     ],
+     0
+    ],
+    [
+     "He doesn't smoke, ___?",
+     [
+      "does he",
+      "doesn't he",
+      "is he"
+     ],
+     0
+    ],
+    [
+     "I'm next, ___?",
+     [
+      "aren't I",
+      "am not I",
+      "isn't it"
+     ],
+     0
+    ],
+    [
+     "Could you tell me what time ___?",
+     [
+      "it is",
+      "is it",
+      "does it"
+     ],
+     0
+    ],
+    [
+     "Do you know ___ they're coming?",
+     [
+      "if",
+      "that",
+      "what if"
+     ],
+     0
+    ],
+    [
+     "I wonder where ___.",
+     [
+      "she lives",
+      "does she live",
+      "lives she"
+     ],
+     0
+    ],
+    [
+     "She ___ me she was tired.",
+     [
+      "told",
+      "said",
+      "say"
+     ],
+     0
+    ],
+    [
+     "«I can drive.» → He said he ___ drive.",
+     [
+      "could",
+      "can",
+      "would can"
+     ],
+     0
+    ],
+    [
+     "«I'll be there.» → She said she ___ there.",
+     [
+      "would be",
+      "will be",
+      "was being"
+     ],
+     0
+    ],
+    [
+     "«We visited Rome.» → They said they ___ Rome.",
+     [
+      "had visited",
+      "visit",
+      "have visit"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe la palabra que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "Let's go for a walk, ___ we?",
+     [
+      "shall"
+     ]
+    ],
+    [
+     "Can you tell me how much this ___? (cuesta)",
+     [
+      "costs"
+     ]
+    ],
+    [
+     "I don't know ___ he's at home or not.",
+     [
+      "whether",
+      "if"
+     ]
+    ],
+    [
+     "He told me he ___ be late. (will)",
+     [
+      "would"
+     ]
+    ],
+    [
+     "«I'm cold.» → She said she ___ cold.",
+     [
+      "was"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "Nobody called, did they?",
+     0,
+     "Correcta."
+    ],
+    [
+     "Could you tell me where is the post office?",
+     1,
+     "Could you tell me where the post office is?"
+    ],
+    [
+     "She said that she had lost her keys.",
+     0,
+     "Correcta."
+    ],
+    [
+     "He told that he was hungry.",
+     1,
+     "He said that he was hungry."
+    ],
+    [
+     "You won't forget, will you?",
+     0,
+     "Correcta."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: escribe un texto de 10-12 frases contando una visita a una oficina o a un médico: qué preguntaste de forma indirecta (I asked if…, Could you tell me…), qué te dijeron (She said…, He told me…) y termina con una conversación corta con coletillas. Léelo en voz alta.",
+  "ejemplo": "Last week I went to the town hall. I asked the woman at the desk if I needed an appointment. She told me I could wait. I wanted to know how long it would take, and she said it would be about twenty minutes... — It's always busy here, isn't it? — Yes, it is."
+ }
+}

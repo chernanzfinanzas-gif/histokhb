@@ -1,0 +1,261 @@
+{
+ "id": "it-adjetivo",
+ "nivel": "B2",
+ "titulo": "It + adjetivo + that / to",
+ "sub": "It's difficult to say · It's surprising that he came · It's kind of you to help",
+ "intro": "En inglés no gusta empezar una frase con un sujeto largo. En lugar de <i>To learn Chinese is difficult</i>, se dice <i><b>It</b> is difficult to learn Chinese</i>: un <b>it</b> vacío al principio y la idea larga al final. Es la forma normal de dar opiniones y valoraciones. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "It + be + adjetivo + to",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">It is difficult to</b> find a flat here.</span></li><li><span class=\"en\"><b class=\"v\">It was easy to</b> see why she won.</span></li><li><span class=\"en\"><b class=\"v\">It is important to</b> drink water.</span></li></ul><p>Para decir quién: <b>for</b> + persona: <i>It's hard <b>for me</b> to understand.</i></p>"
+  },
+  {
+   "h": "It + be + adjetivo + that",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">It is surprising that</b> nobody noticed.</span></li><li><span class=\"en\"><b class=\"v\">It is clear that</b> he's lying.</span></li><li><span class=\"en\"><b class=\"v\">It is a pity that</b> you can't come.</span></li></ul>"
+  },
+  {
+   "h": "Of you / for you",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">It was kind of you</b> to help me.</span></li><li><span class=\"en\"><b class=\"v\">It was silly of me</b> to forget.</span></li></ul><p>Con adjetivos que describen a la persona (<i>kind, nice, silly, rude, brave</i>) se usa <b>of</b>.</p>"
+  },
+  {
+   "h": "It is said that…",
+   "html": "<p>En textos de historia es muy frecuente:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">It is said that</b> the tower had ramps for horses.</span></li><li><span class=\"en\"><b class=\"v\">It is believed that</b> the city was founded in 1325.</span></li></ul>"
+  }
+ ],
+ "cuidado": [
+  [
+   "Is difficult to learn Chinese.",
+   "It is difficult to learn Chinese.",
+   "Falta <i>it</i>."
+  ],
+  [
+   "It's important that you to come.",
+   "It's important that you come.",
+   "Con <i>that</i>, frase completa."
+  ],
+  [
+   "It was kind for you to help.",
+   "It was kind of you to help.",
+   "<i>of</i> con cualidades de la persona."
+  ],
+  [
+   "It's hard to me to understand.",
+   "It's hard for me to understand.",
+   "<i>for</i> + persona."
+  ],
+  [
+   "That nobody came is strange. (al hablar)",
+   "It's strange that nobody came.",
+   "Lo natural."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Elige la opción correcta.",
+   "tipo": "elige",
+   "it": [
+    [
+     "___ is easy to get lost in this city.",
+     [
+      "It",
+      "This",
+      "—"
+     ],
+     0
+    ],
+    [
+     "It's very nice ___ you to invite me.",
+     [
+      "of",
+      "for",
+      "to"
+     ],
+     0
+    ],
+    [
+     "It's difficult ___ me to wake up early.",
+     [
+      "for",
+      "of",
+      "to"
+     ],
+     0
+    ],
+    [
+     "It's surprising ___ she didn't call.",
+     [
+      "that",
+      "to",
+      "for"
+     ],
+     0
+    ],
+    [
+     "It is ___ that the castle is haunted.",
+     [
+      "said",
+      "saying",
+      "say"
+     ],
+     0
+    ],
+    [
+     "It was a mistake ___ the car.",
+     [
+      "to sell",
+      "selling of",
+      "sell"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe lo que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "___ is important to sleep well.",
+     [
+      "It"
+     ]
+    ],
+    [
+     "It was brave ___ him to say that.",
+     [
+      "of"
+     ]
+    ],
+    [
+     "It's impossible ___ me to finish today.",
+     [
+      "for"
+     ]
+    ],
+    [
+     "It's a shame ___ you missed the concert.",
+     [
+      "that"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "It's hard to believe.",
+     0,
+     "Correcta."
+    ],
+    [
+     "Is necessary to book in advance.",
+     1,
+     "It is necessary to book in advance."
+    ],
+    [
+     "It was rude of him to leave.",
+     0,
+     "Correcta."
+    ],
+    [
+     "It's easy for learn.",
+     1,
+     "It's easy to learn."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases de opinión sobre tu ciudad o tu trabajo empezando con it: It's easy to…, It's difficult for me to…, It's surprising that…, It's a pity that…, It was kind of… Léelo en voz alta.",
+  "ejemplo": "It's easy to get around my city by bike. It's difficult for me to find time to cook. It's surprising that there are so few parks. It's a pity that the old cinema closed. It was kind of my neighbour to water my plants last summer..."
+ },
+ "historia": {
+  "titulo": "A tower with ramps instead of stairs",
+  "epoca": "Edad Media",
+  "ficha": "med3-14",
+  "texto": [
+   "Seville, March 1198. On top of a new tower beside the great mosque, workers placed four enormous golden spheres. It is said that they shone so brightly in the sun that travellers could see them from far away. The tower, which we know today as the Giralda, had been built as the minaret of the mosque by the Almohads, who ruled al-Andalus and North Africa.",
+   "It had not been easy to finish. Work had begun in 1184 but was interrupted for several years. It is believed that the spheres were placed to celebrate the Almohad victory at Alarcos in 1195.",
+   "Inside, the tower has no stairs. Instead, it has more than thirty ramps that turn around a central core. It is often said that they were wide enough for a person to ride up on horseback, so that the muezzin could reach the top quickly to call the faithful to prayer. Whether or not that is true, it is still possible to walk up the same ramps today.",
+   "In 1356 an earthquake brought the golden spheres down. Two centuries later, Christian builders added a Renaissance bell tower on top, crowned by a bronze statue that turns in the wind, the Giraldillo, which gave the tower its modern name. It is remarkable that two such different styles fit together so well."
+  ],
+  "preguntas": [
+   [
+    "What was placed on top of the tower in 1198?",
+    [
+     "Four golden spheres",
+     "A bronze statue",
+     "A bell"
+    ],
+    0
+   ],
+   [
+    "What does the tower have instead of stairs?",
+    [
+     "Ramps",
+     "Ladders",
+     "A lift"
+    ],
+    0
+   ],
+   [
+    "What brought the spheres down?",
+    [
+     "An earthquake in 1356",
+     "A war",
+     "A storm in 1198"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-it-adjetivo.mp3",
+  "s": 104,
+  "t": [
+   0.0,
+   5.1,
+   13.81,
+   21.66,
+   32.89,
+   36.87,
+   43.62,
+   52.21,
+   56.58,
+   62.75,
+   73.02,
+   79.62,
+   85.29,
+   97.9
+  ],
+  "voz": "Leda",
+  "acento": "American",
+  "es": [
+   [
+    "Sevilla, marzo de 1198.",
+    "En lo alto de una torre nueva junto a la gran mezquita, los obreros colocaron cuatro enormes bolas doradas.",
+    "Se dice que brillaban tanto al sol que los viajeros podían verlas desde muy lejos.",
+    "La torre, que hoy conocemos como la Giralda, la habían construido como alminar de la mezquita los almohades, que gobernaban al-Ándalus y el norte de África."
+   ],
+   [
+    "No había sido fácil terminarla.",
+    "Las obras habían empezado en 1184, pero se interrumpieron durante varios años.",
+    "Se cree que las bolas se colocaron para celebrar la victoria almohade de Alarcos, en 1195."
+   ],
+   [
+    "Por dentro, la torre no tiene escaleras.",
+    "En su lugar tiene más de treinta rampas que giran alrededor de un núcleo central.",
+    "Se dice a menudo que eran tan anchas que una persona podía subir a caballo, para que el almuédano llegara deprisa arriba a llamar a los fieles a la oración.",
+    "Sea cierto o no, todavía hoy se puede subir por esas mismas rampas."
+   ],
+   [
+    "En 1356 un terremoto derribó las bolas doradas.",
+    "Dos siglos después, constructores cristianos añadieron encima un campanario renacentista, coronado por una estatua de bronce que gira con el viento, el Giraldillo, que dio a la torre su nombre moderno.",
+    "Es notable que dos estilos tan distintos encajen tan bien."
+   ]
+  ]
+ }
+}

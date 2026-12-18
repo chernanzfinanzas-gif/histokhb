@@ -1,0 +1,177 @@
+{
+ "id": "repaso-b2-3",
+ "nivel": "B2",
+ "titulo": "Repaso: modales del pasado y deducción",
+ "sub": "must / might / can't + be y + have been, should have",
+ "intro": "Fin del bloque. Esta unidad no trae teoría nueva: reúne lo esencial de las dos anteriores y te pone a prueba con ejercicios mezclados.",
+ "apartados": [
+  {
+   "h": "Lo esencial de un vistazo",
+   "html": "<div class=\"tabla\"><table><tr><th>Tiempo</th><th>Seguro que sí</th><th>Posible</th><th>Seguro que no</th></tr><tr><td>presente</td><td>must be</td><td>might / could be</td><td>can't be</td></tr><tr><td>pasado</td><td>must have been</td><td>might / could have been</td><td>can't have been</td></tr></table></div><p>Y para lamentar: <i>should have / shouldn't have</i> + participio.</p>"
+  },
+  {
+   "h": "Las trampas del bloque",
+   "html": "<ul><li>Deducción negativa: <i>can't</i>, no <i>mustn't</i>.</li><li>En pasado, siempre <i>have</i> + participio: <i>must have gone</i>.</li><li><i>should have</i>, no <s>should of</s>.</li></ul>"
+  }
+ ],
+ "cuidado": [
+  [
+   "He mustn't be at home.",
+   "He can't be at home.",
+   "<i>can't</i>."
+  ],
+  [
+   "She must have saw it.",
+   "She must have seen it.",
+   "Participio."
+  ],
+  [
+   "You should told me.",
+   "You should have told me.",
+   "Falta <i>have</i>."
+  ],
+  [
+   "It can't have be him.",
+   "It can't have been him.",
+   "<i>been</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Elige la opción correcta.",
+   "tipo": "elige",
+   "it": [
+    [
+     "He's not answering. He ___ asleep.",
+     [
+      "must be",
+      "must have",
+      "can't be"
+     ],
+     0
+    ],
+    [
+     "She ___ the news yet. Nobody has told her.",
+     [
+      "can't have heard",
+      "must have heard",
+      "should have heard"
+     ],
+     0
+    ],
+    [
+     "I'm not sure. It ___ a mistake.",
+     [
+      "might have been",
+      "must have",
+      "can't"
+     ],
+     0
+    ],
+    [
+     "You ___ that! It was rude.",
+     [
+      "shouldn't have said",
+      "mustn't have said",
+      "can't have said"
+     ],
+     0
+    ],
+    [
+     "The ground is white. It ___ during the night.",
+     [
+      "must have snowed",
+      "must snow",
+      "should have snowed"
+     ],
+     0
+    ],
+    [
+     "That ___ Pedro. He's much taller.",
+     [
+      "can't be",
+      "mustn't be",
+      "must be"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe lo que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "They ___ have missed the bus. They're very late. (seguro)",
+     [
+      "must"
+     ]
+    ],
+    [
+     "You ___ have asked me first. (crítica)",
+     [
+      "should"
+     ]
+    ],
+    [
+     "She ___ be French. Her accent is perfect. (seguro)",
+     [
+      "must"
+     ]
+    ],
+    [
+     "It ___ have been easy for them. (imposible)",
+     [
+      "can't",
+      "couldn't"
+     ]
+    ],
+    [
+     "We ___ have won if we had trained more. (posibilidad no realizada)",
+     [
+      "could",
+      "might"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "You must be joking!",
+     0,
+     "Correcta."
+    ],
+    [
+     "He must have go home early.",
+     1,
+     "He must have gone home early."
+    ],
+    [
+     "I should have listened to you.",
+     0,
+     "Correcta."
+    ],
+    [
+     "She mustn't be at work today; her car is here. (deducción)",
+     1,
+     "She can't be at work…"
+    ],
+    [
+     "They might have taken the wrong road.",
+     0,
+     "Correcta."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: escribe un pequeño relato policiaco de 10 frases: el detective mira las pistas y deduce qué pasó (must have, might have, can't have) y qué debería haber hecho la víctima (should have). Léelo en voz alta.",
+  "ejemplo": "The window was broken, so the thief must have come in through the garden. He can't have been very tall, because the footprints are small. He might have known the family. The owners should have locked the gate..."
+ }
+}

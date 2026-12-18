@@ -1,0 +1,282 @@
+{
+ "id": "estilo-indirecto-basico",
+ "nivel": "B1",
+ "titulo": "Estilo indirecto sencillo",
+ "sub": "She said (that) she was tired · He told me he would come",
+ "intro": "El estilo indirecto sirve para contar lo que otra persona dijo, sin citarla palabra por palabra: <i>«I'm tired,» she said</i> → <i>She said <b>she was</b> tired.</i> Normalmente el verbo da un paso atrás en el tiempo y cambian los pronombres y algunas palabras de tiempo y lugar. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Say y tell",
+   "html": "<p><b>say</b> (algo); <b>tell</b> + persona (algo):</p><ul class=\"ej\" data-voz><li><span class=\"en\">She <b class=\"v\">said</b> (that) she was tired.</span></li><li><span class=\"en\">She <b class=\"v\">told me</b> (that) she was tired.</span></li></ul><div class=\"nota\">No se dice <s>she said me</s> ni <s>she told that</s>.</div>"
+  },
+  {
+   "h": "Un paso atrás en el tiempo",
+   "html": "<div class=\"tabla\"><table><tr><th>Lo que dijo</th><th>Lo que cuento</th></tr><tr><td>«I <b>am</b> tired.»</td><td>She said she <b>was</b> tired.</td></tr><tr><td>«I <b>live</b> in Rome.»</td><td>He said he <b>lived</b> in Rome.</td></tr><tr><td>«I <b>found</b> a cave.»</td><td>He said he <b>had found</b> a cave.</td></tr><tr><td>«I <b>will</b> come.»</td><td>She said she <b>would</b> come.</td></tr><tr><td>«I <b>can</b> help.»</td><td>He said he <b>could</b> help.</td></tr></table></div>"
+  },
+  {
+   "h": "Pronombres, tiempo y lugar",
+   "html": "<div class=\"tabla\"><table><tr><th>Directo</th><th>Indirecto</th></tr><tr><td>I, my</td><td>he / she, his / her</td></tr><tr><td>now</td><td>then</td></tr><tr><td>today</td><td>that day</td></tr><tr><td>tomorrow</td><td>the next day</td></tr><tr><td>yesterday</td><td>the day before</td></tr><tr><td>here</td><td>there</td></tr></table></div>"
+  },
+  {
+   "h": "Órdenes y preguntas, en breve",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">«Sit down.» → He <b class=\"v\">told me to sit</b> down.</span></li><li><span class=\"en\">«Where do you live?» → She <b class=\"v\">asked me where I lived</b>.</span></li></ul><p>Lo verás a fondo en el nivel B2.</p>"
+  }
+ ],
+ "cuidado": [
+  [
+   "She said me that she was tired.",
+   "She told me that she was tired.",
+   "<i>tell</i> + persona."
+  ],
+  [
+   "He told that he was busy.",
+   "He said that he was busy.",
+   "Sin persona: <i>say</i>."
+  ],
+  [
+   "She said she is tired. (ayer)",
+   "She said she was tired.",
+   "Paso atrás."
+  ],
+  [
+   "He said he will come.",
+   "He said he would come.",
+   "<i>will</i> → <i>would</i>."
+  ],
+  [
+   "She asked me where did I live.",
+   "She asked me where I lived.",
+   "Orden normal."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Cuenta lo que dijeron.",
+   "tipo": "elige",
+   "it": [
+    [
+     "«I'm hungry.» → He said he ___ hungry.",
+     [
+      "was",
+      "is",
+      "has been"
+     ],
+     0
+    ],
+    [
+     "She ___ me she was leaving.",
+     [
+      "told",
+      "said",
+      "say"
+     ],
+     0
+    ],
+    [
+     "«I can't come.» → She said she ___ come.",
+     [
+      "couldn't",
+      "can't",
+      "won't"
+     ],
+     0
+    ],
+    [
+     "«I'll call you.» → He said he ___ call me.",
+     [
+      "would",
+      "will",
+      "is going"
+     ],
+     0
+    ],
+    [
+     "He ___ that he liked the film.",
+     [
+      "said",
+      "told",
+      "told me to"
+     ],
+     0
+    ],
+    [
+     "«We saw the paintings.» → They said they ___ the paintings.",
+     [
+      "had seen",
+      "have seen",
+      "see"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe el verbo en estilo indirecto.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "«I work in a bank.» → She said she ___ in a bank.",
+     [
+      "worked"
+     ]
+    ],
+    [
+     "«I will help you.» → He said he ___ help me.",
+     [
+      "would"
+     ]
+    ],
+    [
+     "«I am very busy.» → He told me he ___ very busy.",
+     [
+      "was"
+     ]
+    ],
+    [
+     "«We found a dog.» → They said they ___ a dog.",
+     [
+      "had found"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "She told me she would be late.",
+     0,
+     "Correcta."
+    ],
+    [
+     "He said me he was ill.",
+     1,
+     "He told me he was ill."
+    ],
+    [
+     "They said they had finished.",
+     0,
+     "Correcta."
+    ],
+    [
+     "She told that she lived in Lugo.",
+     1,
+     "She said that she lived in Lugo."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: cuenta en 8 frases una conversación reciente (con un amigo, un médico, un compañero) en estilo indirecto: He said that…, She told me…, They asked me… Léelo en voz alta.",
+  "ejemplo": "Yesterday my neighbour told me she was moving to Valencia. She said she had found a job there and that she would leave in January. I told her I would miss her. She said I could visit her..."
+ },
+ "historia": {
+  "epoca": "Prehistoria",
+  "ficha": "des-altamira",
+  "titulo": "Altamira: The Cave Nobody Believed",
+  "lam": "img/laminas/des-altamira.webp",
+  "texto": [
+   "In the summer of 1879, an eight-year-old girl called María walked into a low room in the cave of Altamira.",
+   "She looked up at the ceiling and saw huge red and black bison painted on the rock.",
+   "Her father, Marcelino Sanz de Sautuola, thought that the paintings were as old as the stone tools he had seen in Paris.",
+   "In 1880 he published a short book with drawings of the ceiling, and the geologist Juan Vilanova supported him.",
+   "However, most experts, especially in France, said that the paintings could not be prehistoric.",
+   "The French expert Émile Cartailhac thought that Ice Age hunters could not paint so well.",
+   "In 1881 an engineer visited the cave and said that the paintings were modern.",
+   "Some people even suggested that a painter, a friend of the family, had made them.",
+   "Sautuola died in 1888, and nobody had accepted his discovery.",
+   "Then, in the 1890s, painted caves appeared in France, with Stone Age tools in the layers that covered the art.",
+   "In 1902 Cartailhac published an article with a surprising title: \"Mea culpa of a skeptic\".",
+   "But it was too late for Sautuola."
+  ],
+  "audio": "audio/en-altamira-medium.mp3",
+  "s": 89,
+  "t": [
+   0.0,
+   9.96,
+   17.62,
+   27.59,
+   36.41,
+   44.1,
+   51.28,
+   57.59,
+   63.35,
+   69.87,
+   78.31,
+   86.43
+  ],
+  "voz": "Despina",
+  "acento": "American",
+  "preguntas": [
+   [
+    "Where had Sautuola seen prehistoric stone tools?",
+    [
+     "In Madrid",
+     "In Lisbon",
+     "In Paris"
+    ],
+    2
+   ],
+   [
+    "Who supported Sautuola from the start?",
+    [
+     "The geologist Juan Vilanova",
+     "Émile Cartailhac",
+     "An engineer from France"
+    ],
+    0
+   ],
+   [
+    "When did Cartailhac publish his article?",
+    [
+     "In 1880",
+     "In 1902",
+     "In 1888"
+    ],
+    1
+   ]
+  ],
+  "es": [
+   [
+    "En el verano de 1879, una niña de ocho años llamada María entró en una sala baja de la cueva de Altamira."
+   ],
+   [
+    "Miró al techo y vio enormes bisontes rojos y negros pintados en la roca."
+   ],
+   [
+    "Su padre, Marcelino Sanz de Sautuola, pensó que las pinturas eran tan antiguas como las herramientas de piedra que había visto en París."
+   ],
+   [
+    "En 1880 publicó un librito con dibujos del techo, y el geólogo Juan Vilanova lo apoyó."
+   ],
+   [
+    "Sin embargo, la mayoría de los expertos, sobre todo en Francia, dijeron que las pinturas no podían ser prehistóricas."
+   ],
+   [
+    "El experto francés Émile Cartailhac pensaba que los cazadores de la Edad de Hielo no podían pintar tan bien."
+   ],
+   [
+    "En 1881 un ingeniero visitó la cueva y dijo que las pinturas eran modernas."
+   ],
+   [
+    "Algunos incluso insinuaron que las había hecho un pintor amigo de la familia."
+   ],
+   [
+    "Sautuola murió en 1888, y nadie había aceptado su descubrimiento."
+   ],
+   [
+    "Entonces, en la década de 1890, aparecieron cuevas pintadas en Francia, con herramientas de la Edad de Piedra en las capas que cubrían el arte."
+   ],
+   [
+    "En 1902 Cartailhac publicó un artículo con un título sorprendente: «Mea culpa de un escéptico»."
+   ],
+   [
+    "Pero ya era demasiado tarde para Sautuola."
+   ]
+  ]
+ }
+}

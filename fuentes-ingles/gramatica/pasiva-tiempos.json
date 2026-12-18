@@ -1,0 +1,259 @@
+{
+ "id": "pasiva-tiempos",
+ "nivel": "B2",
+ "titulo": "La pasiva en todos los tiempos",
+ "sub": "has been found · is being restored · will be opened · had been buried",
+ "intro": "La pasiva se forma siempre con <b>be</b> en el tiempo que toque + <b>participio</b>. Si dominas los tiempos de <i>be</i>, dominas la pasiva. Es imprescindible en noticias, ciencia y divulgación, donde importa lo que pasó más que quién lo hizo. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Todos los tiempos",
+   "html": "<div class=\"tabla\"><table><tr><th>Tiempo</th><th>Forma</th><th>Ejemplo</th></tr><tr><td>presente</td><td>is / are + part.</td><td><i>The site <b>is visited</b> by millions.</i></td></tr><tr><td>presente continuo</td><td>is / are being + part.</td><td><i>The figures <b>are being restored</b>.</i></td></tr><tr><td>pasado</td><td>was / were + part.</td><td><i>They <b>were discovered</b> in 1974.</i></td></tr><tr><td>pasado continuo</td><td>was / were being + part.</td><td><i>A well <b>was being dug</b>.</i></td></tr><tr><td>presente perfecto</td><td>has / have been + part.</td><td><i>Thousands <b>have been found</b>.</i></td></tr><tr><td>pasado perfecto</td><td>had been + part.</td><td><i>They <b>had been buried</b> for 2,000 years.</i></td></tr><tr><td>futuro</td><td>will be + part.</td><td><i>The tomb <b>will be opened</b> one day.</i></td></tr><tr><td>modal</td><td>can / must / should be + part.</td><td><i>It <b>must be protected</b>.</i></td></tr></table></div>"
+  },
+  {
+   "h": "Con by, o sin él",
+   "html": "<p>Se menciona quién hace la acción con <b>by</b> solo si es importante o nuevo:</p><ul class=\"ej\" data-voz><li><span class=\"en\">The statues were found <b class=\"v\">by</b> local farmers.</span></li><li><span class=\"en\">The museum was opened in 1979.</span></li></ul>"
+  },
+  {
+   "h": "Verbos con dos objetos",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">The farmers <b class=\"v\">were given</b> a reward.</span></li><li><span class=\"en\">A reward <b class=\"v\">was given</b> to the farmers.</span></li></ul><p>Lo más natural en inglés es empezar por la persona: <i>They were given…</i></p>"
+  },
+  {
+   "h": "Get en lugar de be",
+   "html": "<p>En la lengua hablada, <b>get</b> + participio para cambios o accidentes:</p><ul class=\"ej\" data-voz><li><span class=\"en\">My car <b class=\"v\">got stolen</b>.</span></li><li><span class=\"en\">He <b class=\"v\">got hurt</b> playing football.</span></li></ul>"
+  }
+ ],
+ "cuidado": [
+  [
+   "The tomb has been open.",
+   "The tomb has been opened.",
+   "Participio: <i>opened</i>."
+  ],
+  [
+   "The statues are restored now. (en este momento)",
+   "The statues are being restored now.",
+   "Continuo: <i>being</i>."
+  ],
+  [
+   "It will opened next year.",
+   "It will be opened next year.",
+   "Falta <i>be</i>."
+  ],
+  [
+   "They had buried for centuries.",
+   "They had been buried for centuries.",
+   "Pasiva: <i>been</i>."
+  ],
+  [
+   "A prize was given to him / He was gave a prize.",
+   "He was given a prize.",
+   "Participio: <i>given</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Elige la opción correcta.",
+   "tipo": "elige",
+   "it": [
+    [
+     "The bridge ___ at the moment, so it's closed.",
+     [
+      "is being repaired",
+      "is repaired",
+      "has repaired"
+     ],
+     0
+    ],
+    [
+     "Over 8,000 figures ___ so far.",
+     [
+      "have been found",
+      "were being found",
+      "have found"
+     ],
+     0
+    ],
+    [
+     "The results ___ next week.",
+     [
+      "will be announced",
+      "will announce",
+      "are announcing"
+     ],
+     0
+    ],
+    [
+     "When we arrived, the room ___.",
+     [
+      "was being cleaned",
+      "was cleaning",
+      "has been cleaned"
+     ],
+     0
+    ],
+    [
+     "The treasure ___ for centuries before it was found.",
+     [
+      "had been hidden",
+      "has been hidden",
+      "was hiding"
+     ],
+     0
+    ],
+    [
+     "This form must ___ in black ink.",
+     [
+      "be completed",
+      "completed",
+      "being completed"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe lo que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "They are building a new school. → A new school ___ built.",
+     [
+      "is being"
+     ]
+    ],
+    [
+     "Someone has stolen my bike. → My bike ___ stolen.",
+     [
+      "has been"
+     ]
+    ],
+    [
+     "They will finish the work in May. → The work ___ finished in May.",
+     [
+      "will be"
+     ]
+    ],
+    [
+     "They had sold all the tickets. → All the tickets ___ sold.",
+     [
+      "had been"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "The museum is being renovated.",
+     0,
+     "Correcta."
+    ],
+    [
+     "The letter has been wrote by hand.",
+     1,
+     "The letter has been written by hand."
+    ],
+    [
+     "We were told to wait outside.",
+     0,
+     "Correcta."
+    ],
+    [
+     "The project will finished soon.",
+     1,
+     "The project will be finished soon."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: escribe una noticia breve (8-10 frases) sobre un descubrimiento, una obra o un cambio en tu ciudad, usando la pasiva en al menos cinco tiempos distintos. Léelo en voz alta como un locutor.",
+  "ejemplo": "A Roman mosaic has been discovered in the centre of Mérida. It was found last week while a car park was being built. The mosaic is now being cleaned, and it will be shown to the public next year. Experts say it had been hidden under a house for centuries..."
+ },
+ "historia": {
+  "titulo": "An army that had been buried for 2,000 years",
+  "epoca": "Edad Antigua",
+  "ficha": "ant4-16",
+  "texto": [
+   "Near Lintong, about 35 kilometres from Xi'an, China, March 1974. It has not rained for months, and a group of farmers are digging a well. At a depth of a few metres, their tools hit something hard: pieces of baked clay, and then a head with a human face. They have no idea that they have just found one of the greatest archaeological sites in the world.",
+   "Archaeologists were called immediately. What had been found was a pit full of life-size soldiers made of terracotta, buried near the tomb of Qin Shi Huang, the first emperor of a unified China, who died in 210 BC. Each soldier had been made individually, with a different face, hairstyle and uniform.",
+   "Since then, three main pits have been opened, although none has been completely excavated, and it is estimated that they contain about 8,000 soldiers, along with horses, chariots and real bronze weapons. Most of the figures were found broken, so they have to be put together piece by piece. Even today, new figures are being restored in the workshops of the museum.",
+   "The figures were originally painted in bright colours, but the paint begins to peel off within minutes of being exposed to the air. For this reason, the emperor's own tomb mound has never been opened. Archaeologists believe it will only be excavated when the technology needed to protect what is inside has been developed."
+  ],
+  "preguntas": [
+   [
+    "Who found the first pieces?",
+    [
+     "Farmers digging a well",
+     "A team of archaeologists",
+     "Children playing"
+    ],
+    0
+   ],
+   [
+    "How many soldiers are the pits thought to contain?",
+    [
+     "About 8,000",
+     "About 800",
+     "About 80,000"
+    ],
+    0
+   ],
+   [
+    "Why hasn't the emperor's tomb been opened?",
+    [
+     "The technology to protect what is inside is not ready",
+     "It is forbidden by religion",
+     "Nobody knows where it is"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-pasiva-tiempos.mp3",
+  "s": 87,
+  "t": [
+   0.0,
+   4.49,
+   7.02,
+   15.83,
+   19.97,
+   25.91,
+   36.23,
+   41.14,
+   55.46,
+   59.48,
+   64.57,
+   76.27,
+   80.37
+  ],
+  "voz": "Despina",
+  "acento": "American",
+  "es": [
+   [
+    "Cerca de Lintong, a unos 35 kilómetros de Xi'an, China, marzo de 1974.",
+    "Hace meses que no llueve, y un grupo de campesinos está cavando un pozo.",
+    "A unos pocos metros de profundidad, sus herramientas chocan con algo duro: trozos de barro cocido, y luego una cabeza con cara humana.",
+    "No tienen ni idea de que acaban de encontrar uno de los mayores yacimientos arqueológicos del mundo."
+   ],
+   [
+    "Se llamó enseguida a los arqueólogos.",
+    "Lo que se había encontrado era un foso lleno de soldados de terracota de tamaño natural, enterrados cerca de la tumba de Qin Shi Huang, el primer emperador de una China unificada, que murió en el 210 a. C.",
+    "Cada soldado se había hecho por separado, con una cara, un peinado y un uniforme distintos."
+   ],
+   [
+    "Desde entonces se han abierto tres fosos principales, aunque ninguno se ha excavado por completo, y se calcula que contienen unos 8.000 soldados, además de caballos, carros y armas de bronce auténticas.",
+    "La mayoría de las figuras se encontraron rotas, así que hay que montarlas pieza a pieza.",
+    "Todavía hoy se están restaurando figuras nuevas en los talleres del museo."
+   ],
+   [
+    "Las figuras estaban pintadas originalmente con colores vivos, pero la pintura empieza a desprenderse a los pocos minutos de quedar expuesta al aire.",
+    "Por eso nunca se ha abierto el túmulo de la tumba del propio emperador.",
+    "Los arqueólogos creen que solo se excavará cuando se haya desarrollado la tecnología necesaria para proteger lo que hay dentro."
+   ]
+  ]
+ }
+}

@@ -1,0 +1,157 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><title>Must have, could have, should have</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<style>
+/* Layout: página de libro de gramática — explicación a la izquierda, ejercicios a la derecha (apilado en móvil) */
+:root{
+ --bg:#f6f3ec; --papel:#fffdf8; --tinta:#1f2a37; --suave:#5b6573; --linea:#e2dccd;
+ --acento:#1d6b72; --acento-s:#e3f0ef; --oro:#a5781b; --ok:#2f7d46; --ok-s:#e4f2e7; --mal:#b2412f; --mal-s:#f8e6e2;
+ --f-tit:"Fredoka",system-ui,sans-serif; --f-txt:"Nunito",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+ --bg:#141a21; --papel:#1b232c; --tinta:#e8e4da; --suave:#a3acb7; --linea:#2f3a46;
+ --acento:#5fb7bd; --acento-s:#1f3437; --oro:#d9ae55; --ok:#6cc487; --ok-s:#1d3324; --mal:#ee8a76; --mal-s:#3a221d; color-scheme:dark}}
+:root[data-theme="dark"]{
+ --bg:#141a21; --papel:#1b232c; --tinta:#e8e4da; --suave:#a3acb7; --linea:#2f3a46;
+ --acento:#5fb7bd; --acento-s:#1f3437; --oro:#d9ae55; --ok:#6cc487; --ok-s:#1d3324; --mal:#ee8a76; --mal-s:#3a221d; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--tinta);font:16px/1.6 var(--f-txt);padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.cab{max-width:1180px;margin:0 auto 18px}
+.cab .eti{font:600 12px var(--f-tit);letter-spacing:.14em;text-transform:uppercase;color:var(--acento)}
+.cab h1{font:600 clamp(26px,4vw,38px)/1.15 var(--f-tit);margin:4px 0 6px;text-wrap:balance}
+.cab p{margin:0;color:var(--suave);max-width:70ch}
+.libro{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:start}
+@media(max-width:900px){.libro{grid-template-columns:1fr}}
+.pag{background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:22px clamp(16px,3vw,30px);min-width:0}
+.pag>h2{font:600 15px var(--f-tit);letter-spacing:.12em;text-transform:uppercase;color:var(--oro);margin:0 0 6px}
+.ap{display:grid;grid-template-columns:34px 1fr;gap:4px 12px;padding:16px 0;border-top:1px solid var(--linea)}
+.ap:first-of-type{border-top:0}
+.ap .l{font:600 22px/1.1 var(--f-tit);color:var(--acento)}
+.ap>div{min-width:0}
+.ap h3{font:600 18px/1.3 var(--f-tit);margin:0 0 6px}
+.ap p{margin:0 0 8px}
+ul.ej{list-style:none;padding:0;margin:6px 0 10px;display:grid;gap:4px}
+ul.ej li{display:flex;gap:8px;align-items:baseline}
+ul.ej li .en{font-style:italic}
+ul.ej li .es{color:var(--suave);font-size:14px}
+.oir{flex:none;border:0;background:var(--acento-s);color:var(--acento);width:26px;height:26px;border-radius:50%;cursor:pointer;font-size:12px;line-height:26px;padding:0}
+.oir:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
+b.v{color:var(--acento)}
+.tabla{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;font-size:15px;width:100%;min-width:420px}
+th,td{border:1px solid var(--linea);padding:6px 9px;text-align:left;vertical-align:top}
+th{background:var(--acento-s);font-weight:700}
+.nota{background:var(--acento-s);border-radius:6px;padding:10px 12px;margin:8px 0;font-size:15px}
+.cuidado{margin-top:6px;border:1.5px solid var(--mal);border-radius:6px;padding:14px 16px}
+.cuidado h3{font:600 18px var(--f-tit);color:var(--mal);margin:0 0 8px}
+.cuidado ol{margin:0;padding-left:20px;display:grid;gap:8px}
+.cuidado s{color:var(--mal)}
+.cuidado .bien{color:var(--ok);font-weight:700}
+/* ejercicios */
+.ex{padding:16px 0;border-top:1px solid var(--linea)}
+.ex:first-of-type{border-top:0;padding-top:4px}
+.ex h3{font:600 18px/1.3 var(--f-tit);margin:0 0 4px}
+.ex .ins{color:var(--suave);font-size:15px;margin:0 0 10px}
+.it{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;padding:5px 0}
+.it .n{font:600 14px var(--f-tit);color:var(--suave);width:20px;flex:none}
+.it .fr{flex:1;min-width:0}
+.op{display:inline-flex;gap:6px;flex-wrap:wrap;margin:4px 0 0}
+.op button{font:inherit;font-size:15px;border:1px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:16px;padding:3px 12px;cursor:pointer}
+.op button.si{background:var(--ok-s);border-color:var(--ok);color:var(--ok)}
+.op button.no{background:var(--mal-s);border-color:var(--mal);color:var(--mal)}
+input.h{font:inherit;font-size:15px;border:0;border-bottom:1.5px solid var(--suave);background:transparent;color:var(--tinta);padding:0 4px;width:10em;max-width:100%}
+input.h.ancho{width:14em}
+input.h.si{border-color:var(--ok);color:var(--ok);font-weight:700}
+input.h.no{border-color:var(--mal);color:var(--mal)}
+.sol{display:block;font-size:14px;color:var(--ok);margin-top:2px}
+.pie-ex{display:flex;gap:10px;align-items:center;margin-top:10px;flex-wrap:wrap}
+.btn{font:600 14px var(--f-tit);border:0;border-radius:18px;padding:7px 16px;cursor:pointer;background:var(--acento);color:var(--papel)}
+.btn.sec{background:transparent;color:var(--acento);border:1.5px solid var(--acento)}
+.res{font:600 15px var(--f-tit);color:var(--suave)}
+.marca{font:600 13px var(--f-tit);margin-left:4px}
+.total{margin-top:14px;padding:12px 14px;border-radius:6px;background:var(--acento-s);font:600 16px var(--f-tit);font-variant-numeric:tabular-nums}
+.fin{max-width:1180px;margin:18px auto 0;color:var(--suave);font-size:14px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.hist{grid-column:1/-1}.hist .hp{max-width:70ch;font-size:17px}.hist img{max-height:340px;object-fit:cover}.hop{display:inline-flex;gap:6px;flex-wrap:wrap;margin:4px 0 0}.hop button{font:inherit;font-size:15px;border:1px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:16px;padding:3px 12px;cursor:pointer}.hop button.si{background:var(--ok-s);border-color:var(--ok);color:var(--ok)}.hop button.no{background:var(--mal-s);border-color:var(--mal);color:var(--mal)}</style></head><body><p style="max-width:1180px;margin:0 auto 10px"><a href="../curso/" style="color:var(--acento);font-weight:700;text-decoration:none">‹ Curso de inglés</a></p>
+
+<header class="cab">
+ <div class="eti">Inglés con historia · Gramática · Nivel B2 · Avanzado · Unidad 97</div>
+ <h1>Must have, could have, should have <span style="font-weight:500;color:var(--suave)">(must have been · can&#x27;t have known · should have told · might have lost)</span></h1>
+ <p>Para deducir o lamentar algo del <b>pasado</b>, los modales van con <b>have + participio</b>: <i>They <b>must have</b> painted it by firelight</i> (seguro que lo pintaron…). Con <i>should have</i> expresamos que algo debería haberse hecho y no se hizo. Pulsa ▶ para oír cada ejemplo.</p>
+</header>
+
+<main class="libro">
+<section class="pag hist" aria-label="Historia"><h2>Historia · Prehistoria</h2><img src="../../../img/laminas/des-altamira.webp" alt="" style="width:100%;border-radius:6px;margin:6px 0 10px"><h3 style="font:600 22px var(--f-tit);margin:0 0 8px">Altamira: The Cave Nobody Believed</h3><p class="hp"><span class="hf">When eight-year-old María looked up at a low ceiling in the cave of Altamira in 1879, she saw something that nobody had seen for thousands of years.</span> <button type="button" class="tres" title="Traducción de este párrafo">ES</button></p><p class="hes"><span class="hs">Cuando María, de ocho años, miró en 1879 al techo bajo de una sala de la cueva de Altamira, vio algo que nadie había visto en miles de años.</span></p><p class="hp"><span class="hf">A landslide had sealed the entrance about 13,000 years earlier, which is why the red and black bison still looked so fresh.</span> <button type="button" class="tres" title="Traducción de este párrafo">ES</button></p><p class="hes"><span class="hs">Un desprendimiento había sellado la entrada unos 13.000 años antes, y por eso los bisontes rojos y negros todavía parecían tan frescos.</span></p><p class="hp"><span class="hf">Her father, a lawyer and amateur scholar from Santander, was convinced that they must have been painted by the people who had carved the bone objects he had seen in Paris.</span> <button type="button" class="tres" title="Traducción de este párrafo">ES</button></p><p class="hes"><span class="hs">Su padre, un abogado y estudioso aficionado de Santander, estaba convencido de que debían de haberlos pintado las mismas personas que habían tallado los objetos de hueso que él había visto en París.</span></p><p class="hp"><span class="hf">Most specialists, however, insisted that Ice Age hunters couldn&#x27;t have painted with such skill, and that colors so bright must have been applied quite recently.</span> <button type="button" class="tres" title="Traducción de este párrafo">ES</button></p><p class="hes"><span class="hs">Sin embargo, la mayoría de los especialistas insistía en que los cazadores de la Edad de Hielo no podían haber pintado con tanta habilidad, y en que unos colores tan vivos debían de haberse aplicado hacía muy poco.</span></p><p class="hp"><span class="hf">In 1881 the engineer Édouard Harlé examined the cave and concluded that the paintings were modern; it was even hinted that a painter who was a friend of the family might have produced them.</span> <button type="button" class="tres" title="Traducción de este párrafo">ES</button></p><p class="hes"><span class="hs">En 1881 el ingeniero Édouard Harlé examinó la cueva y concluyó que las pinturas eran modernas; hasta se insinuó que podría haberlas hecho un pintor amigo de la familia.</span></p><p class="hp"><span class="hf">Prejudice played its part too: the influential Gabriel de Mortillet is said to have suspected a trap set by Spanish clergymen to ridicule the evolutionists.</span> <button type="button" class="tres" title="Traducción de este párrafo">ES</button></p><p class="hes"><span class="hs">Los prejuicios también influyeron: se dice que el influyente Gabriel de Mortillet sospechaba de una trampa de clérigos españoles para ridiculizar a los evolucionistas.</span></p><p class="hp"><span class="hf">Sautuola died in 1888 with his reputation in doubt, and his ally, the geologist Juan Vilanova, died in 1893.</span> <button type="button" class="tres" title="Traducción de este párrafo">ES</button></p><p class="hes"><span class="hs">Sautuola murió en 1888 con su reputación en entredicho, y su aliado, el geólogo Juan Vilanova, murió en 1893.</span></p><p class="hp"><span class="hf">The turning point came in the 1890s, when caves were discovered in France whose engravings were covered by layers of sediment and calcite containing Stone Age tools.</span> <button type="button" class="tres" title="Traducción de este párrafo">ES</button></p><p class="hes"><span class="hs">El cambio llegó en la década de 1890, cuando se descubrieron en Francia cuevas cuyos grabados estaban cubiertos por capas de sedimento y calcita con herramientas de la Edad de Piedra.</span></p><p class="hp"><span class="hf">Nobody could argue any longer that such art was a modern forgery: the paintings had turned out to be genuine.</span> <button type="button" class="tres" title="Traducción de este párrafo">ES</button></p><p class="hes"><span class="hs">Ya nadie podía sostener que aquel arte fuera una falsificación moderna: las pinturas habían resultado ser auténticas.</span></p><p class="hp"><span class="hf">In 1902 Émile Cartailhac, the leading skeptic, published an article whose title was itself a confession: &quot;Mea culpa of a skeptic&quot;.</span> <button type="button" class="tres" title="Traducción de este párrafo">ES</button></p><p class="hes"><span class="hs">En 1902 Émile Cartailhac, el principal escéptico, publicó un artículo cuyo título era ya una confesión: «Mea culpa de un escéptico».</span></p><p class="hp"><span class="hf">The apology came fourteen years after Sautuola&#x27;s death.</span> <button type="button" class="tres" title="Traducción de este párrafo">ES</button></p><p class="hes"><span class="hs">La disculpa llegó catorce años después de la muerte de Sautuola.</span></p><div class="pie-ex"><button type="button" class="btn sec" id="oirH">▶ Escuchar la historia</button><button type="button" class="btn sec" id="verES">Ver traducción</button><a class="btn sec" style="text-decoration:none" href="../../../#/d/des-altamira">Leer más en castellano ›</a></div><h3 style="font:600 17px var(--f-tit);margin:16px 0 4px">Comprueba que lo has entendido</h3><div id="hq"></div></section><style>.hes{display:none;max-width:70ch;font-size:15px;color:var(--suave);font-style:italic;margin:-6px 0 14px;border-left:3px solid var(--linea,#ddd);padding-left:10px}.hist.cones .hes,.hes.abierta{display:block}.tres{font:700 11px var(--f-tit,sans-serif);border:1.5px solid var(--linea,#ccc);background:#fff;color:var(--suave);border-radius:12px;padding:2px 7px;cursor:pointer;vertical-align:2px}.tres.on,.hist.cones .tres{background:var(--acento,#1f6f78);border-color:var(--acento,#1f6f78);color:#fff}</style><script>(function(){const h=document.querySelector(".hist"),b=document.getElementById("verES");b.onclick=()=>{const on=h.classList.toggle("cones");b.textContent=on?"Ocultar traducción":"Ver traducción";h.querySelectorAll(".hes").forEach(e=>e.classList.remove("abierta"));h.querySelectorAll(".tres").forEach(e=>e.classList.remove("on"))};h.querySelectorAll(".tres").forEach(t=>t.onclick=e=>{e.stopPropagation();const p=t.parentNode.nextElementSibling;t.classList.toggle("on",p.classList.toggle("abierta"))})})()</script><script>(function(){const Q=[["When had a landslide sealed the cave?", ["About 1,300 years earlier", "About 13,000 years earlier", "About 130,000 years earlier"], 1], ["Who examined the cave in 1881 and called the paintings modern?", ["Gabriel de Mortillet", "Juan Vilanova", "Édouard Harlé"], 2], ["What was Sautuola's profession?", ["Engineer", "Lawyer", "Priest"], 1]];const c=document.getElementById("hq");c.innerHTML=Q.map((q,i)=>`<div class="it"><span class="n">${i+1}</span><div class="fr">${q[0]}<br><span class="hop">${q[1].map((o,j)=>`<button type="button" data-hq="${i}" data-o="${j}">${o}</button>`).join("")}</span></div></div>`).join("");c.querySelectorAll("button").forEach(b=>b.onclick=()=>{b.parentNode.querySelectorAll("button").forEach(z=>z.className="");b.className=(+b.dataset.o===Q[+b.dataset.hq][2])?"si":"no"});const A=new Audio("../../../audio/en-altamira-hard.mp3"),B=document.getElementById("oirH"),T=[0.0, 12.68, 22.91, 34.85, 45.75, 58.63, 69.74, 80.06, 91.11, 98.83, 109.63],S=[...document.querySelectorAll(".hf")],SE=[...document.querySelectorAll(".hs")];A.preload="none";const pinta=()=>{let k=-1;T.forEach((x,i)=>{if(A.currentTime>=x)k=i});S.concat(SE).forEach((e,i)=>e.style.background=(i%S.length===k&&!A.paused)?"var(--marca,#f6e3a1)":"")};A.ontimeupdate=pinta;A.onpause=pinta;B.onclick=()=>{if(A.paused){A.play();B.textContent="⏸ Pausa"}else{A.pause();B.textContent="▶ Escuchar la historia"}};A.onended=()=>{B.textContent="▶ Escuchar la historia";pinta()}})()</script>
+<section class="pag" aria-label="Explicación">
+ <h2>Explicación</h2>
+
+ <div class="ap"><span class="l">A</span><div>
+  <h3>Deducción sobre el pasado</h3>
+  <div class="tabla"><table><tr><th>Seguridad</th><th>Forma</th><th>Ejemplo</th></tr><tr><td>seguro que sí</td><td>must have + part.</td><td><i>They must have used torches.</i></td></tr><tr><td>posible</td><td>might / may / could have + part.</td><td><i>It might have been a ritual.</i></td></tr><tr><td>seguro que no</td><td>can't / couldn't have + part.</td><td><i>They can't have reached the ceiling without help.</i></td></tr></table></div>
+ </div></div>
+
+ <div class="ap"><span class="l">B</span><div>
+  <h3>Should have: crítica o lamento</h3>
+  <ul class="ej" data-voz><li><span class="en">You <b class="v">should have told</b> me.</span></li><li><span class="en">I <b class="v">shouldn</b>'t <b class="v">have eaten</b> so much.</span></li></ul><p>Equivale a «deberías haber…» / «no debería haber…».</p>
+ </div></div>
+
+ <div class="ap"><span class="l">C</span><div>
+  <h3>Could have: posibilidad no realizada</h3>
+  <ul class="ej" data-voz><li><span class="en">You <b class="v">could have</b> <b class="v">called</b> me. I would have helped.</span></li><li><span class="en">He <b class="v">could have won</b>, but he fell.</span></li></ul>
+ </div></div>
+
+ <div class="ap"><span class="l">D</span><div>
+  <h3>Pronunciación</h3>
+  <p>Al hablar, <i>have</i> se reduce: <i>must've</i> («mástov»), <i>should've</i>, <i>could've</i>. Por eso algunos nativos escriben mal <s>should of</s>: es <i>should have</i>.</p>
+ </div></div>
+
+ <div class="cuidado">
+  <h3>¡Cuidado! Errores típicos de hispanohablantes</h3>
+  <ol>
+   <li><s>He must have went home.</s> → <span class="bien">He must have gone home.</span> Participio: <i>gone</i>.</li>
+   <li><s>You should told me.</s> → <span class="bien">You should have told me.</span> Falta <i>have</i>.</li>
+   <li><s>She mustn&#x27;t have seen us. (deducción)</s> → <span class="bien">She can&#x27;t have seen us.</span> Negativa: <i>can't have</i>.</li>
+   <li><s>I should of called.</s> → <span class="bien">I should have called.</span> <i>have</i>, no <i>of</i>.</li>
+   <li><s>They might have be lost.</s> → <span class="bien">They might have been lost.</span> <i>have been</i>.</li>
+  </ol>
+ </div>
+</section>
+
+<section class="pag" aria-label="Ejercicios" id="ejercicios">
+ <h2>Ejercicios</h2>
+ <div id="exs"></div>
+ <div class="total" id="total">Llevas 0 de 14 respuestas correctas.</div>
+</section>
+<section class="pag" aria-label="Escribe y habla"><h2>Día 3 · Escribe y habla</h2><p>Día 3: escribe 8 frases sobre un pequeño misterio de tu vida (algo que perdiste, alguien que no vino) con deducciones en pasado (must have, might have, can't have) y 3 frases sobre cosas que deberías haber hecho (should have). Léelo en voz alta.</p><p style="color:var(--suave)"><b>Para empezar:</b> <i>Last week my keys disappeared. I must have left them at the office, or I might have dropped them in the street. My son can&#x27;t have taken them because he was at school. I should have put them in my bag...</i></p><textarea rows="7" style="width:100%;box-sizing:border-box;font:inherit;padding:8px" placeholder="Write here…"></textarea></section>
+</main>
+<p class="fin">Los ejemplos suenan con la voz inglesa de tu navegador.</p>
+
+<script>
+const EX=[{"t": "1. Elige la forma", "i": "Elige la opción correcta.", "tipo": "elige", "it": [["The streets are wet. It ___ rained last night.", ["must have", "should have", "can't have"], 0], ["She ___ the letter. She was in Japan.", ["can't have written", "must have written", "should have written"], 0], ["You ___ me! I would have come with you.", ["should have told", "must have told", "can't have told"], 0], ["I'm not sure where it is. I ___ left it on the bus.", ["might have", "must", "should have"], 0], ["He looks exhausted. He ___ slept well.", ["can't have", "must have", "should"], 0], ["You ___ more careful. Now it's broken.", ["should have been", "must have been", "might be"], 0]]}, {"t": "2. Completa", "i": "Escribe lo que falta.", "tipo": "escribe", "it": [["The door was open. Someone ___ have left it open. (seguro)", ["must"]], ["I ___ have studied more for the exam. (lamento)", ["should"]], ["She ___ have known the answer. She's an expert. (seguro)", ["must"]], ["They ___ have arrived yet. It's too early. (imposible)", ["can't", "couldn't"]]]}, {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [["You should have seen her face!", 0, "Correcta."], ["He must have forget his keys.", 1, "He must have forgotten his keys."], ["They can't have finished already.", 0, "Correcta."], ["We should of left earlier.", 1, "We should have left earlier."]]}];
+const $=s=>document.querySelector(s),norm=s=>s.toLowerCase().replace(/[’`]/g,"'").replace(/[.?!,]/g,'').replace(/\s+/g,' ').trim();
+let bien={};const total=()=>{$('#total').textContent='Llevas '+Object.values(bien).filter(Boolean).length+' de 14 respuestas correctas.'};
+function hablar(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=.9;const v=speechSynthesis.getVoices().find(v=>/^en-GB/.test(v.lang))||speechSynthesis.getVoices().find(v=>/^en/.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
+document.querySelectorAll('[data-voz] li').forEach(li=>{const b=document.createElement('button');b.className='oir';b.textContent='▶';b.setAttribute('aria-label','Escuchar');const t=li.querySelector('.en').textContent;b.onclick=()=>hablar(t);li.prepend(b)});
+let h='';EX.forEach((e,ei)=>{h+=`<div class="ex"><h3>${e.t}</h3><p class="ins">${e.i}</p>`;
+ e.it.forEach((x,ii)=>{const id=ei+'-'+ii;h+=`<div class="it" id="it${id}"><span class="n">${ii+1}</span><div class="fr">`;
+  if(e.tipo==='elige'){h+=x[0].replace('___','<b>___</b>')+'<br><span class="op">'+x[1].map((o,oi)=>`<button type="button" data-id="${id}" data-o="${oi}">${o}</button>`).join('')+'</span>'}
+  else if(e.tipo==='escribe'){const largo=x[2]?' ancho':'';h+=x[0].replace(/___( [a-z']+){0,2} ___|___/,`<input class="h${largo}" id="in${id}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="respuesta">`).replace(/ \(([a-z]+)\)/,' <span class="es">($1)</span>')}
+  else{h+=`<i>${x[0]}</i><br><span class="op"><button type="button" data-id="${id}" data-o="0">Bien</button><button type="button" data-id="${id}" data-o="1">Mal</button></span>`}
+  h+=`<span class="sol" id="so${id}" hidden></span></div></div>`});
+ h+=e.tipo==='escribe'?`<div class="pie-ex"><button type="button" class="btn" data-comp="${ei}">Comprobar</button><button type="button" class="btn sec" data-ver="${ei}">Ver soluciones</button></div>`:'';h+='</div>'});
+$('#exs').innerHTML=h;
+document.querySelectorAll('.op button').forEach(b=>b.onclick=()=>{const [ei,ii]=b.dataset.id.split('-').map(Number),e=EX[ei],x=e.it[ii],ok=e.tipo==='elige'?x[2]:x[1],o=+b.dataset.o;
+ b.parentNode.querySelectorAll('button').forEach(z=>z.className='');const id=b.dataset.id;
+ if(o===ok){b.className='si';bien[id]=true}else{b.className='no';bien[id]=false}
+ if(e.tipo==='bienmal'){const s=$('#so'+id);s.hidden=false;s.textContent=(o===ok?'✓ ':'✗ ')+(x[1]?'Mal. Lo correcto: '+x[2]:'Bien: es correcta.')}
+ else if(o!==ok){const s=$('#so'+id);s.hidden=false;s.textContent='Es «'+x[1][ok]+'».'}else $('#so'+id).hidden=true;total()});
+function comp(ei,ver){EX[ei].it.forEach((x,ii)=>{const id=ei+'-'+ii,inp=$('#in'+id),v=norm(inp.value);
+ // en las frases con dos huecos el alumno escribe la parte central (p. ej. «have never read» o «did you visit»)
+ const ok=x[1].some(a=>{const n=norm(a);return v===n||v===n.replace(/^(have|has|did) you /,'$1 you ')});
+ if(ver){inp.value=x[1][0];inp.className=inp.className.replace(/ ?(si|no)/g,'')+' si';bien[id]=bien[id]||false;$('#so'+id).hidden=true;return}
+ if(!v){inp.className=inp.className.replace(/ ?(si|no)/g,'');return}
+ inp.className=inp.className.replace(/ ?(si|no)/g,'')+(ok?' si':' no');bien[id]=ok;const s=$('#so'+id);s.hidden=ok;if(!ok)s.textContent='Es «'+x[1][0]+'».'});total()}
+document.querySelectorAll('[data-comp]').forEach(b=>b.onclick=()=>comp(+b.dataset.comp,false));
+document.querySelectorAll('[data-ver]').forEach(b=>b.onclick=()=>comp(+b.dataset.ver,true));
+</script>
+<!--CURSO-INI--><nav id="cursoNav" style="max-width:1180px;margin:22px auto 0;display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between"></nav><script>(function(){const ID="modales-pasado";const hoy=(()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')})();const prev=(()=>{try{return !!JSON.parse(localStorage.getItem('hk_bib_prev')||'0')}catch(e){return false}})();const hecho=()=>{try{return JSON.parse(localStorage.getItem('hk_ing_curso')||'{}')}catch(e){return {}}};const abierta=u=>prev||(u.abre&&u.abre<=hoy);const marca=v=>{try{const H=hecho();if(H[ID]!=='h'){H[ID]=v;localStorage.setItem('hk_ing_curso',JSON.stringify(H));}}catch(e){}};marca('v');const T=document.getElementById('total');if(T){const mira=()=>{const m=T.textContent.match(/(\d+) de (\d+)/);if(m&&+m[2]&&+m[1]/+m[2]>=.7)marca('h')};new MutationObserver(mira).observe(T,{childList:true,characterData:true,subtree:true});}const bt=(u,txt,der)=>u?(abierta(u)?`<a href="../${u.id}/" style="flex:1;min-width:220px;text-decoration:none;border:1.5px solid var(--acento);color:var(--acento);border-radius:14px;padding:10px 14px;text-align:${der?'right':'left'};font-weight:700">${txt}<br><span style="font-weight:400;color:var(--tinta)">${u.t}</span></a>`:`<div style="flex:1;min-width:220px;border:1px dashed var(--linea);border-radius:14px;padding:10px 14px;text-align:${der?'right':'left'};color:var(--suave)">${txt} · 🔒 próximamente<br><span>${u.t}</span></div>`):'<span style="flex:1"></span>';fetch('../../../datos/ingles-plan.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{const U=d.unidades,i=U.findIndex(u=>u.id===ID);if(i<0)return;document.getElementById('cursoNav').innerHTML=bt(U[i-1],'‹ Anterior',0)+`<a href="../curso/#${U[i].niv}" style="align-self:center;color:var(--acento);font-weight:700;text-decoration:none">☰ Curso</a>`+bt(U[i+1],'Siguiente ›',1);}).catch(()=>{});})()</script><!--CURSO-FIN--><!--PAL-INI--><style>.pw{cursor:pointer;border-radius:3px}.pw:hover,.pw.sel{background:var(--acento-s,#e3eef0)}#palPop{position:fixed;z-index:50;max-width:320px;background:var(--papel,#fff);color:var(--tinta,#222);border:1px solid var(--linea,#ccc);border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.18);padding:10px 12px;font-size:15px;line-height:1.4}#palPop b{font-size:16px}#palPop button{font:inherit;border:1px solid var(--linea,#ccc);background:transparent;border-radius:14px;padding:2px 10px;margin-left:6px;cursor:pointer}#palPop .np{color:var(--suave,#666);font-style:italic}</style><script>(function(){let D=null;const R=/[^\W\d_](?:[\w'’-]*[^\W_])?/gu;fetch('../../../datos/ingles-dic.json').then(r=>r.json()).then(d=>{D=d}).catch(()=>{D={}});const busca=w=>{if(!D)return null;for(const c of [w,w.replace(/'s$/,''),w.replace(/ies$/,'y'),w.replace(/es$/,''),w.replace(/s$/,''),w.replace(/ed$/,''),w.replace(/d$/,''),w.replace(/ing$/,''),w.replace(/ing$/,'e'),w.replace(/([a-z])\1(ed|ing)$/,'$1')])if(D[c])return D[c];return null};const envuelve=el=>{const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),ns=[];while(tw.nextNode())ns.push(tw.currentNode);ns.forEach(n=>{const t=n.nodeValue;if(!R.test(t))return;R.lastIndex=0;const f=document.createDocumentFragment();let i=0,m;while((m=R.exec(t))){if(m.index>i)f.appendChild(document.createTextNode(t.slice(i,m.index)));const s=document.createElement('span');s.className='pw';s.textContent=m[0];f.appendChild(s);i=m.index+m[0].length}if(i<t.length)f.appendChild(document.createTextNode(t.slice(i)));n.parentNode.replaceChild(f,n)})};document.querySelectorAll('.hf,.en').forEach(envuelve);const quita=()=>{const p=document.getElementById('palPop');if(p)p.remove();document.querySelectorAll('.pw.sel').forEach(e=>e.classList.remove('sel'))};const di=t=>{if(typeof hablar==='function')hablar(t);else try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';speechSynthesis.speak(u)}catch(e){}};document.addEventListener('click',e=>{const el=e.target.closest&&e.target.closest('.pw');if(!el){if(!(e.target.closest&&e.target.closest('#palPop')))quita();return}e.stopPropagation();quita();el.classList.add('sel');const w=el.textContent,k=w.toLowerCase().replace('’',"'"),m=busca(k),prop=!m&&w[0]!==w[0].toLowerCase();const b=document.createElement('div');b.id='palPop';b.innerHTML='<b></b> <span class="sg"></span><button aria-label="Escuchar">🔊</button>';b.querySelector('b').textContent=w;const sg=b.querySelector('.sg');if(m)sg.textContent='— '+m;else{sg.className='np';sg.textContent=prop?'nombre propio':'sin traducción en el diccionario'}b.querySelector('button').onclick=ev=>{ev.stopPropagation();di(w)};document.body.appendChild(b);di(w);const r=el.getBoundingClientRect(),W=Math.min(320,innerWidth-24);b.style.maxWidth=W+'px';let x=Math.min(Math.max(12,r.left+r.width/2-b.offsetWidth/2),innerWidth-b.offsetWidth-12),y=r.bottom+8;if(y+b.offsetHeight>innerHeight-12)y=r.top-b.offsetHeight-8;b.style.left=x+'px';b.style.top=y+'px'},true);addEventListener('scroll',quita,{passive:true});})()</script><!--PAL-FIN--></body></html>

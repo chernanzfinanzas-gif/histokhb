@@ -1,0 +1,261 @@
+{
+ "id": "subjuntivo",
+ "nivel": "C1",
+ "titulo": "El subjuntivo formal",
+ "sub": "It is essential that he be… · They demanded that it be checked · I insist that she come",
+ "intro": "El inglés casi ha perdido el subjuntivo, pero lo conserva en el registro formal tras verbos y expresiones de exigencia o necesidad: <i>They demanded that the dates <b>be</b> checked.</i> Se forma con el verbo en su forma básica, igual para todas las personas: sin <i>-s</i>, sin <i>was / were</i>. Es frecuente en informes, normas, ciencia y prensa, sobre todo en inglés americano. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Verbo + that + forma básica",
+   "html": "<p>Tras <i>demand, insist, recommend, suggest, propose, request, require, ask</i>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">The critics demanded that the dates <b class=\"v\">be</b> checked.</span></li><li><span class=\"en\">The editor insisted that each sample <b class=\"v\">be</b> tested twice.</span></li><li><span class=\"en\">I suggest that he <b class=\"v\">see</b> a doctor.</span></li></ul><p>Fíjate: <i>he see</i>, no <i>he sees</i>; <i>it be</i>, no <i>it is</i>.</p>"
+  },
+  {
+   "h": "Adjetivo + that + forma básica",
+   "html": "<p>Tras <i>essential, vital, crucial, important, necessary, imperative</i>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">It is essential that every footprint <b class=\"v\">be</b> recorded.</span></li><li><span class=\"en\">It is vital that the site <b class=\"v\">not be</b> disturbed.</span></li></ul><p>La negativa es <b>not</b> + forma básica, sin <i>do</i>.</p>"
+  },
+  {
+   "h": "Alternativa británica con should",
+   "html": "<p>En inglés británico es frecuente usar <b>should</b>:</p><ul class=\"ej\" data-voz><li><span class=\"en\">They insisted that the site <b class=\"v\">should be</b> protected.</span></li></ul><p>En la conversación diaria, muchos hablantes usan el indicativo normal; el subjuntivo marca el estilo formal.</p>"
+  },
+  {
+   "h": "Expresiones fijas",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">If I were</b> you, I'd wait.</span></li><li><span class=\"en\"><b class=\"v\">Be that as it may</b>, the evidence is strong.</span></li><li><span class=\"en\"><b class=\"v\">So be it</b>.</span></li><li><span class=\"en\"><b class=\"v\">God save</b> the King.</span></li></ul><p>Restos de un subjuntivo antiguo que se usan todavía.</p>"
+  }
+ ],
+ "cuidado": [
+  [
+   "They demanded that the samples are checked.",
+   "They demanded that the samples be checked.",
+   "Subjuntivo: <i>be</i>."
+  ],
+  [
+   "I suggest that he goes to a doctor. (formal)",
+   "I suggest that he go to a doctor.",
+   "Sin -s."
+  ],
+  [
+   "It is essential that he doesn't move it.",
+   "It is essential that he not move it.",
+   "Negativa: <i>not</i> + base."
+  ],
+  [
+   "The committee requested that she was present.",
+   "The committee requested that she be present.",
+   "<i>be</i>, no <i>was</i>."
+  ],
+  [
+   "It's vital that everyone to attend.",
+   "It's vital that everyone attend.",
+   "Sin <i>to</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Registro formal.",
+   "tipo": "elige",
+   "it": [
+    [
+     "The doctor recommended that he ___ more exercise.",
+     [
+      "take",
+      "takes",
+      "took"
+     ],
+     0
+    ],
+    [
+     "It is crucial that the data ___ verified.",
+     [
+      "be",
+      "is",
+      "are being"
+     ],
+     0
+    ],
+    [
+     "They insisted that she ___ the contract immediately.",
+     [
+      "sign",
+      "signs",
+      "signed"
+     ],
+     0
+    ],
+    [
+     "It is important that the door ___ left open.",
+     [
+      "not be",
+      "isn't",
+      "doesn't be"
+     ],
+     0
+    ],
+    [
+     "The rules require that every visitor ___ a helmet.",
+     [
+      "wear",
+      "wears",
+      "to wear"
+     ],
+     0
+    ],
+    [
+     "If I ___ you, I would accept.",
+     [
+      "were",
+      "am",
+      "be"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe el verbo en subjuntivo.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "We propose that the meeting ___ (be) postponed.",
+     [
+      "be"
+     ]
+    ],
+    [
+     "It is essential that she ___ (arrive) on time.",
+     [
+      "arrive"
+     ]
+    ],
+    [
+     "The judge ordered that he ___ (pay) a fine.",
+     [
+      "pay"
+     ]
+    ],
+    [
+     "I request that my name ___ (not / be) published.",
+     [
+      "not be"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "It is vital that every child be vaccinated.",
+     0,
+     "Correcta."
+    ],
+    [
+     "They demanded that he resigns. (formal)",
+     1,
+     "They demanded that he resign."
+    ],
+    [
+     "She suggested that we should leave early.",
+     0,
+     "Correcta: forma británica."
+    ],
+    [
+     "It is necessary that the report is finished today. (formal)",
+     1,
+     "It is necessary that the report be finished today."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: redacta un breve reglamento formal de 8 normas para un club, un museo o una comunidad de vecinos, usando el subjuntivo: It is essential that…, We require that…, It is recommended that… not… Léelo en voz alta.",
+  "ejemplo": "It is essential that every member be informed of the meeting. We require that bicycles not be left in the entrance. It is recommended that the main door be locked after 10 p.m. The committee insists that..."
+ },
+ "historia": {
+  "titulo": "The critics demanded that the dates be checked",
+  "epoca": "Prehistoria",
+  "ficha": "paleolitico-12",
+  "texto": [
+   "White Sands, New Mexico, about 22,000 years ago. On the muddy shore of a shallow lake, a group of people walk barefoot. Some are teenagers and children; mammoths and giant ground sloths have crossed the same ground. Over time, the prints are covered by layers of sediment and preserved.",
+   "In 2021, a team of scientists published a surprising result in the journal Science. By dating the seeds of an aquatic plant found in the layers above and below the footprints, they concluded that humans had been in North America between about 23,000 and 21,000 years ago, thousands of years earlier than many experts accepted.",
+   "The reaction was immediate. Several specialists argued that aquatic plants can absorb old carbon from the water, which would make them seem older than they really are. They demanded that the dates be checked with other methods, and insisted that no firm conclusion be drawn until independent evidence was available. It was essential, they said, that such an extraordinary claim be supported by extraordinary proof.",
+   "The team accepted the challenge. In 2023 they published new dates obtained from tree pollen and from grains of quartz in the same layers, using two completely different techniques. Both confirmed the original age. Not every researcher is convinced, but the footprints of White Sands have become one of the strongest pieces of evidence for a very early arrival of humans in America."
+  ],
+  "preguntas": [
+   [
+    "What did the 2021 team date first?",
+    [
+     "The seeds of an aquatic plant",
+     "The bones of a mammoth",
+     "Pieces of pottery"
+    ],
+    0
+   ],
+   [
+    "Why were some specialists sceptical?",
+    [
+     "Aquatic plants can absorb old carbon",
+     "The footprints were too small",
+     "The site had been destroyed"
+    ],
+    0
+   ],
+   [
+    "How did the team answer in 2023?",
+    [
+     "With dates from pollen and quartz",
+     "By finding a skeleton",
+     "By changing the age of the prints"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-subjuntivo.mp3",
+  "s": 105,
+  "t": [
+   0.0,
+   6.96,
+   13.46,
+   21.35,
+   27.38,
+   35.01,
+   51.14,
+   54.4,
+   63.25,
+   72.51,
+   79.26,
+   82.77,
+   92.47,
+   96.3
+  ],
+  "voz": "Algieba",
+  "acento": "British",
+  "es": [
+   [
+    "White Sands, Nuevo México, hace unos 22.000 años.",
+    "En la orilla fangosa de un lago poco profundo, un grupo de personas camina descalza.",
+    "Algunos son adolescentes y niños; los mamuts y los perezosos gigantes han cruzado el mismo terreno.",
+    "Con el tiempo, las huellas quedan cubiertas por capas de sedimento y se conservan."
+   ],
+   [
+    "En 2021, un equipo de científicos publicó un resultado sorprendente en la revista Science.",
+    "Al datar las semillas de una planta acuática encontradas en las capas de encima y de debajo de las huellas, concluyeron que había humanos en Norteamérica hace entre unos 23.000 y 21.000 años, miles de años antes de lo que aceptaban muchos expertos."
+   ],
+   [
+    "La reacción fue inmediata.",
+    "Varios especialistas sostuvieron que las plantas acuáticas pueden absorber carbono antiguo del agua, lo que las haría parecer más viejas de lo que son.",
+    "Exigieron que las fechas se comprobaran con otros métodos, e insistieron en que no se sacara ninguna conclusión firme hasta que hubiera pruebas independientes.",
+    "Era imprescindible, decían, que una afirmación tan extraordinaria estuviera respaldada por pruebas extraordinarias."
+   ],
+   [
+    "El equipo aceptó el reto.",
+    "En 2023 publicaron nuevas fechas obtenidas del polen de árboles y de granos de cuarzo de las mismas capas, con dos técnicas completamente distintas.",
+    "Ambas confirmaron la edad original.",
+    "No todos los investigadores están convencidos, pero las huellas de White Sands se han convertido en una de las pruebas más sólidas de una llegada muy temprana de los humanos a América."
+   ]
+  ]
+ }
+}

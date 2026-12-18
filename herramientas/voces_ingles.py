@@ -118,6 +118,22 @@ def frases_parrafo(p):
     """Frases de un párrafo de las historias de las unidades (la página las resalta con estos mismos cortes)."""
     return [f for f in re.split(r'(?<=[.!?])\s+(?=[A-Z"“])', p.strip()) if f]
 
+# ---- gasto de la clave de pago: el mismo contador y el mismo tope que los audiolibros ----
+# Contador común (lo usa también libro_audio.py): segundos de audio grabados con la clave de pago por mes.
+GASTO = os.environ.get('GASTO_PAGO') or ('/home/claude/histokhb/herramientas/gasto_pago.json' if os.path.isdir('/home/claude/histokhb/herramientas') else os.path.join(REPO, 'herramientas', 'gasto_pago.json'))
+TOPE = float(os.environ.get('TOPE_PAGO_SEG', '0'))  # 17-dic: Carlos no quiere gastar el saldo de pago; solo con su permiso expreso
+PAGO = 'pago' in os.path.basename(os.environ.get('GEMINI_API_KEY_FILE', ''))
+import datetime
+def gasto(add=0):
+    mes = datetime.date.today().strftime('%Y-%m')
+    g = json.load(open(GASTO)) if os.path.exists(GASTO) else {}
+    if add:
+        g[mes] = round(g.get(mes, 0) + add, 1); json.dump(g, open(GASTO, 'w'), indent=1)
+    return g.get(mes, 0)
+def tope():
+    if PAGO and gasto() >= TOPE:
+        print(f'TOPE de pago alcanzado ({gasto():.0f} s este mes, tope {TOPE:.0f} s): paro.', flush=True); sys.exit(0)
+
 def unidades(ids, clave):
     """Historias de las unidades de gramática (fuentes-ingles/gramatica/<id>.json): audio/en-u-<id>.mp3.
     Misma grabación que los temas; el nivel de lectura sale del nivel de la unidad y la voz alterna con su número."""
@@ -125,6 +141,7 @@ def unidades(ids, clave):
     NUM = {u['id']: u['n'] for u in json.load(open(os.path.join(REPO, 'datos', 'ingles-plan.json'), encoding='utf-8'))['unidades']}
     hechos = 0
     for uid in ids:
+        tope()
         f = os.path.join(REPO, 'fuentes-ingles', 'gramatica', uid + '.json'); U = json.load(open(f, encoding='utf-8')); H = U['historia']
         voz, acento = H.get('voz') or VOCES_EN[NUM.get(uid, 0) % len(VOCES_EN)][0], H.get('acento') or VOCES_EN[NUM.get(uid, 0) % len(VOCES_EN)][1]
         fr = [x for p in H['texto'] for x in frases_parrafo(p)]
@@ -132,6 +149,7 @@ def unidades(ids, clave):
         if r:
             os.replace(os.path.join(REPO, r['audio']), os.path.join(REPO, f'audio/en-u-{uid}.mp3')); r['audio'] = f'audio/en-u-{uid}.mp3'
             H.update(r, voz=voz, acento=acento); json.dump(U, open(f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+            if PAGO: gasto(r['s'])
             hechos += 1; print('OK', uid, r['s'], 's', voz, acento, flush=True)
         else: print('FALTA', uid, flush=True)
     print('FIN', hechos)
@@ -148,8 +166,11 @@ if __name__ == '__main__':
         if not T.get('voz'): T['voz'], T['acento'] = VOCES_EN[i % len(VOCES_EN)]
         voz, acento = T['voz'], T.get('acento', 'British')
         for k in niv:
+            tope()
             r = graba(tema, k, T['niveles'][k], voz, acento, clave)
-            if r: T['niveles'][k].update(r); hechos += 1; print('OK', tema, k, r['s'], 's')
+            if r:
+                if PAGO: gasto(r['s'])
+                T['niveles'][k].update(r); hechos += 1; print('OK', tema, k, r['s'], 's')
             else: print('FALTA', tema, k)
             json.dump(I, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('FIN', hechos)

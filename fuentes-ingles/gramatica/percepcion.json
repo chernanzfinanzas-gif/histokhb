@@ -1,0 +1,259 @@
+{
+ "id": "percepcion",
+ "nivel": "B2",
+ "titulo": "Verbos de percepción + -ing o infinitivo",
+ "sub": "I saw him cross the street · I saw him crossing the street",
+ "intro": "Con <b>see, watch, hear, notice, feel</b> y <b>smell</b> podemos poner detrás una persona y un verbo. Hay dos formas, y no significan lo mismo: el infinitivo sin <i>to</i> cuenta la acción <b>entera</b>; el <i>-ing</i>, solo un <b>momento</b> de una acción que estaba en marcha. Pulsa ▶ para oír cada ejemplo.",
+ "apartados": [
+  {
+   "h": "Acción completa: verbo sin to",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">saw him cross</b> the street. (de un lado a otro)</span></li><li><span class=\"en\">We <b class=\"v\">heard the door close</b>.</span></li><li><span class=\"en\">She <b class=\"v\">watched the plane land</b>.</span></li></ul>"
+  },
+  {
+   "h": "Acción en marcha: -ing",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">I <b class=\"v\">saw him crossing</b> the street. (en medio)</span></li><li><span class=\"en\">I <b class=\"v\">heard people talking</b> next door.</span></li><li><span class=\"en\">I can <b class=\"v\">smell something burning</b>!</span></li></ul>"
+  },
+  {
+   "h": "Compara",
+   "html": "<div class=\"tabla\"><table><tr><th>Infinitivo</th><th>-ing</th></tr><tr><td>I watched them build the wall. (de principio a fin)</td><td>I watched them building the wall. (un rato)</td></tr><tr><td>I heard her sing a song. (entera)</td><td>I heard her singing as I passed. (un trozo)</td></tr></table></div><div class=\"nota\">Con acciones cortas (<i>close, fall, shout</i>) se suele usar el infinitivo; con acciones largas o repetidas, el <i>-ing</i>.</div>"
+  },
+  {
+   "h": "En pasiva vuelve el to",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\">Someone saw him leave. → He <b class=\"v\">was seen to leave</b>.</span></li><li><span class=\"en\">They heard her shout. → She <b class=\"v\">was heard to shout</b>.</span></li></ul><p>Pero con <i>-ing</i> no cambia: <i>He was seen <b>leaving</b>.</i></p>"
+  }
+ ],
+ "cuidado": [
+  [
+   "I saw him to leave.",
+   "I saw him leave.",
+   "En activa, sin <i>to</i>."
+  ],
+  [
+   "I heard her to sing.",
+   "I heard her sing / singing.",
+   "Lo mismo."
+  ],
+  [
+   "I can smell something burn.",
+   "I can smell something burning.",
+   "Algo que está pasando."
+  ],
+  [
+   "He was seen leave the bank.",
+   "He was seen to leave / leaving the bank.",
+   "En pasiva, <i>to</i>."
+  ],
+  [
+   "I noticed she take the money.",
+   "I noticed her take the money.",
+   "Objeto: <i>her</i>."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma",
+   "i": "Elige la opción correcta.",
+   "tipo": "elige",
+   "it": [
+    [
+     "I heard someone ___ my name. (una vez)",
+     [
+      "shout",
+      "to shout",
+      "shouted"
+     ],
+     0
+    ],
+    [
+     "When I walked past, I saw the kids ___ football.",
+     [
+      "playing",
+      "to play",
+      "played"
+     ],
+     0
+    ],
+    [
+     "We watched the sun ___ behind the hills. (entero)",
+     [
+      "set",
+      "to set",
+      "sets"
+     ],
+     0
+    ],
+    [
+     "I can feel something ___ up my leg!",
+     [
+      "crawling",
+      "to crawl",
+      "crawled"
+     ],
+     0
+    ],
+    [
+     "She was seen ___ the building at midnight.",
+     [
+      "to enter",
+      "enter",
+      "entered"
+     ],
+     0
+    ],
+    [
+     "Did you notice anyone ___ the room?",
+     [
+      "leave",
+      "to leave",
+      "left"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe lo que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "I saw her ___ on the bus and drive away. (get)",
+     [
+      "get"
+     ]
+    ],
+    [
+     "Can you smell gas ___? (escape)",
+     [
+      "escaping"
+     ]
+    ],
+    [
+     "We heard the bomb ___. (explode, una vez)",
+     [
+      "explode"
+     ]
+    ],
+    [
+     "He was heard ___ say goodbye.",
+     [
+      "to"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "I watched him paint the whole fence.",
+     0,
+     "Correcta."
+    ],
+    [
+     "I saw them to arrive.",
+     1,
+     "I saw them arrive."
+    ],
+    [
+     "I heard the birds singing this morning.",
+     0,
+     "Correcta."
+    ],
+    [
+     "She was seen take the money.",
+     1,
+     "She was seen to take the money."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: escribe 8 frases sobre lo que viste, oíste u oliste ayer o en un viaje: personas haciendo cosas, sonidos, olores. Usa see, watch, hear, notice, smell con verbo sin to (acción completa) y con -ing (acción en marcha). Léelo en voz alta.",
+  "ejemplo": "Yesterday morning I heard the neighbours arguing. On the way to work I saw an old man feeding the pigeons. I watched a bus driver stop in the middle of the road. In the evening I could smell someone cooking fish..."
+ },
+ "historia": {
+  "titulo": "The day Cairo saw the king of Mali",
+  "epoca": "Edad Media",
+  "ficha": "med4-2",
+  "texto": [
+   "In the summer of 1324, the people of Cairo watched an enormous caravan arrive from the south. At its head rode Mansa Musa, the king of Mali, who was travelling to Mecca on pilgrimage. Witnesses said they saw thousands of people and camels passing, and many of the camels were carrying gold.",
+   "About twelve years later, a scholar called al-Umari came to live in Cairo and wrote about the visit. He had often heard officials describe it, and one of them, the governor of the district where the king had camped, had met Musa many times. Through these witnesses we can almost see the scene.",
+   "When Musa was invited to meet the Sultan of Egypt, the officials told him that he had to kneel and kiss the ground. At first he refused. In the end, the witnesses saw him kneel, but they heard him say that he was bowing only to God, who had created him. The Sultan received him with honour.",
+   "Musa gave away so much gold in Cairo that people noticed its value falling, and, according to al-Umari, it still had not recovered twelve years later. But the king spent so much that, on his way home, he had to borrow money from Cairo merchants. For centuries, the story of the golden king made Europeans and Arabs imagine Mali as a land of endless gold."
+  ],
+  "preguntas": [
+   [
+    "Where was Mansa Musa travelling?",
+    [
+     "To Mecca",
+     "To Rome",
+     "To Baghdad"
+    ],
+    0
+   ],
+   [
+    "What did Musa say when he knelt before the Sultan?",
+    [
+     "That he was bowing only to God",
+     "That he wanted Egypt",
+     "That he was tired"
+    ],
+    0
+   ],
+   [
+    "What happened to the value of gold in Cairo?",
+    [
+     "It fell",
+     "It doubled",
+     "It stayed the same"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-percepcion.mp3",
+  "s": 88,
+  "t": [
+   0.0,
+   8.62,
+   16.08,
+   24.02,
+   31.65,
+   40.5,
+   44.61,
+   51.71,
+   53.68,
+   61.19,
+   63.75,
+   73.88,
+   80.21
+  ],
+  "voz": "Algieba",
+  "acento": "British",
+  "es": [
+   [
+    "En el verano de 1324, la gente de El Cairo vio llegar del sur una caravana enorme.",
+    "A la cabeza cabalgaba Mansa Musa, el rey de Malí, que viajaba a La Meca en peregrinación.",
+    "Los testigos contaron que vieron pasar a miles de personas y camellos, y muchos de los camellos iban cargados de oro."
+   ],
+   [
+    "Unos doce años después, un erudito llamado al-Umari fue a vivir a El Cairo y escribió sobre la visita.",
+    "Había oído a menudo a los funcionarios describirla, y uno de ellos, el gobernador del barrio donde había acampado el rey, había tratado muchas veces con Musa.",
+    "Gracias a estos testigos casi podemos ver la escena."
+   ],
+   [
+    "Cuando invitaron a Musa a reunirse con el sultán de Egipto, los funcionarios le dijeron que tenía que arrodillarse y besar el suelo.",
+    "Al principio se negó.",
+    "Al final, los testigos lo vieron arrodillarse, pero le oyeron decir que solo se inclinaba ante Dios, que lo había creado.",
+    "El sultán lo recibió con honores."
+   ],
+   [
+    "Musa regaló tanto oro en El Cairo que la gente notó cómo bajaba su valor, y, según al-Umari, doce años después todavía no se había recuperado.",
+    "Pero el rey gastó tanto que, de vuelta a casa, tuvo que pedir dinero prestado a comerciantes de El Cairo.",
+    "Durante siglos, la historia del rey del oro hizo que europeos y árabes imaginaran Malí como una tierra de oro sin fin."
+   ]
+  ]
+ }
+}

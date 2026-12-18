@@ -1,0 +1,216 @@
+{
+ "id": "repaso-c1-2",
+ "nivel": "C1",
+ "titulo": "Repaso: énfasis y estilo",
+ "sub": "cleft sentences, inversión, elipsis, subjuntivo, was to",
+ "intro": "Fin del bloque y del nivel C1. Esta unidad no trae teoría nueva: reúne lo esencial de las cinco anteriores y te pone a prueba con ejercicios mezclados. Son las herramientas que separan un inglés correcto de un inglés con estilo.",
+ "apartados": [
+  {
+   "h": "Lo esencial de un vistazo",
+   "html": "<div class=\"tabla\"><table><tr><th>Recurso</th><th>Forma</th><th>Ejemplo</th></tr><tr><td>Cleft</td><td>It was… who / that; What… was</td><td><i>It was Kimeu who found it.</i></td></tr><tr><td>Inversión</td><td>Never / Not only / Only then + auxiliar + sujeto</td><td><i>Never had anyone found…</i></td></tr><tr><td>Elipsis</td><td>so, not, one(s), auxiliares, to</td><td><i>I hope so. So do I.</i></td></tr><tr><td>Subjuntivo</td><td>demand / essential + that + base</td><td><i>…that it be checked.</i></td></tr><tr><td>Was to</td><td>destino o plan en el pasado</td><td><i>He was never to return.</i></td></tr></table></div>"
+  },
+  {
+   "h": "Las cinco trampas del bloque",
+   "html": "<ul><li><i>What… is</i> en singular: <i>What we need is…</i></li><li>Inversión con auxiliar: <i>Only then did they…</i></li><li><i>I think so / I hope not</i>, nunca <s>I think it</s>.</li><li>Subjuntivo sin -s ni <i>is</i>: <i>that he be, that she sign</i>.</li><li><i>was to</i> + forma básica: <i>was to become</i>.</li></ul>"
+  }
+ ],
+ "cuidado": [
+  [
+   "What surprised me were the price.",
+   "What surprised me was the price.",
+   "Singular."
+  ],
+  [
+   "Not until later they understood.",
+   "Not until later did they understand.",
+   "Inversión."
+  ],
+  [
+   "— Is it true? — I think it.",
+   "— Is it true? — I think so.",
+   "<i>so</i>."
+  ],
+  [
+   "They insisted that he pays.",
+   "They insisted that he pay.",
+   "Subjuntivo."
+  ],
+  [
+   "She was to became famous.",
+   "She was to become famous.",
+   "Forma básica."
+  ]
+ ],
+ "ejercicios": [
+  {
+   "t": "1. Elige la forma correcta",
+   "i": "Mezclamos todo el bloque.",
+   "tipo": "elige",
+   "it": [
+    [
+     "It was my father ___ taught me to swim.",
+     [
+      "who",
+      "which",
+      "what"
+     ],
+     0
+    ],
+    [
+     "___ I need is a long holiday.",
+     [
+      "What",
+      "That",
+      "It"
+     ],
+     0
+    ],
+    [
+     "Never ___ such a strange thing.",
+     [
+      "have I seen",
+      "I have seen",
+      "I saw"
+     ],
+     0
+    ],
+    [
+     "Only later ___ the truth.",
+     [
+      "did she discover",
+      "she discovered",
+      "discovered she"
+     ],
+     0
+    ],
+    [
+     "— Will it be expensive? — I'm afraid ___.",
+     [
+      "so",
+      "it",
+      "yes"
+     ],
+     0
+    ],
+    [
+     "— I don't eat meat. — Neither ___ I.",
+     [
+      "do",
+      "am",
+      "eat"
+     ],
+     0
+    ],
+    [
+     "It is essential that he ___ informed.",
+     [
+      "be",
+      "is",
+      "was"
+     ],
+     0
+    ],
+    [
+     "The committee recommended that she ___ the job.",
+     [
+      "accept",
+      "accepts",
+      "accepted"
+     ],
+     0
+    ],
+    [
+     "He left Spain in 1795. He ___ never ___ return.",
+     [
+      "was … to",
+      "would … to",
+      "had … to"
+     ],
+     0
+    ],
+    [
+     "The building ___ in 2010, but the project was cancelled.",
+     [
+      "was to have been finished",
+      "was to finish",
+      "was finished to"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa",
+   "i": "Escribe la palabra que falta.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "It was in 1984 ___ they found the skeleton.",
+     [
+      "that"
+     ]
+    ],
+    [
+     "Not only ___ he late, but he also lost the keys.",
+     [
+      "was"
+     ]
+    ],
+    [
+     "These shoes are more comfortable than the old ___.",
+     [
+      "ones"
+     ]
+    ],
+    [
+     "We demand that the law ___ changed.",
+     [
+      "be"
+     ]
+    ],
+    [
+     "The young soldier ___ to become a general.",
+     [
+      "was"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "All I want is a quiet evening.",
+     0,
+     "Correcta."
+    ],
+    [
+     "Rarely we have seen such talent.",
+     1,
+     "Rarely have we seen such talent."
+    ],
+    [
+     "— Are they coming? — I hope not.",
+     0,
+     "Correcta."
+    ],
+    [
+     "It is vital that she attends the meeting. (formal)",
+     1,
+     "It is vital that she attend the meeting."
+    ],
+    [
+     "That voyage was to be his last.",
+     0,
+     "Correcta."
+    ]
+   ]
+  }
+ ],
+ "escritura": {
+  "tarea": "Día 3: escribe un texto divulgativo de 12-15 frases sobre un descubrimiento histórico o arqueológico que te interese, usando al menos una vez cada recurso del bloque: cleft, inversión, elipsis, subjuntivo y was to. Léelo en voz alta como si fuera una conferencia.",
+  "ejemplo": "It was a shepherd who first noticed the cave. Never before had anyone seen paintings so old. What surprised the experts most was the colour. Some believed they were genuine; others did not. The authorities demanded that the cave be closed. It was to remain closed for decades..."
+ }
+}

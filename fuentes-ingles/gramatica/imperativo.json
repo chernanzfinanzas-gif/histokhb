@@ -5,40 +5,170 @@
  "sub": "Open the door · Don't run · Let's go",
  "intro": "El imperativo sirve para dar órdenes, instrucciones, consejos o avisos. En inglés es facilísimo: el verbo solo, sin sujeto. Es igual para <i>tú</i>, <i>usted</i> y <i>vosotros</i>. Pulsa ▶ para oír cada ejemplo.",
  "apartados": [
-  {"h": "Afirmativo: el verbo solo",
-   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Open</b> the window.</span> <span class=\"es\">Abre / abra / abrid la ventana.</span></li><li><span class=\"en\"><b class=\"v\">Turn</b> left at the bank.</span></li><li><span class=\"en\"><b class=\"v\">Be</b> careful!</span></li></ul>"},
-  {"h": "Negativo: don't + verbo",
-   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Don't</b> touch that!</span></li><li><span class=\"en\"><b class=\"v\">Don't</b> be late.</span></li><li><span class=\"en\"><b class=\"v\">Never</b> open the door to strangers.</span></li></ul><div class=\"nota\">También con <i>be</i>: <i>Don't be sad</i>, no <s>Be not sad</s>.</div>"},
-  {"h": "Más amable: please",
-   "html": "<p>Una orden seca puede sonar brusca. Con <b>please</b> suena mejor; y para pedir algo es aún más amable <i>Can you…? / Could you…?</i>:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Please</b> sit down.</span></li><li><span class=\"en\">Close the door, <b class=\"v\">please</b>.</span></li></ul>"},
-  {"h": "Let's: vamos a…",
-   "html": "<p>Para proponer algo que hacemos juntos: <b>Let's</b> + verbo. Negativo: <b>Let's not</b>.</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Let's</b> go to the cinema.</span> <span class=\"es\">Vamos al cine.</span></li><li><span class=\"en\"><b class=\"v\">Let's not</b> wait any more.</span></li></ul>"}
+  {
+   "h": "Afirmativo: el verbo solo",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Open</b> the window.</span> <span class=\"es\">Abre / abra / abrid la ventana.</span></li><li><span class=\"en\"><b class=\"v\">Turn</b> left at the bank.</span></li><li><span class=\"en\"><b class=\"v\">Be</b> careful!</span></li></ul>"
+  },
+  {
+   "h": "Negativo: don't + verbo",
+   "html": "<ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Don't</b> touch that!</span></li><li><span class=\"en\"><b class=\"v\">Don't</b> be late.</span></li><li><span class=\"en\"><b class=\"v\">Never</b> open the door to strangers.</span></li></ul><div class=\"nota\">También con <i>be</i>: <i>Don't be sad</i>, no <s>Be not sad</s>.</div>"
+  },
+  {
+   "h": "Más amable: please",
+   "html": "<p>Una orden seca puede sonar brusca. Con <b>please</b> suena mejor; y para pedir algo es aún más amable <i>Can you…? / Could you…?</i>:</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Please</b> sit down.</span></li><li><span class=\"en\">Close the door, <b class=\"v\">please</b>.</span></li></ul>"
+  },
+  {
+   "h": "Let's: vamos a…",
+   "html": "<p>Para proponer algo que hacemos juntos: <b>Let's</b> + verbo. Negativo: <b>Let's not</b>.</p><ul class=\"ej\" data-voz><li><span class=\"en\"><b class=\"v\">Let's</b> go to the cinema.</span> <span class=\"es\">Vamos al cine.</span></li><li><span class=\"en\"><b class=\"v\">Let's not</b> wait any more.</span></li></ul>"
+  }
  ],
  "cuidado": [
-  ["You open the door!", "Open the door!", "Sin sujeto."],
-  ["No touch!", "Don't touch!", "Negativo: <i>don't</i>."],
-  ["Don't to run.", "Don't run.", "Sin <i>to</i>."],
-  ["Be not afraid.", "Don't be afraid.", "<i>Don't be</i>."],
-  ["Let's to go.", "Let's go.", "Sin <i>to</i>."]
+  [
+   "You open the door!",
+   "Open the door!",
+   "Sin sujeto."
+  ],
+  [
+   "No touch!",
+   "Don't touch!",
+   "Negativo: <i>don't</i>."
+  ],
+  [
+   "Don't to run.",
+   "Don't run.",
+   "Sin <i>to</i>."
+  ],
+  [
+   "Be not afraid.",
+   "Don't be afraid.",
+   "<i>Don't be</i>."
+  ],
+  [
+   "Let's to go.",
+   "Let's go.",
+   "Sin <i>to</i>."
+  ]
  ],
  "ejercicios": [
-  {"t": "1. Elige la forma", "i": "Imperativo afirmativo, negativo o let's.", "tipo": "elige", "it": [
-   ["___ quiet, please. The baby is sleeping.", ["Be", "Are", "You be"], 0],
-   ["___ the red button. It's dangerous!", ["Don't press", "No press", "Not press"], 0],
-   ["It's hot. ___ go to the beach!", ["Let's", "Let", "Lets to"], 0],
-   ["___ your hands before dinner.", ["Wash", "You wash", "Washing"], 0],
-   ["___ worry. Everything is OK.", ["Don't", "Not", "No"], 0],
-   ["___ afraid of the dog. It's very friendly.", ["Don't be", "Be not", "No be"], 0]]},
-  {"t": "2. Completa la receta", "i": "Escribe el verbo en imperativo.", "tipo": "escribe", "it": [
-   ["___ the water. (boil)", ["Boil"]],
-   ["___ the pasta in. (put)", ["Put"]],
-   ["___ add too much salt. (no)", ["Don't"]],
-   ["___ it for ten minutes. (cook)", ["Cook"]]]},
-  {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [
-   ["Don't forget your keys!", 0, "Correcta."],
-   ["Please you sit down.", 1, "Please sit down."],
-   ["Let's have a coffee.", 0, "Correcta."],
-   ["No be late!", 1, "Don't be late!"]]}
+  {
+   "t": "1. Elige la forma",
+   "i": "Imperativo afirmativo, negativo o let's.",
+   "tipo": "elige",
+   "it": [
+    [
+     "___ quiet, please. The baby is sleeping.",
+     [
+      "Be",
+      "Are",
+      "You be"
+     ],
+     0
+    ],
+    [
+     "___ the red button. It's dangerous!",
+     [
+      "Don't press",
+      "No press",
+      "Not press"
+     ],
+     0
+    ],
+    [
+     "It's hot. ___ go to the beach!",
+     [
+      "Let's",
+      "Let",
+      "Lets to"
+     ],
+     0
+    ],
+    [
+     "___ your hands before dinner.",
+     [
+      "Wash",
+      "You wash",
+      "Washing"
+     ],
+     0
+    ],
+    [
+     "___ worry. Everything is OK.",
+     [
+      "Don't",
+      "Not",
+      "No"
+     ],
+     0
+    ],
+    [
+     "___ afraid of the dog. It's very friendly.",
+     [
+      "Don't be",
+      "Be not",
+      "No be"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "t": "2. Completa la receta",
+   "i": "Escribe el verbo en imperativo.",
+   "tipo": "escribe",
+   "it": [
+    [
+     "___ the water. (boil)",
+     [
+      "Boil"
+     ]
+    ],
+    [
+     "___ the pasta in. (put)",
+     [
+      "Put"
+     ]
+    ],
+    [
+     "___ add too much salt. (no)",
+     [
+      "Don't"
+     ]
+    ],
+    [
+     "___ it for ten minutes. (cook)",
+     [
+      "Cook"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. ¿Está bien o mal?",
+   "i": "Decide y comprueba la versión correcta.",
+   "tipo": "bienmal",
+   "it": [
+    [
+     "Don't forget your keys!",
+     0,
+     "Correcta."
+    ],
+    [
+     "Please you sit down.",
+     1,
+     "Please sit down."
+    ],
+    [
+     "Let's have a coffee.",
+     0,
+     "Correcta."
+    ],
+    [
+     "No be late!",
+     1,
+     "Don't be late!"
+    ]
+   ]
+  }
  ],
  "historia": {
   "titulo": "Wiggle your wings!",
@@ -51,10 +181,87 @@
    "The next day, he wiggles his wings and drops sweets on little parachutes made from handkerchiefs. Soon other pilots do the same. Children write him letters: «Please drop sweets near my school!» «Don't forget our street!» People call him the Candy Bomber."
   ],
   "preguntas": [
-   ["What problem do the people of West Berlin have?", ["The roads and railways are closed", "There is a big fire", "The airport is closed"], 0],
-   ["What does Halvorsen give the children the first day?", ["Two pieces of chewing gum", "A big cake", "Toys"], 0],
-   ["How do the sweets come down from the plane?", ["On little parachutes", "In big boxes", "In bottles"], 0]
+   [
+    "What problem do the people of West Berlin have?",
+    [
+     "The roads and railways are closed",
+     "There is a big fire",
+     "The airport is closed"
+    ],
+    0
+   ],
+   [
+    "What does Halvorsen give the children the first day?",
+    [
+     "Two pieces of chewing gum",
+     "A big cake",
+     "Toys"
+    ],
+    0
+   ],
+   [
+    "How do the sweets come down from the plane?",
+    [
+     "On little parachutes",
+     "In big boxes",
+     "In bottles"
+    ],
+    0
+   ]
+  ],
+  "audio": "audio/en-u-imperativo.mp3",
+  "s": 126,
+  "t": [
+   0.0,
+   7.81,
+   16.38,
+   25.31,
+   34.64,
+   41.34,
+   53.72,
+   59.61,
+   69.2,
+   74.98,
+   80.46,
+   85.86,
+   90.67,
+   94.17,
+   100.2,
+   109.04,
+   114.1
+  ],
+  "voz": "Vindemiatrix",
+  "acento": "American",
+  "es": [
+   [
+    "Berlín, verano de 1948.",
+    "La guerra ha terminado, pero la ciudad está en una situación difícil.",
+    "La Unión Soviética cierra todas las carreteras y vías de tren hacia Berlín Occidental.",
+    "Los dos millones de personas de la parte occidental de la ciudad no tienen forma de conseguir comida ni carbón."
+   ],
+   [
+    "Los estadounidenses y los británicos responden con aviones.",
+    "Día y noche, cada pocos minutos, un avión aterriza en el aeropuerto de Tempelhof con harina, leche, carbón y medicinas.",
+    "La gente lo llama el puente aéreo de Berlín."
+   ],
+   [
+    "Un día, un piloto estadounidense, Gail Halvorsen, habla con un grupo de niños cerca del aeropuerto.",
+    "Tienen hambre, pero no piden nada.",
+    "Él solo tiene dos chicles.",
+    "Se los da a los niños, y ellos los comparten.",
+    "Luego dice: «Volved mañana.",
+    "Mirad mi avión.",
+    "Cuando mueva las alas, esperad una sorpresa»."
+   ],
+   [
+    "Al día siguiente, mueve las alas y lanza caramelos en pequeños paracaídas hechos con pañuelos.",
+    "Pronto otros pilotos hacen lo mismo.",
+    "Los niños le escriben cartas: «¡Por favor, tira caramelos cerca de mi colegio!», «¡No te olvides de nuestra calle!». La gente lo llama el Bombardero de Caramelos."
+   ]
   ]
  },
- "escritura": {"tarea": "Día 3: escribe las instrucciones para llegar desde tu casa a un sitio cercano (turn left, go straight on, cross the street…) o una receta sencilla, con 8 frases en imperativo y al menos dos con don't. Léelo en voz alta.", "ejemplo": "Go out of the building and turn right. Walk to the end of the street. Don't cross at the corner; cross at the traffic lights. Then turn left and..."}
+ "escritura": {
+  "tarea": "Día 3: escribe las instrucciones para llegar desde tu casa a un sitio cercano (turn left, go straight on, cross the street…) o una receta sencilla, con 8 frases en imperativo y al menos dos con don't. Léelo en voz alta.",
+  "ejemplo": "Go out of the building and turn right. Walk to the end of the street. Don't cross at the corner; cross at the traffic lights. Then turn left and..."
+ }
 }

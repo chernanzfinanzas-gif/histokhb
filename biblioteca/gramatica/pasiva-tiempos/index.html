@@ -1,0 +1,157 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><title>La pasiva en todos los tiempos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<style>
+/* Layout: página de libro de gramática — explicación a la izquierda, ejercicios a la derecha (apilado en móvil) */
+:root{
+ --bg:#f6f3ec; --papel:#fffdf8; --tinta:#1f2a37; --suave:#5b6573; --linea:#e2dccd;
+ --acento:#1d6b72; --acento-s:#e3f0ef; --oro:#a5781b; --ok:#2f7d46; --ok-s:#e4f2e7; --mal:#b2412f; --mal-s:#f8e6e2;
+ --f-tit:"Fredoka",system-ui,sans-serif; --f-txt:"Nunito",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+ --bg:#141a21; --papel:#1b232c; --tinta:#e8e4da; --suave:#a3acb7; --linea:#2f3a46;
+ --acento:#5fb7bd; --acento-s:#1f3437; --oro:#d9ae55; --ok:#6cc487; --ok-s:#1d3324; --mal:#ee8a76; --mal-s:#3a221d; color-scheme:dark}}
+:root[data-theme="dark"]{
+ --bg:#141a21; --papel:#1b232c; --tinta:#e8e4da; --suave:#a3acb7; --linea:#2f3a46;
+ --acento:#5fb7bd; --acento-s:#1f3437; --oro:#d9ae55; --ok:#6cc487; --ok-s:#1d3324; --mal:#ee8a76; --mal-s:#3a221d; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--tinta);font:16px/1.6 var(--f-txt);padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.cab{max-width:1180px;margin:0 auto 18px}
+.cab .eti{font:600 12px var(--f-tit);letter-spacing:.14em;text-transform:uppercase;color:var(--acento)}
+.cab h1{font:600 clamp(26px,4vw,38px)/1.15 var(--f-tit);margin:4px 0 6px;text-wrap:balance}
+.cab p{margin:0;color:var(--suave);max-width:70ch}
+.libro{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:start}
+@media(max-width:900px){.libro{grid-template-columns:1fr}}
+.pag{background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:22px clamp(16px,3vw,30px);min-width:0}
+.pag>h2{font:600 15px var(--f-tit);letter-spacing:.12em;text-transform:uppercase;color:var(--oro);margin:0 0 6px}
+.ap{display:grid;grid-template-columns:34px 1fr;gap:4px 12px;padding:16px 0;border-top:1px solid var(--linea)}
+.ap:first-of-type{border-top:0}
+.ap .l{font:600 22px/1.1 var(--f-tit);color:var(--acento)}
+.ap>div{min-width:0}
+.ap h3{font:600 18px/1.3 var(--f-tit);margin:0 0 6px}
+.ap p{margin:0 0 8px}
+ul.ej{list-style:none;padding:0;margin:6px 0 10px;display:grid;gap:4px}
+ul.ej li{display:flex;gap:8px;align-items:baseline}
+ul.ej li .en{font-style:italic}
+ul.ej li .es{color:var(--suave);font-size:14px}
+.oir{flex:none;border:0;background:var(--acento-s);color:var(--acento);width:26px;height:26px;border-radius:50%;cursor:pointer;font-size:12px;line-height:26px;padding:0}
+.oir:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
+b.v{color:var(--acento)}
+.tabla{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;font-size:15px;width:100%;min-width:420px}
+th,td{border:1px solid var(--linea);padding:6px 9px;text-align:left;vertical-align:top}
+th{background:var(--acento-s);font-weight:700}
+.nota{background:var(--acento-s);border-radius:6px;padding:10px 12px;margin:8px 0;font-size:15px}
+.cuidado{margin-top:6px;border:1.5px solid var(--mal);border-radius:6px;padding:14px 16px}
+.cuidado h3{font:600 18px var(--f-tit);color:var(--mal);margin:0 0 8px}
+.cuidado ol{margin:0;padding-left:20px;display:grid;gap:8px}
+.cuidado s{color:var(--mal)}
+.cuidado .bien{color:var(--ok);font-weight:700}
+/* ejercicios */
+.ex{padding:16px 0;border-top:1px solid var(--linea)}
+.ex:first-of-type{border-top:0;padding-top:4px}
+.ex h3{font:600 18px/1.3 var(--f-tit);margin:0 0 4px}
+.ex .ins{color:var(--suave);font-size:15px;margin:0 0 10px}
+.it{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;padding:5px 0}
+.it .n{font:600 14px var(--f-tit);color:var(--suave);width:20px;flex:none}
+.it .fr{flex:1;min-width:0}
+.op{display:inline-flex;gap:6px;flex-wrap:wrap;margin:4px 0 0}
+.op button{font:inherit;font-size:15px;border:1px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:16px;padding:3px 12px;cursor:pointer}
+.op button.si{background:var(--ok-s);border-color:var(--ok);color:var(--ok)}
+.op button.no{background:var(--mal-s);border-color:var(--mal);color:var(--mal)}
+input.h{font:inherit;font-size:15px;border:0;border-bottom:1.5px solid var(--suave);background:transparent;color:var(--tinta);padding:0 4px;width:10em;max-width:100%}
+input.h.ancho{width:14em}
+input.h.si{border-color:var(--ok);color:var(--ok);font-weight:700}
+input.h.no{border-color:var(--mal);color:var(--mal)}
+.sol{display:block;font-size:14px;color:var(--ok);margin-top:2px}
+.pie-ex{display:flex;gap:10px;align-items:center;margin-top:10px;flex-wrap:wrap}
+.btn{font:600 14px var(--f-tit);border:0;border-radius:18px;padding:7px 16px;cursor:pointer;background:var(--acento);color:var(--papel)}
+.btn.sec{background:transparent;color:var(--acento);border:1.5px solid var(--acento)}
+.res{font:600 15px var(--f-tit);color:var(--suave)}
+.marca{font:600 13px var(--f-tit);margin-left:4px}
+.total{margin-top:14px;padding:12px 14px;border-radius:6px;background:var(--acento-s);font:600 16px var(--f-tit);font-variant-numeric:tabular-nums}
+.fin{max-width:1180px;margin:18px auto 0;color:var(--suave);font-size:14px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.hist{grid-column:1/-1}.hist .hp{max-width:70ch;font-size:17px}.hist img{max-height:340px;object-fit:cover}.hop{display:inline-flex;gap:6px;flex-wrap:wrap;margin:4px 0 0}.hop button{font:inherit;font-size:15px;border:1px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:16px;padding:3px 12px;cursor:pointer}.hop button.si{background:var(--ok-s);border-color:var(--ok);color:var(--ok)}.hop button.no{background:var(--mal-s);border-color:var(--mal);color:var(--mal)}</style></head><body><p style="max-width:1180px;margin:0 auto 10px"><a href="../curso/" style="color:var(--acento);font-weight:700;text-decoration:none">‹ Curso de inglés</a></p>
+
+<header class="cab">
+ <div class="eti">Inglés con historia · Gramática · Nivel B2 · Avanzado · Unidad 99</div>
+ <h1>La pasiva en todos los tiempos <span style="font-weight:500;color:var(--suave)">(has been found · is being restored · will be opened · had been buried)</span></h1>
+ <p>La pasiva se forma siempre con <b>be</b> en el tiempo que toque + <b>participio</b>. Si dominas los tiempos de <i>be</i>, dominas la pasiva. Es imprescindible en noticias, ciencia y divulgación, donde importa lo que pasó más que quién lo hizo. Pulsa ▶ para oír cada ejemplo.</p>
+</header>
+
+<main class="libro">
+<section class="pag hist" aria-label="Historia"><h2>Historia · Edad Antigua</h2><img src="../../../img/laminas/ant4-16.webp" alt="" style="width:100%;border-radius:6px;margin:6px 0 10px"><h3 style="font:600 22px var(--f-tit);margin:0 0 8px">An army that had been buried for 2,000 years</h3><p class="hp"><span class="hf">Near Lintong, about 35 kilometres from Xi&#x27;an, China, March 1974.</span> <span class="hf">It has not rained for months, and a group of farmers are digging a well.</span> <span class="hf">At a depth of a few metres, their tools hit something hard: pieces of baked clay, and then a head with a human face.</span> <span class="hf">They have no idea that they have just found one of the greatest archaeological sites in the world.</span> <button type="button" class="tres" title="Traducción de este párrafo">ES</button></p><p class="hes"><span class="hs">Cerca de Lintong, a unos 35 kilómetros de Xi&#x27;an, China, marzo de 1974.</span> <span class="hs">Hace meses que no llueve, y un grupo de campesinos está cavando un pozo.</span> <span class="hs">A unos pocos metros de profundidad, sus herramientas chocan con algo duro: trozos de barro cocido, y luego una cabeza con cara humana.</span> <span class="hs">No tienen ni idea de que acaban de encontrar uno de los mayores yacimientos arqueológicos del mundo.</span></p><p class="hp"><span class="hf">Archaeologists were called immediately.</span> <span class="hf">What had been found was a pit full of life-size soldiers made of terracotta, buried near the tomb of Qin Shi Huang, the first emperor of a unified China, who died in 210 BC.</span> <span class="hf">Each soldier had been made individually, with a different face, hairstyle and uniform.</span> <button type="button" class="tres" title="Traducción de este párrafo">ES</button></p><p class="hes"><span class="hs">Se llamó enseguida a los arqueólogos.</span> <span class="hs">Lo que se había encontrado era un foso lleno de soldados de terracota de tamaño natural, enterrados cerca de la tumba de Qin Shi Huang, el primer emperador de una China unificada, que murió en el 210 a. C.</span> <span class="hs">Cada soldado se había hecho por separado, con una cara, un peinado y un uniforme distintos.</span></p><p class="hp"><span class="hf">Since then, three main pits have been opened, although none has been completely excavated, and it is estimated that they contain about 8,000 soldiers, along with horses, chariots and real bronze weapons.</span> <span class="hf">Most of the figures were found broken, so they have to be put together piece by piece.</span> <span class="hf">Even today, new figures are being restored in the workshops of the museum.</span> <button type="button" class="tres" title="Traducción de este párrafo">ES</button></p><p class="hes"><span class="hs">Desde entonces se han abierto tres fosos principales, aunque ninguno se ha excavado por completo, y se calcula que contienen unos 8.000 soldados, además de caballos, carros y armas de bronce auténticas.</span> <span class="hs">La mayoría de las figuras se encontraron rotas, así que hay que montarlas pieza a pieza.</span> <span class="hs">Todavía hoy se están restaurando figuras nuevas en los talleres del museo.</span></p><p class="hp"><span class="hf">The figures were originally painted in bright colours, but the paint begins to peel off within minutes of being exposed to the air.</span> <span class="hf">For this reason, the emperor&#x27;s own tomb mound has never been opened.</span> <span class="hf">Archaeologists believe it will only be excavated when the technology needed to protect what is inside has been developed.</span> <button type="button" class="tres" title="Traducción de este párrafo">ES</button></p><p class="hes"><span class="hs">Las figuras estaban pintadas originalmente con colores vivos, pero la pintura empieza a desprenderse a los pocos minutos de quedar expuesta al aire.</span> <span class="hs">Por eso nunca se ha abierto el túmulo de la tumba del propio emperador.</span> <span class="hs">Los arqueólogos creen que solo se excavará cuando se haya desarrollado la tecnología necesaria para proteger lo que hay dentro.</span></p><div class="pie-ex"><button type="button" class="btn sec" id="oirH">▶ Escuchar la historia</button><button type="button" class="btn sec" id="verES">Ver traducción</button><a class="btn sec" style="text-decoration:none" href="../../../#/f/ant4-16">Leer más en castellano ›</a></div><h3 style="font:600 17px var(--f-tit);margin:16px 0 4px">Comprueba que lo has entendido</h3><div id="hq"></div></section><style>.hes{display:none;max-width:70ch;font-size:15px;color:var(--suave);font-style:italic;margin:-6px 0 14px;border-left:3px solid var(--linea,#ddd);padding-left:10px}.hist.cones .hes,.hes.abierta{display:block}.tres{font:700 11px var(--f-tit,sans-serif);border:1.5px solid var(--linea,#ccc);background:#fff;color:var(--suave);border-radius:12px;padding:2px 7px;cursor:pointer;vertical-align:2px}.tres.on,.hist.cones .tres{background:var(--acento,#1f6f78);border-color:var(--acento,#1f6f78);color:#fff}</style><script>(function(){const h=document.querySelector(".hist"),b=document.getElementById("verES");b.onclick=()=>{const on=h.classList.toggle("cones");b.textContent=on?"Ocultar traducción":"Ver traducción";h.querySelectorAll(".hes").forEach(e=>e.classList.remove("abierta"));h.querySelectorAll(".tres").forEach(e=>e.classList.remove("on"))};h.querySelectorAll(".tres").forEach(t=>t.onclick=e=>{e.stopPropagation();const p=t.parentNode.nextElementSibling;t.classList.toggle("on",p.classList.toggle("abierta"))})})()</script><script>(function(){const Q=[["Who found the first pieces?", ["Farmers digging a well", "A team of archaeologists", "Children playing"], 0], ["How many soldiers are the pits thought to contain?", ["About 8,000", "About 800", "About 80,000"], 0], ["Why hasn't the emperor's tomb been opened?", ["The technology to protect what is inside is not ready", "It is forbidden by religion", "Nobody knows where it is"], 0]];const c=document.getElementById("hq");c.innerHTML=Q.map((q,i)=>`<div class="it"><span class="n">${i+1}</span><div class="fr">${q[0]}<br><span class="hop">${q[1].map((o,j)=>`<button type="button" data-hq="${i}" data-o="${j}">${o}</button>`).join("")}</span></div></div>`).join("");c.querySelectorAll("button").forEach(b=>b.onclick=()=>{b.parentNode.querySelectorAll("button").forEach(z=>z.className="");b.className=(+b.dataset.o===Q[+b.dataset.hq][2])?"si":"no"});const A=new Audio("../../../audio/en-u-pasiva-tiempos.mp3"),B=document.getElementById("oirH"),T=[0.0, 4.49, 7.02, 15.83, 19.97, 25.91, 36.23, 41.14, 55.46, 59.48, 64.57, 76.27, 80.37],S=[...document.querySelectorAll(".hf")],SE=[...document.querySelectorAll(".hs")];A.preload="none";const pinta=()=>{let k=-1;T.forEach((x,i)=>{if(A.currentTime>=x)k=i});S.concat(SE).forEach((e,i)=>e.style.background=(i%S.length===k&&!A.paused)?"var(--marca,#f6e3a1)":"")};A.ontimeupdate=pinta;A.onpause=pinta;B.onclick=()=>{if(A.paused){A.play();B.textContent="⏸ Pausa"}else{A.pause();B.textContent="▶ Escuchar la historia"}};A.onended=()=>{B.textContent="▶ Escuchar la historia";pinta()}})()</script>
+<section class="pag" aria-label="Explicación">
+ <h2>Explicación</h2>
+
+ <div class="ap"><span class="l">A</span><div>
+  <h3>Todos los tiempos</h3>
+  <div class="tabla"><table><tr><th>Tiempo</th><th>Forma</th><th>Ejemplo</th></tr><tr><td>presente</td><td>is / are + part.</td><td><i>The site <b>is visited</b> by millions.</i></td></tr><tr><td>presente continuo</td><td>is / are being + part.</td><td><i>The figures <b>are being restored</b>.</i></td></tr><tr><td>pasado</td><td>was / were + part.</td><td><i>They <b>were discovered</b> in 1974.</i></td></tr><tr><td>pasado continuo</td><td>was / were being + part.</td><td><i>A well <b>was being dug</b>.</i></td></tr><tr><td>presente perfecto</td><td>has / have been + part.</td><td><i>Thousands <b>have been found</b>.</i></td></tr><tr><td>pasado perfecto</td><td>had been + part.</td><td><i>They <b>had been buried</b> for 2,000 years.</i></td></tr><tr><td>futuro</td><td>will be + part.</td><td><i>The tomb <b>will be opened</b> one day.</i></td></tr><tr><td>modal</td><td>can / must / should be + part.</td><td><i>It <b>must be protected</b>.</i></td></tr></table></div>
+ </div></div>
+
+ <div class="ap"><span class="l">B</span><div>
+  <h3>Con by, o sin él</h3>
+  <p>Se menciona quién hace la acción con <b>by</b> solo si es importante o nuevo:</p><ul class="ej" data-voz><li><span class="en">The statues were found <b class="v">by</b> local farmers.</span></li><li><span class="en">The museum was opened in 1979.</span></li></ul>
+ </div></div>
+
+ <div class="ap"><span class="l">C</span><div>
+  <h3>Verbos con dos objetos</h3>
+  <ul class="ej" data-voz><li><span class="en">The farmers <b class="v">were given</b> a reward.</span></li><li><span class="en">A reward <b class="v">was given</b> to the farmers.</span></li></ul><p>Lo más natural en inglés es empezar por la persona: <i>They were given…</i></p>
+ </div></div>
+
+ <div class="ap"><span class="l">D</span><div>
+  <h3>Get en lugar de be</h3>
+  <p>En la lengua hablada, <b>get</b> + participio para cambios o accidentes:</p><ul class="ej" data-voz><li><span class="en">My car <b class="v">got stolen</b>.</span></li><li><span class="en">He <b class="v">got hurt</b> playing football.</span></li></ul>
+ </div></div>
+
+ <div class="cuidado">
+  <h3>¡Cuidado! Errores típicos de hispanohablantes</h3>
+  <ol>
+   <li><s>The tomb has been open.</s> → <span class="bien">The tomb has been opened.</span> Participio: <i>opened</i>.</li>
+   <li><s>The statues are restored now. (en este momento)</s> → <span class="bien">The statues are being restored now.</span> Continuo: <i>being</i>.</li>
+   <li><s>It will opened next year.</s> → <span class="bien">It will be opened next year.</span> Falta <i>be</i>.</li>
+   <li><s>They had buried for centuries.</s> → <span class="bien">They had been buried for centuries.</span> Pasiva: <i>been</i>.</li>
+   <li><s>A prize was given to him / He was gave a prize.</s> → <span class="bien">He was given a prize.</span> Participio: <i>given</i>.</li>
+  </ol>
+ </div>
+</section>
+
+<section class="pag" aria-label="Ejercicios" id="ejercicios">
+ <h2>Ejercicios</h2>
+ <div id="exs"></div>
+ <div class="total" id="total">Llevas 0 de 14 respuestas correctas.</div>
+</section>
+<section class="pag" aria-label="Escribe y habla"><h2>Día 3 · Escribe y habla</h2><p>Día 3: escribe una noticia breve (8-10 frases) sobre un descubrimiento, una obra o un cambio en tu ciudad, usando la pasiva en al menos cinco tiempos distintos. Léelo en voz alta como un locutor.</p><p style="color:var(--suave)"><b>Para empezar:</b> <i>A Roman mosaic has been discovered in the centre of Mérida. It was found last week while a car park was being built. The mosaic is now being cleaned, and it will be shown to the public next year. Experts say it had been hidden under a house for centuries...</i></p><textarea rows="7" style="width:100%;box-sizing:border-box;font:inherit;padding:8px" placeholder="Write here…"></textarea></section>
+</main>
+<p class="fin">Los ejemplos suenan con la voz inglesa de tu navegador.</p>
+
+<script>
+const EX=[{"t": "1. Elige la forma", "i": "Elige la opción correcta.", "tipo": "elige", "it": [["The bridge ___ at the moment, so it's closed.", ["is being repaired", "is repaired", "has repaired"], 0], ["Over 8,000 figures ___ so far.", ["have been found", "were being found", "have found"], 0], ["The results ___ next week.", ["will be announced", "will announce", "are announcing"], 0], ["When we arrived, the room ___.", ["was being cleaned", "was cleaning", "has been cleaned"], 0], ["The treasure ___ for centuries before it was found.", ["had been hidden", "has been hidden", "was hiding"], 0], ["This form must ___ in black ink.", ["be completed", "completed", "being completed"], 0]]}, {"t": "2. Completa", "i": "Escribe lo que falta.", "tipo": "escribe", "it": [["They are building a new school. → A new school ___ built.", ["is being"]], ["Someone has stolen my bike. → My bike ___ stolen.", ["has been"]], ["They will finish the work in May. → The work ___ finished in May.", ["will be"]], ["They had sold all the tickets. → All the tickets ___ sold.", ["had been"]]]}, {"t": "3. ¿Está bien o mal?", "i": "Decide y comprueba la versión correcta.", "tipo": "bienmal", "it": [["The museum is being renovated.", 0, "Correcta."], ["The letter has been wrote by hand.", 1, "The letter has been written by hand."], ["We were told to wait outside.", 0, "Correcta."], ["The project will finished soon.", 1, "The project will be finished soon."]]}];
+const $=s=>document.querySelector(s),norm=s=>s.toLowerCase().replace(/[’`]/g,"'").replace(/[.?!,]/g,'').replace(/\s+/g,' ').trim();
+let bien={};const total=()=>{$('#total').textContent='Llevas '+Object.values(bien).filter(Boolean).length+' de 14 respuestas correctas.'};
+function hablar(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=.9;const v=speechSynthesis.getVoices().find(v=>/^en-GB/.test(v.lang))||speechSynthesis.getVoices().find(v=>/^en/.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
+document.querySelectorAll('[data-voz] li').forEach(li=>{const b=document.createElement('button');b.className='oir';b.textContent='▶';b.setAttribute('aria-label','Escuchar');const t=li.querySelector('.en').textContent;b.onclick=()=>hablar(t);li.prepend(b)});
+let h='';EX.forEach((e,ei)=>{h+=`<div class="ex"><h3>${e.t}</h3><p class="ins">${e.i}</p>`;
+ e.it.forEach((x,ii)=>{const id=ei+'-'+ii;h+=`<div class="it" id="it${id}"><span class="n">${ii+1}</span><div class="fr">`;
+  if(e.tipo==='elige'){h+=x[0].replace('___','<b>___</b>')+'<br><span class="op">'+x[1].map((o,oi)=>`<button type="button" data-id="${id}" data-o="${oi}">${o}</button>`).join('')+'</span>'}
+  else if(e.tipo==='escribe'){const largo=x[2]?' ancho':'';h+=x[0].replace(/___( [a-z']+){0,2} ___|___/,`<input class="h${largo}" id="in${id}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="respuesta">`).replace(/ \(([a-z]+)\)/,' <span class="es">($1)</span>')}
+  else{h+=`<i>${x[0]}</i><br><span class="op"><button type="button" data-id="${id}" data-o="0">Bien</button><button type="button" data-id="${id}" data-o="1">Mal</button></span>`}
+  h+=`<span class="sol" id="so${id}" hidden></span></div></div>`});
+ h+=e.tipo==='escribe'?`<div class="pie-ex"><button type="button" class="btn" data-comp="${ei}">Comprobar</button><button type="button" class="btn sec" data-ver="${ei}">Ver soluciones</button></div>`:'';h+='</div>'});
+$('#exs').innerHTML=h;
+document.querySelectorAll('.op button').forEach(b=>b.onclick=()=>{const [ei,ii]=b.dataset.id.split('-').map(Number),e=EX[ei],x=e.it[ii],ok=e.tipo==='elige'?x[2]:x[1],o=+b.dataset.o;
+ b.parentNode.querySelectorAll('button').forEach(z=>z.className='');const id=b.dataset.id;
+ if(o===ok){b.className='si';bien[id]=true}else{b.className='no';bien[id]=false}
+ if(e.tipo==='bienmal'){const s=$('#so'+id);s.hidden=false;s.textContent=(o===ok?'✓ ':'✗ ')+(x[1]?'Mal. Lo correcto: '+x[2]:'Bien: es correcta.')}
+ else if(o!==ok){const s=$('#so'+id);s.hidden=false;s.textContent='Es «'+x[1][ok]+'».'}else $('#so'+id).hidden=true;total()});
+function comp(ei,ver){EX[ei].it.forEach((x,ii)=>{const id=ei+'-'+ii,inp=$('#in'+id),v=norm(inp.value);
+ // en las frases con dos huecos el alumno escribe la parte central (p. ej. «have never read» o «did you visit»)
+ const ok=x[1].some(a=>{const n=norm(a);return v===n||v===n.replace(/^(have|has|did) you /,'$1 you ')});
+ if(ver){inp.value=x[1][0];inp.className=inp.className.replace(/ ?(si|no)/g,'')+' si';bien[id]=bien[id]||false;$('#so'+id).hidden=true;return}
+ if(!v){inp.className=inp.className.replace(/ ?(si|no)/g,'');return}
+ inp.className=inp.className.replace(/ ?(si|no)/g,'')+(ok?' si':' no');bien[id]=ok;const s=$('#so'+id);s.hidden=ok;if(!ok)s.textContent='Es «'+x[1][0]+'».'});total()}
+document.querySelectorAll('[data-comp]').forEach(b=>b.onclick=()=>comp(+b.dataset.comp,false));
+document.querySelectorAll('[data-ver]').forEach(b=>b.onclick=()=>comp(+b.dataset.ver,true));
+</script>
+<!--CURSO-INI--><nav id="cursoNav" style="max-width:1180px;margin:22px auto 0;display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between"></nav><script>(function(){const ID="pasiva-tiempos";const hoy=(()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')})();const prev=(()=>{try{return !!JSON.parse(localStorage.getItem('hk_bib_prev')||'0')}catch(e){return false}})();const hecho=()=>{try{return JSON.parse(localStorage.getItem('hk_ing_curso')||'{}')}catch(e){return {}}};const abierta=u=>prev||(u.abre&&u.abre<=hoy);const marca=v=>{try{const H=hecho();if(H[ID]!=='h'){H[ID]=v;localStorage.setItem('hk_ing_curso',JSON.stringify(H));}}catch(e){}};marca('v');const T=document.getElementById('total');if(T){const mira=()=>{const m=T.textContent.match(/(\d+) de (\d+)/);if(m&&+m[2]&&+m[1]/+m[2]>=.7)marca('h')};new MutationObserver(mira).observe(T,{childList:true,characterData:true,subtree:true});}const bt=(u,txt,der)=>u?(abierta(u)?`<a href="../${u.id}/" style="flex:1;min-width:220px;text-decoration:none;border:1.5px solid var(--acento);color:var(--acento);border-radius:14px;padding:10px 14px;text-align:${der?'right':'left'};font-weight:700">${txt}<br><span style="font-weight:400;color:var(--tinta)">${u.t}</span></a>`:`<div style="flex:1;min-width:220px;border:1px dashed var(--linea);border-radius:14px;padding:10px 14px;text-align:${der?'right':'left'};color:var(--suave)">${txt} · 🔒 próximamente<br><span>${u.t}</span></div>`):'<span style="flex:1"></span>';fetch('../../../datos/ingles-plan.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{const U=d.unidades,i=U.findIndex(u=>u.id===ID);if(i<0)return;document.getElementById('cursoNav').innerHTML=bt(U[i-1],'‹ Anterior',0)+`<a href="../curso/#${U[i].niv}" style="align-self:center;color:var(--acento);font-weight:700;text-decoration:none">☰ Curso</a>`+bt(U[i+1],'Siguiente ›',1);}).catch(()=>{});})()</script><!--CURSO-FIN--><!--PAL-INI--><style>.pw{cursor:pointer;border-radius:3px}.pw:hover,.pw.sel{background:var(--acento-s,#e3eef0)}#palPop{position:fixed;z-index:50;max-width:320px;background:var(--papel,#fff);color:var(--tinta,#222);border:1px solid var(--linea,#ccc);border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.18);padding:10px 12px;font-size:15px;line-height:1.4}#palPop b{font-size:16px}#palPop button{font:inherit;border:1px solid var(--linea,#ccc);background:transparent;border-radius:14px;padding:2px 10px;margin-left:6px;cursor:pointer}#palPop .np{color:var(--suave,#666);font-style:italic}</style><script>(function(){let D=null;const R=/[^\W\d_](?:[\w'’-]*[^\W_])?/gu;fetch('../../../datos/ingles-dic.json').then(r=>r.json()).then(d=>{D=d}).catch(()=>{D={}});const busca=w=>{if(!D)return null;for(const c of [w,w.replace(/'s$/,''),w.replace(/ies$/,'y'),w.replace(/es$/,''),w.replace(/s$/,''),w.replace(/ed$/,''),w.replace(/d$/,''),w.replace(/ing$/,''),w.replace(/ing$/,'e'),w.replace(/([a-z])\1(ed|ing)$/,'$1')])if(D[c])return D[c];return null};const envuelve=el=>{const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),ns=[];while(tw.nextNode())ns.push(tw.currentNode);ns.forEach(n=>{const t=n.nodeValue;if(!R.test(t))return;R.lastIndex=0;const f=document.createDocumentFragment();let i=0,m;while((m=R.exec(t))){if(m.index>i)f.appendChild(document.createTextNode(t.slice(i,m.index)));const s=document.createElement('span');s.className='pw';s.textContent=m[0];f.appendChild(s);i=m.index+m[0].length}if(i<t.length)f.appendChild(document.createTextNode(t.slice(i)));n.parentNode.replaceChild(f,n)})};document.querySelectorAll('.hf,.en').forEach(envuelve);const quita=()=>{const p=document.getElementById('palPop');if(p)p.remove();document.querySelectorAll('.pw.sel').forEach(e=>e.classList.remove('sel'))};const di=t=>{if(typeof hablar==='function')hablar(t);else try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';speechSynthesis.speak(u)}catch(e){}};document.addEventListener('click',e=>{const el=e.target.closest&&e.target.closest('.pw');if(!el){if(!(e.target.closest&&e.target.closest('#palPop')))quita();return}e.stopPropagation();quita();el.classList.add('sel');const w=el.textContent,k=w.toLowerCase().replace('’',"'"),m=busca(k),prop=!m&&w[0]!==w[0].toLowerCase();const b=document.createElement('div');b.id='palPop';b.innerHTML='<b></b> <span class="sg"></span><button aria-label="Escuchar">🔊</button>';b.querySelector('b').textContent=w;const sg=b.querySelector('.sg');if(m)sg.textContent='— '+m;else{sg.className='np';sg.textContent=prop?'nombre propio':'sin traducción en el diccionario'}b.querySelector('button').onclick=ev=>{ev.stopPropagation();di(w)};document.body.appendChild(b);di(w);const r=el.getBoundingClientRect(),W=Math.min(320,innerWidth-24);b.style.maxWidth=W+'px';let x=Math.min(Math.max(12,r.left+r.width/2-b.offsetWidth/2),innerWidth-b.offsetWidth-12),y=r.bottom+8;if(y+b.offsetHeight>innerHeight-12)y=r.top-b.offsetHeight-8;b.style.left=x+'px';b.style.top=y+'px'},true);addEventListener('scroll',quita,{passive:true});})()</script><!--PAL-FIN--></body></html>
