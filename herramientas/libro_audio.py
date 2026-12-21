@@ -31,6 +31,25 @@ def gasto(add=0):
         g[mes] = round(g.get(mes, 0) + add, 1); json.dump(g, open(GASTO, 'w'), indent=1)
     return g.get(mes, 0)
 
+class SoloTexto(Exception):
+    """Google cree que le piden contestar, no leer (pasa con trozos de mucho diálogo)."""
+
+def leer(txts, nivel=0):
+    """Como tts() con los textos unidos; si Google rechaza el trozo por «solo TTS», lo parte en dos
+    mitades (por párrafos; si es uno solo, por frases) y las graba por separado, con una pausa en medio."""
+    try:
+        return tts('\n\n'.join(txts))
+    except SoloTexto:
+        partes = txts if len(txts) > 1 else [f for f in re.split(r'(?<=[.!?…])\s+', txts[0]) if f]
+        if len(partes) < 2 or nivel >= 4:
+            raise SystemExit('Google rechaza este trozo aunque se parta: ' + txts[0][:80])
+        m = len(partes) // 2
+        a, b = (partes[:m], partes[m:]) if len(txts) > 1 else ([' '.join(partes[:m])], [' '.join(partes[m:])])
+        log('trozo rechazado por Google: lo parto en dos')
+        p1, c1 = leer(a, nivel + 1); p2, c2 = leer(b, nivel + 1)
+        pausa = b'\x00' * (48000 * 6 // 10)     # 0,6 s de silencio (24 kHz, 16 bits)
+        return p1 + pausa + p2, ('pago' if 'pago' in (c1, c2) else c1)
+
 def tts(texto):
     """Devuelve (pcm, cuál). Gratis primero; ante 429 pasa a pago."""
     global claves
@@ -54,6 +73,8 @@ def tts(texto):
                         log('cupo agotado en clave', cual); claves = claves[1:]; break
                     time.sleep(40); continue
                 if e.code >= 500: time.sleep(15); continue
+                if e.code == 400 and 'only be used for TTS' in msg:
+                    raise SoloTexto(msg)       # 21-dic: trozos con mucho diálogo; se parten en dos (ver leer())
                 raise SystemExit(f'Error {e.code}: {msg}')
             except (KeyError, IndexError):
                 time.sleep(10); continue
@@ -126,7 +147,7 @@ def capitulo(carpeta, sec, cid):
         intento = 0
         while not os.path.exists(wav):
             intento += 1
-            pcm, cual = tts('\n\n'.join(txts))
+            pcm, cual = leer(txts)
             subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 's16le', '-ar', '24000', '-ac', '1', '-i', '-', wav], input=pcm, check=True)
             dur = len(pcm) / 48000
             if cual == 'pago': gasto(dur)
