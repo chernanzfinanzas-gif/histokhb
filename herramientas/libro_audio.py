@@ -19,7 +19,9 @@ MODELO = os.environ.get('GEMINI_TTS_MODEL', 'gemini-2.5-flash-preview-tts')
 TROZO = int(os.environ.get('TROZO', '1600'))
 TOPE = float(os.environ.get('TOPE_PAGO_SEG', '0'))  # 17-dic: Carlos no quiere gastar el saldo de pago; solo con su permiso expreso
 CL = '/home/claude/.claves/'
-claves = [('gratis', open(CL + 'aistudio.txt').read().strip()), ('pago', open(CL + 'aistudio-pago.txt').read().strip())]
+claves = [('gratis', open(CL + 'aistudio.txt').read().strip())]
+if os.path.exists(CL + 'aistudio-pago.txt'):   # 26-dic: la de pago es opcional; sin ella solo se usa la gratuita
+    claves.append(('pago', open(CL + 'aistudio-pago.txt').read().strip()))
 PROMPT = 'Lee en español de España, con voz cálida y pausada de narradora de audiolibro de historia, haciendo una pausa clara entre párrafos:\n\n'
 mes = datetime.date.today().strftime('%Y-%m')
 
