@@ -171,6 +171,23 @@ NUMEROS = {
        'Ciencia · El año que duró 445 días': 'calendario', 'Ciencia · El cifrado César': 'cifrado',
        'Sociedad': 'roma', 'Biografía': 'cleopatra', 'El documento': 'documento', 'Mito o realidad': 'mitos', 'Para saber más': 'saber',
        'Efemérides': 'efemerides', 'Curiosidades': 'curiosidades'}),
+ 9: dict(tema='Más rápido, más alto, más fuerte', fecha='29 de marzo de 2027', alt='Portada de Bitácora del Almirante nº 9: Más rápido, más alto, más fuerte',
+  carta=['El 10 de abril de 1896, un aguador griego entró solo en el estadio de mármol de Atenas, después de correr cuarenta kilómetros desde Maratón, y sesenta mil personas se pusieron en pie. Los Juegos Olímpicos habían vuelto, mil quinientos años después de apagarse en Olimpia. Desde entonces han sido muchas cosas a la vez: deporte, ciencia, negocio, propaganda y protesta.',
+         'Este número de <b>Bitácora del Almirante</b> recorre esa historia: los mil años de Olimpia y su única campeona, la primera maratón, la física que ha llevado los 100 metros de 12 segundos a 9,58, el cuerpo de los campeones y la trampa del dopaje, los boicots de la Guerra Fría y la fiesta de Barcelona 92. La biografía es la de Jesse Owens, que ganó cuatro oros en el Berlín de 1936 y al volver a casa tuvo que subir por el ascensor de servicio.',
+         'La misma historia, contada para los más jóvenes, está en <b>Bitácora del Grumete</b>, la revista hermana con Ammo.'],
+  figuras={
+   'olimpia': [('b9-olimpia', 'Un juez corona con olivo silvestre a un campeón ante el templo de Zeus, en Olimpia, hacia el 450 a. C. Ilustración de la Bitácora.', 2),
+               ('b9-cinisca', 'Cinisca de Esparta con sus caballos: la primera mujer campeona olímpica, en el 396 a. C. Ilustración de la Bitácora; no es un retrato.', 11)],
+   'fisica': [('b9-cien-metros', 'Los campeones olímpicos de los 100 metros, de Thomas Burke en 1896 a hoy, y el récord del mundo de Usain Bolt.', 3),
+              ('b9-altura', 'El salto de espaldas que estrenó Dick Fosbury en México 1968: el cuerpo pasa por encima del listón y el centro de gravedad casi por debajo. Ilustración de la Bitácora.', 8)],
+   'politica': [('b9-paises', 'Países participantes en los Juegos de verano entre 1964 y 1996: los huecos son los boicots de la Guerra Fría.', 6),
+                ('b9-montjuic', 'Barcelona, 25 de julio de 1992: la flecha encendida cruza el estadio de Montjuïc hacia el pebetero. Ilustración de la Bitácora.', 10)],
+   'owens': [('b9-berlin', 'Jesse Owens y Luz Long caminan juntos tras el salto de longitud, en Berlín, en agosto de 1936. Ilustración de la Bitácora; no es un retrato.', 10)]},
+  fichas={}, app={},
+  ids={'Historia · Mil años en Olimpia': 'olimpia', 'Historia · Atenas, 1896: los Juegos vuelven a casa': 'atenas',
+       'Ciencia · La física del récord': 'fisica', 'Ciencia · El cuerpo al límite': 'cuerpo',
+       'Sociedad': 'politica', 'Biografía': 'owens', 'El documento': 'documento', 'Mito o realidad': 'mitos', 'Para saber más': 'saber',
+       'Efemérides': 'efemerides', 'Curiosidades': 'curiosidades'}),
 }
 N = NUMEROS[num]
 
