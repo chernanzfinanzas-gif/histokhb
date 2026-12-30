@@ -1,0 +1,2109 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>El chico que contaba chapas</title>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--barra:#12403a;--acento:#0b6b59;--oro:#e9c46a;--papel:#fbf7ef;--tinta:#2a2622;--titulo:#12403a;--suave:#8a7350;--fs:19px}
+@media (prefers-color-scheme:dark){:root{--papel:#141a18;--tinta:#e9e1d6;--titulo:#a9d8c9;--acento:#6fc0aa;--suave:#b8a283}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--papel);color:var(--tinta)}
+body{font:var(--fs)/1.6 'EB Garamond',Georgia,serif}
+body::before{content:'';position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--barra)}
+.barra{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;justify-content:space-between;align-items:center;gap:8px;background:var(--barra);color:#fff;padding:9px 14px;font:700 14px Nunito;height:46px}
+.barra .tit{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bacc{display:flex;gap:6px;flex-shrink:0}.bacc button{background:#ffffff26;border:0;color:#fff;font:700 12px Nunito;padding:6px 10px;border-radius:14px;cursor:pointer}
+main{max-width:640px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px)) 60px}
+.port img{width:100%;display:block;margin:16px 0 6px;border-radius:4px;box-shadow:0 6px 18px #0003}
+.cap{padding-top:26px;margin-top:26px;border-top:2px solid var(--acento)}
+.num{font:700 12px Nunito;letter-spacing:3px;text-transform:uppercase;color:var(--acento);text-align:center}
+h1{font-weight:600;font-size:1.65em;line-height:1.1;color:var(--titulo);text-align:center;margin:4px 0 10px}
+h2{font-weight:600;font-size:1.15em;color:var(--titulo);margin:22px 0 6px}
+h3{font:700 .8em Nunito;letter-spacing:1px;color:var(--acento);margin:18px 0 4px;text-transform:uppercase}
+.ent{font-style:italic;text-align:center!important;color:var(--suave);margin:0 0 4px!important;font-size:.9em}
+.lam{display:block;max-width:100%;max-height:60vh;margin:12px auto 18px;border-radius:3px}
+p{margin:0 0 .7em;text-align:justify;hyphens:auto}
+hr{border:0;text-align:center;margin:1.2em 0}hr::after{content:"·   ·   ·";color:var(--suave)}
+li{margin-bottom:.3em}
+#idx{position:fixed;inset:0;z-index:30;background:#0007;display:none}
+#idx.on{display:block}
+#idx .pan{position:absolute;right:0;top:0;bottom:0;width:min(86vw,380px);background:var(--papel);overflow-y:auto;padding:16px 18px 30px;box-shadow:-6px 0 20px #0005}
+#idx h3{margin:6px 0 10px}#idx ul{list-style:none;padding:0;margin:0}#idx li{border-bottom:1px dotted var(--suave)}
+#idx a{display:block;padding:9px 2px;color:var(--tinta);text-decoration:none;font-size:17px}
+#pie{display:none}
+/* modo páginas */
+body.libro{overflow:hidden}
+body.libro main{position:fixed;left:0;right:0;top:calc(46px + env(safe-area-inset-top,0px));bottom:34px;max-width:none;padding:0;overflow:hidden}
+body.libro .hojas{height:100%;column-width:var(--cw);column-gap:var(--gap);column-fill:auto;padding:30px calc(var(--gap)/2) 0}
+body.libro.doble .hojas{column-rule:1px solid color-mix(in srgb,var(--papel) 85%,var(--tinta))}
+body.libro .cap{break-before:column;border-top:0;margin-top:0;padding-top:4px}
+body.libro .lam{max-height:calc(var(--ph) * .5);width:auto}
+body.libro .port img{max-height:calc(var(--ph) - 40px);width:auto;margin:6px auto}
+body.libro h1,body.libro h2,body.libro .num{break-after:avoid}
+body.libro #pie{display:flex;justify-content:space-between;position:fixed;left:0;right:0;bottom:0;height:34px;align-items:center;padding:0 44px 0 16px;font:12px Nunito;color:var(--suave);background:var(--papel)}
+.dobla{display:none}
+body.libro .dobla{display:block;position:fixed;z-index:4;width:34px;height:34px;border:0;padding:0;cursor:pointer;background:none}
+body.libro .dobla::before{content:"";position:absolute;inset:0;background:linear-gradient(to top left,color-mix(in srgb,var(--papel) 74%,var(--tinta)) 48%,color-mix(in srgb,var(--papel) 94%,var(--tinta)));filter:drop-shadow(-1px -1px 2px #0004)}
+body.libro .dobla.sig{right:0;bottom:0}body.libro .dobla.sig::before{clip-path:polygon(0 0,100% 0,0 100%)}
+body.libro .dobla.ant{left:0;top:calc(46px + env(safe-area-inset-top,0px))}body.libro .dobla.ant::before{clip-path:polygon(100% 0,100% 100%,0 100%)}
+@media (max-width:420px){.barra .tit{display:none}}
+
+table{border-collapse:collapse;margin:14px 0 16px;width:100%;font:.8em/1.35 Nunito,sans-serif}
+th{text-align:left;font-weight:700;color:var(--titulo);border-bottom:1.5px solid var(--acento);padding:5px 6px;vertical-align:bottom}
+td{border-bottom:1px solid color-mix(in srgb,var(--suave) 35%,transparent);padding:6px;vertical-align:top}
+td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
+.caja,.carta,.regla{margin:18px 0;padding:12px 16px 6px;border-radius:8px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.caja{background:color-mix(in srgb,var(--acento) 11%,var(--papel))}
+.cj{font:700 .78em Nunito,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:var(--acento);margin:0 0 6px}
+.carta{border:1px solid color-mix(in srgb,var(--suave) 55%,transparent)}
+.ct{font-size:1.1em;color:var(--titulo);text-align:left}
+.regla{border:0;border-top:2px solid var(--oro);border-bottom:2px solid var(--oro);border-radius:0;text-align:center}.regla p{text-align:center;font-size:1.1em}
+figure.graf{margin:16px 0;break-inside:avoid}figure.graf img{width:100%;display:block;border-radius:6px;border:1px solid color-mix(in srgb,var(--suave) 25%,transparent)}
+figcaption{font-style:italic;font-size:.82em;color:var(--suave);text-align:center;margin-top:5px}
+main a{color:var(--acento)}.gls{text-align:left}ol,ul{padding-left:1.3em}
+
+body.libro figure.graf img{max-height:calc(var(--ph) * .62);width:auto;max-width:100%;margin:0 auto}body.libro table,body.libro .regla{break-inside:avoid}
+.gl{text-decoration:underline dotted color-mix(in srgb,var(--acento) 70%,transparent);text-decoration-thickness:1.5px;text-underline-offset:3px;cursor:pointer}
+.dicw{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(44px + env(safe-area-inset-bottom,0px));z-index:40;width:min(560px,calc(100% - 24px));background:var(--papel);color:var(--tinta);border:1.5px solid var(--acento);border-radius:14px;box-shadow:0 8px 28px #0005;padding:11px 14px 12px;font-family:Nunito,sans-serif}
+.dicw.hide{display:none}.dicw .dh{display:flex;align-items:baseline;gap:8px}
+.dicw .dp{font:600 19px 'EB Garamond',Georgia,serif;color:var(--titulo);flex:1}
+.dicw .dx{border:0;background:none;font-size:24px;line-height:1;color:var(--suave);padding:0 2px;cursor:pointer}
+.dicw .dl{margin:5px 0 0;font-size:15px;line-height:1.45;text-align:left}
+.dicw .dl b{display:block;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--acento)}
+.dicw .dr{display:inline-block;margin-top:7px;font-size:13px;color:var(--acento)}
+</style></head><body>
+<div class="barra"><a href="../../#/biblioteca" style="color:#fff;text-decoration:none;white-space:nowrap">‹ Biblioteca</a><span class="tit">El chico que contaba chapas</span><span class="bacc"><button onclick="H.idx()" aria-label="Índice">☰ Índice</button><button onclick="H.letra(-1)" aria-label="Letra más pequeña">A−</button><button onclick="H.letra(1)" aria-label="Letra más grande">A+</button><button id="bDesc" onclick="DESC()" aria-label="Descargar el libro">⬇</button><button id="bModo" onclick="H.modo()">📖 Páginas</button></span></div>
+<main id="lector"><div class="hojas" id="hojas">
+<div class="port"><img src="img/portada.webp" alt="El chico que contaba chapas. Warren Buffett y la inversión, para quien empieza de cero. Idea y guion: Carlos Hernanz. Investigación y desarrollo: Claude"/></div>
+<section class="cap" id="c-intro"><h1>Antes de empezar</h1><p>El 1 de diciembre de 2026 murió en Omaha, a los noventa y seis años, Warren Buffett. Había pasado ochenta y cuatro comprando trozos de empresas y casi setenta explicando por carta lo que hacía y por qué.</p>
+<p>Este libro es un homenaje. Cuenta su vida en orden, desde el niño que recogía chapas en una gasolinera hasta el anciano que dedicó su última carta a la amabilidad. Y en cada capítulo aprovecha lo que le pasó para explicar una idea: qué es una <span class="gl" data-g="0">acción</span>, qué es un <span class="gl" data-g="2">dividendo</span>, por qué el dinero quieto encoge, qué se hace el día que se hunde la <span class="gl" data-g="1">bolsa</span>.</p>
+<h2>Para quién es</h2>
+<p>Para quien no sabe nada de esto. No hace falta haber invertido nunca, ni entender de números. Todas las palabras raras se explican cuando salen, y al final hay un glosario por si se olvidan. Hay cuentas, pero son de sumar, restar y poco más.</p>
+<p>Quien ya sepa y quiera más tiene un segundo libro, <em>Querido accionista</em>, que recorre sus cartas con las cifras delante. Cada uno se lee solo.</p>
+<h2>Cómo está hecho cada capítulo</h2>
+<ul>
+<li>La <strong>historia</strong>, que va primero.</li>
+<li>Un recuadro, <strong>Dicho en fácil</strong>, con una idea contada como se la contarías a alguien en la cocina.</li>
+<li><strong>Las cartas de este capítulo</strong>. Buffett escribió a los dueños de su empresa todos los años. Aquí se resumen veintidós de aquellas cartas: cuándo la escribió, qué decía, una frase suya y qué pasó después. Lleva la dirección de la original, por si quieres leerla.</li>
+<li><strong>El cuaderno del Oráculo</strong>, con una regla. Al acabar habrá doce.</li>
+</ul>
+<p>Los hechos, las fechas y las cifras salen de sus cartas, de documentos y de la prensa. Cuando algo solo «se cuenta», lo decimos. La panadería de Carmen, el billete de la abuela y los vecinos del tejado son inventados: están para que las cuentas se entiendan.</p>
+<h2>Lo que este libro no hace</h2>
+<p>No te dice qué comprar. Las empresas que salen aquí son ejemplos de lo que hizo un hombre en su tiempo, y algunas le salieron muy mal. Que una inversión fuera bien ayer no promete nada para mañana.</p>
+<p>Tampoco es un libro de santos. Buffett se equivocó muchas veces, tuvo ventajas que no tiene casi nadie y nació en el sitio adecuado. Él lo decía, y nosotros también.</p>
+<p>No es un libro autorizado por él, por su familia ni por su empresa.</p>
+<p>Y ahora, vamos a la gasolinera.</p>
+</section>
+<section class="cap" id="c-cap01"><div class="num">Capítulo 1</div><h1>El niño de Omaha</h1><p class="ent">Omaha, Nebraska – 1930 a 1942</p><img class="lam" src="img/cap01.webp" alt=""/><p>En la gasolinera había una máquina de refrescos. La gente metía la moneda, sacaba la botella, la abría allí mismo y se la bebía. La chapa caía en un cajetín y nadie volvía a acordarse de ella.</p>
+<p>Nadie, salvo dos niños de nueve años.</p>
+<p>Warren y su amigo Russ vivían cerca. Recogían las chapas, las cargaban en un carrito y las guardaban a montones en el sótano de Warren. Luego las contaban. Tantas de naranja. Tantas de cerveza de raíz. Tantas de Coca-Cola. No las querían para jugar. Querían saber qué bebía la gente.</p>
+<p>Hoy las empresas pagan mucho dinero por averiguar eso mismo, y lo llaman estudio de mercado. A él le bastaban un carrito y un poco de paciencia.</p>
+<p>Aquel niño llegó a ser uno de los hombres más ricos del mundo. Este libro cuenta cómo lo hizo, y de paso explica qué es eso de invertir, que suele contarse como si fuera un secreto. No lo es. Casi todo cabe en ideas que entiende un niño de nueve años.</p>
+<p>En este capítulo hay tres: ahorrar, dejar que el dinero crezca y vigilar a un ladrón que no hace ruido.</p>
+<h2>Un mal año para nacer</h2>
+<p>Warren Edward Buffett nació en Omaha el 30 de agosto de 1930. Omaha está en Nebraska, casi en el centro de Estados Unidos: una ciudad de trenes y mataderos, muy lejos de los rascacielos de Nueva York.</p>
+<p>Diez meses antes se había hundido la <span class="gl" data-g="1">bolsa</span>. Las fábricas cerraban y la gente hacía cola para comer. Era el comienzo de la Gran Depresión.</p>
+<p>Howard, el padre, vendía <span class="gl" data-g="0">acciones</span> y <span class="gl" data-g="9">bonos</span> en un banco. En agosto de 1931, cuando a Warren le faltaban unos días para cumplir un año, el banco cerró. Howard se encontró con dos hijos pequeños y sin trabajo.</p>
+<p>Intentó que le contrataran en una tienda de alimentación y no lo consiguió. A las pocas semanas abrió su propia oficina para vender inversiones. No se podía elegir peor momento: casi nadie tenía dinero, y quien lo tenía no quería ni oír hablar de la bolsa. Aun así, el negocio salió adelante.</p>
+<p>Warren creció en esa casa. No fue un niño pobre, pero sí el hijo de un hombre que lo había perdido todo una vez.</p>
+<h2>Cinco centavos</h2>
+<p>Los Buffett tenían en Omaha una tienda de comestibles, Buffett &amp; Son. La llevaba el abuelo.</p>
+<p>En 1936, el año en que cumplió seis, Warren empezó a comprar allí Coca-Colas. Seis botellas le costaban veinticinco centavos. Luego recorría el barrio y las vendía sueltas, a cinco centavos cada una.</p>
+<p>La cuenta es fácil:</p>
+<ul>
+<li>Paga 25 centavos.</li>
+<li>Cobra seis veces 5, o sea, 30.</li>
+<li>Gana 5 centavos.</li>
+</ul>
+<p>Parece poca cosa. Pero cinco centavos sobre veinticinco es un 20 %: por cada moneda que ponía, volvía esa moneda y una quinta parte más.</p>
+<p>También vendió chicles y revistas de puerta en puerta. Lo que ganaba no lo gastaba. Lo guardaba.</p>
+<p><strong>Esa es la primera idea: ahorrar.</strong> Ahorrar es no gastar hoy algo que podrías gastar. Es aburrido y no tiene ningún truco, pero sin ella las otras dos no sirven. Nadie puede invertir un dinero que no tiene.</p>
+<h2>El libro de los mil dólares</h2>
+<p>Con unos siete años, Warren sacó de la biblioteca pública un libro con un título irresistible: <em>One Thousand Ways to Make $1000</em>, mil maneras de ganar mil dólares. En aquel libro se encontró con una fuerza que le acompañaría toda la vida: el <span class="gl" data-g="4">interés compuesto</span>.</p>
+<p>El nombre asusta más que la idea. Vamos a verla con cien euros.</p>
+<p>Imagina que alguien te paga un 5 % al año por usar tu dinero. Al cabo de un año tienes 105 €. Los cien tuyos y cinco de premio.</p>
+<p>Ahora puedes hacer dos cosas. La primera, gastarte los cinco y volver a empezar con cien. Si lo haces cada año, a los treinta años habrás recibido 150 € de premios. No está mal.</p>
+<p>La segunda es no tocarlos. El segundo año, el 5 % ya no se calcula sobre 100, sino sobre 105. Te dan 5,25 €. Veinticinco céntimos más. Da risa.</p>
+<p>Pero el año siguiente es un poco más. Y el otro, otro poco. El premio de cada año se pone a trabajar junto a los anteriores:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Pasados…</th>
+<th>Gastándote el premio</th>
+<th>Sin tocarlo</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>10 años</td>
+<td class="n">150 €</td>
+<td class="n">163 €</td>
+</tr>
+<tr class="even">
+<td>20 años</td>
+<td class="n">200 €</td>
+<td class="n">265 €</td>
+</tr>
+<tr class="odd">
+<td>30 años</td>
+<td class="n">250 €</td>
+<td class="n">432 €</td>
+</tr>
+</tbody>
+</table>
+<p><em>(La primera columna suma tus cien euros y todos los premios que te has ido gastando.)</em></p>
+<figure class="graf">
+<img alt="El interés compuesto es lento al empezar." src="img/g01-interes.webp"/>
+<figcaption>
+El interés compuesto es lento al empezar.
+</figcaption>
+</figure>
+<p>Fíjate en que al principio casi no se nota. A los diez años la diferencia es de 13 €. A los treinta es de 182. El interés compuesto es lento al empezar, y por eso tanta gente se cansa antes de verlo.</p>
+<p>Es una bola de nieve que rueda cuesta abajo. Al salir cabe en la mano. Lo que importa es que la nieve se pegue y que la cuesta sea larga.</p>
+<p>Warren empezó con seis años y murió con noventa y seis. Pocas personas han tenido una cuesta tan larga.</p>
+<p><strong>Esa es la segunda idea: el tiempo hace la mayor parte del trabajo.</strong></p>
+<h2>El billete del cajón</h2>
+<p>Llegamos al ladrón.</p>
+<p>Imagina que en 1980 tu abuela mete un billete de 1.000 pesetas en un cajón, debajo de los manteles. Lo guarda por si acaso. Y se olvida.</p>
+<p>Aquel año, una entrada de cine costaba en España 128 pesetas de media. Con el billete de la abuela entraban siete amigos, y sobraba para algo de comer. Era un billete para invitar a la pandilla.</p>
+<p>Pasan los años. El billete sigue debajo de los manteles. Nadie lo ha tocado, no se ha roto y sigue poniendo 1.000. Pero el cine ha ido subiendo.</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Año</th>
+<th>Precio medio de una entrada</th>
+<th>Con el billete entran…</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="n">1980</td>
+<td>128 pesetas</td>
+<td>7 amigos</td>
+</tr>
+<tr class="even">
+<td>Hacia 1990</td>
+<td>unas 400 pesetas</td>
+<td>2 amigos</td>
+</tr>
+<tr class="odd">
+<td class="n">2002</td>
+<td>4,45 € (740 pesetas)</td>
+<td>1, y va solo</td>
+</tr>
+<tr class="even">
+<td class="n">2010</td>
+<td class="n">6,52 €</td>
+<td>nadie</td>
+</tr>
+<tr class="odd">
+<td class="n">2025</td>
+<td class="n">6,88 €</td>
+<td>nadie</td>
+</tr>
+</tbody>
+</table>
+<p><em>(Las 1.000 pesetas equivalen a 6,01 €.)</em></p>
+<figure class="graf">
+<img alt="El billete es el mismo. Lo que cambia es a cuánta gente invita." src="img/g01-cine.webp"/>
+<figcaption>
+El billete es el mismo. Lo que cambia es a cuánta gente invita.
+</figcaption>
+</figure>
+<p>En 1980 entraba la pandilla entera. En 1990, una pareja. En 2002, uno solo. En 2010 ese dinero ya no paga ni una butaca.</p>
+<p>Nadie ha robado el billete. Le han robado lo que valía.</p>
+<p><strong>A eso se le llama <span class="gl" data-g="5">inflación</span>: los precios suben y el mismo dinero compra menos cosas.</strong> Es la tercera idea, y es la que casi nadie nos cuenta de pequeños. Nos dicen que guardemos el dinero en la hucha. No nos dicen que la hucha tiene un agujero.</p>
+<p>Hay que ser justos y añadir dos cosas.</p>
+<p>La primera: los sueldos también han subido desde 1980. Quien trabaja cobra más pesetas o más euros que entonces, y por eso seguimos yendo al cine. El que pierde de verdad es el dinero quieto, el que se quedó en el cajón.</p>
+<p>La segunda: el cine es solo una cosa de las muchas que compramos, y cada precio sube a su paso. Por eso, para medir la inflación se mira una cesta entera.</p>
+<p>Hagamos la prueba. Un hipermercado francés con fuerte presencia en España. Una familia de cuatro. El mismo carro, llenado dos veces: una en el verano de 2003 y otra en agosto de 2026. Son 66 productos, de marca blanca siempre que la había, y en las cantidades que gasta una casa en una semana.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Qué va en el carro</th>
+<th class="n">2003</th>
+<th class="n">2026</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Lácteos:</strong> 7 litros de leche, yogures, queso curado y fundido, mantequilla, margarina</td>
+<td class="n">13,63 €</td>
+<td class="n">19,13 €</td>
+</tr>
+<tr class="even">
+<td><strong>Carne:</strong> filetes y entrecot de ternera, pollo empanado, jamón cocido, bacon, salchichas</td>
+<td class="n">24,49 €</td>
+<td class="n">33,98 €</td>
+</tr>
+<tr class="odd">
+<td><strong>Pescado:</strong> latas de atún y de sardinas, varitas de merluza, gambas peladas</td>
+<td class="n">6,03 €</td>
+<td class="n">11,17 €</td>
+</tr>
+<tr class="even">
+<td><strong>Despensa:</strong> aceite de oliva y de girasol, arroz, macarrones, harina, galletas, cereales, pan de molde y tostado</td>
+<td class="n">8,08 €</td>
+<td class="n">15,38 €</td>
+</tr>
+<tr class="odd">
+<td><strong>Fruta, verdura y legumbre:</strong> 2 kilos de naranjas, patatas, guisantes, lentejas, garbanzos</td>
+<td class="n">6,03 €</td>
+<td class="n">7,89 €</td>
+</tr>
+<tr class="even">
+<td><strong>Pizza congelada</strong></td>
+<td class="n">3,37 €</td>
+<td class="n">2,53 €</td>
+</tr>
+<tr class="odd">
+<td><strong>Desayuno y dulces:</strong> café, cacao, azúcar, miel, chocolate, helado y bollería</td>
+<td class="n">10,02 €</td>
+<td class="n">17,96 €</td>
+</tr>
+<tr class="even">
+<td><strong>Condimentos:</strong> sal, vinagre, mayonesa, tomate frito, aceitunas</td>
+<td class="n">1,57 €</td>
+<td class="n">2,47 €</td>
+</tr>
+<tr class="odd">
+<td><strong>Bebidas:</strong> agua, zumos, refresco de cola, cerveza, una botella de vino</td>
+<td class="n">11,05 €</td>
+<td class="n">18,94 €</td>
+</tr>
+<tr class="even">
+<td><strong>Limpieza e higiene:</strong> detergente, suavizante, lejía, lavavajillas, champú, gel, dentífrico</td>
+<td class="n">2,93 €</td>
+<td class="n">2,43 €</td>
+</tr>
+<tr class="odd">
+<td><strong>Algún capricho:</strong> un poco de chuletón, solomillo, jamón ibérico, langostinos, anchoas, whisky</td>
+<td class="n">12,45 €</td>
+<td class="n">16,51 €</td>
+</tr>
+<tr class="even">
+<td><strong>Total de la semana</strong></td>
+<td class="n"><strong>99,63 €</strong></td>
+<td class="n"><strong>148,39 €</strong></td>
+</tr>
+</tbody>
+</table>
+<p><em>(Lo que dura más de una semana, como el champú o el jamón, cuenta solo por la parte que se gasta. Los céntimos pueden bailar por el redondeo.)</em></p>
+<p>El carro lleva lo mismo y cuesta casi la mitad más. Con los 100 euros que en 2003 lo llenaban entero, hoy habría que dejar en la caja la tercera parte.</p>
+<p>Mira las filas de una en una y verás que la inflación no es pareja. La despensa cuesta casi el doble. Un cuarto de kilo de café ha pasado de 0,97 a 2,25 €. En cambio, la pizza y los productos de limpieza son hoy más baratos, y la tarrina de helado de un litro cuesta exactamente lo mismo que hace veintitrés años: 2,99 €.</p>
+<p>Este carro, además, ha subido menos que la vida en general. En ese tiempo, el índice oficial de precios, que cuenta también la luz o el transporte, ha subido alrededor de un 67 %.</p>
+<div class="caja">
+<p class="cj">Dicho en fácil</p>
+<p><strong>El cajón y la bola de nieve</strong></p>
+<p>Dos fuerzas tiran de tus ahorros a la vez. La inflación los encoge. El interés compuesto los hace crecer. Pongamos 10.000 € con una inflación del 3 % al año:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Pasados…</th>
+<th>En el cajón, compran como…</th>
+<th>Invertidos al 5 %, compran como…</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>10 años</td>
+<td class="n">7.441 €</td>
+<td class="n">12.121 €</td>
+</tr>
+<tr class="even">
+<td>20 años</td>
+<td class="n">5.537 €</td>
+<td class="n">14.691 €</td>
+</tr>
+<tr class="odd">
+<td>30 años</td>
+<td class="n">4.120 €</td>
+<td class="n">17.806 €</td>
+</tr>
+</tbody>
+</table>
+<p>El 3 % y el 5 % son números de ejemplo, no una promesa. Hay años en que los precios suben más, y años en que las inversiones bajan.</p>
+</div>
+<p>¿Significa esto que guardar dinero es una tontería? No. El dinero que vas a necesitar pronto, el del alquiler, el de la avería del coche, tiene que estar a mano, aunque pierda un poco. Ese no se arriesga. El problema es dejar quieto durante treinta años lo que no vas a usar en treinta años.</p>
+<p>Y aquí está la pregunta de todo el libro: si el dinero quieto encoge, ¿dónde se pone para que crezca?</p>
+<p>Warren tenía once años cuando probó su primera respuesta.</p>
+<h2>Tres acciones</h2>
+<p>El 11 de marzo de 1942, Estados Unidos llevaba tres meses en la Segunda Guerra Mundial, y las noticias eran malas. Ese día Warren compró sus primeras acciones: tres de una empresa de petróleo y gas llamada Cities Service. Le costaron 114,75 dólares. Había empezado a ahorrarlos a los seis años.</p>
+<p>Convenció además a su hermana mayor, Doris, para que comprara otras tres.</p>
+<p>Había pagado 38,25 dólares por cada una. En pocos meses bajaron a unos 27. Casi un tercio menos. Y a Doris, que había puesto sus ahorros en aquello, no le hizo ninguna gracia.</p>
+<p>Cuando la acción se recuperó y llegó a 40 dólares, Warren vendió las de los dos. Había ganado 5,25 dólares con las suyas. Podía respirar.</p>
+<p>La acción siguió subiendo sin ellos. Pasó de los 200 dólares.</p>
+<p>Fue una lección cara, y la aprendió con once años: había aguantado la bajada y se había marchado antes de la subida. Tuvo miedo cuando perdía y prisa cuando empezó a ganar. A casi todos nos pasa.</p>
+<p>Muchos años después, en su carta de 2018, Buffett volvió a aquel día para hacer una cuenta distinta. Se preguntó qué habría pasado si el niño, en vez de elegir una empresa, hubiera podido repartir sus 114,75 dólares entre las quinientas más grandes de Estados Unidos, sin volver a tocarlos y reinvirtiendo los <span class="gl" data-g="2">dividendos</span>. La respuesta, antes de impuestos y a enero de 2019, eran 606.811 dólares.</p>
+<p>Y si aquel mismo dinero se hubiera guardado en oro, que tiene fama de seguro, habría valido unos 4.200.</p>
+<p>No hacía falta ser un genio ni acertar con la empresa. Hacía falta empezar pronto y esperar setenta y siete años.</p>
+<p>Aunque esa cuenta tiene truco, y él lo sabía: se hace mirando hacia atrás, cuando ya se conoce el final. En 1942 nadie sabía quién iba a ganar la guerra.</p>
+<h2>Lo que queda por explicar</h2>
+<p>A estas alturas ya sabemos por qué conviene que el dinero no se quede quieto. Pero hemos pasado por encima de una palabra como si todo el mundo la entendiera. Hemos dicho que Warren compró <em>acciones</em>. ¿Qué compró exactamente? ¿Un papel? ¿Una apuesta? ¿Un trozo de algo?</p>
+<p>Él tampoco lo tenía del todo claro. Miraba gráficos y anotaba precios, como tantos otros. Tardaría unos años en encontrar al profesor que se lo explicó.</p>
+<h3>Las cartas de este capítulo</h3>
+<div class="carta">
+<p class="ct"><strong>Carta de 1989 · Veinticinco años de errores</strong></p>
+<p><em>Cuándo: marzo de 1990. Buffett tiene cincuenta y nueve años y acaba de hacerse con un buen trozo de Coca-Cola.</em></p>
+<p>Buffett celebra sus primeros veinticinco años al frente de <span class="gl" data-g="17">Berkshire</span> de una forma poco corriente: haciendo una lista de sus equivocaciones. La primera es haber comprado la propia Berkshire, solo porque parecía barata. De ahí saca una lección: es mejor pagar un precio justo por una empresa estupenda que un precio estupendo por una empresa corriente. Otra es que algunos de sus peores errores no se ven, porque fueron cosas buenas que entendía y no compró.</p>
+<p>En la misma carta cuenta lo de las Coca-Colas de 1936. Vendió botellas de niño, vio lo mucho que gustaban y siguió bebiéndolas toda la vida. Tardó cincuenta y dos años en comprar acciones de la empresa. Se ríe de sí mismo por ello.</p>
+<p><strong>La frase:</strong> «No fue hasta el verano de 1988 cuando mi cerebro estableció contacto con mis ojos».</p>
+<p><strong>Qué pasó después:</strong> siguió comprando hasta 1994, cuando ya tenía 400 millones de acciones, y no las vendió. Le habían costado 1.300 millones de dólares. Solo en 2022, Coca-Cola le pagó 704 millones en dividendos.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/1989.html">berkshirehathaway.com/letters/1989.html</a></em></p>
+</div>
+<div class="carta">
+<p class="ct"><strong>Carta de 2018 · El viento de cola</strong></p>
+<p><em>Cuándo: febrero de 2019. Faltan unos días para que se cumplan setenta y siete años de su primera compra.</em></p>
+<p>Buffett tiene ochenta y ocho años y recuerda el día de 1942 en que compró sus tres acciones. Estados Unidos iba perdiendo la guerra, y aun así casi todos a su alrededor creían que sus hijos vivirían mejor que ellos. Usa ese día para hacer cuentas: qué habría sido de aquel dinero en las grandes empresas del país y qué habría sido en oro. La diferencia es enorme.</p>
+<p>Con esa cuenta no quiere presumir de listo, sino lo contrario. Dice que quien ha prosperado en su país no debería creer que lo hizo solo, porque llevaba el viento a favor. En esos años hubo guerras, crisis y gobiernos de los dos partidos, y el país siguió creciendo.</p>
+<p>Un aviso nuestro: habla del país al que mejor le fue en ese siglo. En otros, quien invirtió en 1942 lo perdió todo.</p>
+<p><strong>La frase:</strong> «Tenemos suerte, una suerte gloriosa, de llevar esa fuerza a la espalda».</p>
+<p><strong>Qué pasó después:</strong> un año más tarde llegó la pandemia y medio mundo se encerró en casa. Aun así, las grandes empresas del país acabaron 2020 con una subida del 18 %. En 2022 cayeron otro 18. El viento sopla a favor, pero a rachas.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/2018ltr.pdf">berkshirehathaway.com/letters/2018ltr.pdf</a></em></p>
+</div>
+<p><em>(Las cartas están contadas con nuestras palabras. Las frases entre comillas son suyas, traducidas por nosotros.)</em></p>
+<h3>Para recordar</h3>
+<ul>
+<li><strong>Ahorrar</strong> es el primer paso: sin ahorro no hay nada que invertir.</li>
+<li><strong>El interés compuesto</strong> es ganar también sobre lo ya ganado. Necesita tiempo.</li>
+<li><strong>La inflación</strong> encoge el dinero quieto, aunque el billete siga entero.</li>
+</ul>
+<h3>El cuaderno del Oráculo</h3>
+<div class="regla">
+<p><strong>Regla 1.</strong> Empieza pronto, gasta menos de lo que ganas y deja que el tiempo haga su trabajo.</p>
+</div>
+<p><em>(A Buffett le llamaban el Oráculo de Omaha. Al final de cada capítulo apuntamos una regla. Al acabar el libro habrá doce. Las ideas son suyas; las palabras, nuestras.)</em></p>
+</section>
+<section class="cap" id="c-cap02"><div class="num">Capítulo 2</div><h1>El profesor Graham</h1><p class="ent">Nueva York, Washington y Omaha – 1949 a 1956</p><p>Era sábado, era enero y la puerta estaba cerrada.</p>
+<p>Warren tenía veinte años y había ido en tren hasta Washington para ver una compañía de seguros. No conocía a nadie allí. No había llamado antes. Llegó a la sede, en el centro de la ciudad, y se encontró con lo que se encuentra cualquiera que va a una oficina un sábado.</p>
+<p>Aporreó la puerta hasta que apareció un conserje.</p>
+<p>Le preguntó si había alguien trabajando. El conserje le dijo que sí, que en la sexta planta quedaba un hombre.</p>
+<p>Warren subió. El hombre se llamaba Lorimer Davidson y era ayudante del presidente. Podía haberle dado los buenos días y despedirle. Se pasó unas cuatro horas explicándole a un estudiante desconocido cómo funciona un negocio de seguros.</p>
+<p>La empresa se llamaba <span class="gl" data-g="18">GEICO</span>. Warren salió de allí más entusiasmado de lo que había estado nunca con una <span class="gl" data-g="0">acción</span>.</p>
+<p>¿Qué hace un chico de veinte años un sábado de invierno golpeando la puerta de una aseguradora? Perseguir a un profesor.</p>
+<h2>Un chico que no llegaba a ningún sitio</h2>
+<p>Desde aquellas tres acciones de los once años, Warren había probado de todo. Dibujaba gráficos con los precios. Miraba en las oficinas de <span class="gl" data-g="1">bolsa</span> la cinta por la que iban saliendo las cotizaciones. Escuchaba a los comentaristas. Buscaba la señal que le dijera cuándo subiría una acción.</p>
+<p>Era entretenido, contó muchos años después, pero no llegaba a ningún sitio.</p>
+<p>Con diecinueve años leyó un libro recién publicado, <em>El inversor inteligente</em>, de <span class="gl" data-g="22">Benjamin Graham</span>. No había fórmulas mágicas. Había ideas ordenadas, dichas con palabras claras. Buffett diría que aquel libro le cambió la vida.</p>
+<p>Por entonces quiso entrar en la escuela de negocios de Harvard, la más famosa del país. Fue a la entrevista. A los diez minutos le dijeron que se olvidara.</p>
+<p>Aquel verano, hojeando en una biblioteca el catálogo de otra escuela, la de Columbia, en Nueva York, se llevó una sorpresa. Allí daba clase el autor de su libro, y también su compañero, David Dodd. Era agosto, casi fuera de plazo. Le escribió a Dodd una carta en la que venía a decirle que creía que los dos estaban muertos, pero que, ya que seguían vivos, le gustaría mucho ir.</p>
+<p>Le admitieron.</p>
+<p>Más tarde diría que el no de Harvard fue lo mejor que le había pasado nunca. El día que lo recibió, seguramente no le pareció una suerte.</p>
+<h2>El hombre que lo había perdido casi todo</h2>
+<p>Benjamin Graham había nacido en Londres en 1894 y llegó a Nueva York con un año. Su padre murió cuando él era niño. En 1907, una crisis se llevó los ahorros de su madre.</p>
+<p>Estudió con una facilidad asombrosa, fue a trabajar a Wall Street, la calle de la bolsa, y le fue muy bien. Hasta 1929.</p>
+<p>Lo curioso es que el año del gran hundimiento no le fue tan mal: perdió un 20 %. Pensó que lo peor había pasado. En 1930 seguía invirtiendo, y en parte con dinero prestado. Ese año perdió la mitad. Cuando la caída terminó, a finales de 1932, se había evaporado alrededor del 70 %. De cada diez dólares le quedaban tres.</p>
+<p>Tardó años en recuperarse. Y se hizo una pregunta que no se hacían los que solo querían ganar deprisa: ¿cómo se invierte de forma que un golpe así no te hunda?</p>
+<p>Sus dos grandes libros, y sus clases, son la respuesta. Empiezan por aclarar una palabra.</p>
+<h2>Qué es una acción</h2>
+<p>Vamos a dejar Wall Street y a entrar en una panadería.</p>
+<p>La panadería de Carmen va bien. Vende pan, bollos y café. Cuando ha pagado la harina, los sueldos, la luz y los impuestos, le quedan 20.000 € al año. Eso es el <strong><span class="gl" data-g="3">beneficio</span></strong>.</p>
+<p>Carmen calcula que el negocio entero vale 200.000 €. Quiere abrir otra tienda y necesita dinero. Así que divide la panadería en cien partes iguales, se queda con sesenta y vende cuarenta a sus vecinos. Cada parte cuesta 2.000 €.</p>
+<p>Tú compras una.</p>
+<p><strong>Eso es una acción: una parte de un negocio.</strong> No es un boleto de lotería ni un número en una pantalla. Eres dueño de una centésima parte de los hornos, del mostrador, del nombre pintado en la puerta y, sobre todo, de lo que la panadería gane a partir de ahora.</p>
+<p>¿Qué te toca? De los 20.000 € de beneficio, a cada parte le corresponden 200. Carmen y los demás dueños deciden cada año qué hacer con ellos:</p>
+<ul>
+<li><strong>Repartirlos.</strong> Te dan dinero en la mano. Se llama <em><span class="gl" data-g="2">dividendo</span></em>, y le dedicaremos un capítulo entero.</li>
+<li><strong>Dejarlos en el negocio.</strong> Compran otro horno o abren otra tienda. Si lo hacen bien, el año que viene ganarán más, y tu parte valdrá más.</li>
+</ul>
+<p>¿Y si la panadería va mal? Entonces tu parte vale menos. Si cierra, puede no valer nada. Ser dueño es eso: compartes lo bueno y lo malo. Lo que no pueden pedirte es más dinero del que pusiste.</p>
+<p>Las grandes empresas funcionan igual, solo que se dividen en millones de partes. Y como sería un lío ir puerta por puerta buscando a quien quiera vender la suya, hay un mercado donde se compran y se venden cada día. <strong>Ese mercado es la bolsa.</strong></p>
+<p>Cuando el Warren de once años compró tres acciones de Cities Service, compró tres pedacitos de una empresa de petróleo y gas. El problema es que no los miró como pedacitos de empresa. Los miró como un precio que subía y bajaba.</p>
+<p>Eso hace casi todo el mundo. Y Graham tenía un cuento para curarlo.</p>
+<h2>El socio que cambiaba de humor</h2>
+<p>Imagina que uno de los dueños de la panadería es un señor muy particular. Graham lo llamó <strong>el <span class="gl" data-g="11">señor Mercado</span></strong>.</p>
+<p>Cada mañana, sin fallar una, el señor Mercado se presenta en tu casa y te dice un precio. A ese precio te compra tu parte o te vende la suya, lo que prefieras.</p>
+<p>Lo malo es que tiene muy mal gobernados los nervios. Hay días en que se levanta feliz. Lo ve todo de color de rosa, cree que la panadería va a conquistar el mundo y te ofrece 2.800 €. Otros días está hundido. Ha leído el periódico, teme que nadie vuelva a comer pan y te pide solo 1.200.</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th></th>
+<th>Lunes</th>
+<th>Jueves</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Humor del señor Mercado</td>
+<td>Eufórico</td>
+<td>Hundido</td>
+</tr>
+<tr class="even">
+<td>Precio que te dice</td>
+<td class="n">2.800 €</td>
+<td class="n">1.200 €</td>
+</tr>
+<tr class="odd">
+<td>Barras que vende la panadería</td>
+<td>Las de siempre</td>
+<td>Las de siempre</td>
+</tr>
+<tr class="even">
+<td>Lo que gana al año tu parte</td>
+<td class="n">200 €</td>
+<td class="n">200 €</td>
+</tr>
+</tbody>
+</table>
+<p>Fíjate en las dos últimas filas. Entre el lunes y el jueves no ha cambiado nada en la panadería. Ha cambiado el humor de un señor.</p>
+<p>El señor Mercado tiene una virtud: no se ofende. Si no te interesa su precio, le das los buenos días, cierras la puerta y mañana vuelve con otro. Nunca estás obligado a hacerle caso.</p>
+<p>La lección de Graham es que está para servirte, no para guiarte. Si un día te ofrece una barbaridad de dinero, puedes vender. Si otro día te vende barato algo bueno, puedes comprar. Lo que no debes hacer es asustarte porque él se asuste.</p>
+<p>La mayoría hace justo eso. Compra el lunes, porque todos están contentos, y vende el jueves, porque todos tienen miedo.</p>
+<div class="caja">
+<p class="cj">Dicho en fácil</p>
+<p><strong>Precio y valor no son lo mismo</strong></p>
+<ul>
+<li><strong>El precio</strong> es lo que te piden hoy. Lo dice el señor Mercado y cambia a cada rato.</li>
+<li><strong>El valor</strong> es lo que la panadería puede darte con los años. Hay que calcularlo, y nadie lo sabe con exactitud.</li>
+</ul>
+<p>Tu parte gana 200 € al año. Si la compras a 2.000 €, ganas un 10 %. Si la compras a 1.200 €, casi un 17 %. Si la compras a 2.800 €, un 7 %. <strong>El mismo negocio puede ser buena o mala compra según lo que pagues.</strong></p>
+</div>
+<h2>El puente</h2>
+<p>Falta la tercera idea, que para Graham era la más importante.</p>
+<p>Si nadie sabe el valor exacto, puedes equivocarte. Quizá la panadería no vale 2.000 € por parte, sino 1.600, porque van a abrir otra enfrente y tú no te has enterado.</p>
+<p>Buffett lo explicaría años después con un puente. Si van a pasar camiones de diez mil kilos, no lo construyes para que aguante diez mil justos. Lo construyes para treinta mil.</p>
+<p>Con el dinero, lo mismo. Si crees que algo vale 2.000 €, no pagues 1.950. Espera a que te lo dejen en 1.200 o en 1.300. Si has acertado, ganas más. Si te has equivocado un poco, aún no pierdes.</p>
+<p><strong>Graham lo llamó <span class="gl" data-g="12">margen de seguridad</span>.</strong> Es la lección de un hombre que había visto evaporarse siete de cada diez dólares: no se trata de no equivocarse nunca, sino de que tus errores no te arruinen.</p>
+<p>No es un escudo mágico. A veces lo barato está barato con razón, y el señor Mercado, por una vez, sabe algo que tú no sabes. El margen protege de los errores pequeños, no de comprar una panadería que se está quemando.</p>
+<h2>Lo que pasó con aquella puerta</h2>
+<p>En Columbia, Warren fue un alumno fuera de lo común. Según uno de sus biógrafos, Graham enseñó allí veintidós años y solo puso una vez la nota más alta. Se la puso a él.</p>
+<p>Y leyendo sobre su profesor descubrió un dato: Graham era presidente del consejo de una aseguradora llamada GEICO. Por eso cogió el tren aquel sábado.</p>
+<p>Lo que entendió en la sexta planta fue sencillo. Las otras aseguradoras vendían sus pólizas a través de agentes, y había que pagarlos. GEICO vendía directamente a sus clientes. Gastaba menos, así que podía cobrar menos y ganar dinero.</p>
+<p>No miró ningún gráfico. Miró el negocio, como quien entra en la panadería y cuenta los hornos.</p>
+<p>Durante 1951 compró acciones de GEICO cuatro veces. Puso en total 10.282 dólares, más de la mitad de todo lo que tenía. Una parte había salido de repartir periódicos.</p>
+<p>Al año siguiente las vendió por 15.259. Había ganado casi la mitad de lo que puso, y le gustaba otra empresa que parecía más barata.</p>
+<p>En los veinte años siguientes, las acciones que vendió llegaron a valer alrededor de 1,3 millones de dólares.</p>
+<p>¿Te suena? Con once años había vendido Cities Service demasiado pronto. Con veintiuno volvió a hacerlo. Había aprendido a comprar. Aprender a no vender le costaría un poco más.</p>
+<p>Esta historia tiene otro lado que conviene mirar. Meter más de la mitad de tus ahorros en una sola empresa le salió bien a él. Si GEICO hubiera quebrado, hoy no estaríamos hablando de Warren Buffett. De los que hicieron lo mismo y lo perdieron todo no se escriben libros.</p>
+<h2>Trabajar gratis</h2>
+<p>Al terminar los estudios, Warren le pidió trabajo a su profesor. Se ofreció a trabajar gratis.</p>
+<p>Graham le dijo que no.</p>
+<p>Volvió a Omaha a vender acciones, y no dejó de escribir a su maestro. Tres años después, en 1954, Graham le ofreció por fin un puesto en su empresa de Nueva York, por 12.000 dólares al año.</p>
+<p>Duró poco. En 1956, Graham se cansó de Wall Street, cerró la empresa y se retiró. Warren tenía veinticinco años y ya no tenía jefe. Tampoco quería buscarse otro.</p>
+<p>Hizo las maletas y volvió a Omaha. En la familia y entre los amigos había gente que sabía lo bien que se le daba aquello. Y empezaron a preguntarle si podía cuidar también de su dinero.</p>
+<h3>Las cartas de este capítulo</h3>
+<div class="carta">
+<p class="ct"><strong>Carta de 1987 · El señor Mercado</strong></p>
+<p><em>Cuándo: febrero de 1988, cuatro meses después de uno de los peores días de la historia de la bolsa.</em></p>
+<p>En octubre de 1987 la bolsa se había hundido en un solo día. En la carta de ese año, Buffett recurre al cuento de su maestro. Te pide que imagines a un socio que cada mañana te dice un precio y que tiene serios problemas de ánimo: a ratos solo ve lo bueno y a ratos solo ve desgracias.</p>
+<p>Cuanto más se altera ese socio, mejor para ti, siempre que no te contagie. Buffett pone una condición: si no sabes valorar tu negocio mejor que él, no deberías estar en la partida. Y recuerda otra idea de Graham: a corto plazo la bolsa funciona como una votación, en la que gana lo popular; a largo plazo funciona como una báscula, que acaba dando el peso verdadero.</p>
+<p><strong>La frase:</strong> el señor Mercado está «para servirte, no para guiarte».</p>
+<p><strong>Qué pasó después:</strong> hizo lo que predicaba. Ese mismo verano, con el susto todavía reciente, empezó a comprar Coca-Cola.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/1987.html">berkshirehathaway.com/letters/1987.html</a></em></p>
+</div>
+<div class="carta">
+<p class="ct"><strong>Carta de 2013 · Una granja y un vecino gritón</strong></p>
+<p><em>Cuándo: principios de 2014. Buffett tiene ochenta y tres años y dedica unas páginas a quien no sabe nada de bolsa.</em></p>
+<p>Buffett cuenta dos compras pequeñas que no tienen nada que ver con la bolsa. Una es una granja de Nebraska, de 1986. La otra, parte de un local junto a una universidad de Nueva York. No sabía nada de cultivos y apenas pisó la granja, pero calculó lo que podía producir. Veintiocho años después, ganaba el triple.</p>
+<p>Luego imagina a un vecino que cada día le grita un precio por esa granja. ¿Vendería por eso? Con las acciones, dice, la gente se deja llevar por los gritos. A quien no se dedica a esto le da un consejo muy sencillo: comprar poco a poco un fondo barato que reúna muchas empresas, y no vender cuando llegan malas noticias. Aquí habla también del libro de Graham que le cambió la vida.</p>
+<p><strong>La frase:</strong> «No te compliques, y no intentes ganar el partido de un solo golpe».</p>
+<p><strong>Qué pasó después:</strong> su consejo le ganó a él. Entre 2015 y 2024, las quinientas grandes empresas de Estados Unidos dieron un 13,1 % al año, y las acciones de <span class="gl" data-g="17">Berkshire</span>, un 11,7. Quien le hizo caso y compró el fondo sencillo obtuvo más que quien compró Berkshire.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/2013ltr.pdf">berkshirehathaway.com/letters/2013ltr.pdf</a></em></p>
+</div>
+<p><em>(Las cartas están contadas con nuestras palabras. Las frases entre comillas son suyas, traducidas por nosotros.)</em></p>
+<h3>Para recordar</h3>
+<ul>
+<li><strong>Una acción</strong> es una parte de un negocio de verdad.</li>
+<li><strong>El precio</strong> es lo que pagas; <strong>el valor</strong>, lo que recibes con los años.</li>
+<li><strong>El señor Mercado</strong> está para servirte, no para decirte qué hacer.</li>
+<li><strong>El margen de seguridad</strong> es pagar bastante menos de lo que crees que vale, por si te equivocas.</li>
+</ul>
+<h3>El cuaderno del Oráculo</h3>
+<div class="regla">
+<p><strong>Regla 2.</strong> Compra trozos de negocios, no papelitos que suben y bajan. Y paga menos de lo que valen.</p>
+</div>
+</section>
+<section class="cap" id="c-cap03"><div class="num">Capítulo 3</div><h1>La sociedad de los amigos</h1><p class="ent">Omaha – 1956 a 1969</p><p>La cena había terminado y nadie sacaba el dinero.</p>
+<p>Era agosto de 1960. A la mesa se sentaban unos cuantos médicos de Omaha y un joven que iba a cumplir treinta años y que les acababa de explicar cómo cuidaría de sus ahorros. Los médicos se miraban. Es lo normal cuando alguien a quien apenas conoces te propone que le des tu dinero.</p>
+<p>Entonces se levantó Bill Angle. Dijo que él ponía el suyo, y que los demás deberían hacer lo mismo.</p>
+<p>Once médicos acabaron poniendo diez mil dólares cada uno.</p>
+<p>A Bill le había convencido su mujer. Carol Angle era pediatra. Tres años antes se había apuntado a un curso de noche sobre inversiones en la Universidad de Omaha. Eran unos veinte alumnos, y el profesor tenía veintisiete años. Se llamaba Warren Buffett.</p>
+<h2>Siete socios y cien dólares</h2>
+<p>Habíamos dejado a Warren volviendo a Omaha, con veinticinco años y sin jefe.</p>
+<p>En mayo de 1956 formó una pequeña sociedad con siete personas de confianza. El contrato original se conserva, y dice cuánto puso cada una:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Socio</th>
+<th>Quién era</th>
+<th>Puso</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Alice Buffett</td>
+<td>Su tía</td>
+<td>35.000 dólares</td>
+</tr>
+<tr class="even">
+<td>William Thompson</td>
+<td>Su suegro</td>
+<td class="n">25.000</td>
+</tr>
+<tr class="odd">
+<td>Elisabeth Peterson</td>
+<td>La madre de un amigo</td>
+<td class="n">25.000</td>
+</tr>
+<tr class="even">
+<td>Charles Peterson</td>
+<td>Ese amigo, compañero de cuarto en la universidad</td>
+<td class="n">5.000</td>
+</tr>
+<tr class="odd">
+<td>Doris Wood</td>
+<td>Su hermana, la de las tres <span class="gl" data-g="0">acciones</span></td>
+<td class="n">5.000</td>
+</tr>
+<tr class="even">
+<td>Truman Wood</td>
+<td>El marido de Doris</td>
+<td class="n">5.000</td>
+</tr>
+<tr class="odd">
+<td>Daniel Monen</td>
+<td>Su abogado</td>
+<td class="n">5.000</td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td></td>
+<td class="n"><strong>105.000</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Sí, Doris repitió. Le había perdonado lo de Cities Service.</p>
+<p>Él puso cien dólares.</p>
+<p>Dicho así parece una broma, pero cada uno aportaba una cosa distinta. Ellos ponían el dinero y él, el trabajo. Más adelante, Warren metería también en la sociedad casi todo lo que tenía.</p>
+<p>Acababa de empezar en un oficio nuevo: invertir el dinero de otros.</p>
+<h2>El bote común</h2>
+<p>Imagina que tres vecinos quieren comprar partes de buenos negocios, como la panadería de Carmen, pero no tienen tiempo ni ganas de estudiar cuentas. Conocen a alguien que sí sabe. Hacen un bote:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th></th>
+<th>Pone</th>
+<th>Un año después, si el bote sube un 20 %</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ana</td>
+<td class="n">1.000 €</td>
+<td class="n">1.200 €</td>
+</tr>
+<tr class="even">
+<td>Luis</td>
+<td class="n">3.000 €</td>
+<td class="n">3.600 €</td>
+</tr>
+<tr class="odd">
+<td>Rosa</td>
+<td class="n">6.000 €</td>
+<td class="n">7.200 €</td>
+</tr>
+<tr class="even">
+<td><strong>El bote</strong></td>
+<td class="n"><strong>10.000 €</strong></td>
+<td class="n"><strong>12.000 €</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Cada uno es dueño de un trozo del bote, según lo que puso. Si sube, suben todos. Si baja, bajan todos.</p>
+<p><strong>Eso es un <span class="gl" data-g="6">fondo de inversión</span>: un bote común que alguien invierte por ti.</strong> La sociedad de Warren funcionaba de forma parecida, solo que con pocos socios y todos conocidos. Hoy hay fondos con millones de dueños que no se han visto nunca.</p>
+<p>La idea es buena. El truco está en una pregunta que casi nadie hace: ¿cuánto cobra el que lleva el bote?</p>
+<h2>Si tú no ganas, yo no cobro</h2>
+<p>Lo corriente es cobrar un porcentaje fijo cada año, vaya bien o vaya mal.</p>
+<p>Warren lo hizo de otra manera. El primer 6 % de ganancia era entero para los socios. De lo que pasara de ahí, él se quedaba con una cuarta parte. Si no se llegaba al 6 %, no cobraba nada.</p>
+<p>Comparémoslo con alguien que cobra un 2 % fijo, con un bote de 10.000 €:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>El bote…</th>
+<th>El del 2 % fijo cobra</th>
+<th>Con el trato de Warren</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>sube un 20 % (gana 2.000 €)</td>
+<td class="n">200 €</td>
+<td class="n">350 €</td>
+</tr>
+<tr class="even">
+<td>sube un 5 % (gana 500 €)</td>
+<td class="n">200 €</td>
+<td>nada</td>
+</tr>
+<tr class="odd">
+<td>baja un 10 % (pierde 1.000 €)</td>
+<td class="n">200 €</td>
+<td>nada</td>
+</tr>
+</tbody>
+</table>
+<p>Fíjate en la primera fila: cuando iba bien, Warren cobraba más. No trabajaba gratis ni era una hermanita de la caridad. La diferencia es que solo ganaba dinero si se lo hacía ganar a los demás.</p>
+<div class="caja">
+<p class="cj">Dicho en fácil</p>
+<p><strong>El 2 % que se come casi la mitad</strong></p>
+<p>Un 2 % al año suena a poco. Vamos a verlo con 10.000 €, durante treinta años, en un bote que sube un 7 % anual:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th></th>
+<th>Al cabo de 30 años</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Sin <span class="gl" data-g="8">comisión</span></td>
+<td class="n">76.123 €</td>
+</tr>
+<tr class="even">
+<td>Con un 2 % de comisión, te queda un 5 %</td>
+<td class="n">43.219 €</td>
+</tr>
+</tbody>
+</table>
+<p>La comisión se ha llevado casi 33.000 €. Es el <span class="gl" data-g="4">interés compuesto</span> del primer capítulo, pero trabajando en tu contra. <strong>Antes de mirar cuánto promete un fondo, mira cuánto cobra.</strong></p>
+<p><em>(El 7 % es un número de ejemplo, no una promesa.)</em></p>
+</div>
+<figure class="graf">
+<img alt="Lo que se lleva una comisión del 2 % al cabo de treinta años. El 7 % es un ejemplo." src="img/g03-comision.webp"/>
+<figcaption>
+Lo que se lleva una comisión del 2 % al cabo de treinta años. El 7 % es un ejemplo.
+</figcaption>
+</figure>
+<h2>Las reglas del juego</h2>
+<p>Warren tenía mucho cuidado con lo que prometía. Desde el principio dejó claras las normas, y en enero de 1963 las puso por escrito en la carta que mandaba a los socios.</p>
+<p>La primera decía que no se garantizaba ninguna ganancia.</p>
+<p>Vale la pena detenerse aquí. El mejor inversor de su época empezaba avisando de que no podía prometer nada. Así que ya sabes qué pensar cuando alguien te asegure que vas a ganar mucho y sin riesgo. O no sabe, o te engaña.</p>
+<p>Había otras:</p>
+<ul>
+<li>Que nadie le juzgara por un mes ni por un año. Había que mirar al menos tres.</li>
+<li>Que no se le comparase con cero, sino con el conjunto de la <span class="gl" data-g="1">bolsa</span>. Si todo sube un 20 % y tú subes un 10, no lo has hecho bien.</li>
+<li>Que no le preguntaran si la bolsa iba a subir o a bajar. Él no se dedicaba a adivinar.</li>
+</ul>
+<p>Y una promesa. No podía asegurar resultados, pero sí que él y su familia tendrían allí casi todo lo suyo. Si el barco se hundía, el capitán iba dentro.</p>
+<h2>Doce años</h2>
+<p>¿Cómo salió?</p>
+<p>En 1962 la bolsa cayó un 7,6 %. La sociedad ganó un 13,9.</p>
+<p>No fue un año suelto. Entre 1957 y 1968, si un socio hubiera puesto mil dólares el primer día, esto es lo que habría tenido al final:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>1.000 dólares, de 1957 a 1968</th>
+<th>Se convierten en…</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>En el <span class="gl" data-g="21">Dow Jones</span>, el índice de las grandes empresas</td>
+<td>2.857 dólares</td>
+</tr>
+<tr class="even">
+<td>En la sociedad de Warren, una vez cobrada su parte</td>
+<td>15.035 dólares</td>
+</tr>
+</tbody>
+</table>
+<p>En los trece años que duró, la sociedad no perdió dinero ni uno solo. El índice perdió en cinco.</p>
+<p>¿Cómo lo hacía? Con lo que aprendió de <span class="gl" data-g="22">Graham</span>: buscar cosas que valieran bastante más de lo que costaban. Pasaba los días leyendo cuentas de empresas de las que casi nadie hablaba. Los demás seguían al <span class="gl" data-g="11">señor Mercado</span>. Él esperaba a que el señor Mercado tuviera un mal día.</p>
+<p>También ayudaba ser pequeño. Con un bote pequeño se puede entrar en una empresa diminuta y notarlo. Recuérdalo, porque explica lo que pasó después.</p>
+<h2>El hombre que devolvió el dinero</h2>
+<p>A principios de 1969, la sociedad de los siete amigos tenía más de 104 millones de dólares.</p>
+<p>Cualquiera habría seguido. Había gente haciendo cola para entrar.</p>
+<p>En mayo de 1969, con treinta y ocho años, Warren escribió a sus socios que lo dejaba.</p>
+<p>Ya llevaba tiempo avisando. En 1967 les había dicho que esperasen menos: quedaban pocas gangas y el bote era demasiado grande. Con cien millones, comprar una empresa pequeña, por buena que fuera, ya no se notaba.</p>
+<p>Había algo más. La bolsa vivía una fiebre. La gente compraba lo que subía porque subía, y a él le parecía un juego que no entendía. Podía haber apostado a ver si salía bien, con el dinero de los demás. Prefirió cerrar.</p>
+<p>Y no se limitó a apagar la luz. Ofreció a los socios elegir entre dinero y acciones de las empresas que tenía la sociedad. Les recomendó a otro inversor de quien se fiaba, Bill Ruane. A quienes preferían algo más tranquilo les explicó por carta cómo comprar <span class="gl" data-g="9">bonos</span>, que son préstamos que se hacen a un ayuntamiento o a un Estado a cambio de un interés.</p>
+<p>Una de aquellas empresas era una vieja fábrica de telas que no iba nada bien. Se llamaba <span class="gl" data-g="17">Berkshire Hathaway</span>.</p>
+<p>Los Angle siguieron con él. En 1998, Carol tenía setenta y un años y seguía pasando consulta. Lo que la familia tenía en Berkshire valía unos 300 millones de dólares.</p>
+<p>Es una historia preciosa, y por eso hay que contarla con cuidado. Carol había arriesgado la mitad de los ahorros de su casa con un profesor de veintitantos años. Le salió muy bien. Otras personas igual de listas se fiaron de otros profesores, y sus nombres no los conoce nadie.</p>
+<h2>Un enfado</h2>
+<p>Nos hemos saltado algo. ¿Qué hacía el hombre que buscaba gangas con una fábrica de telas en decadencia?</p>
+<p>La respuesta es que se enfadó. Alguien le prometió un precio y luego le ofreció doce centavos y medio menos por acción. Warren se lo tomó tan mal que acabó quedándose con el mando de la empresa.</p>
+<p>Él mismo diría que fue una de las mayores tonterías de su vida. También es el nombre por el que le conoce todo el mundo.</p>
+<h3>Las cartas de este capítulo</h3>
+<div class="carta">
+<p class="ct"><strong>Enero de 1963 · Las reglas del juego</strong></p>
+<p><em>Cuándo: Warren tiene treinta y dos años y la sociedad viene de ganar un 13,9 % en un año en que la bolsa ha caído.</em></p>
+<p>Podría dedicar la carta a presumir. La empieza con siete normas, porque algunos socios le han confesado que les cuesta leerla entera.</p>
+<p>No garantiza ganancias. Pide que le midan contra la bolsa y con paciencia, al menos tres años. Avisa de que no predice el mercado, y de que quien crea que eso es necesario no debería estar en la sociedad. Al final separa lo que no puede prometer, que son los resultados, de lo que sí: elegir con criterio, procurar que las pérdidas serias sean raras y tener dentro casi todo lo de su familia.</p>
+<p><strong>La frase:</strong> «Nuestras inversiones se elegirán por su valor, no por su popularidad».</p>
+<p><strong>Qué pasó después:</strong> la sociedad siguió abierta hasta 1969 y no perdió dinero ningún año. Las reglas no cambiaron.</p>
+</div>
+<div class="carta">
+<p class="ct"><strong>Mayo de 1969 · La despedida</strong></p>
+<p><em>Cuándo: la bolsa lleva años de fiesta y Warren tiene treinta y ocho años.</em></p>
+<p>En esta carta anuncia que se retira y que la sociedad se cierra. Da tres razones. Quedan muy pocas oportunidades de las que él sabe encontrar. El bote, de unos cien millones, es tan grande que las ideas pequeñas ya no sirven. Y el mercado se ha llenado de gente que solo piensa en ganar deprisa.</p>
+<p>Reconoce además que aquel año va a ser flojo y que en parte es culpa suya. Podría intentar una última jugada para irse a lo grande, pero no quiere hacerlo con el dinero de otros. Antes que jugar a algo que no entiende, prefiere levantarse de la mesa.</p>
+<p><strong>La frase:</strong> «No estoy en sintonía con este ambiente de mercado».</p>
+<p><strong>Qué pasó después:</strong> la fiesta acabó mal. Entre 1973 y 1974, las grandes empresas de Estados Unidos perdieron un 37 % en bolsa. Pero tampoco él se libró: las acciones de Berkshire cayeron a la mitad en esos dos años. Quien las vendió por miedo se perdió casi todo lo que vino luego.</p>
+</div>
+<p><em>(Las cartas están contadas con nuestras palabras. Las frases entre comillas son suyas, traducidas por nosotros.)</em></p>
+<h3>Para recordar</h3>
+<ul>
+<li><strong>Un fondo</strong> es un bote común que alguien invierte por ti.</li>
+<li><strong>La comisión</strong> importa tanto como la ganancia: trabaja todos los años.</li>
+<li><strong>Nadie serio garantiza</strong> grandes ganancias sin riesgo.</li>
+<li><strong>Compara siempre</strong> con el conjunto de la bolsa, y durante varios años.</li>
+<li><strong>Saber retirarse</strong> también es invertir bien.</li>
+</ul>
+<h3>El cuaderno del Oráculo</h3>
+<div class="regla">
+<p><strong>Regla 3.</strong> No juegues a lo que no entiendes, aunque todos a tu alrededor estén ganando.</p>
+</div>
+</section>
+<section class="cap" id="c-cap04"><div class="num">Capítulo 4</div><h1>El enfado del octavo de punto</h1><p class="ent">New Bedford, Massachusetts – 1955 a 1985</p><p>El papel llegó en mayo de 1964. Era una oferta para comprarle sus <span class="gl" data-g="0">acciones</span> y solo había que mirar un número.</p>
+<p>Warren lo miró. Ponía 11,375.</p>
+<p>Habían quedado en 11,50.</p>
+<p>La diferencia eran doce centavos y medio por acción. En la <span class="gl" data-g="1">bolsa</span> de entonces, los precios se contaban en octavos de dólar, así que le estaban quitando un octavo. Nada. Lo que se deja en el platillo del café.</p>
+<p>La sociedad de Warren tenía más o menos el 7 % de la empresa, unas ciento diez mil acciones. Echando la cuenta, el octavo eran unos 14.000 dólares.</p>
+<p>Por esos 14.000 dólares tomó la peor decisión de su vida.</p>
+<h2>Barcos y telas</h2>
+<p>La empresa era una fábrica de tejidos de New Bedford, un puerto de la costa este. Si te suena el nombre, puede que sea por <em>Moby Dick</em>: allí pasan sus primeros capítulos.</p>
+<p>New Bedford se había hecho rica cazando ballenas, cuando el mundo se alumbraba con su aceite. Cuando el negocio decayó, quienes tenían dinero lo pusieron en otra cosa. En 1888, un hombre que venía de los barcos balleneros y del comercio con China, Horatio Hathaway, fundó allí una fábrica de algodón.</p>
+<p>Durante décadas funcionó. En 1955 se unió a otra empresa del ramo, <span class="gl" data-g="17">Berkshire</span> Fine Spinning, y juntaron los nombres: <strong>Berkshire Hathaway</strong>. Tenían unas quince fábricas y doce mil trabajadores.</p>
+<p>Llegaron tarde. Hacer telas salía cada vez más barato en otros sitios. Fueron cerrando una fábrica detrás de otra. A mediados de los sesenta quedaban dos, con unas 2.300 personas.</p>
+<h2>La última calada</h2>
+<p>¿Por qué compra alguien acciones de una empresa así?</p>
+<p>Porque estaba tirada de precio. En diciembre de 1962, cada acción costaba 7,50 dólares. Si se sumaba el dinero, las telas del almacén y lo que debían los clientes, y se restaban las deudas más próximas, a cada acción le tocaban 10,25.</p>
+<p>Es como si alguien vendiera una cartera con 10,25 dólares dentro por 7,50.</p>
+<p>Buffett llamaba a esto <strong>invertir en <span class="gl" data-g="16">colillas</span></strong>. Vas por la calle y ves en el suelo una colilla a la que le queda una calada. Es una porquería, pero esa calada sale gratis. La coges, das la calada y la tiras.</p>
+<p>El truco funcionaba si se cumplía la segunda parte: tirarla.</p>
+<p>Y el plan era ese. Berkshire cerraba una fábrica, vendía las máquinas y usaba el dinero para comprar sus propias acciones a los dueños. Warren solo tenía que esperar a la siguiente, vender con ganancia y marcharse.</p>
+<p>Por eso fue a hablar con el presidente, <span class="gl" data-g="25">Seabury Stanton</span>. Stanton le preguntó a qué precio vendería. A 11,50, contestó Warren. De acuerdo, dijo Stanton.</p>
+<p>Habría sido una ganancia de alrededor del 50 %. Una calada estupenda.</p>
+<p>Entonces llegó el papel con el octavo de menos.</p>
+<h2>Orgullo</h2>
+<p>Una persona fría habría hecho la cuenta. Ganar un 50 % con 11,375 en vez de con 11,50 sigue siendo ganar un 50 %. Se cobra, se le da la mano a Stanton o no se le da, y a otra cosa.</p>
+<p>Warren no vendió. Se puso a comprar.</p>
+<p>Compró durante meses. En la primavera de 1965, la sociedad tenía casi cuatro de cada diez acciones, suficientes para mandar. El 10 de mayo llegó a New Bedford, tomó el control y puso de presidente a Ken Chace, un hombre de la casa que conocía bien las máquinas. Stanton se marchó.</p>
+<p>Había ganado.</p>
+<p>Había ganado una fábrica de telas que se hundía, y había metido en ella más de la cuarta parte del dinero de sus socios.</p>
+<h2>La barca que hace agua</h2>
+<p>Ken Chace era bueno. Los trabajadores cumplían y no pedían la luna. Nadie tuvo la culpa de lo que vino después, y por eso es una historia tan útil.</p>
+<p>El problema era el negocio. Una tela para forros es igual a otra tela para forros. El cliente compra la más barata y no pregunta quién la ha hecho. Y fuera de Estados Unidos había fábricas que pagaban a sus obreros una pequeña parte de lo que se cobraba allí.</p>
+<p>De vez en cuando alguien proponía comprar una máquina mejor. Las cuentas salían redondas: se gastará tanto, se ahorrará tanto. Se compraba. Y no servía de nada, porque los demás también la compraban y todos bajaban el precio.</p>
+<p>Buffett lo explicó con un desfile. Estás en la acera y no ves bien, así que te pones de puntillas. Ves un poco mejor. Entonces los de al lado hacen lo mismo. Al cabo de un rato, todo el mundo está de puntillas, nadie ve mejor que al principio y a todos les duelen los pies.</p>
+<p>También lo contó con una barca. Si estás en una que siempre hace agua, puedes remar como un campeón y pasarte el día tapando agujeros. Te irá mejor si cambias de barca.</p>
+<p>Tardó veinte años en cambiar.</p>
+<p>En julio de 1985 cerró las últimas máquinas. Habían costado, a lo largo del tiempo, unos 13 millones de dólares. En la subasta dieron 163.000. Algunos telares, comprados por 5.000 dólares cuatro años antes, se vendieron como chatarra a 26 dólares cada uno.</p>
+<p>En New Bedford, para muchas familias, aquello no fue una lección de inversión. Fue quedarse sin trabajo.</p>
+<div class="caja">
+<p class="cj">Dicho en fácil</p>
+<p><strong>La película mala</strong></p>
+<p>Vas al cine y pagas la entrada. A la media hora sabes que la película es malísima. ¿Te quedas?</p>
+<p>Casi todos nos quedamos, «porque ya he pagado». Pero el dinero de la entrada no vuelve, ni si te quedas ni si te vas. Lo único que decides es si además pierdes la tarde.</p>
+<p>Con las inversiones pasa igual. «No vendo hasta recuperar lo que puse» suena sensato, pero a la empresa le da lo mismo lo que pusiste tú. <strong>La pregunta no es cuánto he metido ya. Es esta: si hoy tuviera el dinero en la mano, ¿lo pondría aquí?</strong></p>
+<p>Ojo, que no vale para salir corriendo cada vez que algo baja. Una cosa es que el <span class="gl" data-g="11">señor Mercado</span> esté de mal humor y otra que la panadería vaya mal de verdad. Lo difícil es distinguirlas.</p>
+</div>
+<h2>Barato no es lo mismo que bueno</h2>
+<p>Warren aprendió aquí la diferencia entre una ganga y un buen negocio. Vamos a verla con dos panaderías.</p>
+<p>La primera va mal. Está en una calle por la que ya no pasa nadie. La compras por la mitad de lo que vale, un chollo. Pero cada año gana un poco menos, y al cabo de diez vale una miseria.</p>
+<p>La segunda va bien y crece un 8 % al año. No te hacen ninguna rebaja.</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th></th>
+<th>La panadería barata</th>
+<th>La panadería buena</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Vale hoy</td>
+<td class="n">200.000 €</td>
+<td class="n">200.000 €</td>
+</tr>
+<tr class="even">
+<td>Pagas</td>
+<td class="n">100.000 €</td>
+<td class="n">200.000 €</td>
+</tr>
+<tr class="odd">
+<td>Cada año su valor…</td>
+<td>baja un 8 %</td>
+<td>sube un 8 %</td>
+</tr>
+<tr class="even">
+<td>Vale a los 10 años</td>
+<td class="n">86.878 €</td>
+<td class="n">431.785 €</td>
+</tr>
+<tr class="odd">
+<td>Has…</td>
+<td>perdido 13.122 €</td>
+<td>ganado 231.785 €</td>
+</tr>
+</tbody>
+</table>
+<p>Con la barata, el tiempo es tu enemigo: hay que salir deprisa, como con la colilla. Con la buena, el tiempo trabaja para ti.</p>
+<p><span class="gl" data-g="22">Graham</span> le había enseñado a comprar barato, y era un gran consejo. Le faltaba la otra mitad. Se la enseñaría un abogado de lengua afilada al que conoceremos dentro de dos capítulos.</p>
+<h2>Y sin embargo</h2>
+<p>¿Cuánto le costó el enfado?</p>
+<p>Él hizo la cuenta medio siglo después. En 1967 encontró una compañía de seguros magnífica. Podía haberla comprado con su sociedad de socios. En vez de eso, la compró a través de Berkshire, donde solo tenían una parte de las acciones. Regaló así un buen trozo del mejor negocio de su vida a gente que no había hecho nada para ganárselo. Calculó que el error había costado a sus socios unos cien mil millones de dólares.</p>
+<p>Cien mil millones, por un octavo.</p>
+<p>La cifra hay que tomarla con calma. Es una cuenta de «qué habría pasado si…», y esas nunca se pueden comprobar.</p>
+<p>Lo que hizo con el nombre sí se puede comprobar. No lo cambió. La empresa más admirada de su tiempo se llama como una fábrica de telas que cerró, y durante sesenta años, cada vez que firmaba una carta, Buffett tenía delante el recuerdo de su peor compra.</p>
+<p>¿Y aquella compañía de seguros? ¿Por qué era tan buena? Eso merece otro capítulo, porque esconde el secreto mejor guardado de Warren Buffett. Es un negocio en el que la gente te da su dinero antes de que tú le des nada.</p>
+<h3>Las cartas de este capítulo</h3>
+<div class="carta">
+<p class="ct"><strong>Carta de 1985 · El último telar</strong></p>
+<p><em>Cuándo: principios de 1986. Las máquinas acaban de venderse casi al peso.</em></p>
+<p>Buffett explica a los accionistas por qué cierra el negocio que da nombre a la empresa y, sobre todo, por qué ha tardado tanto. Años antes había dado cuatro razones para mantenerlo: que las fábricas daban mucho empleo en su zona, que los directivos eran francos, que los trabajadores colaboraban y que algo de dinero se ganaría. Las tres primeras se cumplieron. La cuarta, no.</p>
+<p>Compara Berkshire con Burlington, la mayor empresa textil del país, que gastó unos 3.000 millones de dólares en modernizarse durante veinte años. En 1985 su acción valía menos que en 1964. Si ni la mejor barca del río flota, quizá el problema sea el río. No echa la culpa a los obreros. Se la echa a sí mismo, por no haberlo dejado antes.</p>
+<p><strong>La frase:</strong> «Creí lo que prefería creer».</p>
+<p><strong>Qué pasó después:</strong> Berkshire, ya sin telares, siguió creciendo con los seguros y con las empresas que compraba.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/1985.html">berkshirehathaway.com/letters/1985.html</a></em></p>
+</div>
+<div class="carta">
+<p class="ct"><strong>Carta de 2014 · Cincuenta años después</strong></p>
+<p><em>Cuándo: principios de 2015. Se cumple medio siglo de aquel mayo en New Bedford.</em></p>
+<p>Buffett aprovecha el aniversario para contar cómo empezó todo, y no se perdona nada. Da los precios, las fechas y el octavo de dólar. Con lo fácil que habría sido cobrar y marcharse, se empeñó en comprar más.</p>
+<p>Después repasa el segundo error, el de comprar la aseguradora con la empresa equivocada. Y cuenta cómo <span class="gl" data-g="23">Charlie Munger</span>, su socio de toda la vida, le quitó la costumbre de las colillas y le enseñó a buscar negocios estupendos a un precio razonable.</p>
+<p><strong>La frase:</strong> no vender fue «una decisión monumentalmente estúpida».</p>
+<p><strong>Qué pasó después:</strong> Buffett dirigió la empresa diez años más, hasta el final de 2025. El nombre de la vieja fábrica sigue en la puerta.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/2014ltr.pdf">berkshirehathaway.com/letters/2014ltr.pdf</a></em></p>
+</div>
+<p><em>(Las cartas están contadas con nuestras palabras. Las frases entre comillas son suyas, traducidas por nosotros.)</em></p>
+<h3>Para recordar</h3>
+<ul>
+<li><strong>Barato</strong> no quiere decir <strong>bueno</strong>. Una ganga en un mal negocio se estropea con el tiempo.</li>
+<li><strong>El orgullo</strong> sale carísimo. No inviertas enfadado.</li>
+<li><strong>Lo ya gastado</strong> no cuenta: pregúntate si hoy volverías a comprar.</li>
+<li><strong>Un buen capitán</strong> no arregla una barca que siempre hace agua.</li>
+</ul>
+<h3>El cuaderno del Oráculo</h3>
+<div class="regla">
+<p><strong>Regla 4.</strong> Un mal negocio no se arregla comprándolo barato. Cuando estés en una barca que hace agua, cambia de barca.</p>
+</div>
+</section>
+<section class="cap" id="c-cap05"><div class="num">Capítulo 5</div><h1>El negocio de los seguros</h1><p class="ent">Omaha – 1967 a 1996</p><p>Jack Ringwalt vendía su empresa una vez al año.</p>
+<p>Más o menos. Le daba un arrebato, decía que estaba harto y que la vendía. Al poco rato se le pasaba y ya no quería oír hablar del asunto.</p>
+<p>Jack tenía en Omaha una aseguradora pequeña, <span class="gl" data-g="20">National Indemnity</span>. La había fundado en 1940 y aseguraba lo que nadie quería asegurar: taxis, rarezas, cosas que a las compañías serias les daban dolor de cabeza. Tenía una frase para explicarlo: no hay riesgos malos, solo hay precios malos.</p>
+<p>Warren llevaba tiempo detrás de la empresa. Y sabía lo de los arrebatos.</p>
+<p>Un día de 1967 alguien le avisó de que Jack estaba de mal humor. Warren fue a por él. Se cuenta que en unos quince minutos se habían puesto de acuerdo: 8,6 millones de dólares.</p>
+<p>Si fue así, fue uno de los cuartos de hora mejor aprovechados de la historia de los negocios. Para entender por qué, hay que entender un negocio rarísimo.</p>
+<h2>Cobrar antes, pagar después</h2>
+<p>En casi todos los negocios, primero gastas y luego cobras. Carmen compra harina, enciende el horno, paga al panadero, y solo al final, si hay suerte, alguien compra el pan.</p>
+<p>En los seguros es al revés.</p>
+<p>Imagina que cien vecinos tienen miedo de que se les rompa el tejado. Cada uno te da cien euros el 1 de enero, y tú prometes pagar los arreglos de todo el año. El primer día tienes 10.000 € en la caja y aún no has arreglado ni una teja.</p>
+<p>Los tejados se irán rompiendo poco a poco, en marzo, en octubre. Mientras tanto, el dinero está ahí. No es tuyo: se lo debes a quien tenga goteras. Pero lo guardas tú, y mientras lo guardas puedes invertirlo.</p>
+<p>A ese dinero que tienes en la mano y que no es tuyo se le llama en inglés <strong><em>float</em></strong>, algo así como «lo que flota». Nosotros lo llamaremos <strong>el <span class="gl" data-g="15">dinero de paso</span></strong>.</p>
+<p>Y como cada enero vuelven los vecinos con otros cien euros, el dinero de paso no se acaba nunca. Unos euros salen por una puerta y otros entran por la otra. El montón sigue ahí.</p>
+<h2>La trampa</h2>
+<p>Suena a trato perfecto. No lo es, porque tienes que acertar con el precio.</p>
+<p>Mira tres años distintos. En los tres has cobrado 10.000 € y, mientras esperabas, has ganado 500 invirtiéndolos:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th></th>
+<th>Año tranquilo</th>
+<th>Año normal</th>
+<th>Año de tormentas</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cobras a los vecinos</td>
+<td class="n">10.000 €</td>
+<td class="n">10.000 €</td>
+<td class="n">10.000 €</td>
+</tr>
+<tr class="even">
+<td>Pagas en arreglos y gastos</td>
+<td class="n">9.000 €</td>
+<td class="n">10.000 €</td>
+<td class="n">12.000 €</td>
+</tr>
+<tr class="odd">
+<td>Ganas invirtiendo</td>
+<td class="n">500 €</td>
+<td class="n">500 €</td>
+<td class="n">500 €</td>
+</tr>
+<tr class="even">
+<td><strong>Te queda</strong></td>
+<td class="n"><strong>+1.500 €</strong></td>
+<td class="n"><strong>+500 €</strong></td>
+<td class="n"><strong>–1.500 €</strong></td>
+</tr>
+</tbody>
+</table>
+<p>En el año normal, el seguro no te da nada, pero has usado gratis el dinero de los demás. En el tranquilo te han pagado por usarlo. En el de tormentas te ha salido carísimo.</p>
+<p>Todo depende de no cobrar de menos. Y ahí falla casi todo el mundo, porque enfrente siempre hay otro que cobra más barato para quitarte los clientes. Uno baja el precio, el otro lo baja más, y todos contentos hasta la primera tormenta.</p>
+<div class="caja">
+<p class="cj">Dicho en fácil</p>
+<p><strong>Lo que no se puede copiar</strong></p>
+<p>Buffett invertía el dinero de sus aseguradoras. Alguien podría pensar: «Pues yo pido un préstamo al banco e invierto también con dinero de otros».</p>
+<p>No es lo mismo. El préstamo hay que devolverlo en una fecha, con intereses, vaya bien o vaya mal la <span class="gl" data-g="1">bolsa</span>. El dinero de paso de una buena aseguradora no tiene fecha, y a veces hasta te pagan por guardarlo.</p>
+<p><strong>Quien invierte con dinero prestado puede tener razón y arruinarse igual</strong>, porque el banco no espera a que el <span class="gl" data-g="11">señor Mercado</span> se ponga de buen humor.</p>
+</div>
+<h2>El valor de decir que no</h2>
+<p>National Indemnity hizo algo rarísimo: dejó de vender.</p>
+<p>A finales de los ochenta, los demás empezaron a cobrar poco. La empresa mantuvo sus precios y los clientes se fueron marchando. En 1986 cobró 366 millones de dólares en seguros. Trece años después, 54,5. Había perdido el 85 % del negocio.</p>
+<p>Cualquier jefe habría gritado. En casi cualquier empresa, quien vende menos cada año acaba en la calle, y todo el mundo lo sabe, así que se vende lo que sea.</p>
+<p>Buffett prometió a los empleados lo contrario: nadie perdería el puesto por vender menos. Quería que se atrevieran a decir que no. Si alguien teme por su trabajo, encontrará la manera de convencerse de que un mal negocio es bueno.</p>
+<p>Cuando los competidores se cansaron de perder dinero y subieron los precios, allí estaba National Indemnity, entera, con la puerta abierta.</p>
+<h2>De la semilla al bosque</h2>
+<p>Vamos con los números. Este es el dinero de paso que han tenido las aseguradoras de <span class="gl" data-g="17">Berkshire</span>:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Año</th>
+<th>Dinero de paso</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="n">1967</td>
+<td>unos 20 millones de dólares</td>
+</tr>
+<tr class="even">
+<td class="n">2004</td>
+<td>46.000 millones</td>
+</tr>
+<tr class="odd">
+<td class="n">2009</td>
+<td>62.000 millones</td>
+</tr>
+<tr class="even">
+<td class="n">2024</td>
+<td>171.000 millones</td>
+</tr>
+</tbody>
+</table>
+<p>De veinte millones a ciento setenta y un mil millones. Con ese dinero, que no era suyo y que casi nunca le costaba nada, Buffett compró una parte de todo lo demás.</p>
+<figure class="graf">
+<img alt="En 1967 la barra es tan pequeña que no se ve." src="img/g05-paso.webp"/>
+<figcaption>
+En 1967 la barra es tan pequeña que no se ve.
+</figcaption>
+</figure>
+<p>Este es el secreto del que hablábamos. No lo escondió: lo explicaba en su carta casi todos los años. Pero la gente leía lo de Coca-Cola y se saltaba lo de los seguros, que es más aburrido.</p>
+<p>Conviene saberlo para no engañarse. Buffett elegía muy bien, y además jugaba con una ventaja que tú y yo no tenemos.</p>
+<h2>La puerta cerrada, otra vez</h2>
+<p>¿Te acuerdas de <span class="gl" data-g="18">GEICO</span>, la aseguradora de aquel sábado de invierno?</p>
+<p>Warren había vendido sus <span class="gl" data-g="0">acciones</span> en 1952. En los setenta, la empresa estuvo a punto de hundirse. Había hecho justo lo que no se debe: cobrar poco, calcular mal y crecer demasiado deprisa. En 1975 perdió 126 millones de dólares. Sus acciones, que habían llegado a costar más de cincuenta dólares, se vendían por unos dos.</p>
+<p>En 1976, cuando nadie las quería, Berkshire empezó a comprar. Por 47 millones de dólares se quedó con un tercio de la empresa. Seguía siendo un buen negocio, porque vendía sin intermediarios y gastaba menos que nadie. Se había equivocado de precios, no de oficio.</p>
+<p>Luego se limitó a esperar. En enero de 1996 compró la mitad que le faltaba. Le costó 2.300 millones, casi cincuenta veces lo que había pagado por la primera.</p>
+<p>Tenía veinte años cuando un conserje le abrió la puerta, y sesenta y cinco cuando se quedó con el edificio. Lorimer Davidson, el hombre de la sexta planta que le regaló cuatro horas, vivía aún. Tenía noventa y tres años y seguían siendo amigos.</p>
+<h3>Las cartas de este capítulo</h3>
+<div class="carta">
+<p class="ct"><strong>Carta de 2004 · Los clientes que se fueron</strong></p>
+<p><em>Cuándo: principios de 2005. Berkshire lleva treinta y ocho años en los seguros.</em></p>
+<p>Buffett enseña a los accionistas una tabla que cualquier otro habría escondido: la de una empresa suya que vende cada año menos. Explica que lo hizo a propósito. National Indemnity ponía los precios para ganar dinero, no para igualar al competidor más optimista.</p>
+<p>Cuenta también qué es el dinero de paso y cuándo es bueno. Si la aseguradora no pierde con los seguros, ese dinero le sale gratis. Si pierde mucho, le sale más caro que un préstamo. En aproximadamente la mitad de sus años en el negocio, dice, le había salido mejor que gratis.</p>
+<p><strong>La frase:</strong> «Nunca abandonamos a los clientes, pero ellos nos abandonaron a nosotros».</p>
+<p><strong>Qué pasó después:</strong> aquel verano de 2005, el huracán Katrina arrasó Nueva Orleans y muchas aseguradoras lo pasaron fatal. El dinero de paso de Berkshire siguió creciendo, hasta casi cuadruplicarse en veinte años.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/2004ltr.pdf">berkshirehathaway.com/letters/2004ltr.pdf</a></em></p>
+</div>
+<div class="carta">
+<p class="ct"><strong>Carta de 2009 · Primero se cobra</strong></p>
+<p><em>Cuándo: principios de 2010. La mayor crisis en ochenta años acaba de pasar.</em></p>
+<p>Buffett dedica un apartado a quien no ha entendido nunca lo de los seguros. Repasa el camino, desde los pocos millones de 1967, y presume, con razón, de siete años seguidos sin perder dinero con las pólizas. Enseguida avisa de que no es lo normal: al conjunto de las aseguradoras los seguros les suelen costar dinero.</p>
+<p>Cuenta además la historia de GEICO, de aquel tercio comprado por 47 millones a la otra mitad, que costó casi cincuenta veces más.</p>
+<p><strong>La frase:</strong> «Las aseguradoras cobran las primas por adelantado y pagan los siniestros después».</p>
+<p><strong>Qué pasó después:</strong> entre 2005 y 2024, los seguros le dejaron 32.000 millones de dólares limpios, sin contar lo ganado al invertir el dinero de paso.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/2009ltr.pdf">berkshirehathaway.com/letters/2009ltr.pdf</a></em></p>
+</div>
+<p><em>(Las cartas están contadas con nuestras palabras. Las frases entre comillas son suyas, traducidas por nosotros.)</em></p>
+<h3>Para recordar</h3>
+<ul>
+<li><strong>El dinero de paso</strong> es el que una aseguradora cobra hoy y pagará más adelante. Mientras, lo invierte.</li>
+<li><strong>Solo es bueno</strong> si se cobra lo justo. Barato para ganar clientes, sale caro.</li>
+<li><strong>Saber decir que no</strong> también es trabajar.</li>
+<li><strong>Un préstamo</strong> no es dinero de paso: tiene fecha.</li>
+</ul>
+<h3>El cuaderno del Oráculo</h3>
+<div class="regla">
+<p><strong>Regla 5.</strong> Invierte solo dinero que no vayas a necesitar y que nadie te pueda reclamar mañana.</p>
+</div>
+</section>
+<section class="cap" id="c-cap06"><div class="num">Capítulo 6</div><h1>Charlie y los bombones</h1><p class="ent">Omaha y California – 1959 a 2023</p><img class="lam" src="img/cap06.webp" alt=""/><p>Es 14 de febrero y un hombre vuelve a casa en coche. Se acuerda de pronto de qué día es. Para en la primera tienda que encuentra abierta.</p>
+<p>Hay dos cajas de bombones. Una es la de siempre, la que a ella le gusta. La otra es de una marca desconocida y cuesta un poco menos.</p>
+<p>¿Va a entrar en casa diciendo «cariño, he cogido la barata»?</p>
+<p>Buffett contaba esta historia a los estudiantes, y los estudiantes se reían. Luego les pedía que pensaran un momento. En esa duda de tres segundos, delante de un mostrador, hay un negocio de miles de millones.</p>
+<p>Él tardó en verlo. Se lo hizo ver un abogado.</p>
+<h2>El otro chico de la tienda</h2>
+<p><span class="gl" data-g="23">Charlie Munger</span> había nacido en Omaha el 1 de enero de 1924, a unas calles de donde acabaría viviendo Warren. De chaval trabajó los sábados en Buffett &amp; Son, la tienda del abuelo. Dos dólares por doce horas de pie.</p>
+<p>Warren también trabajó allí, pero años después. No coincidieron.</p>
+<p>Charlie estudió leyes y se marchó a California. En 1959 murió su padre y volvió unos días a Omaha para arreglar los papeles. Unos amigos comunes los sentaron a la misma mesa. Charlie tenía treinta y cinco años y Warren, veintiocho.</p>
+<p>Se pusieron a hablar y se olvidaron del resto. Los dos pensaron que el otro era el tipo más listo que habían conocido.</p>
+<p>Vivían a más de dos mil kilómetros. Durante décadas se llamaron por teléfono. Buffett contaba que nunca discutieron, y que cuando no estaban de acuerdo, Charlie zanjaba el asunto diciéndole que ya le daría la razón, porque Warren era listo y él estaba en lo cierto.</p>
+<p>En 1965, recién comprada la fábrica de telas, Charlie le dio un consejo. Que se olvidara de las <span class="gl" data-g="16">colillas</span>. Que dejara de comprar negocios corrientes a precios estupendos y comprara negocios estupendos a precios corrientes.</p>
+<p>Es una frase fácil de decir. A Warren le costó años tragársela, porque iba contra lo que le había enseñado <span class="gl" data-g="22">Graham</span>. Lo que le convenció fueron los bombones.</p>
+<h2>La abuela de la caja</h2>
+<p>En la tapa de las cajas de <span class="gl" data-g="19">See's</span> hay una señora mayor, de pelo blanco y gafas. Se llamaba Mary See. Su hijo abrió la primera tienda en Los Ángeles en 1921, con las recetas de ella.</p>
+<p>Cincuenta años más tarde, See's era una institución en California. La familia quería vender y pedía 30 millones de dólares.</p>
+<p>La empresa ganaba unos 4 millones al año. Y si se sumaba lo que se puede tocar —las tiendas, las máquinas, el chocolate—, valía 8. Pagar 30 por algo que vale 8 habría puesto enfermo a Graham.</p>
+<p>Warren ofreció 25, y ni un dólar más. Estuvo a punto de levantarse de la mesa.</p>
+<p>Por suerte para él, la familia dijo que sí. Años después reconoció que su cautela casi le cuesta una compra magnífica.</p>
+<h2>Treinta centavos</h2>
+<p>¿Qué había visto Charlie que no se podía tocar?</p>
+<p>En 1972, See's vendía unos 16 millones de libras de bombones al año, a 1,95 dólares la libra. Se hicieron una pregunta: ¿qué pasaría si costaran 2,25?</p>
+<table class="corta">
+<tbody>
+<tr class="odd">
+<td>Subida por cada libra</td>
+<td>0,30 dólares</td>
+</tr>
+<tr class="even">
+<td>Libras que se venden al año</td>
+<td>16 millones</td>
+</tr>
+<tr class="odd">
+<td><strong>Ganancia de más, sin hacer un bombón más</strong></td>
+<td><strong>4,8 millones de dólares</strong></td>
+</tr>
+</tbody>
+</table>
+<p>La empresa ganaba 4 millones. Con treinta centavos, ganaría más del doble.</p>
+<p>Claro que eso solo funciona si la gente sigue comprando. Si Carmen sube el pan un 15 %, a lo mejor sus vecinos cruzan la calle. Con See's no cruzaban. En California, aquella caja no era chocolate. Era el recuerdo de tu abuela, tu primer novio, las Navidades. Nadie se ahorra treinta centavos en eso.</p>
+<p>Subieron el precio al año siguiente. Y al otro. Buffett lo hacía cada 26 de diciembre, con la Navidad ya cobrada.</p>
+<h2>El foso</h2>
+<p>En la Edad Media, un castillo rico necesitaba un <span class="gl" data-g="13">foso</span>. Si no lo tenía, tardaban poco en quitárselo.</p>
+<p>Con los negocios pasa lo mismo. Si uno gana mucho, vendrán otros a hacer lo mismo más barato. <strong>El foso es lo que impide que te quiten a los clientes.</strong> Hay varias clases:</p>
+<ul>
+<li><strong>El cariño por una marca:</strong> los bombones de See's.</li>
+<li><strong>Gastar menos que nadie:</strong> <span class="gl" data-g="18">GEICO</span>, que vendía sin intermediarios.</li>
+<li><strong>Que cambiar sea un fastidio:</strong> piensa en la pereza que da cambiar de banco.</li>
+</ul>
+<p>La fábrica de telas no tenía foso. Cualquiera hacía el mismo forro.</p>
+<p>El foso no se ve en las cuentas, y hay que vigilarlo. Muchas empresas que parecían invencibles brillaron un rato y se apagaron.</p>
+<h2>La maravilla, la buena y la horrible</h2>
+<p>Un negocio puede crecer mucho y ser una ruina para el dueño. Depende de cuánto dinero haya que meterle. Buffett puso tres ejemplos:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th></th>
+<th>Ejemplo</th>
+<th>Qué pasó</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>La maravilla</strong></td>
+<td>See's</td>
+<td>Entre 1972 y 2007 hubo que añadir 32 millones. Ganó, antes de impuestos, 1.350 millones</td>
+</tr>
+<tr class="even">
+<td><strong>La buena</strong></td>
+<td>FlightSafety, que enseña a pilotar en simuladores</td>
+<td>Ganaba 111 millones y pasó a 270, pero hubo que gastar 1.635 millones, casi todo en simuladores</td>
+</tr>
+<tr class="odd">
+<td><strong>La horrible</strong></td>
+<td>Las compañías aéreas</td>
+<td>Crecen deprisa, tragan muchísimo dinero y casi nunca lo devuelven</td>
+</tr>
+</tbody>
+</table>
+<div class="caja">
+<p class="cj">Dicho en fácil</p>
+<p><strong>Cuatro preguntas para saber si un negocio es bueno</strong></p>
+<ol type="1">
+<li>¿Lo entiendo? Si no puedes explicarlo en dos frases, déjalo.</li>
+<li>¿Puede subir un poco el precio sin que se vayan los clientes?</li>
+<li>¿Necesita mucho dinero para seguir donde está?</li>
+<li>¿Dentro de diez años la gente seguirá queriendo esto?</li>
+</ol>
+<p>Carmen puede contestarlas sobre su panadería sin abrir un libro de cuentas. Con una empresa de la <span class="gl" data-g="1">bolsa</span> cuesta más, pero las preguntas son las mismas.</p>
+</div>
+<h2>Lo que pagaron los bombones</h2>
+<p>See's nunca fue una empresa enorme. En 2007 vendía 31 millones de libras, menos del doble que en 1972. Lo que había cambiado era el precio.</p>
+<p>Hasta 2014 había ganado 1.900 millones de dólares antes de impuestos. Costó 25.</p>
+<p>Con ese dinero se compraron otras empresas, que dieron para comprar otras. Y dejó algo más valioso: Warren entendió lo que vale un nombre que la gente quiere. Quince años después de los bombones, esa lección le llevaría hasta una botella.</p>
+<p>Charlie fue vicepresidente de <span class="gl" data-g="17">Berkshire</span> desde 1978 hasta el final. En las juntas de accionistas se sentaba junto a Warren, que hablaba y hablaba. Luego le cedía la palabra, y muchas veces Charlie contestaba que no tenía nada que añadir. La gente se partía de risa.</p>
+<p>Murió el 28 de noviembre de 2023. Le faltaban treinta y tres días para cumplir cien años.</p>
+<p>Un aviso antes de seguir. «Un negocio estupendo a un precio razonable» tiene dos partes, y mucha gente se queda con la primera. Por una empresa maravillosa también se puede pagar demasiado. Al propio Buffett le pasó, y lo contaremos en el capítulo de sus meteduras de pata.</p>
+<h3>Las cartas de este capítulo</h3>
+<div class="carta">
+<p class="ct"><strong>Carta de 2007 · La maravilla, la buena y la horrible</strong></p>
+<p><em>Cuándo: principios de 2008. La bolsa empieza a crujir y casi nadie imagina lo que viene.</em></p>
+<p>Es una de las cartas más útiles para quien empieza. Buffett explica qué busca: un foso que dure y que proteja las ganancias. No le vale cualquiera, porque hay fosos que se secan. Tampoco se fía de la empresa que depende de un solo jefe genial: si el genio se va, se va el foso.</p>
+<p>Luego reparte las empresas en tres cajones y pone a las suyas dentro, con sus cifras. Es muy duro con las aerolíneas, incluida una en la que él mismo invirtió. Y cierra con una lista de errores.</p>
+<p><strong>La frase:</strong> «La historia de los negocios está llena de fuegos artificiales».</p>
+<p><strong>Qué pasó después:</strong> See's siguió dando dinero. En 2016, Buffett volvió a caer en la tentación y compró <span class="gl" data-g="0">acciones</span> de las cuatro grandes aerolíneas del país. En 2020, con la pandemia, las vendió todas perdiendo dinero.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/2007ltr.pdf">berkshirehathaway.com/letters/2007ltr.pdf</a></em></p>
+</div>
+<div class="carta">
+<p class="ct"><strong>Carta de 2023 · El arquitecto</strong></p>
+<p><em>Cuándo: febrero de 2024. Charlie ha muerto tres meses antes.</em></p>
+<p>La carta se abre con una página para él. Buffett recuerda el consejo de 1965 y reconoce que obedeció con recaídas. Dice que Charlie diseñó Berkshire y que él fue solo el jefe de obra que siguió los planos. También que Charlie no se dio importancia nunca y le dejó a él los aplausos.</p>
+<p>Más adelante pone de ejemplo a Coca-Cola y American Express, dos empresas que llevaba décadas sin tocar. Cuando das con un negocio estupendo, viene a decir, quédate. La paciencia compensa muchos errores.</p>
+<p><strong>La frase:</strong> «A Charlie habrá que reconocerle siempre que fue el arquitecto».</p>
+<p><strong>Qué pasó después:</strong> Buffett escribió una sola carta anual más. Dejó la dirección a finales de 2025, sin el amigo al que llamaba por teléfono desde 1959.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/2023ltr.pdf">berkshirehathaway.com/letters/2023ltr.pdf</a></em></p>
+</div>
+<p><em>(Las cartas están contadas con nuestras palabras. Las frases entre comillas son suyas, traducidas por nosotros.)</em></p>
+<h3>Para recordar</h3>
+<ul>
+<li><strong>Un buen negocio</strong> puede subir un poco el precio sin perder clientes y no pide dinero todo el rato.</li>
+<li><strong>El foso</strong> es lo que impide que te los quiten.</li>
+<li><strong>Crecer</strong> no siempre es ganar.</li>
+<li><strong>Busca a alguien</strong> que te lleve la contraria con cariño.</li>
+</ul>
+<h3>El cuaderno del Oráculo</h3>
+<div class="regla">
+<p><strong>Regla 6.</strong> Mejor un negocio estupendo a un precio justo que un negocio corriente a un precio estupendo.</p>
+</div>
+</section>
+<section class="cap" id="c-cap07"><div class="num">Capítulo 7</div><h1>Cincuenta y dos años para una <span style="white-space:nowrap">Coca-Cola</span></h1><p class="ent">Omaha – 1936 a 2026</p><p>El niño que vendía Coca-Colas por el barrio se hizo mayor sin dejar de beberlas. Se tomaba cinco al día. Decía que él era una cuarta parte Coca-Cola.</p>
+<p>Sabía que la gente quería aquella bebida. Lo sabía desde 1936, cuando las vendía a cinco centavos. Lo sabía desde que contaba chapas en la gasolinera. Había visto cómo se abría paso por medio mundo.</p>
+<p>Y no compró ni una <span class="gl" data-g="0">acción</span>.</p>
+<p>Compró fábricas de telas. Compró tiendas, aseguradoras, periódicos. Tuvo la respuesta en la mano cada día durante cincuenta y dos años, fresquita y con burbujas.</p>
+<p>Hasta el verano de 1988.</p>
+<h2>Con el susto en el cuerpo</h2>
+<p>En octubre de 1987 la <span class="gl" data-g="1">bolsa</span> se había hundido en un solo día, y en los meses siguientes casi nadie tenía ganas de comprar. El <span class="gl" data-g="11">señor Mercado</span> estaba en uno de sus días malos.</p>
+<p>Warren, que ya había aprendido la lección de los bombones, miró la lata que tenía en la mesa. Marca que todo el mundo conoce. Un producto barato, que se gasta y se vuelve a comprar. Pocas fábricas propias. Un <span class="gl" data-g="13">foso</span> más ancho que un río. Y además un jefe, Roberto Goizueta, que llevaba unos años poniendo orden en la casa y vendiendo cada vez más fuera de Estados Unidos.</p>
+<p>Al acabar 1988 había gastado 592 millones de dólares. Siguió comprando. En agosto de 1994 lo dejó, con 400 millones de acciones que le habían costado, en total, 1.300 millones.</p>
+<p>Y entonces hizo lo más difícil de todo. Nada.</p>
+<p>No vendió cuando subieron. No vendió cuando bajaron. Pasaron los años y las crisis, y las acciones seguían allí. Cuando murió, treinta y dos años después, seguían siendo 400 millones.</p>
+<h2>El sobre de cada trimestre</h2>
+<p>¿Para qué sirve tener algo que no vendes nunca?</p>
+<p>Volvamos a la panadería de Carmen. Tú tienes una parte de las cien. Este año la panadería ha ganado 20.000 €. Los dueños deciden dejar la mitad en el negocio, para arreglar el horno, y repartir la otra mitad: 10.000 € entre cien partes.</p>
+<p>Te llega un sobre con 100 €.</p>
+<p><strong>Eso es un <span class="gl" data-g="2">dividendo</span>: la parte del <span class="gl" data-g="3">beneficio</span> que se reparte entre los dueños.</strong> No has vendido nada. Sigues teniendo tu trozo de panadería, y el año que viene, si va bien, llegará otro sobre.</p>
+<p>Si la panadería gana cada vez más, los sobres engordan. Eso le pasó a Buffett con Coca-Cola:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th></th>
+<th>Le costó</th>
+<th>Dividendo de 1994</th>
+<th>Dividendo de 2022</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Buffett</td>
+<td>1.300 millones de dólares</td>
+<td>75 millones</td>
+<td>704 millones</td>
+</tr>
+<tr class="even">
+<td>Si hubieras puesto 10.000</td>
+<td class="n">10.000</td>
+<td class="n">577</td>
+<td class="n">5.415</td>
+</tr>
+</tbody>
+</table>
+<p>Míralo despacio. En 2022 cobraba al año más de la mitad de lo que había pagado. Cada dos años recuperaba el precio entero, y sin desprenderse de una sola acción, que por entonces valían 25.000 millones.</p>
+<figure class="graf">
+<img alt="Cada dos años, los sobres devolvían el precio entero." src="img/g07-dividendo.webp"/>
+<figcaption>
+Cada dos años, los sobres devolvían el precio entero.
+</figcaption>
+</figure>
+<p>Esto es el <span class="gl" data-g="4">interés compuesto</span> del primer capítulo, visto desde otra ventana. Al principio el sobre daba risa. El tiempo hizo lo demás.</p>
+<h2>Lo que el sobre no dice</h2>
+<p>Los dividendos gustan mucho, porque se ven. Conviene saber cuatro cosas antes de enamorarse.</p>
+<p><strong>No son un sueldo.</strong> La empresa puede bajarlos o quitarlos cuando quiera. Kraft Heinz, otra de las empresas de Buffett, recortó el suyo en 2019.</p>
+<p><strong>No son un regalo.</strong> El dinero que sale en los sobres deja de estar en la panadería. El día que se reparte, tu parte vale un poco menos.</p>
+<p><strong>Hacienda también abre el sobre</strong> y se queda un trozo cada vez que llega.</p>
+<p><strong>Un dividendo enorme puede ser una mala señal.</strong> Si una empresa que ayer valía 100 reparte 5, da un 5 %. Si mañana se hunde y vale 50, de pronto parece que da un 10 %. No es más generosa. Es que la gente está huyendo, y a veces con razón.</p>
+<div class="caja">
+<p class="cj">Dicho en fácil</p>
+<p><strong>¿Cobrar o dejarlo dentro?</strong></p>
+<p>La pregunta no es si gustan los sobres, sino quién sabe usar mejor ese dinero.</p>
+<ul>
+<li>Si Carmen puede abrir otra tienda que funcione, mejor que no reparta: tus 100 € trabajarán más con ella.</li>
+<li>Si ya no sabe qué hacer con el dinero y lo va a malgastar, mejor que lo reparta.</li>
+<li>Si cobras y no lo necesitas, puedes comprar otro trocito. Así la bola de nieve sigue rodando.</li>
+</ul>
+</div>
+<h2>Haz lo que yo digo</h2>
+<p>Y ahora, lo raro.</p>
+<p>A Buffett le encantaba cobrar dividendos. Los recibía de Coca-Cola, de American Express, de un montón de empresas. ¿Sabes cuántos repartió <span class="gl" data-g="17">Berkshire</span> en sesenta años?</p>
+<p>Uno.</p>
+<p>Fue el 3 de enero de 1967. Diez centavos por acción, 101.755 dólares en total.</p>
+<p>Él lo explicaba así. Mientras fuera capaz de sacarle a ese dinero más provecho que los accionistas por su cuenta, lo honrado era quedárselo y hacerlo crecer. Si alguien necesitaba dinero, podía vender cada año unas pocas acciones y vivir de eso.</p>
+<p>Tenía sentido, sobre todo cuando quien maneja el dinero es Warren Buffett. También es verdad que hay mucha gente que prefiere el sobre. Vender un trocito cuando la bolsa se ha hundido duele, y hay que tener la cabeza muy fría para hacerlo bien.</p>
+<p>No hay una respuesta única. Personas muy sensatas viven tranquilas con sus dividendos y otras no los quieren ver. Lo importante es saber qué haces y por qué.</p>
+<h2>El arte de no hacer nada</h2>
+<p>Buffett y <span class="gl" data-g="23">Munger</span> repetían que la gente suele cuidar sus inversiones como un jardinero loco: arranca las flores y riega las malas hierbas. Vende lo que sube, «para asegurar la ganancia», y se queda con lo que baja, «hasta que se recupere».</p>
+<p>Es lo que le había pasado a él con Cities Service y con <span class="gl" data-g="18">GEICO</span>. Con Coca-Cola, a los cincuenta y ocho años, por fin lo hizo al revés.</p>
+<p>Pero no conviertas esto en una estampita. «No vender nunca» no vale para cualquier cosa. Con la fábrica de telas aguantó veinte años y fue un desastre. La diferencia no está en la paciencia. Está en qué tienes en la mano mientras esperas.</p>
+<h3>Las cartas de este capítulo</h3>
+<div class="carta">
+<p class="ct"><strong>Carta de 1988 · Para siempre</strong></p>
+<p><em>Cuándo: principios de 1989. Buffett acaba de estrenarse como dueño de Coca-Cola.</em></p>
+<p>En esta carta aparece por primera vez Coca-Cola en la lista de lo que tiene Berkshire: algo más de 14 millones de acciones. Buffett cuenta que prefiere tener pocas empresas y entenderlas bien. Cuando el negocio es extraordinario y quienes lo llevan también, su idea es quedarse.</p>
+<p>Se burla de los que venden enseguida las que van bien y se aferran a las que decepcionan, y toma prestada de otro gran inversor, Peter Lynch, la imagen de las flores y las malas hierbas.</p>
+<p><strong>La frase:</strong> «Nuestro plazo favorito es para siempre».</p>
+<p><strong>Qué pasó después:</strong> lo cumplió. Dejó de comprar en 1994 y no vendió ni una acción de Coca-Cola en toda su vida.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/1988.html">berkshirehathaway.com/letters/1988.html</a></em></p>
+</div>
+<div class="carta">
+<p class="ct"><strong>Carta de 2022 · La salsa secreta</strong></p>
+<p><em>Cuándo: febrero de 2023. Buffett tiene noventa y dos años y echa la vista atrás.</em></p>
+<p>Buffett confiesa que, en cincuenta y ocho años al mando, la mayoría de sus decisiones fueron normalitas. Las buenas de verdad caben en una docena, más o menos una cada cinco años. Entonces, ¿por qué le fue tan bien?</p>
+<p>Pone dos ejemplos, Coca-Cola y American Express. Cada una le costó 1.300 millones, y cada una acabó valiendo más de 20.000. Se pregunta qué habría pasado si hubiera puesto lo mismo en algo que se quedase quieto. Seguiría allí, dando lo mismo, y hoy apenas se notaría. Así que unos pocos aciertos, si los dejas crecer, tapan un montón de mediocridades. Ayuda empezar pronto y vivir mucho.</p>
+<p><strong>La frase:</strong> el dividendo subía cada año, «tan seguro como los cumpleaños».</p>
+<p><strong>Qué pasó después:</strong> en septiembre de 2026, la parte de Berkshire en Coca-Cola valía 34.400 millones de dólares.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/2022ltr.pdf">berkshirehathaway.com/letters/2022ltr.pdf</a></em></p>
+</div>
+<p><em>(Las cartas están contadas con nuestras palabras. Las frases entre comillas son suyas, traducidas por nosotros.)</em></p>
+<h3>Para recordar</h3>
+<ul>
+<li><strong>El dividendo</strong> es la parte de la ganancia que se reparte entre los dueños.</li>
+<li><strong>No está asegurado</strong>, y uno muy alto puede ser un aviso.</li>
+<li><strong>Unos pocos aciertos</strong>, si los dejas crecer, compensan muchos errores.</li>
+<li><strong>Lo que tienes delante</strong> cada día también cuenta como información.</li>
+</ul>
+<h3>El cuaderno del Oráculo</h3>
+<div class="regla">
+<p><strong>Regla 7.</strong> Cuando encuentres algo bueno de verdad, no lo sueltes solo porque ha subido.</p>
+</div>
+</section>
+<section class="cap" id="c-cap08"><div class="num">Capítulo 8</div><h1>El día que cayó la bolsa</h1><p class="ent">Nueva York y Omaha – 1987 a 2020</p><img class="lam" src="img/cap08.webp" alt=""/><p>El lunes 19 de octubre de 1987 amaneció normal.</p>
+<p>Por la noche, las grandes empresas de Estados Unidos valían un 22,6 % menos. En un día. Nunca había caído tanto en tan pocas horas, y no ha vuelto a pasar.</p>
+<p>No había estallado ninguna guerra. No habían ardido las fábricas. La gente había desayunado los mismos cereales que el viernes, había conducido los mismos coches y había bebido las mismas Coca-Colas. Las panaderías vendían las barras de siempre.</p>
+<p>El que había cambiado era el <span class="gl" data-g="11">señor Mercado</span>. Había salido corriendo a la calle, gritando que vendía todo a cualquier precio.</p>
+<p>Este capítulo trata de lo que se hace esos días. Es el más importante del libro, porque de nada sirve saber elegir empresas si a la primera tormenta tiras la casa por la ventana.</p>
+<h2>Cuatro sustos</h2>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Susto</th>
+<th>Qué cayó</th>
+<th>Cuánto</th>
+<th>Cuánto tardó en recuperarse</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1987, el lunes negro</td>
+<td>Las grandes empresas de EE. UU.</td>
+<td>22,6 % en un día</td>
+<td>Menos de dos años</td>
+</tr>
+<tr class="even">
+<td>2000-2002, internet</td>
+<td>Las empresas de tecnología</td>
+<td>Un 78 %</td>
+<td>Quince años</td>
+</tr>
+<tr class="odd">
+<td>2007-2009, los bancos</td>
+<td>Las grandes empresas</td>
+<td>Un 57 %</td>
+<td>Unos cinco años y medio</td>
+</tr>
+<tr class="even">
+<td>2020, la pandemia</td>
+<td>Las grandes empresas</td>
+<td>Un 34 %</td>
+<td>Unos cinco meses</td>
+</tr>
+</tbody>
+</table>
+<p>De esta tabla se sacan dos ideas, y hay que quedarse con las dos.</p>
+<p>La primera: hasta ahora, el conjunto de las grandes empresas de Estados Unidos siempre ha acabado levantándose.</p>
+<p>La segunda: a veces tarda mucho. Si alguien necesitaba el dinero en 2002 para pagar la casa, no le servía de consuelo que en 2015 fuera a estar todo arreglado.</p>
+<p>Y otra más, en letra pequeña. Se recupera <strong>el conjunto</strong>. Muchas empresas sueltas no volvieron nunca.</p>
+<h2>La cuesta de volver</h2>
+<p>Caer es más fácil que subir, y es pura aritmética. Si tienes 100 y pierdes la mitad, te quedan 50. Para volver a 100 no basta con ganar un 50 %. Hay que doblar.</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Si pierdes…</th>
+<th>Para volver al principio tienes que ganar…</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="n">10 %</td>
+<td class="n">11 %</td>
+</tr>
+<tr class="even">
+<td class="n">20 %</td>
+<td class="n">25 %</td>
+</tr>
+<tr class="odd">
+<td class="n">50 %</td>
+<td class="n">100 %</td>
+</tr>
+<tr class="even">
+<td class="n">78 %</td>
+<td class="n">355 %</td>
+</tr>
+</tbody>
+</table>
+<p>Por eso Buffett, que ganó más dinero que nadie, hablaba tanto de no perderlo.</p>
+<figure class="graf">
+<img alt="Cuanto más hondo es el agujero, más empinada es la vuelta." src="img/g08-cuesta.webp"/>
+<figcaption>
+Cuanto más hondo es el agujero, más empinada es la vuelta.
+</figcaption>
+</figure>
+<h2>Una fiesta sin relojes</h2>
+<p>Las caídas no empiezan el día que cae la <span class="gl" data-g="1">bolsa</span>. Empiezan antes, en la fiesta.</p>
+<p>A finales de los noventa llegó internet y todo el mundo se volvió loco. Cualquier empresa que añadiera «punto com» a su nombre subía como un cohete. Algunas no habían ganado un dólar jamás. Tu vecino se había hecho rico, o eso decía. El que no estaba dentro se sentía tonto.</p>
+<p>Buffett no estaba dentro. Decía que no entendía aquellas empresas y que no sabía cuánto ganarían en diez años. En 1999, mientras las grandes empresas subían un 21 %, las <span class="gl" data-g="0">acciones</span> de <span class="gl" data-g="17">Berkshire</span> bajaron casi un 20. Hubo quien dijo que estaba viejo y que su época había pasado.</p>
+<p>Él lo comparó con el baile de Cenicienta. Todos saben que a medianoche la carroza se convierte en calabaza. Pero la música suena tan bien que cada uno piensa bailar un rato más y marcharse un minuto antes. El problema es que en aquella sala los relojes no tienen agujas.</p>
+<p>En marzo de 2000 dieron las doce. Las tecnológicas perdieron casi ocho de cada diez dólares. Internet era de verdad, y cambió el mundo. Los precios eran los de la fiesta.</p>
+<h2>Cuando todos corren</h2>
+<p>En 2008 le tocó a los bancos. Habían prestado demasiado dinero para comprar casas a gente que no podía devolverlo. En septiembre quebró uno enorme, Lehman Brothers, y durante unas semanas nadie se fiaba de nadie. Se temió que los cajeros dejaran de dar billetes.</p>
+<p>Una semana después de aquella quiebra, Buffett prestó su nombre y 5.000 millones de dólares a otro banco, Goldman Sachs. No fue caridad. Le puso condiciones muy duras: un 10 % al año, y además el derecho a comprar acciones a un precio fijado. Goldman aceptó, porque a esas alturas pocos podían poner tanto dinero sobre la mesa, y casi nadie quería.</p>
+<p>Acabó ganando unos 3.000 millones.</p>
+<p>El 16 de octubre publicó un artículo en el <em>New York Times</em>. Decía que estaba comprando acciones de empresas de su país con su propio dinero. La regla era muy sencilla: tener miedo cuando los demás son avariciosos, y ser avaricioso cuando los demás tienen miedo.</p>
+<p>Quien le hizo caso aquel día… siguió perdiendo cinco meses más. La bolsa no tocó fondo hasta marzo de 2009. Buffett ya lo había avisado en el artículo: no tenía ni idea de lo que haría la bolsa al mes siguiente. Hablaba de cinco, diez o veinte años.</p>
+<p>Tampoco acertó en todo. Ese mismo año compró acciones de dos bancos irlandeses, que le parecían baratos. Perdió el 89 %. Y compró una petrolera cuando el petróleo estaba por las nubes.</p>
+<h2>Por qué él podía</h2>
+<p>Es fácil decir «compra cuando todos tienen miedo». ¿Por qué no lo hace casi nadie?</p>
+<p>Porque para comprar cuando todo se hunde hacen falta tres cosas, y ninguna se improvisa ese día:</p>
+<ol type="1">
+<li><strong>Tener dinero guardado.</strong> Berkshire siempre dejaba una montaña de dinero sin invertir. En los años buenos le criticaban por ello.</li>
+<li><strong>No deber nada que te puedan reclamar.</strong> Quien había invertido con préstamos tuvo que vender en el peor momento, aunque no quisiera.</li>
+<li><strong>Saber lo que tienes.</strong> Si compraste una acción porque la recomendó un primo, cuando baje no sabrás si es una oferta o una ruina.</li>
+</ol>
+<div class="caja">
+<p class="cj">Dicho en fácil</p>
+<p><strong>Qué hacer el día que se hunda la bolsa</strong></p>
+<p>Pasará. Quizá varias veces en tu vida. Es mejor pensarlo ahora, con calma:</p>
+<ul>
+<li><strong>El dinero que vas a necesitar en los próximos años no debería estar ahí.</strong> Si no está, el susto es solo un susto.</li>
+<li><strong>Mientras no vendes, no has perdido el trozo de negocio.</strong> Has visto bajar su precio. Pregúntate si la panadería va peor o si solo ha gritado el señor Mercado.</li>
+<li><strong>Si la panadería va peor de verdad, vende,</strong> aunque duela.</li>
+<li><strong>Apaga la tele.</strong> Las noticias de ese día las escribe gente tan asustada como tú.</li>
+</ul>
+<p>Hay otra opción muy digna: descubrir que lo pasas fatal y que esto no es para ti. No todo el mundo tiene que invertir en bolsa.</p>
+</div>
+<h3>Las cartas de este capítulo</h3>
+<div class="carta">
+<p class="ct"><strong>Carta de 2000 · Cenicienta</strong></p>
+<p><em>Cuándo: febrero de 2001. La burbuja se ha pinchado y aún queda más de un año de caída.</em></p>
+<p>Buffett podría vengarse de quienes le llamaron viejo, y se da algún gusto. Pero dedica más espacio a explicar la diferencia entre invertir y especular. Invertir es comprar algo por lo que va a producir. Especular es comprarlo porque crees que otro te pagará más.</p>
+<p>Usa una fábula de Esopo: más vale pájaro en mano que ciento volando. Para él, valorar cualquier cosa es contestar a tres preguntas: cuántos pájaros hay en el arbusto, cuándo saldrán y cómo de seguro estás. Y es muy crítico con quienes se enriquecieron vendiendo empresas vacías a la gente corriente.</p>
+<p><strong>La frase:</strong> «Especular es más peligroso cuanto más fácil parece».</p>
+<p><strong>Qué pasó después:</strong> las tecnológicas siguieron cayendo hasta octubre de 2002. Las acciones de Berkshire subieron un 26,6 % en 2000 y un 6,5 en 2001. Algunas supervivientes de aquel desastre, como Amazon, acabaron siendo gigantes. De muchas otras no se acuerda nadie.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/2000pdf.pdf">berkshirehathaway.com/letters/2000pdf.pdf</a></em></p>
+</div>
+<div class="carta">
+<p class="ct"><strong>Carta de 2008 · Amigo pesimismo</strong></p>
+<p><em>Cuándo: febrero de 2009. Faltan unos días para el punto más bajo, y nadie lo sabe.</em></p>
+<p>Buffett cuenta el peor año desde que está al frente. No disimula: el crédito se paró, el miedo se contagió de un sitio a otro y el gobierno tuvo que intervenir a lo grande. Explica lo que hizo mientras tanto, unos 14.500 millones de dólares repartidos entre Goldman Sachs, General Electric y un fabricante de chicles.</p>
+<p>También se acusa de haber hecho tonterías: la petrolera comprada en lo más alto y los bancos irlandeses. Y dice algo que choca: a él le gusta que bajen los precios, porque así compra más por el mismo dinero. Cuando bajan las hamburguesas, nadie llora.</p>
+<p><strong>La frase:</strong> «Al invertir, el pesimismo es tu amigo; la euforia, tu enemigo».</p>
+<p><strong>Qué pasó después:</strong> en marzo de 2009 la bolsa empezó a subir. En 2013 ya había recuperado lo perdido.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/2008ltr.pdf">berkshirehathaway.com/letters/2008ltr.pdf</a></em></p>
+</div>
+<p><em>(Las cartas están contadas con nuestras palabras. Las frases entre comillas son suyas, traducidas por nosotros.)</em></p>
+<h3>Para recordar</h3>
+<ul>
+<li><strong>La bolsa se hunde</strong> cada cierto tiempo. No es un accidente: es parte del viaje.</li>
+<li><strong>Perder la mitad</strong> obliga a doblar para volver.</li>
+<li><strong>Se recupera el conjunto</strong>, no todas las empresas.</li>
+<li><strong>Lo que hagas ese día</strong> se decide mucho antes.</li>
+</ul>
+<h3>El cuaderno del Oráculo</h3>
+<div class="regla">
+<p><strong>Regla 8.</strong> Ten miedo cuando todos estén eufóricos y sé valiente cuando todos tengan miedo.</p>
+</div>
+</section>
+<section class="cap" id="c-cap09"><div class="num">Capítulo 9</div><h1>El hombre que no entendía de ordenadores</h1><p class="ent">Omaha – 1998 a 2026</p><p>Casi hasta los noventa, uno de los mayores dueños de Apple usaba un teléfono de tapa.</p>
+<p>De los de abrir y cerrar. Sin pantalla táctil, sin fotos, sin nada. Llevaba cuatro años invirtiendo una fortuna en la empresa del iPhone y no tenía iPhone.</p>
+<p>Le preguntaban y se reía. Reconocía que no entendía el aparato en absoluto. Lo que entendía era a la gente que lo usaba.</p>
+<p>Esta es la historia de cómo un hombre mayor cambió de opinión. Es más raro de lo que parece.</p>
+<h2>El círculo</h2>
+<p>Buffett y <span class="gl" data-g="23">Munger</span> hablaban mucho del <strong><span class="gl" data-g="14">círculo de competencia</span></strong>. Dibuja un círculo en un papel. Dentro, lo que entiendes de verdad. Fuera, todo lo demás.</p>
+<p>Carmen entiende de pan. Sabe qué harina sube bien, cuánto gasta el horno y qué día se vende más. Si le ofrecen comprar otra panadería, en media hora sabe si es buena. Si le ofrecen una fábrica de microchips, no tiene ni idea, y no pasa nada.</p>
+<p>El tamaño del círculo no importa demasiado. <strong>Lo que importa es saber dónde está el borde.</strong> El que se arruina no suele ser el que sabe poco, sino el que cree que sabe.</p>
+<p>Durante décadas, la tecnología estuvo fuera del círculo de Warren. Era amigo de Bill Gates, el fundador de Microsoft. Jugaban juntos a las cartas. Y no compró <span class="gl" data-g="0">acciones</span> de Microsoft. No sabía qué empresa de ordenadores mandaría al cabo de diez años, y pensaba que casi nadie lo sabía.</p>
+<p>Se perdió subidas enormes. También se ahorró el batacazo del año 2000.</p>
+<h2>El primer intento</h2>
+<p>En 2011 dio el paso y compró una empresa de tecnología. No fue Apple. Fue IBM, la vieja casa de los grandes ordenadores.</p>
+<p>Tenía sus razones: era una empresa seria, con clientes de toda la vida a los que daba pereza cambiar. Un <span class="gl" data-g="13">foso</span>, pensó. Gastó unos 10.700 millones de dólares.</p>
+<p>Se equivocó. El mundo se estaba yendo a otra parte, e IBM no consiguió seguirle el paso. Al cabo de unos años vendió, perdiendo dinero.</p>
+<p>En 2012 le preguntaron por qué IBM y no Apple o Google. Contestó que con esas dos era más fácil equivocarse del todo.</p>
+<p>Se equivocó también en eso.</p>
+<h2>Una tienda de muebles</h2>
+<p>La primera compra de Apple, en 2016, ni siquiera fue idea suya. La hizo uno de los dos inversores más jóvenes que trabajaban con él. Unos mil millones de dólares, casi una propina para el tamaño de <span class="gl" data-g="17">Berkshire</span>.</p>
+<p>Pero Warren empezó a fijarse.</p>
+<p>Berkshire tiene una cadena enorme de tiendas de muebles y electrodomésticos en Nebraska. Allí se aprende mucho mirando. Con una nevera o una lavadora, si rebajas cien dólares una marca, la gente se cambia a esa marca. Con los teléfonos no ocurría. El que quería un iPhone quería un iPhone. Podías rebajar el de al lado todo lo que quisieras.</p>
+<p>¿Dónde había visto él eso antes?</p>
+<p>En una caja de bombones.</p>
+<p>Más tarde lo explicó con otra pregunta. A alguien con dos coches y un iPhone le dicen que tiene que renunciar para siempre a una cosa: el segundo coche o el teléfono. Casi todos entregan el coche. Y el coche cuesta muchísimo más.</p>
+<p>Entonces lo entendió. Llevaba años mirando Apple como una empresa de ordenadores, algo que quedaba fuera de su círculo. Y era una empresa de cosas que la gente adora. Eso llevaba dentro del círculo desde que contaba chapas.</p>
+<p>No se aprendió la informática. Descubrió que la pregunta no era de informática.</p>
+<p>A mediados de 2018 había gastado 36.000 millones de dólares y tenía más del 5 % de la empresa. Era la mayor inversión en acciones que había hecho en su vida. Tenía ochenta y siete años.</p>
+<h2>La tarta con menos invitados</h2>
+<p>Con Apple pasó además una cosa que parece magia. Sin comprar una acción más, su parte de la empresa crecía.</p>
+<p>Vamos a la panadería. Hay cien partes y tú tienes una. Un año, en vez de repartir sobres, Carmen usa las ganancias para comprar las partes de unos vecinos que se marchan, y las rompe. Ya no hay cien. Hay noventa.</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th></th>
+<th>Antes</th>
+<th>Después</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Partes que hay</td>
+<td class="n">100</td>
+<td class="n">90</td>
+</tr>
+<tr class="even">
+<td>Las tuyas</td>
+<td class="n">1</td>
+<td class="n">1</td>
+</tr>
+<tr class="odd">
+<td>Tu trozo de la panadería</td>
+<td class="n">1 %</td>
+<td class="n">1,11 %</td>
+</tr>
+<tr class="even">
+<td>De 20.000 € de <span class="gl" data-g="3">beneficio</span> te tocan</td>
+<td class="n">200 €</td>
+<td class="n">222 €</td>
+</tr>
+</tbody>
+</table>
+<p>No has hecho nada. Hay la misma tarta y menos invitados.</p>
+<p><strong>A eso se le llama <span class="gl" data-g="10">recomprar acciones</span>.</strong> Apple lo hacía a lo grande. En 2021, la parte de Berkshire pasó del 5,39 al 5,55 % sin poner un dólar.</p>
+<p>Hay un pero, y Buffett insistía mucho en él. Depende del precio. Si Carmen paga por esas partes el doble de lo que valen, está tirando el dinero de los que se quedan.</p>
+<div class="caja">
+<p class="cj">Dicho en fácil</p>
+<p><strong>Cómo se agranda un círculo</strong></p>
+<ul>
+<li><strong>Empieza por lo que ya conoces:</strong> tu trabajo, lo que compras, lo que ves usar a la gente.</li>
+<li><strong>Ser cliente no basta.</strong> Que te encante una marca no significa que sus acciones estén a buen precio. Es una pista para empezar a mirar, no una conclusión.</li>
+<li><strong>Escribe por qué compras,</strong> en tres líneas. Si no te salen, no lo entiendes.</li>
+<li><strong>Di «no lo sé» sin vergüenza.</strong> Buffett lo dijo toda la vida.</li>
+</ul>
+</div>
+<h2>Cambiar de opinión</h2>
+<p>A finales de 2023, lo de Apple valía más de 170.000 millones de dólares.</p>
+<p>Entonces, el hombre del «para siempre» hizo algo que nadie esperaba. En 2024 vendió alrededor de dos tercios.</p>
+<p>¿Había dejado de creer en la empresa? Decía que no, y seguía siendo su mayor inversión. La explicación que dio fue de impuestos: por esas ganancias pagaba entonces un 21 %, él había conocido años de más del 50, y le parecía probable que volvieran a subir. Otros piensan que influyó también el precio, que estaba altísimo. Recogió buena parte de la ganancia y la guardó.</p>
+<p>Su plazo favorito era para siempre. No era una promesa de matrimonio.</p>
+<p>En la junta de mayo de 2026, la última a la que llegó, hizo el balance. Entre lo vendido, lo que quedaba y los <span class="gl" data-g="2">dividendos</span>, unos 35.000 millones se habían convertido en 185.000, antes de impuestos. Ninguna otra inversión le dio tantos dólares.</p>
+<p>La había empezado con ochenta y cinco años, en un sector que toda la vida había dicho que no entendía.</p>
+<p>Hay gente que a los treinta ya ha decidido lo que piensa de todo.</p>
+<h3>La carta de este capítulo</h3>
+<div class="carta">
+<p class="ct"><strong>Carta de 2021 · Los cuatro gigantes</strong></p>
+<p><em>Cuándo: febrero de 2022. Berkshire es ya una de las empresas más valiosas del mundo.</em></p>
+<p>Buffett presenta los cuatro negocios que sostienen Berkshire. El primero son los seguros, con su <span class="gl" data-g="15">dinero de paso</span>. El segundo es Apple. Los otros dos son un ferrocarril que cruza medio país y una compañía de energía.</p>
+<p>Es curioso ver a Apple en esa lista. Los otros tres son de Berkshire casi por entero. De Apple solo tiene un poco más del 5 %. Pero, haciendo cuentas, a ese trocito le correspondían unos 5.600 millones de dólares de lo que había ganado Apple en un año. En los sobres llegaron 785. El resto se quedó dentro, trabajando, en buena parte recomprando acciones. Buffett elogia al jefe de la empresa, Tim Cook, por saber hacerlo.</p>
+<p><strong>La frase:</strong> «No gastamos ni un dólar de Berkshire en aumentar nuestra parte».</p>
+<p><strong>Qué pasó después:</strong> en 2024 vendió la mayor parte. Aun así, en septiembre de 2026 Apple seguía siendo la mayor inversión en <span class="gl" data-g="1">bolsa</span> de Berkshire: una cuarta parte del total.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/2021ltr.pdf">berkshirehathaway.com/letters/2021ltr.pdf</a></em></p>
+</div>
+<p><em>(La carta está contada con nuestras palabras. La frase entre comillas es suya, traducida por nosotros.)</em></p>
+<h3>Para recordar</h3>
+<ul>
+<li><strong>El círculo de competencia</strong> es lo que entiendes de verdad. Importa menos su tamaño que saber dónde acaba.</li>
+<li><strong>Una recompra</strong> hace que tu trozo crezca sin poner dinero, si se paga un precio sensato.</li>
+<li><strong>Cambiar de opinión</strong> con buenas razones no es una debilidad.</li>
+<li><strong>Mira a la gente</strong>, no solo las cuentas.</li>
+</ul>
+<h3>El cuaderno del Oráculo</h3>
+<div class="regla">
+<p><strong>Regla 9.</strong> Conoce el borde de lo que sabes. Puedes ensancharlo con los años, pero no hagas trampas.</p>
+</div>
+</section>
+<section class="cap" id="c-cap10"><div class="num">Capítulo 10</div><h1>Sus meteduras de pata</h1><p class="ent">Maine, Pittsburgh y Omaha – 1993 a 2025</p><p>En 1993, Warren Buffett compró una fábrica de zapatos.</p>
+<p>Se llamaba Dexter y estaba en Maine, al norte del país. Hacía zapatos buenos, tenía trabajadores buenos y ganaba dinero. Los zapatos de fuera eran más baratos, pero a Dexter no parecía afectarle. Buffett escribió que era una de las empresas mejor llevadas que había visto en su vida.</p>
+<p>Pagó 433 millones de dólares.</p>
+<p>A los pocos años, la fábrica no valía nada. Cero. El <span class="gl" data-g="13">foso</span> no existía: los zapatos baratos llegaron, y a los clientes les dio igual quién los hubiera cosido.</p>
+<p>Perder 433 millones ya tiene mérito. Pero la historia es peor. No pagó con dinero. Pagó con <span class="gl" data-g="0">acciones</span> de <span class="gl" data-g="17">Berkshire</span>. Entregó un trozo de su propia panadería, la mejor del barrio, a cambio de una que estaba a punto de cerrar.</p>
+<p>En 2014, aquellas acciones habrían valido 5.700 millones.</p>
+<p>Buffett dijo que el negocio merecía entrar en el libro Guinness de los récords. No lo cuenta un enemigo. Lo contaba él, y lo repitió en varias cartas, por si alguien no se había enterado.</p>
+<p>¿Te suena la historia? Una fábrica de este país, un producto que se puede hacer más barato fuera. Era Berkshire otra vez. Había tropezado dos veces en la misma piedra, con treinta años de diferencia.</p>
+<h2>El museo de los errores</h2>
+<p>Los grandes hombres suelen esconder sus fallos. Este les puso marco:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Error</th>
+<th>Qué pasó</th>
+<th>De qué clase es</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Berkshire, 1965</td>
+<td>Compró por orgullo una textil que se hundía</td>
+<td>Mal negocio</td>
+</tr>
+<tr class="even">
+<td>Dexter, 1993</td>
+<td>Creyó ver un foso donde no lo había</td>
+<td>Mal negocio, y mal pagado</td>
+</tr>
+<tr class="odd">
+<td>Bancos irlandeses, 2008</td>
+<td>Le parecieron baratos. Perdió el 89 %</td>
+<td>Mal negocio</td>
+</tr>
+<tr class="even">
+<td>IBM, 2011</td>
+<td>No vio que el mundo cambiaba</td>
+<td>Mal negocio</td>
+</tr>
+<tr class="odd">
+<td>Kraft Heinz, 2015</td>
+<td>Buenas marcas, pero pagó demasiado</td>
+<td>Mal precio</td>
+</tr>
+<tr class="even">
+<td>Precision Castparts, 2016</td>
+<td>Buena empresa. Calculó mal lo que iba a ganar</td>
+<td>Mal precio</td>
+</tr>
+<tr class="odd">
+<td>Una cadena de televisión de Texas</td>
+<td>Se la ofrecieron por 35 millones y dijo que no</td>
+<td>No comprar</td>
+</tr>
+</tbody>
+</table>
+<p>Fíjate en la última columna. Hay tres maneras de equivocarse.</p>
+<p><strong>Comprar un mal negocio.</strong> Es la que todos entienden.</p>
+<p><strong>Pagar demasiado por uno bueno.</strong> Kraft y Heinz son dos marcas que hay en media cocina americana. Eso no bastó. Las cadenas de supermercados empezaron a mandar más que las marcas y a vender sus propios productos, como los del carro de nuestro primer capítulo. Berkshire tuvo que reconocer en sus cuentas dos pérdidas, de 3.000 millones en 2019 y de 3.800 en 2025.</p>
+<p><strong>No comprar.</strong> Es la más silenciosa. Aquella televisión ganó al menos mil millones de dólares en los años siguientes. No aparece en ninguna cuenta de pérdidas, porque nadie apunta lo que no hizo. Buffett decía que algunos de sus peores errores eran de estos.</p>
+<h2>Qué es el riesgo</h2>
+<p>Mucha gente cree que una inversión es arriesgada si el precio se mueve mucho. Hoy sube, mañana baja, qué miedo.</p>
+<p>Para Buffett eso es solo el humor del <span class="gl" data-g="11">señor Mercado</span>. <strong>El riesgo de verdad es perder dinero y no recuperarlo nunca.</strong></p>
+<p>Coca-Cola bajó muchas veces. No fue arriesgada para quien se quedó. Dexter no bajaba ni subía, porque no estaba en la <span class="gl" data-g="1">bolsa</span>: nadie gritaba precios, y se fue a cero en silencio.</p>
+<p>El riesgo suele venir de no saber lo que haces. También de poner todos los huevos en la misma cesta sin haber mirado bien la cesta:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Si una de tus empresas se va a cero y tienes…</th>
+<th>Pierdes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1 empresa</td>
+<td>todo</td>
+</tr>
+<tr class="even">
+<td>10 empresas a partes iguales</td>
+<td>un 10 %</td>
+</tr>
+<tr class="odd">
+<td>50 empresas a partes iguales</td>
+<td>un 2 %</td>
+</tr>
+</tbody>
+</table>
+<p>Buffett tenía pocas y muy pensadas. Decía que repartir mucho protege a quien no sabe lo que hace. Suena a regañina, pero lo decía en serio y sin ofender: casi nadie tiene tiempo para estudiar empresas todo el día, así que <strong>a casi todos nos conviene repartir</strong>.</p>
+<div class="caja">
+<p class="cj">Dicho en fácil</p>
+<p><strong>Equivocarse mucho y que salga bien</strong></p>
+<p>Pones 1.000 € en cada una de veinte empresas. En total, 20.000. Pasan muchos años:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th></th>
+<th>Empresas</th>
+<th>Te queda</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Se arruinan</td>
+<td class="n">5</td>
+<td class="n">0 €</td>
+</tr>
+<tr class="even">
+<td>Se quedan igual</td>
+<td class="n">12</td>
+<td class="n">12.000 €</td>
+</tr>
+<tr class="odd">
+<td>Valen el doble</td>
+<td class="n">2</td>
+<td class="n">4.000 €</td>
+</tr>
+<tr class="even">
+<td>Vale veinte veces más</td>
+<td class="n">1</td>
+<td class="n">20.000 €</td>
+</tr>
+<tr class="odd">
+<td><strong>Total</strong></td>
+<td class="n"><strong>20</strong></td>
+<td class="n"><strong>36.000 €</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Diecisiete de veinte no han servido para nada, y casi has doblado el dinero. Lo peor que puede hacer una empresa es dejarte a cero. Lo mejor no tiene techo.</p>
+<p>Eso funciona con dos condiciones: que ningún error sea tan grande que te eche de la partida y que no vendas la buena demasiado pronto.</p>
+<p><em>(Es un ejemplo inventado. También puede no aparecer ninguna que valga veinte veces más.)</em></p>
+</div>
+<h2>Lo peor no es equivocarse</h2>
+<p>Buffett tomó cientos de decisiones en sesenta años. Calculó que las muy buenas habían sido una docena.</p>
+<p>Si hasta él fallaba tanto, ¿qué le hacía distinto? Tres cosas que se pueden aprender.</p>
+<p><strong>Lo decía.</strong> En las cartas de 2019 a 2023 escribió dieciséis veces las palabras «error» o «equivocación» hablando de Berkshire. Contaba que muchas grandes empresas no las usaban ni una vez. Quien no reconoce un fallo no puede arreglarlo.</p>
+<p><strong>No se jugaba la casa.</strong> Dexter fue un desastre, y Berkshire siguió adelante sin enterarse casi. Nunca apostó tanto a una carta como para no poder volver a sentarse.</p>
+<p><strong>No esperaba a que se arreglara solo.</strong> Aquí no siempre cumplió. Con la fábrica de telas tardó veinte años. Con Kraft Heinz murió esperando: Berkshire seguía teniendo más de una cuarta parte. Cuando algo va mal, lo cómodo es dejarlo para mañana. <span class="gl" data-g="23">Charlie Munger</span> lo llamaba chuparse el dedo.</p>
+<p>En casa pasa igual. La caldera que hace ruido, la conversación que hay que tener, el dinero en aquello que te recomendó tu cuñado. Uno ya lo sabe. Lo que cuesta es levantarse del sofá.</p>
+<h3>Las cartas de este capítulo</h3>
+<div class="carta">
+<p class="ct"><strong>Carta de 2020 · Pagué demasiado</strong></p>
+<p><em>Cuándo: febrero de 2021, en plena pandemia.</em></p>
+<p>Berkshire tiene que apuntar en sus cuentas una pérdida de 11.000 millones de dólares. Casi toda viene de una sola compra, Precision Castparts, que fabrica piezas para aviones. Con los aviones en tierra habría sido muy fácil echarle la culpa al virus.</p>
+<p>Buffett no lo hace. Dice que compró una buena empresa, con un buen jefe, y que nadie le engañó. Fue él quien creyó que ganaría más de lo que era razonable esperar, y por eso pagó de más. Añade que no había sido su primer error de esa clase, aunque sí uno grande.</p>
+<p><strong>La frase:</strong> «Pagué demasiado por la empresa».</p>
+<p><strong>Qué pasó después:</strong> los aviones volvieron a volar. Y Berkshire tuvo que apuntarse más pérdidas por otro caso de precio excesivo, el de Kraft Heinz, en 2025.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/2020ltr.pdf">berkshirehathaway.com/letters/2020ltr.pdf</a></em></p>
+</div>
+<div class="carta">
+<p class="ct"><strong>Carta de 2024 · El pecado capital</strong></p>
+<p><em>Cuándo: febrero de 2025. Nadie lo sabe, pero es la última carta anual que escribirá.</em></p>
+<p>Buffett tiene noventa y cuatro años y empieza la carta hablando de equivocaciones. Reconoce que unas veces falló al juzgar un negocio y otras al juzgar a una persona, que duele más. No promete dejar de cometer errores, porque sería mentira.</p>
+<p>Lo grave, dice, es no corregirlos a tiempo. Los problemas no se van porque uno desee que se vayan. Luego cuenta lo contrario, la historia de Pete Liegl, un fabricante de caravanas que le vendió su empresa, pidió un sueldo modesto y trabajó de maravilla diecinueve años más. Un solo acierto así compensa muchos fallos.</p>
+<p><strong>La frase:</strong> «El pecado capital es retrasar la corrección de los errores».</p>
+<p><strong>Qué pasó después:</strong> poco más de dos meses más tarde, en la junta de mayo, anunció que dejaba el mando.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/2024ltr.pdf">berkshirehathaway.com/letters/2024ltr.pdf</a></em></p>
+</div>
+<p><em>(Las cartas están contadas con nuestras palabras. Las frases entre comillas son suyas, traducidas por nosotros.)</em></p>
+<h3>Para recordar</h3>
+<ul>
+<li><strong>Riesgo</strong> es perder dinero para siempre, no que el precio se mueva.</li>
+<li><strong>Hay tres errores:</strong> comprar algo malo, pagar demasiado y dejar pasar algo bueno.</li>
+<li><strong>Repartir</strong> protege, sobre todo a quien no puede dedicarle horas.</li>
+<li><strong>Reconocer un fallo pronto</strong> cuesta menos que reconocerlo tarde.</li>
+</ul>
+<h3>El cuaderno del Oráculo</h3>
+<div class="regla">
+<p><strong>Regla 10.</strong> Te vas a equivocar. Que ningún error pueda arruinarte, y corrígelo cuanto antes.</p>
+</div>
+</section>
+<section class="cap" id="c-cap11"><div class="num">Capítulo 11</div><h1>El dinero que regaló</h1><p class="ent">Omaha y Nueva York – 1958 a 2034</p><img class="lam" src="img/cap11.webp" alt=""/><p>La casa tiene cinco habitaciones y está en un barrio tranquilo de Omaha. Warren Buffett la compró en 1958 por 31.500 dólares.</p>
+<p>Vivió en ella el resto de su vida.</p>
+<p>Podía haber comprado la calle. Podía haber comprado el barrio, la ciudad y unas cuantas islas con sus palmeras. Fue durante un tiempo el hombre más rico del mundo, y cada mañana salía por la misma puerta, conducía él mismo y se iba a la misma oficina.</p>
+<p>Decía que aquella casa era una de las mejores inversiones que había hecho, por lo que había dado a su familia. No por lo que valiera.</p>
+<p>Si has llegado hasta aquí, sabes cómo se junta el dinero. Falta una pregunta que los libros de <span class="gl" data-g="1">bolsa</span> no suelen hacer: ¿para qué?</p>
+<h2>La lotería de antes de nacer</h2>
+<p>Buffett proponía un juego.</p>
+<p>Imagina que faltan unas horas para que nazcas y te dejan decidir las reglas del mundo: qué países hay, qué leyes, quién manda, cómo se reparte todo. Puedes elegir lo que quieras. Solo hay una condición. No sabes quién vas a ser. Puedes salir hombre o mujer, sano o enfermo, en Omaha o en una aldea sin agua.</p>
+<p>¿Qué mundo diseñarías?</p>
+<p>Él lo llamaba <strong>la lotería ovárica</strong>. Estaba convencido de que le había tocado el gordo. En 1930, la probabilidad de nacer en Estados Unidos era, como mucho, de una entre treinta. Además salió varón y blanco, en una época en la que eso abría puertas que a la mayoría se le cerraban. Sus dos hermanas eran tan listas como él, y lo contaba siempre. A él le decían que el mundo le esperaba. A ellas, que lo importante era casarse bien.</p>
+<p>Su talento, decía, consistía en saber repartir dinero. Si hubiera nacido siglos atrás, habría servido de merienda para algún animal.</p>
+<p>Por eso, al hablar de su fortuna, nunca dijo «me lo he ganado» y ya está. Trabajó mucho y fue brillante. También tuvo una suerte enorme, y tenía la decencia de recordarlo.</p>
+<h2>Vales que no se usan</h2>
+<p>Un billete es un vale. Alguien, algún día, hará algo por ti a cambio de él: cortarte el pelo, llevarte en avión, construirte una casa.</p>
+<p>Buffett tenía montañas de vales y no sabía qué pedir. Los guardaba en una caja. Comía hamburguesas, bebía Coca-Colas y jugaba a las cartas. Con el uno por ciento de lo que tenía le sobraba para él y para los suyos, y la otra parte no le iba a hacer ni un poco más feliz.</p>
+<p>A otros, sí.</p>
+<p>El 26 de junio de 2006, en la biblioteca pública de Nueva York, firmó unas cartas. Prometía entregar el 85 % de su fortuna. La mayor parte, a una fundación que ni siquiera llevaba su nombre: la de Bill y Melinda Gates, que trabajaba contra enfermedades de los países pobres. Aquella promesa valía 36.000 millones de dólares. Sigue siendo la mayor donación que se ha hecho.</p>
+<p>Le extrañó a todo el mundo que no creara una fundación propia, con su apellido en la fachada. Su respuesta era de inversor: si alguien ya hace algo mejor que tú, dale el dinero y no estorbes.</p>
+<p>En 2010, los tres fueron más lejos e invitaron a los más ricos del planeta a prometer que regalarían al menos la mitad de lo que tenían. Lo llamaron <em>The Giving Pledge</em>, la promesa de dar. Buffett subió su parte: más del 99 %.</p>
+<p>A lo largo de veinte años entregó más de 60.000 millones.</p>
+<h2>Lo que les dejó a los suyos</h2>
+<p>Murió el 1 de diciembre de 2026. Su testamento se hizo público a los pocos días.</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Para quién</th>
+<th>Qué</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Su mujer, Astrid</td>
+<td>100 millones de dólares, en un fondo a su nombre, y la casa de los 31.500</td>
+</tr>
+<tr class="even">
+<td>Cada uno de sus tres hijos</td>
+<td>20 millones</td>
+</tr>
+<tr class="odd">
+<td>Cada uno de sus nueve nietos</td>
+<td>500.000 dólares</td>
+</tr>
+<tr class="even">
+<td>Cada empleado de su oficina, unas dos docenas</td>
+<td>Al menos 100.000 dólares</td>
+</tr>
+<tr class="odd">
+<td>Buenas causas</td>
+<td>Unos 157.000 millones</td>
+</tr>
+</tbody>
+</table>
+<p>Veinte millones es una barbaridad de dinero para cualquiera de nosotros. Para los hijos de uno de los hombres más ricos de la historia, es una propina.</p>
+<p>Lo hizo a propósito. Pensaba que a los hijos hay que dejarles lo suficiente para que puedan hacer cualquier cosa, pero no tanto como para que puedan no hacer nada.</p>
+<p>A Susie, Howard y Peter les dejó algo más difícil que el dinero: el trabajo de repartir el resto. Tienen que ponerse de acuerdo los tres en cada donación y acabar antes de 2035. Nada de fundaciones eternas con despachos de mármol. Quería que el dinero lo gastara gente viva, que él conocía, en problemas de ahora.</p>
+<p>A la fundación de los Gates no le dejó nada. En sus últimos años había cambiado de idea, y en 2026 dejó también de mandarle su regalo anual.</p>
+<h2>La otra cara</h2>
+<p>Regalar tanto dinero parece solo bueno. Hay quien lo discute, y sus razones merecen un rato.</p>
+<p>Cuando un hombre reparte 157.000 millones, decide él a qué problemas se dedican. Nadie le ha votado. Hay países enteros que no manejan tanto. Algunos piensan que sería mejor que los muy ricos pagaran más impuestos y que lo decidiéramos entre todos. Otros contestan que las fundaciones se atreven con cosas que un gobierno no haría y que gastan mejor.</p>
+<p>El propio Buffett defendió durante años que a la gente como él le cobraban pocos impuestos. Contaba que, en proporción, pagaba menos que su secretaria.</p>
+<p>También hay que mirar los números con la cabeza fría. Regalar el 99 % suena heroico, pero cuando te queda el 1 % de 150.000 millones no has renunciado a nada. Lo decía él. Más mérito, insistía, tenía la gente corriente que daba parte de lo que necesitaba, o que regalaba su tiempo. El dinero le sobraba. El tiempo, no.</p>
+<div class="caja">
+<p class="cj">Dicho en fácil</p>
+<p><strong>¿Cuánto es bastante?</strong></p>
+<p>Casi todos contestamos lo mismo: un poco más de lo que tengo ahora. Y cuando llegamos, vuelve a ser un poco más.</p>
+<p>Prueba a ponerle número. ¿Cuánto necesitas al mes para vivir tranquilo? ¿Qué harías con una semana libre que no estés haciendo ya? Las respuestas suelen salir más baratas de lo que uno creía.</p>
+<p><strong>El dinero compra sobre todo una cosa: poder decir que no.</strong> No a un mal jefe, no a un trabajo que te enferma, no a una prisa ajena. Buffett lo tuvo muy pronto. Los sesenta años siguientes fue a trabajar porque le gustaba.</p>
+</div>
+<h2>Lo que no se puede comprar</h2>
+<p>A los estudiantes les daba un consejo que no tenía nada que ver con la bolsa. Les decía que, cuando llegaran a viejos, medirían su vida por una sola cosa: cuánta gente de la que querían que les quisiera les quería de verdad.</p>
+<p>Conocía a personas con edificios a su nombre a las que nadie quería. Y ese cariño, decía, tiene un problema fastidioso para un rico: no está en venta. La única manera de que te quieran es ser alguien a quien se pueda querer.</p>
+<h3>La carta de este capítulo</h3>
+<div class="carta">
+<p class="ct"><strong>Carta de 2010 · La promesa</strong></p>
+<p><em>Cuándo: junio de 2010. Buffett tiene setenta y nueve años y quiere convencer a otros ricos.</em></p>
+<p>No es una carta a los accionistas, sino una página para explicar por qué regala casi todo. Empieza por quitarse importancia. Su familia no va a dejar de hacer nada: ni una cena, ni un viaje. Hay gente que da su dinero cuando le hace falta, y eso sí es un sacrificio. Hay otros, como su hermana Doris, que ayudan con su tiempo a personas concretas. Él reconoce que de eso ha hecho poco.</p>
+<p>Lo que sí tiene son papeles, las <span class="gl" data-g="0">acciones</span> de <span class="gl" data-g="17">Berkshire</span>, que se pueden convertir en vacunas o en escuelas. Explica de dónde salió su riqueza: vivir en Estados Unidos, unos genes con suerte y el <span class="gl" data-g="4">interés compuesto</span>. Y termina con un plan sencillo: guardar lo que de verdad puedan necesitar y repartir el resto.</p>
+<p><strong>La frase:</strong> lo que siente ante tanta fortuna «no es culpa, sino gratitud».</p>
+<p><strong>Qué pasó después:</strong> aquel verano se apuntaron cuarenta familias, y luego, varios cientos. No es un contrato. Cumplir la promesa queda en la conciencia de cada uno.</p>
+<p><em>Carta original, en inglés: givingpledge.org</em></p>
+</div>
+<p><em>(La carta está contada con nuestras palabras. La frase entre comillas es suya, traducida por nosotros.)</em></p>
+<h3>Para recordar</h3>
+<ul>
+<li><strong>La suerte</strong> cuenta. Recordarlo te hace más justo.</li>
+<li><strong>Ponle número</strong> a lo que necesitas, o nunca será bastante.</li>
+<li><strong>El dinero</strong> sirve para tener libertad y para ayudar. Guardado en una caja no sirve para nada.</li>
+<li><strong>El tiempo</strong> que das vale más que lo que te sobra.</li>
+</ul>
+<h3>El cuaderno del Oráculo</h3>
+<div class="regla">
+<p><strong>Regla 11.</strong> Decide cuánto es bastante. Lo demás, que le sirva a alguien.</p>
+</div>
+</section>
+<section class="cap" id="c-cap12"><div class="num">Capítulo 12</div><h1>La despedida</h1><p class="ent">Omaha – 2025 a 2026</p><p>Llevaba cinco horas contestando preguntas.</p>
+<p>Era el 3 de mayo de 2025. En el pabellón de Omaha había miles de personas que habían venido de medio mundo, como cada primavera, a escuchar a un hombre de noventa y cuatro años hablar de negocios, de la vida y de lo que se terciara. Coca-Cola en la mesa y bombones de <span class="gl" data-g="19">See's</span> al lado.</p>
+<p>Al final, como quien se acuerda de un recado, dijo que tenía una cosa más. Había llegado el momento de que mandara otro.</p>
+<p><span class="gl" data-g="24">Greg Abel</span>, sentado a su lado, se enteró allí mismo. Solo lo sabían dos de sus hijos.</p>
+<p>Hubo un silencio. Luego, el pabellón entero se puso de pie y aplaudió durante mucho rato.</p>
+<h2>El último año</h2>
+<p>Buffett dejó la dirección al acabar 2025. Había mandado sesenta años.</p>
+<p>En noviembre escribió a los accionistas que se iba a quedar callado, «más o menos». Cada año, por <span class="gl" data-g="0">Acción</span> de Gracias, les mandaría unas letras.</p>
+<p>En septiembre de 2026 dejó también la presidencia. El tiempo gana siempre, decía en la nota, aunque con él había sido generoso.</p>
+<p>En noviembre mandó la carta prometida. Era muy corta. No hablaba de acciones, ni de tipos de interés, ni de lo que haría la <span class="gl" data-g="1">bolsa</span>.</p>
+<p>Murió el 1 de diciembre de 2026, en paz, en la ciudad donde había nacido. Tenía noventa y seis años.</p>
+<p>Aquel niño de la gasolinera había contado chapas, repartido periódicos y vendido Coca-Colas de puerta en puerta. Cuando se fue, un dólar puesto en <span class="gl" data-g="17">Berkshire</span> en 1965 se había multiplicado por unas sesenta mil.</p>
+<h2>¿Y yo qué hago?</h2>
+<p>Hemos contado la vida de un genio. Es posible que no seas uno. Yo tampoco.</p>
+<p>¿Sirve de algo todo esto para una persona normal, con su trabajo, su familia y poco tiempo?</p>
+<p>Buffett pensaba que sí, y lo que aconsejaba a la gente corriente no era que le imitara. Era mucho más sencillo.</p>
+<p>En 2007 hizo una apuesta en público. Retó a los profesionales más caros de Wall Street, los que manejan <span class="gl" data-g="6">fondos</span> para millonarios. Les dejó elegir a los que quisieran. Él pondría enfrente lo más aburrido que existe: un fondo que compra un trocito de las quinientas empresas más grandes de Estados Unidos y no hace nada más. Diez años de plazo.</p>
+<p>Una firma de expertos aceptó y escogió cinco grupos de fondos. Este fue el resultado:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>De 2008 a 2017</th>
+<th>Ganó en diez años</th>
+<th>10.000 dólares se convierten en…</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>El fondo aburrido de las quinientas empresas</td>
+<td class="n">125,8 %</td>
+<td class="n">22.580</td>
+</tr>
+<tr class="even">
+<td>Los cinco de los expertos, de media</td>
+<td class="n">36,3 %</td>
+<td class="n">13.630</td>
+</tr>
+<tr class="odd">
+<td>El mejor de los cinco</td>
+<td class="n">87,7 %</td>
+<td class="n">18.770</td>
+</tr>
+<tr class="even">
+<td>El peor</td>
+<td class="n">2,8 %</td>
+<td class="n">10.280</td>
+</tr>
+</tbody>
+</table>
+<p>Ni el mejor de los cinco se acercó.</p>
+<figure class="graf">
+<img alt="Ganó el que no hacía nada." src="img/g12-apuesta.webp"/>
+<figcaption>
+Ganó el que no hacía nada.
+</figcaption>
+</figure>
+<p>No es que los expertos fueran tontos. Es que cobraban muchísimo. Los elegidos cobraban, los que los elegían también cobraban, y todos lo hacían cada año, ganaran o perdieran. Es el bote del capítulo 3, con dos personas sirviéndose antes que tú.</p>
+<h2>Un trocito de todo</h2>
+<p><strong>Ese fondo aburrido se llama <span class="gl" data-g="7">fondo índice</span>.</strong> Un índice es una lista, por ejemplo la de las quinientas empresas mayores de un país. El fondo compra todas las de la lista, y ya está. No necesita gente brillante eligiendo, así que cuesta muy poco.</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th></th>
+<th>Elegir tú las empresas</th>
+<th>Un fondo índice</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tiempo</td>
+<td>Mucho, y para siempre</td>
+<td>Casi ninguno</td>
+</tr>
+<tr class="even">
+<td>Si te equivocas con una empresa</td>
+<td>Se nota mucho</td>
+<td>Apenas se nota</td>
+</tr>
+<tr class="odd">
+<td>Puedes ganar más que la bolsa</td>
+<td>Sí, aunque casi nadie lo consigue durante años</td>
+<td>No. Ganas lo que la bolsa, menos una <span class="gl" data-g="8">comisión</span> pequeña</td>
+</tr>
+<tr class="even">
+<td>Cuando la bolsa se hunde</td>
+<td>Te hundes</td>
+<td>Te hundes también</td>
+</tr>
+</tbody>
+</table>
+<p>La última fila hay que leerla dos veces. No es un seguro contra las caídas. En 2008 perdió más de un tercio, como todos.</p>
+<p>Buffett creía tanto en ello que lo dejó escrito para su mujer: de cada diez partes del dinero que le dejaba en un fideicomiso, nueve a un fondo índice barato y una a deuda del Estado a corto plazo. Eso lo contó en 2014. Cuando se abrió su testamento, en diciembre de 2026, allí estaba: los cien millones de Astrid, invertidos en un fondo índice. El mejor inversor de su tiempo no dejó dicho que le buscaran a otro genio.</p>
+<p>Decía una cosa preciosa sobre el que no sabe de esto. Cuando el dinero «tonto» reconoce sus límites, deja de ser tonto.</p>
+<div class="caja">
+<p class="cj">Dicho en fácil</p>
+<p><strong>Cien euros al mes</strong></p>
+<p>Guardas 100 € al mes durante treinta años. En total has puesto 36.000 €.</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th></th>
+<th>Tendrías</th>
+<th>Que comprarían lo que hoy…</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>En el cajón</td>
+<td class="n">36.000 €</td>
+<td class="n">14.832 €</td>
+</tr>
+<tr class="even">
+<td>Invertidos al 5 % anual</td>
+<td class="n">83.226 €</td>
+<td class="n">34.288 €</td>
+</tr>
+</tbody>
+</table>
+<p><em>(Con una <span class="gl" data-g="5">inflación</span> del 3 %. El 5 % es un ejemplo. Puede salir más o menos, y habrá años muy malos por el camino.)</em></p>
+<p>Quien compra cada mes no tiene que adivinar cuándo es buen momento. Unas veces compra caro y otras, barato. Y lo que más cuenta no es la inteligencia, sino no parar.</p>
+</div>
+<h2>Antes de empezar</h2>
+<p>Este libro no te dice qué comprar. No conoce tu vida. Pero hay un orden sensato, y Buffett habría firmado casi todo:</p>
+<ol type="1">
+<li><strong>Quita las deudas caras.</strong> Si pagas un 20 % por la tarjeta de crédito, ninguna inversión te va a compensar eso.</li>
+<li><strong>Ten un colchón</strong> para la avería del coche o para unos meses sin sueldo. Ese dinero no se invierte.</li>
+<li><strong>Aprende antes de poner.</strong> Empieza con poco. Equivocarse con cien euros es barato.</li>
+<li><strong>Mira la comisión.</strong> Siempre.</li>
+<li><strong>Desconfía de las prisas.</strong> Si alguien te dice que es ahora o nunca, es nunca.</li>
+</ol>
+<p>Y una advertencia. Aquel fondo de quinientas empresas fue bien porque a Estados Unidos le fue bien. El siglo pasado hubo países que lo perdieron todo. Nadie sabe a quién le irá bien en este. Por eso mucha gente prefiere fondos que compran empresas del mundo entero.</p>
+<h2>El cuaderno completo</h2>
+<p>Al final de cada capítulo hemos apuntado una regla. Aquí están todas:</p>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th>El cuaderno del Oráculo</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="n">1</td>
+<td>Empieza pronto, gasta menos de lo que ganas y deja que el tiempo haga su trabajo</td>
+</tr>
+<tr class="even">
+<td class="n">2</td>
+<td>Compra trozos de negocios, no papelitos que suben y bajan. Y paga menos de lo que valen</td>
+</tr>
+<tr class="odd">
+<td class="n">3</td>
+<td>No juegues a lo que no entiendes, aunque todos a tu alrededor estén ganando</td>
+</tr>
+<tr class="even">
+<td class="n">4</td>
+<td>Un mal negocio no se arregla comprándolo barato</td>
+</tr>
+<tr class="odd">
+<td class="n">5</td>
+<td>Invierte solo dinero que no vayas a necesitar y que nadie te pueda reclamar</td>
+</tr>
+<tr class="even">
+<td class="n">6</td>
+<td>Mejor un negocio estupendo a un precio justo que uno corriente a un precio estupendo</td>
+</tr>
+<tr class="odd">
+<td class="n">7</td>
+<td>Cuando encuentres algo bueno de verdad, no lo sueltes solo porque ha subido</td>
+</tr>
+<tr class="even">
+<td class="n">8</td>
+<td>Ten miedo cuando todos estén eufóricos y sé valiente cuando todos tengan miedo</td>
+</tr>
+<tr class="odd">
+<td class="n">9</td>
+<td>Conoce el borde de lo que sabes, y no hagas trampas</td>
+</tr>
+<tr class="even">
+<td class="n">10</td>
+<td>Te vas a equivocar. Que ningún error pueda arruinarte, y corrígelo pronto</td>
+</tr>
+<tr class="odd">
+<td class="n">11</td>
+<td>Decide cuánto es bastante. Lo demás, que le sirva a alguien</td>
+</tr>
+<tr class="even">
+<td class="n">12</td>
+<td>Si esto no es lo tuyo, compra un trocito de todo, barato, y dedícate a vivir</td>
+</tr>
+</tbody>
+</table>
+<p>Caben en una servilleta. Ninguna es un secreto. Casi todas las podría haber dicho tu abuela, la misma que guardaba el billete en el cajón.</p>
+<p>Lo difícil no es entenderlas. Es cumplirlas un jueves de octubre, con la bolsa hundida, el cuñado presumiendo y el teléfono sonando. Él lo hizo, casi siempre, durante ochenta años.</p>
+<h2>La última cuenta</h2>
+<p>Volvamos a aquella carta de noviembre, la última.</p>
+<p>Le quedaban dos semanas de vida. Podía haber dado un consejo sobre dinero, y el mundo entero lo habría copiado. Escribió sobre la amabilidad.</p>
+<p>Un año antes había dicho que ser amable no cuesta nada y no tiene precio. Ahora solo quería añadir un detalle. También crece con el tiempo, como la bola de nieve, y a mejor ritmo que nada de lo que Charlie y él habían comprado nunca.</p>
+<p>El hombre que más sabía del mundo de <span class="gl" data-g="4">interés compuesto</span> dedicó sus últimas líneas a decirnos dónde encontró el mejor.</p>
+<p>Se acordaba de quienes le habían ayudado sin esperar nada a cambio. Un profesor que le abrió los ojos. Algunos amigos. No nombró a un tal Lorimer Davidson, pero seguro que tú también has pensado en él: un sábado de invierno, en una sexta planta, un hombre con mucho trabajo dejó lo que estaba haciendo y le regaló cuatro horas a un chico que había llamado a la puerta.</p>
+<h3>Las cartas de este capítulo</h3>
+<div class="carta">
+<p class="ct"><strong>Carta de 2017 · La apuesta</strong></p>
+<p><em>Cuándo: febrero de 2018. La apuesta acaba de terminar.</em></p>
+<p>Buffett publica el resultado con todos sus números. Cada parte había puesto 318.250 dólares, y lo ganado era para una asociación de Omaha que ayuda a niñas. A mitad de camino cambiaron los <span class="gl" data-g="9">bonos</span> en que estaba el dinero por acciones de Berkshire, y la asociación acabó recibiendo más de dos millones, el doble de lo previsto.</p>
+<p>De ahí saca lo que quería demostrar. Para invertir bien no hace falta una inteligencia fuera de lo común ni hablar raro. Hace falta tomar pocas decisiones, sencillas, y aguantarlas. Los expertos tomaron decenas de miles durante esos diez años. Y sus comisiones, a diferencia de sus resultados, no fallaron ni un año.</p>
+<p><strong>La frase:</strong> «Los resultados van y vienen».</p>
+<p><strong>Qué pasó después:</strong> el fondo aburrido siguió a lo suyo. En los siete años siguientes, hasta 2024, tuvo cinco muy buenos y dos malos: 2018 y 2022.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/2017ltr.pdf">berkshirehathaway.com/letters/2017ltr.pdf</a></em></p>
+</div>
+<div class="carta">
+<p class="ct"><strong>Carta de Acción de Gracias de 2026 · La amabilidad</strong></p>
+<p><em>Cuándo: 16 de noviembre de 2026, quince días antes de morir.</em></p>
+<p>Es la última. Anuncia que entrega acciones por unos 5.500 millones de dólares a las fundaciones de su familia y dice que confía por completo en sus hijos para repartir el resto. Recuerda a tres personas que fueron buenas con él: Ben <span class="gl" data-g="22">Graham</span>, su profesor, y dos amigos, Joe Rosenfield y Tom Murphy.</p>
+<p>Termina con un encargo para quien le lea. Que dé las gracias a alguien que le ayudó sin pedir nada. Y, mejor todavía, que sea esa persona para otro.</p>
+<p><strong>La frase:</strong> la amabilidad «no cuesta nada, pero tampoco tiene precio».</p>
+<p><strong>Qué pasó después:</strong> eso depende de nosotros.</p>
+<p><em>Carta original, en inglés: en la web de Berkshire Hathaway</em></p>
+</div>
+<p><em>(Las cartas están contadas con nuestras palabras. Las frases entre comillas son suyas, traducidas por nosotros.)</em></p>
+<h3>Para recordar</h3>
+<ul>
+<li><strong>Un fondo índice</strong> compra un trocito de todas las empresas de una lista, por muy poco dinero.</li>
+<li><strong>Casi nadie</strong> gana a la bolsa durante muchos años. No pasa nada por no intentarlo.</li>
+<li><strong>Primero</strong> las deudas y el colchón. Luego, invertir.</li>
+<li><strong>Lo que no se compra</strong> también crece con el tiempo.</li>
+</ul>
+<h3>El cuaderno del Oráculo</h3>
+<div class="regla">
+<p><strong>Regla 12.</strong> Si esto no es lo tuyo, compra un trocito de todo, barato, y dedícate a vivir.</p>
+</div>
+</section>
+<section class="cap" id="c-cierre"><h1>De dónde sale este libro</h1><p>Los datos se comprobaron en diciembre de 2026. Las fuentes principales son estas.</p>
+<h2>Las cartas</h2>
+<ul>
+<li><strong>Cartas a los accionistas de <span class="gl" data-g="17">Berkshire Hathaway</span></strong>, de 1977 a 2024. Están completas, en inglés y gratis, en berkshirehathaway.com/letters. De ellas salen casi todas las cifras de las compras, los errores, los <span class="gl" data-g="2">dividendos</span> y los seguros.</li>
+<li><strong>Cartas a los socios</strong> (1957-1970). Se citan las de enero de 1963 y mayo de 1969. Hay una recopilación en la web de la escuela de negocios Ivey, en Canadá (ivey.uwo.ca).</li>
+<li><strong>Carta de la promesa</strong> (2010), en givingpledge.org.</li>
+<li><strong>Mensajes de <span class="gl" data-g="0">Acción</span> de Gracias</strong> de 2025 y 2026, en la web de Berkshire Hathaway.</li>
+</ul>
+<h2>La vida</h2>
+<ul>
+<li>Los anticipos publicados de la biografía de Roger Lowenstein, <em>Buffett: The Making of an American Capitalist</em>, para las chapas y la infancia.</li>
+<li>Entrevistas de Buffett en la cadena CNBC y en el documental <em>Becoming Warren Buffett</em>, de HBO, para Harvard y Columbia.</li>
+<li>El contrato original de Buffett Associates, Ltd., de 1956, para los siete socios.</li>
+<li>Su artículo en la revista <em>Fortune</em> de mayo de 2013, para lo que cuenta de sus hermanas.</li>
+<li>La agencia Associated Press, para la despedida de 2025 y el testamento de 2026.</li>
+</ul>
+<h2>Los precios</h2>
+<ul>
+<li>El cine: Ministerio de Cultura (recaudación entre espectadores). El dato de hacia 1990 es de la prensa de la época y es aproximado.</li>
+<li>El carro de la compra: comparación propia, con un catálogo de 2003 y los precios de agosto de 2026.</li>
+<li>El índice general de precios: Eurostat, con una estimación para 2026.</li>
+</ul>
+<h2>Lo que se cuenta con reservas</h2>
+<ul>
+<li>Que la compra de la aseguradora se cerrara en unos quince minutos.</li>
+<li>La edad a la que leyó el libro de los mil dólares. Unas fuentes dicen siete años y otras, once.</li>
+<li>El ambiente de la cena de los médicos, en el capítulo 3. La cena consta; las miradas las ponemos nosotros.</li>
+<li>Que Doris le hubiera perdonado lo de Cities Service. Es una broma nuestra.</li>
+</ul>
+<p>Las cartas están contadas con nuestras palabras. Las frases entre comillas son de Buffett, traducidas por nosotros, y son pocas a propósito: lo mejor es leer las originales.</p>
+<p><em>Nada de lo que hay en este libro es una recomendación de compra o de venta.</em></p>
+</section>
+<section class="cap" id="c-glosario"><h1>Glosario</h1><p class="ent">Las palabras que pueden necesitar una aclaración.</p><h2>Invertir</h2><p class="gls"><b><span class="gl" data-g="0">Acción</span>.</b> Una parte de una empresa. Quien tiene una acción es dueño de un trocito del negocio y de lo que gane.</p><p class="gls"><b><span class="gl" data-g="1">Bolsa</span>.</b> El mercado donde se compran y se venden cada día las acciones de las grandes empresas.</p><p class="gls"><b><span class="gl" data-g="2">Dividendo</span>.</b> La parte del <span class="gl" data-g="3">beneficio</span> que una empresa reparte entre sus dueños.</p><p class="gls"><b>Beneficio.</b> Lo que le queda a un negocio después de pagar todos sus gastos e impuestos.</p><p class="gls"><b><span class="gl" data-g="4">Interés compuesto</span>.</b> Ganar también sobre lo ya ganado. Al principio apenas se nota; con los años lo hace casi todo.</p><p class="gls"><b><span class="gl" data-g="5">Inflación</span>.</b> La subida general de los precios. Hace que el mismo dinero compre menos cosas.</p><p class="gls"><b><span class="gl" data-g="6">Fondo de inversión</span>.</b> Un bote común en el que mucha gente pone dinero para que alguien lo invierta por todos.</p><p class="gls"><b><span class="gl" data-g="7">Fondo índice</span>.</b> Fondo que compra todas las empresas de una lista, sin elegir. Por eso cuesta muy poco.</p><p class="gls"><b><span class="gl" data-g="8">Comisión</span>.</b> Lo que cobra quien maneja tu dinero.</p><p class="gls"><b><span class="gl" data-g="9">Bono</span>.</b> Un préstamo que se hace a un Estado, un ayuntamiento o una empresa a cambio de un interés.</p><p class="gls"><b><span class="gl" data-g="10">Recompra</span>.</b> Cuando una empresa compra sus propias acciones y las elimina. A los demás dueños les toca un trozo mayor.</p><h2>Ideas de Buffett</h2><p class="gls"><b><span class="gl" data-g="11">Señor Mercado</span>.</b> Personaje inventado por <span class="gl" data-g="22">Benjamin Graham</span>: un socio de humor muy cambiante que cada día te dice un precio.</p><p class="gls"><b><span class="gl" data-g="12">Margen de seguridad</span>.</b> Pagar bastante menos de lo que crees que vale algo, por si te equivocas.</p><p class="gls"><b><span class="gl" data-g="13">Foso</span>.</b> Lo que protege a un negocio de sus competidores: una marca querida, costes más bajos o que cambiar sea un fastidio.</p><p class="gls"><b><span class="gl" data-g="14">Círculo de competencia</span>.</b> Lo que uno entiende de verdad. Lo importante es saber dónde está el borde.</p><p class="gls"><b><span class="gl" data-g="15">Dinero de paso</span>.</b> En inglés, float. El dinero que una aseguradora ha cobrado y todavía no ha tenido que pagar. Mientras tanto, lo invierte.</p><p class="gls"><b><span class="gl" data-g="16">Colillas</span>.</b> Empresas malas pero baratísimas, a las que aún les queda una calada gratis.</p><h2>Empresas</h2><p class="gls"><b><span class="gl" data-g="17">Berkshire Hathaway</span>.</b> La empresa de Buffett. Era una fábrica de telas y él la convirtió en dueña de aseguradoras, un ferrocarril y muchas más cosas.</p><p class="gls"><b><span class="gl" data-g="18">GEICO</span>.</b> Aseguradora de coches que vende sin intermediarios. Es de Berkshire desde 1996.</p><p class="gls"><b>See&#x27;s.</b> Fabricante de bombones de California, comprado en 1972.</p><p class="gls"><b><span class="gl" data-g="20">National Indemnity</span>.</b> Aseguradora de Omaha comprada en 1967. Con ella empezó el dinero de paso.</p><p class="gls"><b><span class="gl" data-g="21">Dow Jones</span>.</b> El índice más antiguo de la bolsa de Nueva York. Reúne treinta grandes empresas.</p><h2>Personas</h2><p class="gls"><b>Benjamin Graham.</b> Profesor de Buffett (1894-1976). Enseñó a separar el precio del valor.</p><p class="gls"><b><span class="gl" data-g="23">Charlie Munger</span>.</b> Abogado y socio de Buffett (1924-2023). Le convenció de buscar negocios estupendos a un precio justo.</p><p class="gls"><b><span class="gl" data-g="24">Greg Abel</span>.</b> Sucesor de Buffett al frente de Berkshire desde 2026.</p><p class="gls"><b><span class="gl" data-g="25">Seabury Stanton</span>.</b> Presidente de la fábrica Berkshire hasta 1965. El del octavo de dólar.</p></section>
+</div></main>
+<button class="dobla ant" onclick="H.ir(H.n-H.k,true)" aria-label="Página anterior"></button>
+<button class="dobla sig" onclick="H.ir(H.n+H.k,true)" aria-label="Página siguiente"></button>
+<div id="pie"><span id="pCap"></span><span id="pNum"></span></div>
+
+<div id="idx" onclick="if(event.target===this)H.idx()"><div class="pan"><h3>Índice</h3><ul><li><a href="#" onclick="H.a('c-intro');return false">Antes de empezar</a></li><li><a href="#" onclick="H.a('c-cap01');return false">1. El niño de Omaha</a></li><li><a href="#" onclick="H.a('c-cap02');return false">2. El profesor Graham</a></li><li><a href="#" onclick="H.a('c-cap03');return false">3. La sociedad de los amigos</a></li><li><a href="#" onclick="H.a('c-cap04');return false">4. El enfado del octavo de punto</a></li><li><a href="#" onclick="H.a('c-cap05');return false">5. El negocio de los seguros</a></li><li><a href="#" onclick="H.a('c-cap06');return false">6. Charlie y los bombones</a></li><li><a href="#" onclick="H.a('c-cap07');return false">7. Cincuenta y dos años para una <span style="white-space:nowrap">Coca-Cola</span></a></li><li><a href="#" onclick="H.a('c-cap08');return false">8. El día que cayó la bolsa</a></li><li><a href="#" onclick="H.a('c-cap09');return false">9. El hombre que no entendía de ordenadores</a></li><li><a href="#" onclick="H.a('c-cap10');return false">10. Sus meteduras de pata</a></li><li><a href="#" onclick="H.a('c-cap11');return false">11. El dinero que regaló</a></li><li><a href="#" onclick="H.a('c-cap12');return false">12. La despedida</a></li><li><a href="#" onclick="H.a('c-cierre');return false">De dónde sale este libro</a></li><li><a href="#" onclick="H.a('c-glosario');return false">Glosario</a></li></ul></div></div>
+<script>
+const $=i=>document.getElementById(i);
+const H={on:false,n:0,k:1,pw:1,fs:19,total:1,
+ guarda(k,v){try{localStorage.setItem('elchicoquecontabachapas_'+k,v)}catch(e){}},
+ lee(k){try{return localStorage.getItem('elchicoquecontabachapas_'+k)}catch(e){return null}},
+ medir(){const L=$('lector'),W=L.clientWidth,Hh=L.clientHeight;const doble=W>=900;this.k=doble?2:1;document.body.classList.toggle('doble',doble);
+  const gap=doble?56:36;const cw=W/this.k;this.pw=cw;const R=document.documentElement.style;R.setProperty('--cw',(cw-gap)+'px');R.setProperty('--gap',gap+'px');R.setProperty('--ph',Hh+'px');
+  this.total=Math.max(1,Math.round($('hojas').scrollWidth/cw))},
+ ir(n,suave){if(!this.on)return;n=Math.max(0,Math.min(n,this.total-1));n-=n%this.k;this.n=n;$('lector').scrollTo({left:n*this.pw,behavior:suave?'smooth':'auto'});this.pie();this.recuerda()},
+ pie(){$('pNum').textContent='Pág. '+(this.n+1)+' de '+this.total;const c=this.capActual();$('pCap').textContent=c?c.querySelector('h1').textContent:'';
+  document.querySelector('.dobla.ant').hidden=this.n===0;document.querySelector('.dobla.sig').hidden=this.n+this.k>=this.total},
+ pagDe(el){return Math.floor((el.getBoundingClientRect().left+$('lector').scrollLeft-$('lector').getBoundingClientRect().left+4)/this.pw)},
+ parrafos(){return[...document.querySelectorAll('#hojas p,#hojas h1,#hojas img,#hojas tr,#hojas li')]},
+ primerVisible(){const P=this.parrafos();if(this.on){return P.find(e=>this.pagDe(e)>=this.n)}const y=innerHeight*0.15;return P.find(e=>e.getBoundingClientRect().bottom>y)},
+ capActual(){const e=this.primerVisible();return e?e.closest('.cap'):null},
+ recuerda(){const e=this.primerVisible();if(e)this.guarda('pos',this.parrafos().indexOf(e))},
+ mostrar(el){if(!el)return;if(this.on)this.ir(this.pagDe(el));else el.scrollIntoView({block:'start'})},
+ a(id){this.idx();const s=$(id);this.mostrar(s.firstElementChild||s)},
+ idx(){$('idx').classList.toggle('on')},
+ letra(d){const ref=this.primerVisible();this.fs=Math.max(14,Math.min(28,this.fs+d));document.documentElement.style.setProperty('--fs',this.fs+'px');this.guarda('letra',this.fs);
+  if(this.on)requestAnimationFrame(()=>{this.medir();this.mostrar(ref)})},
+ modo(v){const ref=this.primerVisible();this.on=v===undefined?!this.on:v;document.body.classList.toggle('libro',this.on);$('bModo').textContent=this.on?'≡ Seguido':'📖 Páginas';this.guarda('modo',this.on?'1':'0');
+  requestAnimationFrame(()=>{if(this.on)this.medir();this.mostrar(ref)})}};
+$('lector').addEventListener('click',e=>{if(!H.on||e.target.closest('a,button,.gl,.dicw'))return;if(String(getSelection()).length)return;H.ir(H.n+(e.clientX/innerWidth>=0.35?H.k:-H.k),true)});
+let tx=null,ty=null;$('lector').addEventListener('touchstart',e=>{tx=e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true});
+$('lector').addEventListener('touchend',e=>{if(!H.on||tx===null)return;const dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy))H.ir(H.n+(dx<0?H.k:-H.k),true);tx=null},{passive:true});
+document.addEventListener('keydown',e=>{if(!H.on)return;if(e.key==='ArrowRight'||e.key===' '){e.preventDefault();H.ir(H.n+H.k,true)}if(e.key==='ArrowLeft')H.ir(H.n-H.k,true)});
+addEventListener('resize',()=>{if(!H.on)return;const r=H.primerVisible();H.medir();requestAnimationFrame(()=>H.mostrar(r))});
+let tsc=null;addEventListener('scroll',()=>{if(H.on)return;clearTimeout(tsc);tsc=setTimeout(()=>H.recuerda(),400)},{passive:true});
+(function(){const f=+H.lee('letra');if(f)H.fs=f;document.documentElement.style.setProperty('--fs',H.fs+'px');
+ const m=H.lee('modo');const pag=m===null?innerWidth>=700:m==='1';const pos=+H.lee('pos')||0;
+ const ini=()=>{H.on=pag;document.body.classList.toggle('libro',pag);$('bModo').textContent=pag?'≡ Seguido':'📖 Páginas';
+  requestAnimationFrame(()=>{if(pag)H.medir();const el=H.parrafos()[pos];if(el&&pos>0)H.mostrar(el);else if(pag)H.ir(0)})};
+ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(ini);else ini();
+ addEventListener('load',()=>{if(H.on){const r=H.primerVisible();H.medir();H.mostrar(r)}})})();
+</script><script>function cuenta(q){try{if(navigator.webdriver||!/historiatotal\.es$/.test(location.hostname))return;fetch('../../api/visita.php',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({k:'b:el-chico-que-contaba-chapas-'+q}),keepalive:true}).catch(()=>{})}catch(e){}}cuenta('web');</script><div id="desc" style="display:none;position:fixed;inset:0;z-index:40;background:#0008;align-items:center;justify-content:center;padding:16px" onclick="if(event.target===this)DESC()"><div style="background:var(--papel);color:var(--tinta);max-width:340px;width:100%;border-radius:14px;padding:18px;font-family:Nunito,sans-serif;box-shadow:0 8px 30px #0006"><b style="font-size:17px">Descargar el libro</b><a href="el-chico-que-contaba-chapas.pdf" download onclick="typeof cuenta==='function'&&cuenta('pdf')" style="display:block;margin:14px 0 8px;padding:11px 14px;border-radius:11px;background:var(--rojo,#5b1f1a);color:#fff;text-decoration:none;font-weight:700">⬇ PDF (para leer o imprimir)</a><a href="el-chico-que-contaba-chapas.epub" download onclick="typeof cuenta==='function'&&cuenta('epub')" style="display:block;margin:0 0 8px;padding:11px 14px;border-radius:11px;background:var(--rojo,#5b1f1a);color:#fff;text-decoration:none;font-weight:700">⬇ EPUB (Kindle y lectores de libros)</a><p style="font-size:13px;margin:8px 0 0;opacity:.8">Para el Kindle: envía el EPUB como adjunto a la dirección de correo de tu Kindle, o ábrelo con la app Kindle del móvil.</p><button onclick="DESC()" style="margin-top:12px;border:0;background:none;color:inherit;font-weight:700;cursor:pointer">Cerrar</button></div></div><script>function DESC(){const d=document.getElementById("desc");d.style.display=d.style.display==="flex"?"none":"flex"}</script><!--GL-INI--><style>
+.gl{text-decoration:underline dotted;text-decoration-color:color-mix(in srgb,currentColor 55%,transparent);text-decoration-thickness:1.5px;text-underline-offset:3px;cursor:pointer}
+.dicw{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(58px + env(safe-area-inset-bottom,0px));z-index:9000;width:min(560px,calc(100% - 24px));background:var(--papel,#fbf7ef);color:var(--tinta,#2a2622);border:1.5px solid var(--glc,#8a5a2b);border-radius:14px;box-shadow:0 8px 28px #0005;padding:11px 14px 12px;font-family:Nunito,system-ui,sans-serif;text-align:left}
+.dicw.hide{display:none}.dicw .dh{display:flex;align-items:baseline;gap:8px}
+.dicw .dp{font:600 19px Georgia,'EB Garamond',serif;flex:1}
+.dicw .dx{border:0;background:none;font-size:24px;line-height:1;color:inherit;opacity:.6;padding:0 2px;cursor:pointer}
+.dicw .dl{margin:5px 0 0;font-size:15px;line-height:1.45;text-indent:0;text-align:left!important;hyphens:none}
+.dicw .dl b{display:block;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--glc,#8a5a2b)}
+.dicw .dr{display:inline-block;margin-top:7px;font-size:13px;color:var(--glc,#8a5a2b)}
+</style><div id="dicw" class="dicw hide"></div><script>
+(function(){const GL=[["Acción", "Una parte de una empresa. Quien tiene una acción es dueño de un trocito del negocio y de lo que gane.", "Invertir"], ["Bolsa", "El mercado donde se compran y se venden cada día las acciones de las grandes empresas.", "Invertir"], ["Dividendo", "La parte del beneficio que una empresa reparte entre sus dueños.", "Invertir"], ["Beneficio", "Lo que le queda a un negocio después de pagar todos sus gastos e impuestos.", "Invertir"], ["Interés compuesto", "Ganar también sobre lo ya ganado. Al principio apenas se nota; con los años lo hace casi todo.", "Invertir"], ["Inflación", "La subida general de los precios. Hace que el mismo dinero compre menos cosas.", "Invertir"], ["Fondo de inversión", "Un bote común en el que mucha gente pone dinero para que alguien lo invierta por todos.", "Invertir"], ["Fondo índice", "Fondo que compra todas las empresas de una lista, sin elegir. Por eso cuesta muy poco.", "Invertir"], ["Comisión", "Lo que cobra quien maneja tu dinero.", "Invertir"], ["Bono", "Un préstamo que se hace a un Estado, un ayuntamiento o una empresa a cambio de un interés.", "Invertir"], ["Recompra", "Cuando una empresa compra sus propias acciones y las elimina. A los demás dueños les toca un trozo mayor.", "Invertir"], ["Señor Mercado", "Personaje inventado por Benjamin Graham: un socio de humor muy cambiante que cada día te dice un precio.", "Ideas de Buffett"], ["Margen de seguridad", "Pagar bastante menos de lo que crees que vale algo, por si te equivocas.", "Ideas de Buffett"], ["Foso", "Lo que protege a un negocio de sus competidores: una marca querida, costes más bajos o que cambiar sea un fastidio.", "Ideas de Buffett"], ["Círculo de competencia", "Lo que uno entiende de verdad. Lo importante es saber dónde está el borde.", "Ideas de Buffett"], ["Dinero de paso", "En inglés, float. El dinero que una aseguradora ha cobrado y todavía no ha tenido que pagar. Mientras tanto, lo invierte.", "Ideas de Buffett"], ["Colillas", "Empresas malas pero baratísimas, a las que aún les queda una calada gratis.", "Ideas de Buffett"], ["Berkshire Hathaway", "La empresa de Buffett. Era una fábrica de telas y él la convirtió en dueña de aseguradoras, un ferrocarril y muchas más cosas.", "Empresas"], ["GEICO", "Aseguradora de coches que vende sin intermediarios. Es de Berkshire desde 1996.", "Empresas"], ["See's", "Fabricante de bombones de California, comprado en 1972.", "Empresas"], ["National Indemnity", "Aseguradora de Omaha comprada en 1967. Con ella empezó el dinero de paso.", "Empresas"], ["Dow Jones", "El índice más antiguo de la bolsa de Nueva York. Reúne treinta grandes empresas.", "Empresas"], ["Benjamin Graham", "Profesor de Buffett (1894-1976). Enseñó a separar el precio del valor.", "Personas"], ["Charlie Munger", "Abogado y socio de Buffett (1924-2023). Le convenció de buscar negocios estupendos a un precio justo.", "Personas"], ["Greg Abel", "Sucesor de Buffett al frente de Berkshire desde 2026.", "Personas"], ["Seabury Stanton", "Presidente de la fábrica Berkshire hasta 1965. El del octavo de dólar.", "Personas"]],GLF={"dividendos": 2, "beneficios": 3, "comisiones": 8, "dividendo": 2, "beneficio": 3, "inflación": 5, "berkshire": 17, "acciones": 0, "comisión": 8, "recompra": 10, "colillas": 16, "colilla": 16, "stanton": 25, "acción": 0, "fondos": 6, "graham": 22, "munger": 23, "bolsa": 1, "bonos": 9, "fosos": 13, "geico": 18, "see's": 19, "bono": 9, "foso": 13};const DIC={};let dicT=null,dicUlt='';const W=()=>document.getElementById('dicw');
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const cierra=()=>{W().classList.add('hide');dicUlt=''};window.dicCierra=cierra;
+const pinta=h=>{const w=W();w.innerHTML=h;w.classList.remove('hide')};
+const cab=t=>`<div class="dh"><div class="dp">${esc(t)}</div><button class="dx" onclick="dicCierra()" aria-label="Cerrar">×</button></div>`;
+const gl=i=>{const g=GL[i];pinta(cab(g[0])+`<p class="dl"><b>${esc(g[2])}</b>${esc(g[1])}</p>`)};
+const letra=w=>{const c=w[0];return c==='ñ'?'ñ':c.normalize('NFD')[0]};
+async function carga(l){if(!(l in DIC)){try{const r=await fetch('../../datos/dic/'+encodeURIComponent(l)+'.json');DIC[l]=r.ok?await r.json():{f:{},d:{}}}catch(e){DIC[l]={f:{},d:{}}}}return DIC[l]}
+async function busca(w){const a=await carga(letra(w));const l=a.d[w]?w:(a.f[w]||w);const b=letra(l)===letra(w)?a:await carga(letra(l));return b.d[l]?{l,e:b.d[l]}:null}
+async function dic(pal,mayus){const w=pal.toLowerCase();if(w in GLF)return gl(GLF[w]);const r=await busca(w);const rw=r?r.l:w;
+ const ext=mayus?`<a class="dr" href="https://es.wikipedia.org/wiki/${encodeURIComponent(pal)}" target="_blank" rel="noopener">Más sobre «${esc(pal)}» en Wikipedia ↗</a>`:`<a class="dr" href="https://dle.rae.es/${encodeURIComponent(rw)}" target="_blank" rel="noopener">Buscar «${esc(rw)}» en el diccionario de la RAE ↗</a>`;
+ let h=cab(r&&!mayus?r.l:pal);if(r){const e=r.e;if(e[1])h+=`<p class="dl"><b>En historia</b>${esc(e[1])}</p>`;h+=`<p class="dl">${e[1]?'<b>Significado general</b>':''}${esc(e[0])}</p>`}else h+=`<p class="dl">No está en el diccionario de Historia Total.</p>`;pinta(h+ext)}
+document.addEventListener('click',e=>{const g=e.target.closest('.gl');if(g){e.preventDefault();e.stopPropagation();gl(+g.dataset.g)}},true);
+document.addEventListener('selectionchange',()=>{clearTimeout(dicT);dicT=setTimeout(()=>{const s=getSelection();if(!s||s.isCollapsed)return;
+ const n=s.anchorNode&&(s.anchorNode.nodeType===1?s.anchorNode:s.anchorNode.parentElement);if(!n||n.closest('.dicw,.barra,button,a'))return;
+ const pal=s.toString().trim().replace(/^[«"“'(¿¡—]+|[»"”').,;:!?…—]+$/g,'');if(!/^[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]{2,30}$/.test(pal)||pal===dicUlt)return;
+ dicUlt=pal;const pre=(s.anchorNode.textContent||'').slice(0,s.anchorOffset).trim();dic(pal,pal[0]!==pal[0].toLowerCase()&&pre!==''&&!/[.!?»—]$/.test(pre))},450)});
+document.addEventListener('pointerdown',e=>{const w=W();if(w&&!w.classList.contains('hide')&&!w.contains(e.target)&&!e.target.closest('.gl'))cierra()},true);
+})();</script><!--GL-FIN--></body></html>

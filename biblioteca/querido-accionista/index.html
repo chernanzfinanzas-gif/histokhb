@@ -1,0 +1,2571 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Querido accionista</title>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--barra:#1f2f4a;--acento:#a4421f;--oro:#e9c46a;--papel:#fbf7ef;--tinta:#2a2622;--titulo:#1f2f4a;--suave:#8a7350;--fs:19px}
+@media (prefers-color-scheme:dark){:root{--papel:#14171d;--tinta:#e9e1d6;--titulo:#b9cbe8;--acento:#e59a6f;--suave:#b8a283}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--papel);color:var(--tinta)}
+body{font:var(--fs)/1.6 'EB Garamond',Georgia,serif}
+body::before{content:'';position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--barra)}
+.barra{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;justify-content:space-between;align-items:center;gap:8px;background:var(--barra);color:#fff;padding:9px 14px;font:700 14px Nunito;height:46px}
+.barra .tit{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bacc{display:flex;gap:6px;flex-shrink:0}.bacc button{background:#ffffff26;border:0;color:#fff;font:700 12px Nunito;padding:6px 10px;border-radius:14px;cursor:pointer}
+main{max-width:640px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px)) 60px}
+.port img{width:100%;display:block;margin:16px 0 6px;border-radius:4px;box-shadow:0 6px 18px #0003}
+.cap{padding-top:26px;margin-top:26px;border-top:2px solid var(--acento)}
+.num{font:700 12px Nunito;letter-spacing:3px;text-transform:uppercase;color:var(--acento);text-align:center}
+h1{font-weight:600;font-size:1.65em;line-height:1.1;color:var(--titulo);text-align:center;margin:4px 0 10px}
+h2{font-weight:600;font-size:1.15em;color:var(--titulo);margin:22px 0 6px}
+h3{font:700 .8em Nunito;letter-spacing:1px;color:var(--acento);margin:18px 0 4px;text-transform:uppercase}
+.ent{font-style:italic;text-align:center!important;color:var(--suave);margin:0 0 4px!important;font-size:.9em}
+.lam{display:block;max-width:100%;max-height:60vh;margin:12px auto 18px;border-radius:3px}
+p{margin:0 0 .7em;text-align:justify;hyphens:auto}
+hr{border:0;text-align:center;margin:1.2em 0}hr::after{content:"·   ·   ·";color:var(--suave)}
+li{margin-bottom:.3em}
+#idx{position:fixed;inset:0;z-index:30;background:#0007;display:none}
+#idx.on{display:block}
+#idx .pan{position:absolute;right:0;top:0;bottom:0;width:min(86vw,380px);background:var(--papel);overflow-y:auto;padding:16px 18px 30px;box-shadow:-6px 0 20px #0005}
+#idx h3{margin:6px 0 10px}#idx ul{list-style:none;padding:0;margin:0}#idx li{border-bottom:1px dotted var(--suave)}
+#idx a{display:block;padding:9px 2px;color:var(--tinta);text-decoration:none;font-size:17px}
+#pie{display:none}
+/* modo páginas */
+body.libro{overflow:hidden}
+body.libro main{position:fixed;left:0;right:0;top:calc(46px + env(safe-area-inset-top,0px));bottom:34px;max-width:none;padding:0;overflow:hidden}
+body.libro .hojas{height:100%;column-width:var(--cw);column-gap:var(--gap);column-fill:auto;padding:30px calc(var(--gap)/2) 0}
+body.libro.doble .hojas{column-rule:1px solid color-mix(in srgb,var(--papel) 85%,var(--tinta))}
+body.libro .cap{break-before:column;border-top:0;margin-top:0;padding-top:4px}
+body.libro .lam{max-height:calc(var(--ph) * .5);width:auto}
+body.libro .port img{max-height:calc(var(--ph) - 40px);width:auto;margin:6px auto}
+body.libro h1,body.libro h2,body.libro .num{break-after:avoid}
+body.libro #pie{display:flex;justify-content:space-between;position:fixed;left:0;right:0;bottom:0;height:34px;align-items:center;padding:0 44px 0 16px;font:12px Nunito;color:var(--suave);background:var(--papel)}
+.dobla{display:none}
+body.libro .dobla{display:block;position:fixed;z-index:4;width:34px;height:34px;border:0;padding:0;cursor:pointer;background:none}
+body.libro .dobla::before{content:"";position:absolute;inset:0;background:linear-gradient(to top left,color-mix(in srgb,var(--papel) 74%,var(--tinta)) 48%,color-mix(in srgb,var(--papel) 94%,var(--tinta)));filter:drop-shadow(-1px -1px 2px #0004)}
+body.libro .dobla.sig{right:0;bottom:0}body.libro .dobla.sig::before{clip-path:polygon(0 0,100% 0,0 100%)}
+body.libro .dobla.ant{left:0;top:calc(46px + env(safe-area-inset-top,0px))}body.libro .dobla.ant::before{clip-path:polygon(100% 0,100% 100%,0 100%)}
+@media (max-width:420px){.barra .tit{display:none}}
+
+table{border-collapse:collapse;margin:14px 0 16px;width:100%;font:.8em/1.35 Nunito,sans-serif}
+th{text-align:left;font-weight:700;color:var(--titulo);border-bottom:1.5px solid var(--acento);padding:5px 6px;vertical-align:bottom}
+td{border-bottom:1px solid color-mix(in srgb,var(--suave) 35%,transparent);padding:6px;vertical-align:top}
+td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
+.caja,.carta,.regla{margin:18px 0;padding:12px 16px 6px;border-radius:8px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.caja{background:color-mix(in srgb,var(--acento) 11%,var(--papel))}
+.cj{font:700 .78em Nunito,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:var(--acento);margin:0 0 6px}
+.carta{border:1px solid color-mix(in srgb,var(--suave) 55%,transparent)}
+.ct{font-size:1.1em;color:var(--titulo);text-align:left}
+.regla{border:0;border-top:2px solid var(--oro);border-bottom:2px solid var(--oro);border-radius:0;text-align:center}.regla p{text-align:center;font-size:1.1em}
+figure.graf{margin:16px 0;break-inside:avoid}figure.graf img{width:100%;display:block;border-radius:6px;border:1px solid color-mix(in srgb,var(--suave) 25%,transparent)}
+figcaption{font-style:italic;font-size:.82em;color:var(--suave);text-align:center;margin-top:5px}
+main a{color:var(--acento)}.gls{text-align:left}ol,ul{padding-left:1.3em}
+
+body.libro figure.graf img{max-height:calc(var(--ph) * .62);width:auto;max-width:100%;margin:0 auto}body.libro table,body.libro .regla{break-inside:avoid}
+.gl{text-decoration:underline dotted color-mix(in srgb,var(--acento) 70%,transparent);text-decoration-thickness:1.5px;text-underline-offset:3px;cursor:pointer}
+.dicw{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(44px + env(safe-area-inset-bottom,0px));z-index:40;width:min(560px,calc(100% - 24px));background:var(--papel);color:var(--tinta);border:1.5px solid var(--acento);border-radius:14px;box-shadow:0 8px 28px #0005;padding:11px 14px 12px;font-family:Nunito,sans-serif}
+.dicw.hide{display:none}.dicw .dh{display:flex;align-items:baseline;gap:8px}
+.dicw .dp{font:600 19px 'EB Garamond',Georgia,serif;color:var(--titulo);flex:1}
+.dicw .dx{border:0;background:none;font-size:24px;line-height:1;color:var(--suave);padding:0 2px;cursor:pointer}
+.dicw .dl{margin:5px 0 0;font-size:15px;line-height:1.45;text-align:left}
+.dicw .dl b{display:block;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--acento)}
+.dicw .dr{display:inline-block;margin-top:7px;font-size:13px;color:var(--acento)}
+</style></head><body>
+<div class="barra"><a href="../../#/biblioteca" style="color:#fff;text-decoration:none;white-space:nowrap">‹ Biblioteca</a><span class="tit">Querido accionista</span><span class="bacc"><button onclick="H.idx()" aria-label="Índice">☰ Índice</button><button onclick="H.letra(-1)" aria-label="Letra más pequeña">A−</button><button onclick="H.letra(1)" aria-label="Letra más grande">A+</button><button id="bDesc" onclick="DESC()" aria-label="Descargar el libro">⬇</button><button id="bModo" onclick="H.modo()">📖 Páginas</button></span></div>
+<main id="lector"><div class="hojas" id="hojas">
+<div class="port"><img src="img/portada.webp" alt="Querido accionista. Las cartas de Warren Buffett, para inversores inquietos. Idea y guion: Carlos Hernanz. Investigación y desarrollo: Claude"/></div>
+<section class="cap" id="c-intro"><h1>Antes de empezar</h1><p>Entre 1957 y 2025, Warren Buffett explicó por escrito, casi todos los años, qué había hecho con el dinero de los demás. Primero a unos cuantos socios de Omaha. Después, a los accionistas de una empresa que llegó a valer más de un billón de dólares.</p>
+<p>Esas cartas son probablemente el mejor curso de inversión que existe, y son gratis. También son largas, están en inglés, vienen llenas de béisbol y de chistes sobre su familia, y las ideas importantes aparecen donde menos se esperan: una definición esencial está en el apéndice contable de 1986, y la explicación de los dividendos hay que buscarla en 2012.</p>
+<p>Este libro las ordena por ideas.</p>
+<h2>Para quién es</h2>
+<p>Para quien ya invierte, o está a punto, y quiere entender el porqué. Se supone que sabes qué es una acción, un dividendo y un fondo, y que no te asusta una cuenta de resultados sencilla. Lo que va más allá se explica.</p>
+<p>Si nunca has comprado una acción, empieza por <em>El chico que contaba chapas</em>, que cuenta la vida de Buffett desde cero. Aquel cuenta la escena. Este hace la cuenta.</p>
+<h2>Cómo está hecho cada capítulo</h2>
+<ul>
+<li><strong>La idea</strong>, con los casos reales en los que la aplicó y los años en que le falló.</li>
+<li>Un recuadro, <strong>Con números</strong>, con un caso calculado paso a paso para que puedas repetirlo con tus cifras.</li>
+<li><strong>Las cartas</strong>, resumidas: cuándo se escribió cada una, qué defiende, una frase y lo que pasó después.</li>
+<li><strong>Ideas clave</strong> y una <strong>pregunta para tu cartera</strong>.</li>
+</ul>
+<p>Al final hay una guía con veinte cartas para leer enteras, por orden y con el motivo.</p>
+<h2>Tres avisos</h2>
+<p><strong>Las cifras tienen fecha.</strong> Las de rentabilidad llegan hasta el cierre de 2025, y las de la cartera, hasta el 30 de septiembre de 2026. Buffett murió el 1 de diciembre de ese año. Salvo que se diga otra cosa, las rentabilidades son en dólares, antes de impuestos y sin descontar la inflación.</p>
+<p><strong>Nada de esto es una recomendación.</strong> Las empresas que aparecen son ejemplos. Varias ya no se parecen a lo que eran cuando él las compró.</p>
+<p><strong>Mirar hacia atrás engaña.</strong> Sabemos cómo acabó la historia, y eso hace que cada decisión parezca más clara de lo que fue. Donde hemos podido, contamos también lo que se sabía aquel día.</p>
+<p>Este libro no está autorizado por Buffett, por su familia ni por Berkshire Hathaway.</p>
+</section>
+<section class="cap" id="c-cap01"><div class="num">Capítulo 1</div><h1>Sesenta y un años en una tabla</h1><p class="ent">Omaha – 1965 a 2025</p><p>La carta de Berkshire empieza por el final. Antes de la primera palabra, durante muchos años, el lector se encontraba con una tabla: una fila por año, y al lado lo que había hecho la bolsa. Buffett decía así, sin decirlo, que ese era el examen y que él no iba a elegir las preguntas.</p>
+<p>Vamos a empezar por ahí nosotros también.</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>1965-2025</th>
+<th>Berkshire (la acción)</th>
+<th><span class="gl" data-g="17">S&amp;P 500</span> con dividendos</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Rentabilidad anual</td>
+<td class="n">19,7 %</td>
+<td class="n">10,5 %</td>
+</tr>
+<tr class="even">
+<td>Ganancia total</td>
+<td class="n">6.099.294 %</td>
+<td class="n">46.061 %</td>
+</tr>
+<tr class="odd">
+<td>100 dólares se convierten en…</td>
+<td>6,1 millones</td>
+<td class="n">46.161</td>
+</tr>
+</tbody>
+</table>
+<p>La diferencia entre un 10,5 y un 19,7 parece de nueve puntos. Al cabo de sesenta y un años es de más de cien veces. El interés compuesto no suma diferencias: las multiplica.</p>
+<p>Esa tabla es el motivo por el que existen este libro y varios miles más. También es la más engañosa de todas, si uno se queda en la última fila. Porque dentro de ella hay tres historias distintas.</p>
+<figure class="graf">
+<img alt="Escala logarítmica: la misma altura significa el mismo porcentaje, no el mismo dinero." src="img/g01-crecimiento.webp"/>
+<figcaption>
+Escala logarítmica: la misma altura significa el mismo porcentaje, no el mismo dinero.
+</figcaption>
+</figure>
+<h2>Tres Berkshires</h2>
+<p>Hemos partido los sesenta y un años en trozos de veinte:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Periodo</th>
+<th>Berkshire</th>
+<th>S&amp;P 500</th>
+<th>Ventaja anual</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1965-1984</td>
+<td class="n">26,1 %</td>
+<td class="n">7,8 %</td>
+<td>+18,3 puntos</td>
+</tr>
+<tr class="even">
+<td>1985-2004</td>
+<td class="n">23,6 %</td>
+<td class="n">13,2 %</td>
+<td>+10,4 puntos</td>
+</tr>
+<tr class="odd">
+<td>2005-2025</td>
+<td class="n">10,8 %</td>
+<td class="n">10,7 %</td>
+<td>+0,1 puntos</td>
+</tr>
+</tbody>
+</table>
+<p>La primera Berkshire era pequeña, compraba lo que nadie miraba y tenía enfrente una bolsa mediocre. La segunda es la de Coca-Cola, los seguros y las grandes marcas. La tercera, la de los últimos veintiún años, ha hecho lo mismo que un <span class="gl" data-g="18">fondo índice</span>.</p>
+<p>Conviene leerlo otra vez, porque es lo que casi nunca se dice. <strong>Quien compró Berkshire en enero de 2005 y quien compró el índice llegaron a 2025 con el mismo dinero.</strong> Uno había multiplicado por 8,6 y el otro, por 8,5.</p>
+<figure class="graf">
+<img alt="Desde 2005 las dos líneas se cruzan una y otra vez." src="img/g01-epocas.webp"/>
+<figcaption>
+Desde 2005 las dos líneas se cruzan una y otra vez.
+</figcaption>
+</figure>
+<p>¿Se volvió torpe? No. Creció. Lo había anunciado él muchas veces, y le dedicamos el capítulo 11. Pero la lección para quien lee hoy es clara: el 19,7 % describe lo que pasó con un dólar de 1965. No describe lo que Berkshire hace ahora ni lo que hará.</p>
+<h2>Cómo se gana sin ganar siempre</h2>
+<p>De los sesenta y un años, Berkshire batió al índice en cuarenta. Perdió la carrera en veintiuno, uno de cada tres. Nadie le habría dado un premio a la regularidad.</p>
+<p>Mira ahora qué años fueron los buenos. El S&amp;P 500 terminó en negativo trece veces. En once de esas trece, Berkshire lo hizo mejor. En 1974 no, y en 1990 tampoco. En las demás, la ventaja se hizo en las caídas.</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Año malo</th>
+<th>S&amp;P 500</th>
+<th>Berkshire</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="n">1977</td>
+<td class="n">−7,4 %</td>
+<td class="n">+46,8 %</td>
+</tr>
+<tr class="even">
+<td class="n">1981</td>
+<td class="n">−5,0 %</td>
+<td class="n">+31,8 %</td>
+</tr>
+<tr class="odd">
+<td class="n">2000</td>
+<td class="n">−9,1 %</td>
+<td class="n">+26,6 %</td>
+</tr>
+<tr class="even">
+<td class="n">2001</td>
+<td class="n">−11,9 %</td>
+<td class="n">+6,5 %</td>
+</tr>
+<tr class="odd">
+<td class="n">2002</td>
+<td class="n">−22,1 %</td>
+<td class="n">−3,8 %</td>
+</tr>
+<tr class="even">
+<td class="n">2008</td>
+<td class="n">−37,0 %</td>
+<td class="n">−31,8 %</td>
+</tr>
+<tr class="odd">
+<td class="n">2022</td>
+<td class="n">−18,1 %</td>
+<td class="n">+4,0 %</td>
+</tr>
+</tbody>
+</table>
+<p>En cambio, en los años de euforia se quedaba atrás: 1999, 2009, 2019, 2020, 2023. Es el retrato de un inversor que renuncia a parte de la fiesta para no pagar la resaca.</p>
+<p>Hay otra manera de verlo. Si quitas los cinco mejores años de los sesenta y uno, el dólar que se multiplicó por 61.000 se multiplica por 2.032. Sigue siendo enorme, pero cinco años hicieron el 97 % de la diferencia. No se sabía cuáles serían. La única manera de tenerlos era estar.</p>
+<h2>La parte que no se ve en la tabla</h2>
+<p>Las filas de la tabla van de enero a diciembre, y eso suaviza mucho el paisaje. Buffett publicó en 2017 otra, menos conocida, con las cuatro grandes caídas de su acción, de máximo a mínimo:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Periodo</th>
+<th>De…</th>
+<th>a…</th>
+<th>Caída</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Marzo de 1973 - enero de 1975</td>
+<td class="n">93</td>
+<td class="n">38</td>
+<td class="n">−59,1 %</td>
+</tr>
+<tr class="even">
+<td>Octubre de 1987 (veinticinco días)</td>
+<td class="n">4.250</td>
+<td class="n">2.675</td>
+<td class="n">−37,1 %</td>
+</tr>
+<tr class="odd">
+<td>Junio de 1998 - marzo de 2000</td>
+<td class="n">80.900</td>
+<td class="n">41.300</td>
+<td class="n">−48,9 %</td>
+</tr>
+<tr class="even">
+<td>Septiembre de 2008 - marzo de 2009</td>
+<td class="n">147.000</td>
+<td class="n">72.400</td>
+<td class="n">−50,7 %</td>
+</tr>
+</tbody>
+</table>
+<p>La mejor inversión del siglo perdió la mitad de su valor tres veces. En ninguna de ellas, escribió, había pasado nada grave dentro de la empresa.</p>
+<p>Ponte en marzo de 2000. Llevas casi dos años viendo caer tu acción mientras tu cuñado dobla el dinero con las tecnológicas. Has perdido la mitad. Los periódicos dicen que el viejo ya no entiende el mundo. Mirando la tabla hoy, aguantar parece fácil. Ese día no lo era, y no había ninguna tabla.</p>
+<div class="caja">
+<p class="cj">Con números</p>
+<p><strong>Cuándo se hizo la fortuna</strong></p>
+<p>Un dólar puesto en Berkshire a principios de 1965 valía al final de cada año:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Final de</th>
+<th>Vale</th>
+<th>Buffett tenía</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="n">1984</td>
+<td>103 dólares</td>
+<td>54 años</td>
+</tr>
+<tr class="even">
+<td class="n">1994</td>
+<td class="n">1.648</td>
+<td class="n">64</td>
+</tr>
+<tr class="odd">
+<td class="n">2004</td>
+<td class="n">7.097</td>
+<td class="n">74</td>
+</tr>
+<tr class="even">
+<td class="n">2014</td>
+<td class="n">18.225</td>
+<td class="n">84</td>
+</tr>
+<tr class="odd">
+<td class="n">2025</td>
+<td class="n">60.889</td>
+<td class="n">95</td>
+</tr>
+</tbody>
+</table>
+<p>En los primeros veinte años ganó al 26 % anual y juntó 103 dólares. En los últimos once ganó al 11,6 % y juntó 42.664.</p>
+<p><strong>El porcentaje se hizo al principio. El dinero, al final.</strong> La primera parte necesita talento. La segunda, haber llegado hasta allí sin arruinarse, sin vender y sin morirse.</p>
+<p><em>(Calculado con la tabla anual de las cartas, multiplicando año a año. La cifra final baila un poco respecto a la oficial por el redondeo.)</em></p>
+</div>
+<h2>Lo que hay que comparar</h2>
+<p>De la tabla salen cuatro reglas para juzgar a cualquiera, incluido a uno mismo.</p>
+<p><strong>Con dividendos.</strong> Buffett ponía el índice con los dividendos dentro. Muchos fondos se comparan con el índice sin ellos, que es competir contra alguien con una pierna atada. En España hay que fijarse en lo mismo: el IBEX 35 que sale en las noticias no incluye los dividendos.</p>
+<p><strong>Después de costes.</strong> Lo que cuenta es lo que te queda.</p>
+<p><strong>Durante años.</strong> Él pedía tres como mínimo y prefería cinco. Con uno no se sabe nada: en 1999 era un viejo acabado y en 2000, un sabio.</p>
+<p><strong>Contra una alternativa real.</strong> La pregunta no es si has ganado. Es si has ganado más que haciendo lo más fácil que tenías a mano.</p>
+<p>La última escuece. Buffett pasó sus últimos veinte años empatando con lo más fácil, y lo dejaba escrito cada febrero en su propia tabla.</p>
+<h3>Las cartas de este capítulo</h3>
+<div class="carta">
+<p class="ct"><strong>Carta de 2024 · La última</strong></p>
+<p><em>Cuándo: febrero de 2025. Es la última carta anual que firmó.</em></p>
+<p>Buffett repasa sesenta años y elige un dato que nadie esperaba: los impuestos. En 2024 Berkshire pagó a Hacienda 26.800 millones de dólares, alrededor del 5 % de todo lo que pagaron las empresas del país. Lo explica con una imagen: un cheque de un millón cada veinte minutos, durante todo el año, y aún se debería dinero en diciembre. Aquella textil de 1965 llevaba años sin pagar nada, porque no ganaba.</p>
+<p>Atribuye el cambio a una sola decisión repetida: los accionistas renunciaron al dividendo y dejaron que se reinvirtiera. Solo cobraron uno, en 1967, de 101.755 dólares. También contesta a quienes ven demasiado dinero en caja: la mayor parte sigue estando en empresas, unas compradas enteras y otras a trozos en la bolsa. Y avisa sobre el papel moneda, que puede perder su valor si un país se gobierna mal.</p>
+<p><strong>La frase:</strong> «Los bonos de cupón fijo no protegen de una moneda desbocada».</p>
+<p><strong>Qué pasó después:</strong> en mayo anunció que dejaba el mando. En 2025 la acción subió un 10,9 % y el índice, un 17,9. La carta siguiente la escribió <span class="gl" data-g="26">Greg Abel</span>, y también llevaba la tabla.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/2024ltr.pdf">berkshirehathaway.com/letters/2024ltr.pdf</a></em></p>
+</div>
+<h3>Ideas clave</h3>
+<ul>
+<li>El 19,7 % anual es la media de tres épocas muy distintas. Desde 2005, Berkshire y el índice van empatados.</li>
+<li>La ventaja se hizo sobre todo en los años malos de la bolsa.</li>
+<li>La acción cayó alrededor de la mitad tres veces, sin que el negocio estuviera roto.</li>
+<li>El porcentaje se gana pronto y el dinero se gana tarde.</li>
+</ul>
+<h3>La pregunta para tu cartera</h3>
+<div class="carta">
+<p><strong>¿Sabes cuánto has ganado al año, con dividendos y después de gastos, y cuánto habrías ganado con un fondo índice?</strong> Si no lo sabes, ese es el primer trabajo, antes de comprar nada más.</p>
+</div>
+</section>
+<section class="cap" id="c-cap02"><div class="num">Capítulo 2</div><h1>De las colillas a los grandes negocios</h1><p class="ent">Omaha y Los Ángeles – 1957 a 1989</p><p>Hubo dos inversores llamados Warren Buffett, y el segundo se dedicó en parte a deshacer lo que había hecho el primero.</p>
+<p>El primero compraba cosas baratas. El segundo compraba cosas buenas. El primero ganó más en porcentaje. El segundo ganó casi todo el dinero. Este capítulo trata de por qué cambió, y de por qué su primera manera de invertir no era un error, aunque él se burlara de ella.</p>
+<h2>El método de la colilla</h2>
+<p>De <span class="gl" data-g="24">Benjamin Graham</span> había aprendido a buscar empresas que costaran menos que lo que tenían en el almacén y en el banco. La cuenta era sencilla. Se sumaba el dinero, las existencias y lo que debían los clientes. Se restaban las deudas. Si la bolsa pedía bastante menos que eso, se compraba.</p>
+<p>No importaba mucho qué hacía la empresa. De hecho, solía hacer algo que no iba bien, y por eso estaba barata. Se trataba de esperar a que alguien la liquidara, la comprara o simplemente se acordara de ella. Una calada gratis, y a la papelera.</p>
+<p>Berkshire es el ejemplo perfecto. En diciembre de 1962 costaba 7,50 dólares por acción. <span class="gl" data-g="6">Descontadas</span> las deudas, tenía 10,25 en activos que se convierten pronto en dinero, y 20,20 de <span class="gl" data-g="1">valor contable</span>.</p>
+<p>¿Funcionaba? De maravilla. En esos años la sociedad de Buffett batió a la bolsa todos los ejercicios. Quien hoy desprecia las <span class="gl" data-g="11">colillas</span> olvida que con ellas se hizo la primera fortuna.</p>
+<p>Pero tenía tres límites:</p>
+<ul>
+<li><strong>Hay que vender.</strong> El valor está en la calada. Si te quedas, el negocio malo se lo va comiendo. Cada venta paga impuestos y obliga a encontrar otra.</li>
+<li><strong>No admite mucho dinero.</strong> Las empresas olvidadas son pequeñas.</li>
+<li><strong>Se confunde con facilidad lo barato con lo que se hunde.</strong> En la Berkshire textil, el patrimonio que él creía estar comprando con descuento se había reducido un 37 % en los siete años anteriores.</li>
+</ul>
+<h2>La cuenta del tiempo</h2>
+<p>En la carta de 1989 dio la explicación que mejor resume el cambio. El tiempo ayuda al negocio extraordinario y castiga al mediocre.</p>
+<p>Un negocio corriente que gana el 5 % sobre su capital y que compras a mitad de precio te da una alegría si se revaloriza pronto. Si tarda diez años, tu descuento se reparte entre diez y se queda en poca cosa. Con un negocio que gana el 15 % y reinvierte, cada año que pasa el descuento importa menos y la calidad, más.</p>
+<p>Mira lo que ocurre al comprar los dos y venderlos a su valor en distintos momentos:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Vendes al cabo de…</th>
+<th>El mediocre, comprado a mitad de precio</th>
+<th>El bueno, comprado a su valor</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1 año</td>
+<td class="n">110 %</td>
+<td class="n">15 %</td>
+</tr>
+<tr class="even">
+<td>3 años</td>
+<td>32 % anual</td>
+<td>15 % anual</td>
+</tr>
+<tr class="odd">
+<td>5 años</td>
+<td>21 % anual</td>
+<td>15 % anual</td>
+</tr>
+<tr class="even">
+<td>10 años</td>
+<td>13 % anual</td>
+<td>15 % anual</td>
+</tr>
+<tr class="odd">
+<td>20 años</td>
+<td>9 % anual</td>
+<td>15 % anual</td>
+</tr>
+</tbody>
+</table>
+<p><em>(El mediocre aumenta su valor un 5 % al año; el bueno, un 15. Sin impuestos ni gastos. El ejemplo es nuestro.)</em></p>
+<p>La primera columna es la colilla: brillante si acierta rápido, vulgar si no. La segunda es aburrida y no necesita que pase nada. A los siete u ocho años se cruzan.</p>
+<p>Hay que añadir una pega que se suele callar. Un negocio que sostenga el 15 % durante veinte años es rarísimo, y muchos que lo parecían dejaron de hacerlo. La columna de la derecha solo existe si aciertas con la empresa.</p>
+<h2>El abogado de la lengua afilada</h2>
+<p>Quien empujó fue <span class="gl" data-g="25">Charlie Munger</span>. Llevaba años diciéndole que dejara de comprar empresas corrientes a precios magníficos y comprara empresas magníficas a precios corrientes.</p>
+<p>La prueba llegó en 1972 con <span class="gl" data-g="28">See's</span>, los bombones de California. Costó 25 millones de dólares. Tenía 8 de <span class="gl" data-g="10">activos netos tangibles</span> y ganaba unos 4 antes de impuestos. Para un discípulo de Graham era un disparate: tres veces lo que se podía tocar.</p>
+<p>Hasta 2014 había dado 1.900 millones antes de impuestos con 40 de inversión añadida. Lo veremos despacio en el capítulo 5.</p>
+<p>Buffett reconoció siempre que hizo la transición a trompicones. Antes de See's había comprado unos grandes almacenes en Baltimore solo porque estaban baratos. Después de See's todavía compró otra textil. El cambio completo tardó más de quince años y terminó en Coca-Cola.</p>
+<h2>La lista de 1989</h2>
+<p>Al cumplir veinticinco años al frente de Berkshire, publicó un inventario de errores. Merece la pena porque explica lo que aprendió con las manos.</p>
+<p><strong>El primero fue comprar Berkshire.</strong> Sabía que el textil era malo y le tentó el precio.</p>
+<p><strong>La imagen de la cucaracha.</strong> En la cocina nunca hay solo una. En un negocio difícil, en cuanto se arregla un problema aparece otro.</p>
+<p><strong>Los jefes brillantes no arreglan malos negocios.</strong> Cuando un directivo con fama de genio se encarga de un sector con fama de malo, suele ganar la fama del sector.</p>
+<p><strong>Saltar listones bajos.</strong> Él y Munger no habían aprendido a resolver problemas difíciles de empresas. Habían aprendido a esquivarlos. Buscaban listones de un palmo que pudieran pasar andando.</p>
+<p><strong>El imperativo institucional.</strong> Llamó así a la fuerza invisible que hace que una empresa imite a las demás, defienda lo que ya hace y encuentre siempre un informe que justifique lo que el jefe quería hacer. En la escuela de negocios no se lo habían contado, y pensaba que explicaba más desastres que la falta de inteligencia.</p>
+<p><strong>Lo que no compró.</strong> Los errores más caros no aparecen en las cuentas. Son los negocios que entendía, que estaban a la vista y que dejó pasar.</p>
+<div class="caja">
+<p class="cj">Con números</p>
+<p><strong>Cuánto cuesta vender</strong></p>
+<p>Tienes 10.000 € y ganas un 8 % al año durante treinta años. Pagas un 21 % de impuestos por las ganancias. La única diferencia es cuándo:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th></th>
+<th>Al cabo de 30 años, ya pagado todo</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Vendes y vuelves a comprar cada año</td>
+<td class="n">62.871 €</td>
+</tr>
+<tr class="even">
+<td>Compras una vez y vendes al final</td>
+<td class="n">81.595 €</td>
+</tr>
+</tbody>
+</table>
+<p>Mismo talento y mismo impuesto. Casi 19.000 € de diferencia por no moverse. Mientras no vendes, el dinero que le debes a Hacienda sigue trabajando para ti, sin intereses.</p>
+<p>Buffett lo contó en 1993 con un personaje de tebeo que dobla un dólar cada año. Si paga un 35 % en cada vuelta, tras veinte vueltas tiene 22.370 dólares. Sin pagar por el camino, más de un millón antes de impuestos.</p>
+<p><strong>La colilla obliga a vender. El buen negocio permite no hacerlo.</strong> Buena parte de la ventaja está ahí.</p>
+<p><em>(El 21 % es un tipo de ejemplo, cercano al que se paga hoy en España por ganancias medianas.)</em></p>
+</div>
+<h2>No tires todavía a Graham</h2>
+<p>La historia se suele contar como una conversión: primero estaba equivocado y luego vio la luz. Es más útil verla de otra manera.</p>
+<p>De Graham conservó lo esencial toda la vida. Que una acción es un trozo de negocio. Que el mercado está para servirte. Que hay que dejar un margen por si te equivocas. Lo que cambió fue la respuesta a «¿un trozo de qué?».</p>
+<p>Y tampoco dejó del todo las gangas. A principios de los dos mil compró, con su propio dinero, un puñado de acciones coreanas que había encontrado en un listado y que estaban regaladas. Siempre dijo que con un millón de dólares, en vez de miles de millones, volvería a rebuscar entre las empresas pequeñas.</p>
+<p>Esto importa si tu cartera no es la de Berkshire. Tú sí cabes en una empresa pequeña. Puedes ser el primer Buffett o el segundo. Lo que no funciona es la mezcla: comprar un negocio malo porque está barato y quedártelo para siempre porque «el tiempo juega a favor».</p>
+<h3>Las cartas de este capítulo</h3>
+<div class="carta">
+<p class="ct"><strong>Carta de 1989 · Los errores de los primeros veinticinco años</strong></p>
+<p><em>Cuándo: marzo de 1990. Buffett tiene cincuenta y nueve años y acaba de comprar su parte de Coca-Cola.</em></p>
+<p>Dedica la última parte de la carta a una lista, en versión resumida, de lo que hizo mal. Empieza por la compra de la propia Berkshire y sigue con unos grandes almacenes de Baltimore, comprados por debajo de su valor contable y vendidos tres años después por lo mismo. Tuvo gangas excelentes sobre el papel, buenos directivos y ningún resultado.</p>
+<p>De ahí saca las reglas que hemos visto. También confiesa el placer de trabajar con gente a la que admira y la decisión de no volver a asociarse, por bueno que sea el precio, con quien no le guste.</p>
+<p><strong>La frase:</strong> «El tiempo es amigo del negocio maravilloso y enemigo del mediocre».</p>
+<p><strong>Qué pasó después:</strong> cumplió a medias. Cuatro años más tarde compró Dexter, una fábrica de zapatos, que repitió casi punto por punto el error del textil.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/1989.html">berkshirehathaway.com/letters/1989.html</a></em></p>
+</div>
+<div class="carta">
+<p class="ct"><strong>Carta de 2023 · El arquitecto</strong></p>
+<p><em>Cuándo: febrero de 2024. Charlie Munger ha muerto en noviembre, a treinta y tres días de los cien años.</em></p>
+<p>Buffett abre la carta con una página sobre su socio y fecha el cambio con precisión: 1965. Aquel año Munger le dijo que comprar Berkshire había sido una tontería, pero que, ya que la tenía, le explicaría cómo arreglarla. Que añadiera negocios estupendos comprados a precios justos, y que se olvidara de lo que le había enseñado su héroe, Ben Graham, porque aquello solo servía en pequeño.</p>
+<p>Reconoce que le hizo caso con muchas recaídas. Se queda con el papel de contratista y le deja a Munger el de arquitecto.</p>
+<p><strong>La frase:</strong> «A Charlie habrá que reconocerle siempre que fue el arquitecto».</p>
+<p><strong>Qué pasó después:</strong> Berkshire vendió ese año buena parte de Apple, la última gran compra que respondía al plano de Munger.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/2023ltr.pdf">berkshirehathaway.com/letters/2023ltr.pdf</a></em></p>
+</div>
+<h3>Ideas clave</h3>
+<ul>
+<li>Comprar barato funciona, pero obliga a vender, no admite mucho dinero y castiga la espera.</li>
+<li>Comprar calidad permite no hacer nada, siempre que la calidad dure.</li>
+<li>No vender es también una ventaja fiscal.</li>
+<li>Es mejor esquivar problemas difíciles que resolverlos.</li>
+</ul>
+<h3>La pregunta para tu cartera</h3>
+<div class="carta">
+<p><strong>De cada cosa que tienes, ¿la compraste porque estaba barata o porque era buena?</strong> Si fue por barata, ¿qué tiene que pasar para que la vendas, y cuándo lo revisarás?</p>
+</div>
+</section>
+<section class="cap" id="c-cap03"><div class="num">Capítulo 3</div><h1>El señor Mercado</h1><p class="ent">Nueva York y Omaha – 1949 a 2022</p><p>La idea más famosa de Buffett no es suya. Es de <span class="gl" data-g="24">Graham</span>, y cabe en una servilleta. Tienes un socio en un negocio. Cada día te propone un precio para comprarte tu parte o venderte la suya. Está mal de los nervios. Puedes hacerle caso o no, y mañana volverá.</p>
+<p>Se entiende en un minuto. Se tarda años en creérsela, porque choca con casi todo lo que nos enseñan sobre los mercados. Vamos a ver por qué, y a ponerle números a los cambios de humor.</p>
+<h2>Cuánto se mueve el precio y cuánto el negocio</h2>
+<p>Coca-Cola ganó dinero todos los años que Berkshire la tuvo en cartera. Subía el dividendo cada año. Era, y es, uno de los negocios más estables del mundo.</p>
+<p>Esto valía el paquete de Berkshire, que desde 1994 es siempre el mismo: cuatrocientos millones de acciones de hoy.</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Final de</th>
+<th>Valor en bolsa</th>
+<th>Desde la fecha anterior</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1993 (algo menos de acciones)</td>
+<td>4.168 millones de dólares</td>
+<td></td>
+</tr>
+<tr class="even">
+<td class="n">1996</td>
+<td class="n">10.525</td>
+<td>se multiplica por 2,5 en tres años</td>
+</tr>
+<tr class="odd">
+<td class="n">2000</td>
+<td class="n">12.188</td>
+<td>+16 % en cuatro años</td>
+</tr>
+<tr class="even">
+<td class="n">2007</td>
+<td class="n">12.274</td>
+<td>+1 % en siete años</td>
+</tr>
+<tr class="odd">
+<td class="n">2016</td>
+<td class="n">16.584</td>
+<td>+35 % en nueve años</td>
+</tr>
+<tr class="even">
+<td class="n">2019</td>
+<td class="n">22.140</td>
+<td>+34 % en tres años</td>
+</tr>
+<tr class="odd">
+<td>Septiembre de 2026</td>
+<td class="n">34.430</td>
+<td>+56 % en casi siete años</td>
+</tr>
+</tbody>
+</table>
+<p>El negocio subía por una escalera. El precio subió en ascensor, se quedó once años parado entre dos pisos y luego volvió a moverse. Entre 1996 y 2007, quien miraba solo el precio pensaba que Coca-Cola estaba muerta. Quien miraba el negocio veía más ventas, más beneficio y más dividendo.</p>
+<p>Los dos tenían razón en algo. A finales de los noventa el <span class="gl" data-g="15">señor Mercado</span> estaba eufórico y pagaba por Coca-Cola un precio que tardó más de una década en merecerse.</p>
+<figure class="graf">
+<img alt="El mismo paquete de acciones. Los puntos son los años que aparecen en la tabla." src="img/g03-coca.webp"/>
+<figcaption>
+El mismo paquete de acciones. Los puntos son los años que aparecen en la tabla.
+</figcaption>
+</figure>
+<h2>Volatilidad no es riesgo</h2>
+<p>En las facultades se enseña que una acción es arriesgada si su precio se mueve mucho. Se calcula un número, la <span class="gl" data-g="16">beta</span>, que compara sus vaivenes con los del mercado. Es cómodo, porque se puede calcular con decimales.</p>
+<p>Buffett lo discutió en 1993 con un caso real. En 1973, el Washington Post se vendía en bolsa por una pequeña parte de lo que valían sus periódicos y sus televisiones. Luego bajó todavía más. Según la beta, al caer se había vuelto <strong>más</strong> arriesgado. ¿Cómo va a ser más peligroso comprar algo de 400 millones por 80 que por 100?</p>
+<p>Para él, riesgo es lo que dice el diccionario: la posibilidad de sufrir un daño. Y se mide mirando cinco cosas que no caben en una fórmula:</p>
+<ol type="1">
+<li>Con cuánta seguridad se puede juzgar el negocio a largo plazo.</li>
+<li>Con cuánta se puede juzgar a los directivos.</li>
+<li>Si se puede confiar en que repartan las ganancias con los dueños y no se las queden.</li>
+<li>El precio de compra.</li>
+<li>Los impuestos y la inflación, que deciden cuánto poder de compra te queda al final.</li>
+</ol>
+<p>En 2014 le dio la vuelta al argumento con datos de medio siglo. Entre 1964 y 2014, la bolsa americana, tan volátil, ganó un 11.196 % con dividendos. En el mismo tiempo, el dólar, tan tranquilo, perdió el 87 % de su poder de compra. <strong>Lo que se movía mucho era seguro a largo plazo. Lo que no se movía era una ruina lenta.</strong></p>
+<p>Aquí hay que añadir una condición enorme: si no necesitas el dinero. Para quien va a comprar una casa dentro de un año, la volatilidad sí es riesgo, porque no puede esperar a que el señor Mercado se recupere. La frase «la volatilidad no es riesgo» solo es verdad para quien puede elegir cuándo vende.</p>
+<h2>Tres usos del señor Mercado</h2>
+<p><strong>No hacerle caso.</strong> Es el más frecuente. Buffett decía que le daba igual que la bolsa cerrara unos años. Nadie necesita que le digan cada día el precio de su casa.</p>
+<p><strong>Comprarle.</strong> Cuando está hundido. La compra de Coca-Cola llegó en 1988, unos meses después del mayor desplome en un día de la historia.</p>
+<p><strong>Venderle.</strong> De este se habla poco. En 1969 cerró la sociedad porque no encontraba nada barato. En 2024 vendió dos tercios de Apple. Reconoció también una venta que no hizo: a finales de los noventa, con Coca-Cola y otras por las nubes, no aprovechó. Había dicho que las tendría siempre, y las tuvo.</p>
+<h2>Cuando el humor se contagia</h2>
+<p>El peligro no es que el socio esté loco. Es que tú lo escuchas todos los días.</p>
+<p>En la carta de 2000 se rio de una encuesta. En diciembre de 1999, en plena burbuja, preguntaron a los inversores qué rentabilidad esperaban para los diez años siguientes. Contestaron que un 19 % anual. Buffett explicó por qué era imposible: para que las empresas valieran eso en 2009, tendrían que ganar una porción absurda de todo lo que produjera el país.</p>
+<p>¿Qué pasó? Esto:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th></th>
+<th>Lo que esperaban</th>
+<th>Lo que hubo</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="gl" data-g="17">S&amp;P 500</span> con dividendos, 2000-2009</td>
+<td>+19 % al año</td>
+<td>−1 % al año</td>
+</tr>
+</tbody>
+</table>
+<p>No le faltaba razón al que confiaba en internet. Le sobraba precio.</p>
+<div class="caja">
+<p class="cj">Con números</p>
+<p><strong>Lo que haces cuando baja</strong></p>
+<p>En 2011, con un paquete recién comprado de IBM, Buffett explicó por qué quería que la acción bajara. IBM iba a gastar 50.000 millones en comprar sus propias acciones. Había 1.160 millones en circulación y Berkshire tenía 63,9.</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Si el precio medio es…</th>
+<th>IBM retira…</th>
+<th>Quedan…</th>
+<th>Berkshire pasa del 5,5 % al…</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>200 dólares</td>
+<td>250 millones</td>
+<td>910 millones</td>
+<td class="n">7,0 %</td>
+</tr>
+<tr class="even">
+<td>300 dólares</td>
+<td>167 millones</td>
+<td>993 millones</td>
+<td class="n">6,4 %</td>
+</tr>
+</tbody>
+</table>
+<p>Con el precio bajo, a cada dueño que se queda le toca más empresa.</p>
+<p>Lo mismo le ocurre a quien ahorra cada mes. Si vas a comprar acciones durante los próximos veinte años, te conviene que estén baratas. Solo te conviene que suban si vas a vender. Y, sin embargo, casi todos se alegran cuando suben.</p>
+<p><em>(La cuenta era correcta. La empresa, no: Berkshire vendió IBM unos años más tarde, perdiendo dinero. Que tu socio esté deprimido ayuda si el negocio va bien.)</em></p>
+</div>
+<h2>¿Y si el señor Mercado tiene razón?</h2>
+<p>La parábola tiene un punto débil. En el cuento, tú sabes lo que vale la panadería y él no. En la vida, a veces el que no sabe eres tú.</p>
+<p>Graham y Buffett pusieron una condición que se cita poco: si no estás seguro de entender y valorar tu negocio mucho mejor que el señor Mercado, no deberías jugar. Es como en el póquer. Si llevas media hora en la mesa y no sabes quién es el primo, el primo eres tú.</p>
+<p>En la mayoría de las empresas, la mayoría de los días, el precio es razonable. Los analistas que lo mueven no son idiotas. El socio nervioso solo se equivoca de verdad de vez en cuando, y casi siempre lo hace a la vez con todas las empresas, en los pánicos y en las fiebres.</p>
+<p>Por eso la pregunta útil ante una caída no es «¿se habrá vuelto loco?». Es esta otra: «¿qué sabe él que yo no sepa?». Si encuentras la respuesta y no cambia lo que vale el negocio, compra. Si la cambia, o si no la encuentras, no hagas nada.</p>
+<h3>Las cartas de este capítulo</h3>
+<div class="carta">
+<p class="ct"><strong>Carta de 1987 · El socio nervioso</strong></p>
+<p><em>Cuándo: febrero de 1988. Cuatro meses antes, la bolsa ha caído más de un 20 % en un día.</em></p>
+<p>Buffett cuenta la parábola de su maestro para explicar cómo mira las acciones que tiene en cartera. No se fija en el precio, sino en el negocio, igual que hace con las empresas que son suyas al cien por cien. Presenta a siete de ellas: ganaron 178 millones antes de impuestos con 175 de capital, una rentabilidad del 57 % después de impuestos, y con muy poca deuda.</p>
+<p>Para mostrar lo raro que es eso, cita un estudio de la revista <em>Fortune</em>. De mil grandes empresas, solo veinticinco habían ganado de media más del 20 % sobre su capital durante diez años sin bajar ninguno del 15. Eran negocios corrientes, sin glamur ni mucha tecnología. Veinticuatro de las veinticinco batieron al índice.</p>
+<p><strong>La frase:</strong> el señor Mercado está «para servirte, no para guiarte».</p>
+<p><strong>Qué pasó después:</strong> ese verano empezó a comprar Coca-Cola, un negocio corriente, sin glamur ni mucha tecnología.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/1987.html">berkshirehathaway.com/letters/1987.html</a></em></p>
+</div>
+<div class="carta">
+<p class="ct"><strong>Carta de 2000 · Pájaros en el arbusto</strong></p>
+<p><em>Cuándo: febrero de 2001. La burbuja tecnológica se está desinflando.</em></p>
+<p>Es la carta donde separa con más claridad invertir de especular. Se apoya en Esopo: más vale pájaro en mano que ciento volando. Valorar cualquier cosa es contestar cuántos pájaros hay en el arbusto, cuándo saldrán, con qué seguridad y qué te darían mientras tanto por no arriesgar. Sirve para un pozo de petróleo, una granja o una acción, y no ha cambiado con la electricidad ni con internet.</p>
+<p>Especular, en cambio, es fijarse en lo que pagará el siguiente. No le parece ilegal ni inmoral, solo un juego que él no sabe ganar. Cuenta además que ese año compró empresas por unos 8.000 millones de dólares, casi todas de cosas como ladrillos, pintura y muebles de alquiler.</p>
+<p><strong>La frase:</strong> el especulador mira «lo que el siguiente pagará por ello».</p>
+<p><strong>Qué pasó después:</strong> entre 2000 y 2009 el índice perdió dinero y Berkshire ganó alrededor de un 77 %.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/2000pdf.pdf">berkshirehathaway.com/letters/2000pdf.pdf</a></em></p>
+</div>
+<h3>Ideas clave</h3>
+<ul>
+<li>El precio de un negocio estable puede doblarse o quedarse once años parado sin que el negocio cambie.</li>
+<li>La volatilidad no es riesgo para quien puede esperar. Para quien no puede, sí.</li>
+<li>A quien va a seguir comprando le convienen los precios bajos.</li>
+<li>La parábola exige saber más que el socio. Si no es tu caso, reparte y no juegues.</li>
+</ul>
+<h3>La pregunta para tu cartera</h3>
+<div class="carta">
+<p><strong>Si mañana tu mayor inversión cayera un 40 % y nadie te explicara por qué, ¿qué tres datos del negocio mirarías antes de decidir?</strong> Escríbelos hoy.</p>
+</div>
+</section>
+<section class="cap" id="c-cap04"><div class="num">Capítulo 4</div><h1>Cuánto vale de verdad</h1><p class="ent">Omaha – 1983 a 2018</p><p>Un apéndice contable no es el sitio donde uno busca una de las ideas más importantes de la inversión. Está al final de la carta de 1986, tiene tablas en miles de dólares y va sobre una empresa de aspiradoras y enciclopedias. Casi nadie llega.</p>
+<p>Allí Buffett define lo que él llamaba <span class="gl" data-g="2">beneficios del dueño</span>. Antes hay que contar por qué los otros números no le bastaban.</p>
+<h2>Tres valores para la misma empresa</h2>
+<p><strong>El precio</strong> es lo que pide hoy la bolsa.</p>
+<p><strong>El <span class="gl" data-g="1">valor contable</span></strong> es lo que dicen los libros: lo que se puso, más lo que se ha ido ganando y no se ha repartido. Mira hacia atrás.</p>
+<p><strong>El <span class="gl" data-g="0">valor intrínseco</span></strong> es lo que se podrá sacar del negocio durante el resto de su vida, traído a dinero de hoy. Mira hacia delante.</p>
+<p>Buffett lo explicaba con una carrera universitaria. El valor contable es lo que costó la matrícula, más los sueldos que no se ganaron por estudiar. El valor intrínseco es lo que ese título hará ganar de más a lo largo de la vida, descontado hasta hoy. Una cosa no dice casi nada de la otra. Hay títulos carísimos que no valen nada y al revés.</p>
+<p>Durante décadas usó el valor contable de Berkshire como termómetro aproximado. En 2018 lo dejó, y explicó por qué. Berkshire había pasado de tener sobre todo acciones, que se apuntan a precio de mercado, a tener sobre todo empresas enteras, que se apuntan por lo que costaron. Las normas obligan a rebajar en los libros las empresas que van mal, pero nunca dejan subir el valor de las que van bien. <span class="gl" data-g="27">GEICO</span>, <span class="gl" data-g="28">See's</span> o el ferrocarril valían muchísimo más de lo que ponía.</p>
+<h2>La fórmula que nunca escribía</h2>
+<p>En 1992 citó a John Burr Williams, un economista que en 1938 lo había resumido en una línea. El valor de cualquier inversión son las entradas y salidas de dinero que producirá durante el resto de su vida, <span class="gl" data-g="6">descontadas</span> a un tipo de interés adecuado.</p>
+<p>Con un bono es fácil: los cupones vienen impresos. Con una acción hay que adivinar los cupones, y a eso se dedica uno.</p>
+<p>De la fórmula salen dos cosas que chocan.</p>
+<p><strong>El crecimiento no siempre es bueno.</strong> Buffett se reía de quien distingue entre inversión «en valor» e inversión «en crecimiento». Son la misma cuenta. Crecer suma si cada euro que se mete en el negocio produce más de lo que costaría conseguirlo en otra parte. Si produce menos, cuanto más crece la empresa más pobre es el dueño. Mira tres negocios que ganan 100 y crecen un 5 % al año:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Lo que gana el negocio por cada 100 € que reinvierte</th>
+<th>De sus 100 de beneficio tiene que reinvertir…</th>
+<th>Le quedan al dueño</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="n">6 €</td>
+<td class="n">83</td>
+<td class="n">17</td>
+<td class="n">333</td>
+</tr>
+<tr class="even">
+<td class="n">10 €</td>
+<td class="n">50</td>
+<td class="n">50</td>
+<td class="n">1.000</td>
+</tr>
+<tr class="odd">
+<td class="n">20 €</td>
+<td class="n">25</td>
+<td class="n">75</td>
+<td class="n">1.500</td>
+</tr>
+</tbody>
+</table>
+<p><em>(Con un tipo de descuento del 10 %. Sin crecer y repartiéndolo todo, cualquiera de los tres valdría 1.000.)</em></p>
+<p>El primero crece y destruye dos tercios de su valor. Las compañías aéreas de los ochenta eran ese caso.</p>
+<p><strong>Un <span class="gl" data-g="5">PER</span> bajo no quiere decir barato, ni uno alto, caro.</strong> Dependen de lo que venga después.</p>
+<h2>El beneficio del dueño</h2>
+<p>Volvamos a las aspiradoras. A principios de 1986 Berkshire compró Scott Fetzer por 315 millones de dólares. En sus libros figuraba por 172,4. Al comprarla hubo que rehacer las cuentas, y el resultado fue extraño. Con la misma fábrica, los mismos clientes y las mismas ventas, había dos beneficios distintos:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Miles de dólares</th>
+<th>Cuentas antiguas</th>
+<th>Cuentas nuevas</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ventas</td>
+<td class="n">677.240</td>
+<td class="n">677.240</td>
+</tr>
+<tr class="even">
+<td>Beneficio neto</td>
+<td class="n">40.231</td>
+<td class="n">28.605</td>
+</tr>
+</tbody>
+</table>
+<p>¿Cuál es el bueno? Los contables habían aplicado las normas en las dos columnas. Buffett contestó que ninguna de las dos respondía a la pregunta que le importa al propietario: <strong>cuánto dinero puedo sacar este año sin que el negocio empeore</strong>. Y propuso esta cuenta:</p>
+<ul>
+<li><strong>(a)</strong> el beneficio publicado,</li>
+<li><strong>más (b)</strong> los gastos que no suponen salida de dinero, como la <span class="gl" data-g="3">amortización</span>,</li>
+<li><strong>menos (c)</strong> lo que hay que gastar cada año, de media, en máquinas, tiendas y existencias para que el negocio conserve su posición y venda las mismas unidades.</li>
+</ul>
+<p>El truco está en (c). No viene en las cuentas: hay que estimarlo. Y no es lo mismo que la amortización. En See's, por ejemplo, mantener las tiendas costaba cada año entre medio millón y un millón más de lo que se amortizaba.</p>
+<div class="caja">
+<p class="cj">Con números</p>
+<p><strong>La misma empresa, contada bien</strong></p>
+<p>Aplicamos la cuenta a las dos columnas. Buffett estimó que para mantener Scott Fetzer hacían falta unos 8,3 millones al año, lo mismo que se amortizaba antes de la compra:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Miles de dólares</th>
+<th>Cuentas antiguas</th>
+<th>Cuentas nuevas</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>(a) Beneficio publicado</td>
+<td class="n">40.231</td>
+<td class="n">28.605</td>
+</tr>
+<tr class="even">
+<td>(b) Gastos sin salida de dinero</td>
+<td>+ 8.301</td>
+<td>+ 19.927</td>
+</tr>
+<tr class="odd">
+<td>(c) Inversión para mantenerse</td>
+<td>− 8.301</td>
+<td>− 8.301</td>
+</tr>
+<tr class="even">
+<td><strong>Beneficio del dueño</strong></td>
+<td class="n"><strong>40.231</strong></td>
+<td class="n"><strong>40.231</strong></td>
+</tr>
+</tbody>
+</table>
+<p>La diferencia desaparece. Por 315 millones, compró algo que le daba unos 40 al año: casi un 13 %, ya pagados los impuestos.</p>
+<p><strong>Hazlo con una empresa tuya.</strong> Coge el estado de flujos de efectivo. Empieza por el dinero generado por las operaciones. Réstale la inversión media de los últimos cinco o diez años. Pregúntate cuánta de esa inversión era para crecer y cuánta solo para seguir en el sitio. Compara el resultado con lo que vale toda la empresa en bolsa.</p>
+</div>
+<h2>Lo que esconde el EBITDA</h2>
+<p>De aquí viene su manía a una sigla. El <span class="gl" data-g="4">EBITDA</span> es el beneficio antes de intereses, impuestos y amortizaciones. Es la suma de (a) y (b), y se olvida de (c). Es muy popular entre quienes venden empresas.</p>
+<p>Buffett preguntaba si la dirección creía que el dinero de las máquinas lo ponía el ratoncito Pérez. La amortización es un gasto muy real, y de los peores: se paga por adelantado, al comprar la máquina, y se va apuntando después.</p>
+<p>La regla práctica es sencilla. Cuando una presentación hable mucho de EBITDA «ajustado», mira cuánto invierte la empresa cada año y pregúntate qué pasaría si dejara de hacerlo.</p>
+<h2>Del cuaderno a la calculadora</h2>
+<p>¿Cómo se calcula, entonces, el valor intrínseco? Aquí Buffett era decepcionante a propósito. Decía que nunca había visto un número exacto y que dos personas sensatas, él y <span class="gl" data-g="25">Munger</span> incluidos, darían cifras distintas.</p>
+<p>Para entender por qué, haz la cuenta con una empresa que hoy da 100 a sus dueños. Suponemos diez años de crecimiento, luego un 3 % para siempre, y descontamos al 8 o al 10 %:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Crece los diez primeros años al…</th>
+<th>Vale (al 10 %)</th>
+<th>Vale (al 8 %)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="n">3 %</td>
+<td class="n">1.471</td>
+<td class="n">2.060</td>
+</tr>
+<tr class="even">
+<td class="n">6 %</td>
+<td class="n">1.836</td>
+<td class="n">2.612</td>
+</tr>
+<tr class="odd">
+<td class="n">9 %</td>
+<td class="n">2.294</td>
+<td class="n">3.311</td>
+</tr>
+</tbody>
+</table>
+<p>Entre la casilla más prudente y la más alegre hay más del doble, y todas son defendibles. Además, más de la mitad del valor viene de lo que pase <strong>después</strong> del año diez, que no sabe nadie.</p>
+<p>De ahí las dos defensas que daba en 1992:</p>
+<ol type="1">
+<li><strong>Solo negocios que se entiendan y cambien poco.</strong> Si los pájaros del arbusto no se ven, se pasa al siguiente.</li>
+<li><strong><span class="gl" data-g="7">Margen de seguridad</span>.</strong> Si la cuenta sale un poco por encima del precio, no se compra. Tiene que salir muy por encima.</li>
+</ol>
+<p>Una anécdota lo ilustra. Munger contó en una junta que Warren hablaba mucho de descontar flujos y que él jamás le había visto hacerlo. Buffett contestó que, si la cuenta no salta a la vista, es que no hay bastante margen.</p>
+<h3>Las cartas de este capítulo</h3>
+<div class="carta">
+<p class="ct"><strong>Carta de 1986 · El apéndice de las aspiradoras</strong></p>
+<p><em>Cuándo: febrero de 1987. La bolsa lleva más de cuatro años subiendo.</em></p>
+<p>La carta va de dos cosas. En la primera parte explica que no encuentra nada que comprar y describe su única estrategia ante el mercado: ser miedoso cuando los demás son codiciosos, y al revés. Aquel año, dice, había muy poco miedo. Anuncia también, con sorna, que ha comprado un avión usado por 850.000 dólares.</p>
+<p>En la segunda, el apéndice, compara las dos contabilidades de Scott Fetzer y define los beneficios del dueño. Avisa de que el resultado nunca será preciso, porque la inversión de mantenimiento hay que estimarla, y de que en la mayoría de los negocios supera a la amortización. O sea, que los beneficios publicados suelen ser demasiado optimistas.</p>
+<p><strong>La frase:</strong> es mejor estar «vagamente en lo cierto que precisamente equivocado».</p>
+<p><strong>Qué pasó después:</strong> ocho meses más tarde llegó el miedo, el 19 de octubre de 1987. Y lo que hoy se llama flujo de caja libre, que está en cualquier web de bolsa, es un pariente cercano de aquella definición.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/1986.html">berkshirehathaway.com/letters/1986.html</a></em></p>
+</div>
+<div class="carta">
+<p class="ct"><strong>Carta de 1992 · Valor y crecimiento</strong></p>
+<p><em>Cuándo: marzo de 1993.</em></p>
+<p>Discute la manía de repartir a los inversores en dos equipos. Para él, «inversión en valor» es una redundancia: ¿qué sería invertir sin buscar valor? Cita la fórmula de Williams, la aplica a los bonos y a las acciones, y pone a las aerolíneas de ejemplo de crecimiento ruinoso.</p>
+<p>También reclama que las opciones sobre acciones que se regalan a los directivos se apunten como un gasto. Si no son una forma de pago, pregunta, ¿qué son? Y hace la cuenta de los beneficios «a través»: lo que ganan las empresas en las que tiene un trozo, aunque no se lo repartan. En 1992 eran 604 millones.</p>
+<p><strong>La frase:</strong> valor y crecimiento están «unidos por la cadera».</p>
+<p><strong>Qué pasó después:</strong> las normas contables acabaron obligando a contar las opciones como gasto, más de diez años más tarde.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/1992.html">berkshirehathaway.com/letters/1992.html</a></em></p>
+</div>
+<h3>Ideas clave</h3>
+<ul>
+<li>El valor contable mira atrás; el intrínseco, adelante.</li>
+<li>Beneficio del dueño: lo que puedes sacar sin que el negocio empeore. Hay que estimarlo.</li>
+<li>Crecer solo vale la pena si lo reinvertido rinde más de lo que cuesta.</li>
+<li>Una valoración es un intervalo. La precisión de los decimales es falsa; el margen es de verdad.</li>
+</ul>
+<h3>La pregunta para tu cartera</h3>
+<div class="carta">
+<p><strong>¿Cuánto tiene que invertir cada año tu mayor empresa solo para seguir donde está?</strong> Si no lo sabes, aún no sabes lo que gana.</p>
+</div>
+</section>
+<section class="cap" id="c-cap05"><div class="num">Capítulo 5</div><h1>El foso</h1><p class="ent">California, Nueva York y Omaha – 1972 a 2007</p><p>Hay una pregunta que aparece en todas las cartas de una forma u otra. Este negocio gana mucho dinero. ¿Por qué no se lo quita nadie?</p>
+<p>En una economía que funciona, ganar mucho es una invitación. Quien tiene un 25 % de rentabilidad en su esquina ve llegar en poco tiempo a otro que se conforma con el 20, y luego a otro que se conforma con el 12. Lo normal es que las ganancias extraordinarias desaparezcan. Cuando duran, hay algo que las protege. Buffett lo llamaba el <span class="gl" data-g="8">foso</span>.</p>
+<h2>Primero, el número</h2>
+<p>Antes de buscar el foso hay que comprobar que hay algo que proteger. Y para eso no miraba el beneficio, sino el beneficio en relación con el dinero que hace falta para producirlo.</p>
+<p><span class="gl" data-g="28">See's</span> es el ejemplo de libro:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>See's</th>
+<th class="n">1972</th>
+<th class="n">2007</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Libras de bombones vendidas</td>
+<td>16 millones</td>
+<td>31 millones</td>
+</tr>
+<tr class="even">
+<td>Ventas</td>
+<td>30 millones de dólares</td>
+<td>383 millones</td>
+</tr>
+<tr class="odd">
+<td>Beneficio antes de impuestos</td>
+<td>menos de 5</td>
+<td class="n">82</td>
+</tr>
+<tr class="even">
+<td>Capital que necesita para funcionar</td>
+<td class="n">8</td>
+<td class="n">40</td>
+</tr>
+<tr class="odd">
+<td>Beneficio por cada 100 de capital</td>
+<td>unos 60</td>
+<td class="n">205</td>
+</tr>
+</tbody>
+</table>
+<p>Lee la tabla despacio. En treinta y cinco años, las libras vendidas crecieron un 1,9 % anual. Un aburrimiento. Las ventas crecieron un 7,5 %. La diferencia es precio. Y para multiplicar el beneficio por más de dieciséis solo hubo que añadir 32 millones de dólares.</p>
+<figure class="graf">
+<img alt="Casi todo el crecimiento salió de subir el precio." src="img/g05-sees.webp"/>
+<figcaption>
+Casi todo el crecimiento salió de subir el precio.
+</figcaption>
+</figure>
+<p>En esos años ganó 1.350 millones antes de impuestos. Salvo aquellos 32, todos los demás se pudieron llevar a otra parte.</p>
+<h2>Tres negocios</h2>
+<p>En la carta de 2007 los separó en tres cajones.</p>
+<p><strong>El magnífico</strong> da una rentabilidad alta y casi no pide dinero para crecer. See's.</p>
+<p><strong>El bueno</strong> da una rentabilidad decente, pero para ganar más hay que meter más. FlightSafety, que entrena pilotos con simuladores: compró simuladores sin parar y pasó de ganar 111 millones a 270. Fueron 159 más, a cambio de 509 millones de inversión neta añadida. Un 31 % antes de impuestos está muy bien. No es magia.</p>
+<p><strong>El horrible</strong> crece deprisa, exige muchísimo capital y no gana casi nada. Las aerolíneas. Desde los hermanos Wright, bromeaba, un capitalista con visión habría hecho un gran favor a sus sucesores derribando a Orville.</p>
+<p>Compara los tres con una cuenta de ahorro. La primera paga un interés extraordinario que sube con los años. La segunda paga un interés atractivo, también por lo que vayas añadiendo. La tercera paga poco y te obliga a seguir ingresando.</p>
+<p>La mayoría de las empresas grandes de cualquier bolsa están en el segundo cajón. No hay que despreciarlo: es donde se gana la vida casi todo el mundo, y el propio Buffett metió ahí decenas de miles de millones en ferrocarriles y compañías eléctricas.</p>
+<h2>De qué está hecho un foso</h2>
+<p>Con los años habló de varios tipos. Se pueden agrupar en cuatro:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Foso</th>
+<th>Cómo protege</th>
+<th>Ejemplo suyo</th>
+<th>Cómo se seca</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Coste</strong></td>
+<td>Vende más barato que nadie y aun así gana</td>
+<td><span class="gl" data-g="27">GEICO</span>, que vende pólizas sin agentes</td>
+<td>Alguien encuentra una manera aún más barata</td>
+</tr>
+<tr class="even">
+<td><strong>Marca</strong></td>
+<td>El cliente la pide por su nombre y paga un poco más</td>
+<td>Coca-Cola, See's, Gillette</td>
+<td>La costumbre cambia o la tienda pone la suya</td>
+</tr>
+<tr class="odd">
+<td><strong>Cambiar cuesta</strong></td>
+<td>Irse es un lío o un riesgo</td>
+<td>Moody's: el mercado exige su nota</td>
+<td>Aparece un estándar nuevo</td>
+</tr>
+<tr class="even">
+<td><strong>Red o escala</strong></td>
+<td>Cuantos más la usan, más vale; o no cabe otro</td>
+<td>American Express, un ferrocarril</td>
+<td>La regulación, o una tecnología que se la salta</td>
+</tr>
+</tbody>
+</table>
+<p>La última columna es la que importa. <strong>Ninguno es eterno.</strong> La mitad de los ejemplos que ponía en los ochenta y noventa ya no servirían hoy. El Washington Post y los demás periódicos fueron, durante décadas, el mejor negocio de una ciudad: el que quería anunciar un piso o un coche no tenía otra. Buffett escribió a principios de los noventa que ese foso se estaba secando, y en 2006, que el agua ya no volvería. World Book, las enciclopedias de Scott Fetzer, desapareció del mapa de los buenos negocios en cuanto hubo un ordenador en cada casa. Gillette perdió cuota cuando se pudo comprar cuchillas por correo.</p>
+<h2>Lo que parece foso y no lo es</h2>
+<p><strong>Un producto estupendo.</strong> Los zapatos de Dexter lo eran. Se podían hacer igual de bien más baratos en otro país.</p>
+<p><strong>Un jefe genial.</strong> Si un hospital depende de un solo cirujano, el cirujano se lleva las ganancias o se lleva a los pacientes. Lo que hace fuerte a la Clínica Mayo es que nadie sabe el nombre de quien la dirige.</p>
+<p><strong>Crecer mucho.</strong> El crecimiento atrae competidores. Las historias de éxito fulgurante que ponía de aviso eran de sectores enteros en expansión.</p>
+<p><strong>Ser el primero.</strong> De los cientos de fabricantes de coches que hubo en Estados Unidos hacia 1910 quedaron tres. El automóvil cambió el mundo y arruinó a la mayoría de sus dueños.</p>
+<p><strong>Una subvención o una patente.</strong> Protegen mientras duran. Hay que saber la fecha.</p>
+<div class="caja">
+<p class="cj">Con números</p>
+<p><strong>El foso y la inflación</strong></p>
+<p>En el apéndice de 1983 comparó See's con un negocio corriente que ganara lo mismo. Supongamos que los precios se duplican y que las dos empresas quieren seguir ganando lo mismo en dinero real:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Millones de dólares</th>
+<th>See's</th>
+<th>El negocio corriente</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Gana</td>
+<td class="n">2</td>
+<td class="n">2</td>
+</tr>
+<tr class="even">
+<td>Capital que usa</td>
+<td class="n">8</td>
+<td class="n">18</td>
+</tr>
+<tr class="odd">
+<td>Vale, aproximadamente</td>
+<td class="n">25</td>
+<td class="n">18</td>
+</tr>
+<tr class="even">
+<td><em>Los precios se duplican</em></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Tiene que ganar</td>
+<td class="n">4</td>
+<td class="n">4</td>
+</tr>
+<tr class="even">
+<td>Capital que hay que añadir</td>
+<td class="n">8</td>
+<td class="n">18</td>
+</tr>
+<tr class="odd">
+<td>Vale ahora, aproximadamente</td>
+<td class="n">50</td>
+<td class="n">36</td>
+</tr>
+<tr class="even">
+<td><strong>Valor creado por cada dólar añadido</strong></td>
+<td><strong>más de 3</strong></td>
+<td class="n"><strong>1</strong></td>
+</tr>
+</tbody>
+</table>
+<p>El corriente ha puesto dieciocho para que valga dieciocho más. No ha ganado nada: ha corrido para quedarse en el sitio. A See's le han bastado ocho.</p>
+<p>Se suele decir que contra la inflación hay que tener fábricas, tierras y cosas que se toquen. <strong>Buffett concluyó lo contrario: lo que protege es poder subir los precios sin necesitar más ladrillos.</strong></p>
+</div>
+<h2>Cómo se busca</h2>
+<p>Ninguna web da el foso en una casilla, pero deja huellas en las cuentas. Estas son las que se pueden comprobar en una tarde:</p>
+<ol type="1">
+<li><strong>Rentabilidad sobre el capital, diez años seguidos.</strong> No la del mejor año. Si no pasa del 12 o el 15 % sin mucha deuda, no hay foso, o no se nota.</li>
+<li><strong>Margen en los años malos.</strong> Una empresa que en 2009 o en 2020 mantuvo el margen tiene algo.</li>
+<li><strong>Precio y unidades por separado.</strong> ¿Crece porque vende más o porque cobra más? ¿Qué pasó con los clientes la última vez que subió precios?</li>
+<li><strong>Inversión de mantenimiento.</strong> Lo vimos en el capítulo anterior.</li>
+<li><strong>La pregunta del talonario.</strong> Si te dieran todo el dinero que pidieras para quitarle los clientes, ¿podrías? Buffett se la hacía con Coca-Cola y contestaba que ni con cien mil millones: devolvería el cheque.</li>
+</ol>
+<p>Y la más importante no está en las cuentas: el foso, ¿se ha ensanchado o se ha estrechado este año? Pedía a los directivos de sus empresas que se ocuparan de eso aunque les costara ganancias a corto plazo.</p>
+<p>Queda un aviso. Encontrar el foso es la mitad del trabajo. Si todo el mundo lo ve, ya está en el precio, y en el capítulo 9 veremos lo que le pasó a quien compró Coca-Cola en 1998 por un foso que era completamente real.</p>
+<h3>Las cartas de este capítulo</h3>
+<div class="carta">
+<p class="ct"><strong>Carta de 1983 · El valor que no está en los libros</strong></p>
+<p><em>Cuándo: marzo de 1984. Berkshire acaba de comprar una tienda de muebles con un apretón de manos.</em></p>
+<p>El apéndice trata de una palabra traicionera, el <span class="gl" data-g="9">fondo de comercio</span>. En contabilidad es lo que se paga de más sobre los activos de una empresa, y entonces había que ir restándolo cada año, como si se gastara. See's le costó 25 millones, 17 de ellos de fondo de comercio, que en los libros menguaban un poco cada ejercicio.</p>
+<p>En la realidad pasaba lo contrario. En 1972 See's ganaba unos 2 millones después de impuestos con 8 de capital. En 1983, unos 13 con 20. Lo invisible crecía mientras los libros decían que se deshacía. Confiesa que le habían enseñado a preferir los activos que se tocan y que ese prejuicio le costó muchas oportunidades.</p>
+<p><strong>La frase:</strong> con inflación, un buen nombre es «el regalo que no deja de dar».</p>
+<p><strong>Qué pasó después:</strong> en 2001 las normas dejaron de obligar a amortizar el fondo de comercio. Y con esa idea ya clara compró Coca-Cola, donde casi todo lo que vale es invisible.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/1983.html">berkshirehathaway.com/letters/1983.html</a></em></p>
+</div>
+<div class="carta">
+<p class="ct"><strong>Carta de 2007 · Magníficos, buenos y horribles</strong></p>
+<p><em>Cuándo: febrero de 2008. La crisis ya ha empezado.</em></p>
+<p>Busca cuatro cosas: un negocio que entienda, con perspectivas favorables a largo plazo, directivos capaces y honrados y un precio sensato. Todo lo demás cuelga de la segunda. Descarta los sectores que cambian deprisa, aunque hagan un bien enorme a la sociedad, porque un foso que hay que volver a cavar todos los años no es un foso.</p>
+<p>Luego mete la mano en sus propios cajones, con las cifras que hemos visto. Repasa sus errores. Y enfría a quienes confían en que la bolsa dé un 10 % anual para siempre: en el siglo XX, el índice Dow Jones pasó de 66 puntos a 11.497, que parece muchísimo y es un 5,3 % al año, más dividendos.</p>
+<p><strong>La frase:</strong> si depende de una estrella, el foso se irá «cuando se vaya el cirujano».</p>
+<p><strong>Qué pasó después:</strong> ese año la bolsa cayó un 37 %. See's siguió vendiendo cajas.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/2007ltr.pdf">berkshirehathaway.com/letters/2007ltr.pdf</a></em></p>
+</div>
+<h3>Ideas clave</h3>
+<ul>
+<li>Mira la rentabilidad sobre el capital antes que el crecimiento.</li>
+<li>Un foso es una razón concreta por la que no te quitan los clientes. Si no la puedes escribir en una frase, no la has encontrado.</li>
+<li>Todos los fosos se secan. Vigila si se ensanchan o se estrechan.</li>
+<li>Contra la inflación protege subir precios sin necesitar más capital.</li>
+</ul>
+<h3>La pregunta para tu cartera</h3>
+<div class="carta">
+<p><strong>¿Quién se llevaría a los clientes de tu mejor empresa si dejara de innovar tres años?</strong> Si se te ocurren cinco nombres, no tiene foso. Si no se te ocurre ninguno, búscalo mejor.</p>
+</div>
+</section>
+<section class="cap" id="c-cap06"><div class="num">Capítulo 6</div><h1>El dinero de los seguros</h1><p class="ent">Omaha – 1967 a 2025</p><p>Si alguien te dice que invierte como Warren Buffett, pregúntale cuántas compañías de seguros tiene.</p>
+<p>Es la parte de la historia que se cuenta peor. Se habla del ojo para elegir acciones, que lo tenía. Se habla menos de que buena parte del dinero con que las compraba no era suyo, no tenía fecha de devolución y, en muchos años, le pagaban por tenerlo. Este capítulo explica la máquina. También por qué no se puede montar en casa.</p>
+<h2>La máquina</h2>
+<p>Una aseguradora cobra hoy y paga mañana. Entre una cosa y otra se le queda en las manos un dinero que en inglés se llama <em><span class="gl" data-g="12">float</span></em>. No es suyo: lo debe. Pero lo invierte ella y se queda lo que produzca.</p>
+<p>Este es el de Berkshire:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Año</th>
+<th><em>Float</em>, en millones de dólares</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="n">1970</td>
+<td class="n">39</td>
+</tr>
+<tr class="even">
+<td class="n">1980</td>
+<td class="n">237</td>
+</tr>
+<tr class="odd">
+<td class="n">1990</td>
+<td class="n">1.632</td>
+</tr>
+<tr class="even">
+<td class="n">2000</td>
+<td class="n">27.871</td>
+</tr>
+<tr class="odd">
+<td class="n">2010</td>
+<td class="n">65.832</td>
+</tr>
+<tr class="even">
+<td class="n">2019</td>
+<td class="n">129.423</td>
+</tr>
+<tr class="odd">
+<td class="n">2024</td>
+<td class="n">171.000</td>
+</tr>
+</tbody>
+</table>
+<p>En la contabilidad aparece como una deuda. En la práctica es un fondo que se renueva: salen los siniestros de hoy y entran las primas de mañana. Mientras la compañía no encoja, no se devuelve nunca.</p>
+<figure class="graf">
+<img alt="Dinero de otros, invertido por Berkshire." src="img/g06-float.webp"/>
+<figcaption>
+Dinero de otros, invertido por Berkshire.
+</figcaption>
+</figure>
+<p>Todo depende del precio de ese dinero. Si la aseguradora paga en siniestros y gastos justo lo que cobra, el <em>float</em> es gratis. Si paga menos, le sale mejor que gratis. Si paga más, esa pérdida es el interés.</p>
+<p>El indicador se llama <strong><span class="gl" data-g="13">ratio combinada</span></strong>: siniestros más gastos, divididos entre primas. Por debajo de 100, se gana con los seguros. Por encima, se pierde.</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th></th>
+<th>Ratio combinada</th>
+<th>Coste del <em>float</em></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Aseguradora prudente</td>
+<td class="n">96</td>
+<td>Le pagan por tenerlo</td>
+</tr>
+<tr class="even">
+<td>Aseguradora media</td>
+<td class="n">101</td>
+<td>Un interés bajo</td>
+</tr>
+<tr class="odd">
+<td>Aseguradora que compite en precio</td>
+<td class="n">110</td>
+<td>Más caro que un préstamo</td>
+</tr>
+</tbody>
+</table>
+<h2>Por qué casi nadie la hace funcionar</h2>
+<p>Si es tan buen negocio, ¿por qué el sector en conjunto gana tan poco? Porque es el negocio más fácil del mundo de estropear.</p>
+<p><strong>El producto es igual en todas partes.</strong> Una póliza es una promesa en un papel.</p>
+<p><strong>No hay límite de producción.</strong> Una fábrica que quiere vender el doble necesita otra fábrica. Una aseguradora solo necesita bajar el precio.</p>
+<p><strong>El error se ve tarde.</strong> Si cobras de menos, este año parecerás un genio. Las reclamaciones llegarán dentro de cinco. En algunas pólizas, dentro de treinta: los juicios por el amianto arruinaron a compañías por seguros vendidos cuando nadie sabía que mataba.</p>
+<p><strong>Los incentivos empujan mal.</strong> El que vende cobra por vender.</p>
+<p>Buffett puso cuatro condiciones para ganar: entender todos los riesgos que pueden causar una pérdida, valorar con prudencia su probabilidad y su coste, fijar una prima que deje beneficio de media y <strong>estar dispuesto a marcharse si no se consigue</strong>. Las tres primeras las cumplen muchas. La cuarta, casi ninguna, porque los demás no se marchan y uno se queda mirando cómo se llevan a sus clientes.</p>
+<p><span class="gl" data-g="30">National Indemnity</span> se marchó. Entre 1986 y 1999 dejó caer sus primas un 85 %, de 366 a 54,5 millones de dólares, sin despedir a nadie por falta de ventas.</p>
+<h2>El año que se equivocó</h2>
+<p>En diciembre de 1998 compró <span class="gl" data-g="29">General Re</span>, una de las mayores <span class="gl" data-g="14">reaseguradoras</span> del mundo, pagando con acciones de Berkshire. El <em>float</em> se triplicó de golpe: de 7.386 millones a 22.754.</p>
+<p>Fue un disgusto. Compró creyendo que la casa cobraba lo que debía y no era verdad. En 1999 y en 2000, el reaseguro perdió unos 1.400 millones cada año, y el <em>float</em> de Berkshire costó un 6 %. Luego llegó el 11 de septiembre de 2001 y General Re tenía asegurados, sin haber puesto un precio al riesgo, muchos de los edificios. Buffett se culpó a sí mismo de haber visto el peligro del terrorismo y no haber actuado.</p>
+<p>Tardó unos cinco años en arreglarla. Después dio beneficios.</p>
+<p>El caso enseña que la máquina también se estropea en las mejores manos, y que un <em>float</em> mal comprado es una deuda cara con otro nombre.</p>
+<h2>Cuánto ayudó de verdad</h2>
+<p>Tres economistas, Andrea Frazzini, David Kabiller y Lasse Pedersen, publicaron en 2018 un estudio con el título <em>Buffett's Alpha</em>. Intentaron separar cuánto de la rentabilidad se debía al talento, cuánto a la clase de acciones que elegía y cuánto al dinero ajeno.</p>
+<p>Encontraron tres cosas:</p>
+<ul>
+<li>Por cada dólar propio, Berkshire tenía invertidos de media <strong>1,7 dólares</strong>.</li>
+<li>Una parte importante de ese dinero ajeno venía del <em>float</em>, y costaba menos que las <span class="gl" data-g="23">letras del Tesoro</span>.</li>
+<li>Compraba, de forma sistemática, acciones baratas, seguras y de calidad.</li>
+</ul>
+<p>Con esos ingredientes explicaban casi todo el resultado. Su conclusión fue que no era suerte ni magia, sino la recompensa por apalancar durante décadas acciones buenas y tranquilas.</p>
+<p>Hay quien lo lee como un reproche. Es más bien lo contrario. Vio en los años sesenta lo que los académicos describieron cincuenta años después, montó la estructura para aprovecharlo y no la soltó en ninguna crisis. Pero sí obliga a corregir la leyenda: <strong>no lo hizo solo eligiendo acciones</strong>.</p>
+<div class="caja">
+<p class="cj">Con números</p>
+<p><strong>Lo que hace un poco de dinero ajeno</strong></p>
+<p>El <span class="gl" data-g="17">S&amp;P 500</span> ganó un 10,5 % al año entre 1965 y 2025. Imagina que por cada dólar tuyo inviertes 1,7 en el índice, y que los 0,7 prestados te cuestan un interés fijo:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>El dinero prestado cuesta…</th>
+<th>Rentabilidad anual de 1965 a 2025</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Sin préstamo</td>
+<td class="n">10,5 %</td>
+</tr>
+<tr class="even">
+<td class="n">2 %</td>
+<td class="n">14,7 %</td>
+</tr>
+<tr class="odd">
+<td class="n">5 %</td>
+<td class="n">12,4 %</td>
+</tr>
+<tr class="even">
+<td class="n">7 %</td>
+<td class="n">11,0 %</td>
+</tr>
+</tbody>
+</table>
+<p>Con el dinero al 2 %, la ayuda es enorme. Con el dinero al 7 %, que es más parecido a lo que pagaría un particular, casi no compensa el susto.</p>
+<p>Y falta lo peor. En la caída de 2008-2009, una cartera con 1,7 veces el índice habría perdido más de ocho de cada diez dólares. <strong>A Berkshire nadie podía exigirle la devolución ese día. A ti, el banco, sí.</strong></p>
+<p><em>(Simulación nuestra con datos anuales, sin impuestos ni comisiones, y suponiendo que se reajusta cada enero. No es la cuenta del estudio.)</em></p>
+</div>
+<h2>Los tres seguros del seguro</h2>
+<p>¿Cómo se maneja una deuda de 171.000 millones sin acabar mal? Con reglas que a muchos analistas les parecían un desperdicio:</p>
+<p><strong>Mucha liquidez.</strong> Buffett se comprometió a no bajar de 20.000 millones de dólares en caja, casi todo en letras del Tesoro, y solía tener varias veces esa cantidad.</p>
+<p><strong>Riesgos grandes, pero contados.</strong> Aceptaba pólizas enormes que los demás no podían asumir, sabiendo cuánto perdería en el peor caso. En los noventa rechazaba más del 98 % de las propuestas que le llegaban de seguros de catástrofes.</p>
+<p><strong>Muchos ingresos que no son de seguros.</strong> El ferrocarril, la energía y las fábricas pagan aunque haya un huracán.</p>
+<p>En veinte años, de 2005 a 2024, los seguros dejaron 32.000 millones de dólares después de impuestos solo por asegurar, sin contar lo que se ganó al invertir el <em>float</em>. Son unos tres centavos por cada dólar vendido. Es muy poco margen para sostener una montaña tan alta, y lo que da vértigo es que casi todos los que intentaron copiarla se cayeron.</p>
+<h3>La carta de este capítulo</h3>
+<div class="carta">
+<p class="ct"><strong>Carta de 2009 · Cobrar primero</strong></p>
+<p><em>Cuándo: febrero de 2010. La gran crisis financiera acaba de pasar y Berkshire ha sido de los pocos con dinero que prestar.</em></p>
+<p>Buffett dedica un apartado entero a explicar el modelo desde el principio. El <em>float</em> había pasado de 16 millones en 1967 a 62.000. Llevaban siete años seguidos ganando con las pólizas, algo tan raro que lo compara con que te paguen por guardar el dinero de otros. El conjunto del sector, recuerda, suele perder.</p>
+<p>Cuenta también las cosas que Berkshire no hace. No entra en negocios cuyo futuro no pueda evaluar, por apasionantes que sean. No depende nunca de la amabilidad de desconocidos: en septiembre de 2008, cuando medio sistema pedía ayuda, no necesitó a nadie. Y no se mete en la gestión de sus empresas, aunque a veces eso le cueste enterarse tarde de un problema.</p>
+<p><strong>La frase:</strong> «Las aseguradoras cobran las primas por adelantado y pagan los siniestros después».</p>
+<p><strong>Qué pasó después:</strong> los seguros dieron beneficio en casi todos los años siguientes. En 2024 ganaron 9.020 millones solo por asegurar, y otros 13.670 por invertir el dinero.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/2009ltr.pdf">berkshirehathaway.com/letters/2009ltr.pdf</a></em></p>
+</div>
+<h3>Ideas clave</h3>
+<ul>
+<li>El <em>float</em> es dinero ajeno que se renueva. Solo es bueno si la aseguradora cobra lo justo.</li>
+<li>La disciplina consiste en dejar que se vayan los clientes.</li>
+<li>Berkshire invertía unos 1,7 dólares por cada dólar propio, con dinero barato que nadie podía reclamarle de golpe.</li>
+<li>Un préstamo corriente no es <em>float</em>: cuesta más y tiene fecha.</li>
+</ul>
+<h3>La pregunta para tu cartera</h3>
+<div class="carta">
+<p><strong>¿Hay alguna parte de tu dinero invertido que alguien te pueda reclamar en el peor momento?</strong> Cuenta también la tuya: el colchón que te haría falta si te quedaras sin trabajo el día que la bolsa caiga a la mitad.</p>
+</div>
+</section>
+<section class="cap" id="c-cap07"><div class="num">Capítulo 7</div><h1>Concentrar o repartir</h1><p class="ent">Omaha – 1964 a 2026</p><p>A finales de 1993, Berkshire tenía en bolsa algo más de 11.000 millones de dólares. Estaban en nueve empresas.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Empresa</th>
+<th>Costó</th>
+<th>Valía (dic. 1993)</th>
+<th>Parte del total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Coca-Cola</td>
+<td>1.024 millones</td>
+<td class="n">4.168</td>
+<td class="n">37 %</td>
+</tr>
+<tr class="even">
+<td><span class="gl" data-g="27">GEICO</span></td>
+<td class="n">46</td>
+<td class="n">1.760</td>
+<td class="n">16 %</td>
+</tr>
+<tr class="odd">
+<td>Gillette</td>
+<td class="n">600</td>
+<td class="n">1.431</td>
+<td class="n">13 %</td>
+</tr>
+<tr class="even">
+<td>Capital Cities/ABC</td>
+<td class="n">345</td>
+<td class="n">1.239</td>
+<td class="n">11 %</td>
+</tr>
+<tr class="odd">
+<td>Wells Fargo</td>
+<td class="n">424</td>
+<td class="n">879</td>
+<td class="n">8 %</td>
+</tr>
+<tr class="even">
+<td>Freddie Mac</td>
+<td class="n">308</td>
+<td class="n">681</td>
+<td class="n">6 %</td>
+</tr>
+<tr class="odd">
+<td>Washington Post</td>
+<td class="n">10</td>
+<td class="n">440</td>
+<td class="n">4 %</td>
+</tr>
+<tr class="even">
+<td>General Dynamics</td>
+<td class="n">95</td>
+<td class="n">401</td>
+<td class="n">4 %</td>
+</tr>
+<tr class="odd">
+<td>Guinness</td>
+<td class="n">333</td>
+<td class="n">271</td>
+<td class="n">2 %</td>
+</tr>
+</tbody>
+</table>
+<p>Cualquier manual habría suspendido esa cartera. Más de un tercio en una sola acción. Más de tres cuartas partes en cuatro. En la carta de aquel año, Buffett explicó por qué le parecía prudente.</p>
+<figure class="graf">
+<img alt="Tres de cada cuatro dólares, en cuatro empresas." src="img/g07-cartera.webp"/>
+<figcaption>
+Tres de cada cuatro dólares, en cuatro empresas.
+</figcaption>
+</figure>
+<h2>El argumento a favor</h2>
+<p>La idea se puede discutir, pero es clara. Si has estudiado mucho y has encontrado cinco o diez negocios sensatos, con ventajas duraderas y a buen precio, ¿para qué meter dinero en el que ocupa el puesto veinte de tu lista? ¿Por qué no añadirlo a los primeros, que conoces mejor, tienen menos riesgo y dan más?</p>
+<p>Concentrar, añadía, puede <strong>reducir</strong> el riesgo si obliga a pensar más antes de comprar y a estar más tranquilo después.</p>
+<p>Usaba una imagen. Al terminar los estudios te dan una tarjeta con veinte casillas. Cada inversión de tu vida gasta una. Con esa tarjeta en el bolsillo te lo pensarías mucho más, y acabarías mejor.</p>
+<p>Y lo aplicó de verdad. En 1964, cuando un escándalo con unos tanques de aceite de ensalada que en realidad eran de agua hundió la cotización de American Express, metió alrededor del 40 % del dinero de la sociedad en esa sola empresa. Se cuenta que antes se sentó junto a la caja de un restaurante de Omaha a mirar si la gente seguía pagando con la tarjeta. Seguía.</p>
+<h2>El argumento en contra</h2>
+<p>Y ahora, lo que pierden de vista casi todos los que citan esa carta. Unas líneas más abajo escribió lo contrario para otro tipo de lector.</p>
+<p>Si no te dedicas a esto, si no puedes o no quieres estudiar empresas, lo sensato es tener muchas y comprarlas poco a poco. El inversor que no sabe nada, y lo sabe, puede ganar a la mayoría de los profesionales con un <span class="gl" data-g="18">fondo índice</span>.</p>
+<p>No hay contradicción. Hay dos personas distintas:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th></th>
+<th>El que sabe algo</th>
+<th>El que reconoce que no sabe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Qué puede hacer</td>
+<td>Valorar negocios y encontrar entre cinco y diez</td>
+<td>Ahorrar con constancia</td>
+</tr>
+<tr class="even">
+<td>Qué le conviene</td>
+<td>Pocas empresas, bien estudiadas</td>
+<td>El mercado entero, barato</td>
+</tr>
+<tr class="odd">
+<td>Su peor error</td>
+<td>Creer que sabe más de lo que sabe</td>
+<td>Pagar caro a alguien que dice saber</td>
+</tr>
+</tbody>
+</table>
+<p>El problema es que <strong>en medio no hay nadie bien atendido</strong>. Quien tiene veinticinco acciones elegidas a medias, por lo que leyó o por lo que le dijeron, se queda con lo malo de los dos: no conoce ninguna lo bastante para aguantar una caída, y paga más comisiones que un fondo.</p>
+<p>Buffett sospechaba que casi todos estamos en la segunda columna y creemos estar en la primera.</p>
+<div class="caja">
+<p class="cj">Con números</p>
+<p><strong>Cuánto protege cada acción que añades</strong></p>
+<p>Repartes a partes iguales y una de tus empresas quiebra. ¿Cuánto tienen que ganar las demás para que te quedes como estabas?</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Tienes…</th>
+<th>Pierdes</th>
+<th>Las otras tienen que subir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="n">1</td>
+<td class="n">100 %</td>
+<td>imposible</td>
+</tr>
+<tr class="even">
+<td class="n">3</td>
+<td class="n">33 %</td>
+<td class="n">50 %</td>
+</tr>
+<tr class="odd">
+<td class="n">5</td>
+<td class="n">20 %</td>
+<td class="n">25 %</td>
+</tr>
+<tr class="even">
+<td class="n">10</td>
+<td class="n">10 %</td>
+<td class="n">11,1 %</td>
+</tr>
+<tr class="odd">
+<td class="n">20</td>
+<td class="n">5 %</td>
+<td class="n">5,3 %</td>
+</tr>
+<tr class="even">
+<td class="n">50</td>
+<td class="n">2 %</td>
+<td class="n">2,0 %</td>
+</tr>
+</tbody>
+</table>
+<p>De una a diez, la protección es enorme. De veinte a cincuenta apenas cambia. Quien quiere elegir empresas no gana mucho pasando de veinte, y cada una que añade es una que tiene que seguir.</p>
+<p>Hay una trampa: la tabla supone que las desgracias son independientes. Diez bancos no son diez empresas. <strong>En 2008 fueron una sola.</strong> Cuenta los motivos distintos por los que podrías perder, no los nombres.</p>
+</div>
+<h2>El que no aguantó a su mejor idea</h2>
+<p>Los dos grandes ejemplos de concentración de Buffett acabaron de forma muy distinta.</p>
+<p>GEICO fue más de la mitad de su dinero en 1951. La vendió al año siguiente, con un 50 % de ganancia. En los veinte años siguientes, lo que vendió se habría multiplicado por más de ochenta.</p>
+<p>American Express la compró en los sesenta y la vendió. Volvió en los noventa, con 1.300 millones, y no la soltó más. En septiembre de 2026 valía 46.100.</p>
+<p>La concentración pone a prueba algo que no sale en ninguna fórmula. No basta con acertar. Hay que seguir ahí cuando tu mejor idea es el 40 % de lo que tienes y cae a la mitad, o cuando sube tanto que el sentido común pide vender.</p>
+<p>Cuando algo se hacía enorme dentro de Berkshire, solía dejarlo crecer. Coca-Cola llegó a ser el 38 % de la cartera de acciones en 1996. Apple pasó de la mitad en 2023. Con la primera no vendió nunca y con la segunda vendió dos tercios. Las dos decisiones se pueden defender.</p>
+<h2>Una ventaja que tú no tienes</h2>
+<p>La cartera de nueve empresas da una impresión falsa si no se mira el resto. En 1993, Berkshire tenía además <span class="gl" data-g="28">See's</span>, los muebles de Nebraska, los periódicos de Buffalo, las aseguradoras y una docena de negocios que mandaban dinero a Omaha todos los meses. Si Coca-Cola se hubiera hundido, la empresa habría seguido funcionando.</p>
+<p>Tú también tienes algo fuera de la cartera: tu sueldo, tu casa, tu pensión. Cuéntalos. Si trabajas en un banco, vives en una ciudad que depende de ese banco y tienes acciones del banco, estás mucho más concentrado de lo que crees.</p>
+<p>En España el despiste tiene nombre. El IBEX 35 reúne treinta y cinco empresas, pero unas pocas, con la banca por delante, pesan más que todas las demás juntas. «Tengo un fondo del IBEX, estoy diversificado» es verdad solo a medias.</p>
+<h3>La carta de este capítulo</h3>
+<div class="carta">
+<p class="ct"><strong>Carta de 1993 · Cinco o diez</strong></p>
+<p><em>Cuándo: marzo de 1994.</em></p>
+<p>Es quizá la carta más completa para quien quiera elegir acciones. Empieza por la paciencia, con el caso de Coca-Cola. Quien la compró en su salida a bolsa, en 1919, pagó 40 dólares y al año siguiente la vio a 19,50: el azúcar se había disparado y los embotelladores estaban en guerra. Con los dividendos reinvertidos, aquella acción valía más de 2,1 millones a finales de 1993. Y quien pensó en 1938 que ya era tarde también se equivocó, porque 40 dólares puestos entonces se habían convertido en 25.000.</p>
+<p>Después desmonta la idea académica del riesgo y defiende tener pocas empresas y conocerlas. Y acaba con el consejo a quien no puede hacerlo: comprar el índice sin complejos.</p>
+<p><strong>La frase:</strong> «Cuando el dinero "tonto" reconoce sus límites, deja de ser tonto».</p>
+<p><strong>Qué pasó después:</strong> de las nueve empresas de la tabla, Coca-Cola y GEICO siguen en Berkshire. Las otras siete se fueron vendiendo o cambiaron de manos en fusiones. De Freddie Mac salió en el año 2000, ocho antes de que se hundiera. En esa misma carta anunciaba con entusiasmo la compra de Dexter, su peor negocio.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/1993.html">berkshirehathaway.com/letters/1993.html</a></em></p>
+</div>
+<h3>Ideas clave</h3>
+<ul>
+<li>Concentrar tiene sentido para quien puede valorar negocios y aguantar. Para los demás, repartir.</li>
+<li>Lo peor es quedarse en medio: muchas acciones y ninguna bien conocida.</li>
+<li>A partir de unas veinte empresas, añadir más apenas protege.</li>
+<li>Cuenta riesgos distintos, no nombres. Incluye tu sueldo y tu casa.</li>
+</ul>
+<h3>La pregunta para tu cartera</h3>
+<div class="carta">
+<p><strong>Si solo pudieras quedarte con cinco de tus inversiones, ¿cuáles serían?</strong> Y la incómoda: ¿por qué tienes las otras?</p>
+</div>
+</section>
+<section class="cap" id="c-cap08"><div class="num">Capítulo 8</div><h1>Dividendos, recompras o reinvertir</h1><p class="ent">Omaha – 1967 a 2026</p><p>Buffett cobraba miles de millones de dólares al año en dividendos y le encantaban. En sesenta años repartió uno, de diez centavos.</p>
+<p>Le preguntaban por ello en cada junta. En 2012 decidió contestar por escrito, con una cuenta. Es la mejor explicación que hay sobre qué debe hacer una empresa con lo que gana, y sirve para juzgar a cualquier directivo.</p>
+<h2>El orden de las cosas</h2>
+<p>Una empresa ha ganado dinero. Tiene cuatro cosas que hacer con él, y el orden importa:</p>
+<ol type="1">
+<li><strong>Reinvertir en lo que ya tiene</strong>, si hay proyectos que ganen más de lo que cuestan.</li>
+<li><strong>Comprar otros negocios</strong>, si dejan a cada accionista más rico que antes.</li>
+<li><strong>Recomprar sus propias acciones</strong>, si cotizan claramente por debajo de lo que valen.</li>
+<li><strong>Repartirlo.</strong></li>
+</ol>
+<p>La prueba para quedarse el dinero ya la había puesto en 1983. <strong>Cada dólar retenido tiene que crear, con el tiempo, al menos un dólar de valor en bolsa.</strong> Si retiene uno y el valor sube ochenta centavos, el directivo te está quitando veinte.</p>
+<p>Es una prueba dura. Muchas empresas la suspenden y siguen reteniendo, porque dirigir algo más grande da más sueldo y mejores despachos.</p>
+<h2>La cuenta de 2012</h2>
+<p>El ejemplo es este. Tú y otro sois dueños a medias de una empresa con 2 millones de dólares de patrimonio. Gana un 12 % al año y puede reinvertir todo lo que quiera al mismo 12 %. En el mercado hay compradores dispuestos a pagar 125 por cada 100 de patrimonio.</p>
+<p>Quieres 40.000 dólares al año para tus gastos. Hay dos maneras.</p>
+<p><strong>Cobrar dividendo.</strong> La empresa reparte un tercio de lo que gana y retiene dos.</p>
+<p><strong>Vender un poquito.</strong> La empresa no reparte nada. Tú vendes cada año el 3,2 % de tus acciones.</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Al cabo de diez años</th>
+<th>Con dividendo</th>
+<th>Vendiendo el 3,2 %</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Patrimonio de la empresa</td>
+<td class="n">4.317.850</td>
+<td class="n">6.211.696</td>
+</tr>
+<tr class="even">
+<td>Tu parte de la empresa</td>
+<td class="n">50 %</td>
+<td class="n">36,12 %</td>
+</tr>
+<tr class="odd">
+<td><strong>Lo que valen tus acciones</strong></td>
+<td class="n"><strong>2.698.656</strong></td>
+<td class="n"><strong>2.804.425</strong></td>
+</tr>
+<tr class="even">
+<td>Lo que cobras al año</td>
+<td>menos</td>
+<td>un 4 % más</td>
+</tr>
+</tbody>
+</table>
+<p>Con menos porcentaje, tienes más dinero. Y además eliges: si un año no necesitas nada, no vendes.</p>
+<p>Buffett añadía dos ventajas. Al reinvertir un dividendo compras pagando 125 lo que dentro de la empresa cuesta 100. Y Hacienda grava el dividendo entero, pero de una venta solo la ganancia.</p>
+<h2>La letra pequeña de la cuenta</h2>
+<p>El ejemplo es correcto y está hecho por alguien que no quería pagar dividendos. Para que salga hacen falta tres condiciones, y no son pequeñas:</p>
+<ul>
+<li><strong>Que la empresa pueda reinvertir todo al 12 %.</strong> Casi ninguna puede. Una eléctrica madura o una empresa de bombones, no.</li>
+<li><strong>Que la bolsa pague siempre más que el patrimonio.</strong> Si el año que necesitas vender el <span class="gl" data-g="15">señor Mercado</span> está hundido, tienes que vender muchas más acciones, y esas ya no se recuperan.</li>
+<li><strong>Que el directivo sea honrado y bueno.</strong> Cuando el dinero se queda dentro, alguien decide por ti.</li>
+</ul>
+<p>Buffett lo sabía. A <span class="gl" data-g="28">See's</span> no la dejaba reinvertir: le sacaba el dinero. Lo que hacía con See's era, exactamente, cobrar un dividendo enorme para ponerlo en otro sitio.</p>
+<p>De modo que la pregunta «¿dividendo sí o no?» está mal hecha. <strong>La buena es: ¿quién puede sacarle más partido a este dinero, la empresa o yo?</strong></p>
+<h2>La cuenta en España</h2>
+<p>A la aritmética hay que ponerle los impuestos de cada país. En el nuestro, el dividendo y la ganancia por vender tributan al mismo tipo, dentro de la renta del ahorro. La diferencia está en sobre qué se paga y cuándo:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th></th>
+<th>Dividendo</th>
+<th>Venta de acciones</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Se tributa por…</td>
+<td>todo lo cobrado</td>
+<td>solo la ganancia</td>
+</tr>
+<tr class="even">
+<td>Cuándo</td>
+<td>cada vez que se cobra</td>
+<td>cuando tú vendes</td>
+</tr>
+<tr class="odd">
+<td>Si no lo necesitas</td>
+<td>pagas igual</td>
+<td>no vendes y no pagas</td>
+</tr>
+</tbody>
+</table>
+<p>Con los fondos hay otra vía: traspasar de uno a otro sin tributar hasta el final, y los fondos que reinvierten los dividendos por dentro evitan el peaje de cada año.</p>
+<p>Dicho esto, hay razones para preferir el dividendo que no salen en la tabla. Obliga al directivo a soltar el dinero. Es difícil de falsear. Permite vivir de las rentas sin mirar el precio. Y mucha gente que aguanta tranquila una caída del 40 % cobrando su dividendo no sería capaz de vender ni una acción ese mes. <strong>Una estrategia algo peor que se cumple gana a una mejor que se abandona.</strong></p>
+<p>Conviene elegirlo sabiendo lo que cuesta, no porque parezca dinero gratis.</p>
+<div class="caja">
+<p class="cj">Con números</p>
+<p><strong>La <span class="gl" data-g="20">recompra</span> es buena o mala según el precio</strong></p>
+<p>Tres socios a partes iguales tienen una empresa que vale 3.000. A cada uno le tocan 1.000. Uno se quiere ir, y la empresa le compra su parte:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>La empresa le paga…</th>
+<th>Queda valiendo…</th>
+<th>A cada uno de los otros dos le tocan…</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="n">900</td>
+<td class="n">2.100</td>
+<td>1.050 (ganan 50)</td>
+</tr>
+<tr class="even">
+<td class="n">1.000</td>
+<td class="n">2.000</td>
+<td class="n">1.000</td>
+</tr>
+<tr class="odd">
+<td class="n">1.100</td>
+<td class="n">1.900</td>
+<td>950 (pierden 50)</td>
+</tr>
+</tbody>
+</table>
+<p>Es el ejemplo de la carta de 2016. La misma operación enriquece o empobrece a los que se quedan. Todo depende del número.</p>
+<p><strong>Sospecha de la empresa que anuncia recompras y no dice a qué precio dejaría de comprar.</strong> Muchas compran cuando les sobra el dinero, que suele ser cuando están caras, y dejan de hacerlo en las crisis, cuando estarían regaladas. Y mira si baja de verdad el número de acciones: a veces la recompra solo tapa las que se han regalado a los directivos.</p>
+</div>
+<h2>Lo que hizo Berkshire</h2>
+<p>Durante décadas no recompró nada. En 2011 puso una regla escrita: podría hacerlo si la acción bajaba del 110 % del <span class="gl" data-g="1">valor contable</span>. En 2012 subió el tope al 120 %, cuando apareció un gran paquete a un 116 %. En 2018 quitó el número y lo dejó a su juicio y al de <span class="gl" data-g="25">Munger</span>.</p>
+<p>Desde entonces, y hasta 2024, gastó unos 78.000 millones de dólares en acciones propias. En 2025 no compró ninguna; la norma le exigía que cotizaran por debajo de lo que valían. En la primera mitad de 2026, ya con <span class="gl" data-g="26">Greg Abel</span>, volvió a comprar por unos 4.800 millones.</p>
+<p>¿Pagará Berkshire dividendo algún día? Él mismo lo previó en 2014. Calculó que en un plazo de diez a veinte años ganaría más de lo que sería capaz de reinvertir con sensatez, y que entonces el consejo tendría que elegir entre repartirlo o recomprar. Es el final natural de cualquier gran negocio. A la bola de nieve se le acaba la cuesta.</p>
+<h3>Las cartas de este capítulo</h3>
+<div class="carta">
+<p class="ct"><strong>Carta de 2011 · Tres maneras de guardar el dinero</strong></p>
+<p><em>Cuándo: febrero de 2012. El oro ha multiplicado su precio por seis en diez años y los bonos no pagan casi nada.</em></p>
+<p>Antes de decidir qué se hace con el dinero hay que decidir dónde se pone. Buffett distingue tres clases de inversiones. Las que se miden en moneda, como los bonos y los depósitos, le parecen de las más peligrosas, porque la inflación se las come: desde 1965 el dólar había perdido el 86 %. Las que no producen nada, como el oro, dependen de que mañana alguien pague más. Y las que producen, negocios, granjas o pisos.</p>
+<p>Para comparar las dos últimas imagina todo el oro del mundo fundido en un cubo de unos veinte metros de lado. Con lo que costaba entonces se podían comprar todas las tierras de cultivo de Estados Unidos, dieciséis petroleras como Exxon, y aún sobraba un billón de dólares para gastos. Dentro de un siglo las tierras habrán dado cien cosechas. El cubo seguirá del mismo tamaño.</p>
+<p>En la misma carta reconoce que perdió más de mil millones con bonos de una eléctrica de Texas.</p>
+<p><strong>La frase:</strong> aquello fue «un gran error no forzado de vuestro presidente».</p>
+<p><strong>Qué pasó después:</strong> el índice de la bolsa multiplicó por siete entre 2012 y 2025. El oro pasó unos años en caída y luego batió récords: quien lo compró por miedo también ganó, aunque sin cosechas por el camino.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/2011ltr.pdf">berkshirehathaway.com/letters/2011ltr.pdf</a></em></p>
+</div>
+<div class="carta">
+<p class="ct"><strong>Carta de 2012 · Por qué no pagamos</strong></p>
+<p><em>Cuándo: marzo de 2013. Berkshire acaba de tener un año flojo, según su dueño, a pesar de ganar 24.100 millones de dólares.</em></p>
+<p>Dedica varias páginas a la política de dividendos porque muchos accionistas, algunos amigos suyos, la preferían distinta. Explica el orden de usos del dinero, desarrolla el ejemplo de la empresa a medias y admite que quien piense otra cosa puede hacerlo por buenas razones.</p>
+<p>Pone su propio caso como prueba. Durante siete años había regalado cerca del 4,25 % de sus acciones de Berkshire cada año. Tenía menos acciones que al principio, y sin embargo su parte del negocio valía más, en dinero, que cuando empezó.</p>
+<p><strong>La cuenta:</strong> 36,12 % de una empresa mayor vale más que el 50 % de una más pequeña.</p>
+<p><strong>Qué pasó después:</strong> en 2014 preguntaron a los accionistas en votación si querían dividendo. Entre los pequeños, ganó el no por cuarenta y cinco a uno.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/2012ltr.pdf">berkshirehathaway.com/letters/2012ltr.pdf</a></em></p>
+</div>
+<h3>Ideas clave</h3>
+<ul>
+<li>Primero reinvertir, luego comprar, luego recomprar barato y al final repartir.</li>
+<li>Cada euro que la empresa se queda tiene que crear al menos un euro de valor.</li>
+<li>Vender un poco puede salir mejor que cobrar dividendo si la empresa reinvierte bien y tú tienes sangre fría.</li>
+<li>Una recompra cara es un regalo a los que se van.</li>
+</ul>
+<h3>La pregunta para tu cartera</h3>
+<div class="carta">
+<p class="ct"><strong>De lo que ganó tu mayor empresa en los últimos cinco años, ¿cuánto repartió, cuánto recompró y cuánto se quedó? Y con lo que se quedó, ¿cuánto más gana hoy?</strong></p>
+</div>
+</section>
+<section class="cap" id="c-cap09"><div class="num">Capítulo 9</div><h1>Las grandes posiciones, una a una</h1><p class="ent">Omaha – 1973 a 2026</p><p>Buffett calculó en 2022 que, en cincuenta y ocho años, había tomado una docena de decisiones realmente buenas. Una cada cinco años. El resto, dijo, fue del montón.</p>
+<p>Este capítulo repasa las que se hicieron en bolsa. No para copiarlas, que ya es tarde, sino para mirar tres momentos de cada una: qué vio al comprar, qué hizo mientras esperaba y cómo acabó. Lo segundo es lo que casi nunca se cuenta.</p>
+<h2>El cuadro</h2>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Empresa</th>
+<th>Años</th>
+<th>Costó</th>
+<th>Llegó a valer</th>
+<th>Final</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Washington Post</td>
+<td>1973-2014</td>
+<td>11 millones de dólares</td>
+<td>1.367 (2007)</td>
+<td>Cambiada por otros activos</td>
+</tr>
+<tr class="even">
+<td><span class="gl" data-g="27">GEICO</span> (primera mitad)</td>
+<td>1976-1996</td>
+<td class="n">46</td>
+<td>1.760 (1993)</td>
+<td>Compró el resto</td>
+</tr>
+<tr class="odd">
+<td>Coca-Cola</td>
+<td>1988-hoy</td>
+<td class="n">1.299</td>
+<td>34.430 (2026)</td>
+<td>Sigue</td>
+</tr>
+<tr class="even">
+<td>Gillette</td>
+<td>1989-2005</td>
+<td class="n">600</td>
+<td>3.732 (1996)</td>
+<td>Se fusionó con Procter &amp; Gamble</td>
+</tr>
+<tr class="odd">
+<td>American Express</td>
+<td>1991-hoy</td>
+<td class="n">1.287</td>
+<td>46.100 (2026)</td>
+<td>Sigue</td>
+</tr>
+<tr class="even">
+<td>Wells Fargo</td>
+<td>1989-2022</td>
+<td>12.730 (2016)</td>
+<td>27.555 (2016)</td>
+<td>Vendida</td>
+</tr>
+<tr class="odd">
+<td>Apple</td>
+<td>2016-hoy</td>
+<td>unos 36.000</td>
+<td>más de 170.000 (2023)</td>
+<td>Vendidos dos tercios</td>
+</tr>
+<tr class="even">
+<td>Japón, cinco casas</td>
+<td>2019-hoy</td>
+<td class="n">13.800</td>
+<td>23.500 (2024)</td>
+<td>Sigue</td>
+</tr>
+</tbody>
+</table>
+<p><em>(Millones de dólares. Los costes son los que figuran en las cartas en cada fecha.)</em></p>
+<h2>Washington Post: comprar en plena tormenta</h2>
+<p>En 1973 y 1974, toda la empresa se vendía en bolsa por alrededor de una cuarta parte de lo que habrían pagado por sus periódicos y sus televisiones en una subasta. No era un secreto. Cualquiera podía hacer la cuenta. Pero la bolsa se hundía, el periódico estaba en guerra con la Casa Blanca por el Watergate y nadie quería comprar nada.</p>
+<p>Buffett compró. Y la acción siguió bajando. Durante mucho tiempo fue perdiendo.</p>
+<p>De los 10,6 millones salieron 1.367 a finales de 2007, unas 129 veces la inversión. Luego internet secó el <span class="gl" data-g="8">foso</span>, y lo que valía el periódico se evaporó en pocos años.</p>
+<p><strong>La lección:</strong> acertó en el precio y en el negocio, y durante cuarenta años el foso fue real. Que luego se secara no convierte la compra en un error. Haber tardado tanto en salir, quizá sí.</p>
+<h2>Coca-Cola: once años parados</h2>
+<p>La compra es famosa: 1988, una marca mundial, un jefe que ponía orden y un mercado con miedo. Entre 1988 y 1994 juntó 400 millones de acciones de hoy.</p>
+<p>Los primeros años fueron de vértigo. A finales de 1996, lo que había costado 1.299 millones valía 10.525. En el verano de 1998 subió bastante más, y se pagaban más de cincuenta veces los beneficios de un año.</p>
+<p>Y ahí se paró. A finales de 2007, el paquete valía 12.274 millones. Once años para subir un 1,4 % anual. El beneficio de la empresa había crecido más de un 70 %, pero la bolsa había pasado de pagar una locura a pagar algo razonable.</p>
+<p>Buffett no vendió. En 2003 y 2004 reconoció que debía haberlo hecho en plena burbuja y que había hablado mucho y actuado poco.</p>
+<p>¿Se equivocó al no vender? Depende de dónde mires. Desde 2000 hasta septiembre de 2026 el precio ha subido un 4,1 % al año, más el dividendo. No es mucho. Pero el dividendo de cada año pasó de 75 millones a 704 en 2022, más de la mitad de lo que costó todo el paquete.</p>
+<p><strong>La lección:</strong> un gran negocio a un precio absurdo da una década de nada. Quien compró Coca-Cola en 1998 compró el mismo foso que él y tuvo un resultado mediocre.</p>
+<h2>American Express: el que no se rinde</h2>
+<p>La había comprado y vendido en los sesenta. Volvió en 1991, cuando la empresa pasaba una mala racha: sus tarjetas costaban más a las tiendas que las de la competencia y algunos restaurantes de Boston habían organizado un boicot.</p>
+<p>Terminó de comprar en 1995. Le costó 1.287 millones. En septiembre de 2026, sin haber puesto un dólar más ni vendido una acción, valía 46.100: treinta y seis veces la inversión.</p>
+<p>Fíjate en cómo se repartió la subida:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Final de</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="n">1996</td>
+<td>2.794 millones</td>
+</tr>
+<tr class="even">
+<td class="n">2007</td>
+<td class="n">7.887</td>
+</tr>
+<tr class="odd">
+<td class="n">2016</td>
+<td class="n">11.231</td>
+</tr>
+<tr class="even">
+<td class="n">2019</td>
+<td class="n">18.874</td>
+</tr>
+<tr class="odd">
+<td>Septiembre de 2026</td>
+<td class="n">46.100</td>
+</tr>
+</tbody>
+</table>
+<p>Más de la mitad de la ganancia llegó en los últimos siete años de una espera de treinta y cinco. Entre medias hubo una crisis, en 2009, en la que la acción perdió más del 80 % y la empresa tuvo que aceptar dinero del Estado.</p>
+<p>También trabajó en silencio otra cosa. American Express fue recomprando acciones y la parte de Berkshire pasó de alrededor del 11 % a más del 20 % sin gastar nada.</p>
+<p><strong>La lección:</strong> la paciencia es más larga de lo que uno cree cuando dice que es paciente.</p>
+<h2>Apple: la tarde</h2>
+<p>Compró entre 2016 y 2018, con más de ochenta y cinco años, y gastó unos 36.000 millones. Pagó un precio bajo, de unas diez a quince veces beneficios, por una de las marcas más queridas del planeta. Muchos veían una empresa de aparatos que cualquier día pasaría de moda. Él vio una de consumo con clientes que no se iban.</p>
+<p>A finales de 2023 valía más de 170.000 millones y pesaba la mitad de la cartera. En 2024 vendió unos dos tercios. En la junta de mayo de 2026 echó la cuenta: entre lo vendido, lo que quedaba y los dividendos, unos 35.000 millones se habían convertido en 185.000, antes de impuestos.</p>
+<p>Es la inversión que más dólares le dio, y contradice dos ideas sobre él: que no compraba tecnología y que no vendía.</p>
+<p><strong>La lección:</strong> el foso cuenta más que el sector. Y «para siempre» era una preferencia, no un juramento.</p>
+<h2>Wells Fargo: cuando cambia el jefe y no te enteras</h2>
+<p>La compró en 1990, en plena crisis inmobiliaria de California, cuando se decía que todos los bancos del estado quebrarían. Buffett hizo la cuenta de lo que pasaría en el peor caso: el banco se quedaría un año sin ganar, y seguiría vivo. Fue una compra magnífica y durante veinticinco años la puso de ejemplo.</p>
+<p>En 2016 se supo que los empleados, apretados por los objetivos de ventas, habían abierto millones de cuentas a clientes que no las habían pedido. Los reguladores limitaron su crecimiento. Berkshire tardó en reaccionar. Vendió entre 2020 y 2022, a precios bajos, después de más de treinta años.</p>
+<p><strong>La lección:</strong> un incentivo mal puesto pudre una cultura excelente. No aparece en las cuentas hasta que es tarde.</p>
+<h2>Japón: dinero prestado y dividendos</h2>
+<p>Una de sus últimas ideas tiene elegancia de relojero. En julio de 2019 empezó a comprar acciones de cinco casas comerciales japonesas: Itochu, Marubeni, Mitsubishi, Mitsui y Sumitomo. Son conglomerados que se parecen bastante a Berkshire, y le asombró lo baratas que estaban.</p>
+<p>Para pagarlas pidió prestado en yenes, a interés fijo y bajísimo. A finales de 2024 le habían costado 13.800 millones de dólares y valían 23.500. Para 2025 esperaba cobrar 812 millones en dividendos y pagar 135 de intereses.</p>
+<p><strong>La lección:</strong> a los ochenta y ocho años encontró algo nuevo mirando un manual con todas las empresas de un país. Y otra vez: el préstamo era en la misma moneda, a tipo fijo y con vencimientos lejanos.</p>
+<div class="caja">
+<p class="cj">Con números</p>
+<p><strong>El precio que pagas decide el siglo</strong></p>
+<p>Una empresa excelente crece un 10 % al año. La compras, esperas y la vendes cuando la bolsa paga por ella 15 veces beneficios, que es lo normal en una empresa corriente. Sin contar dividendos:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Si pagas…</th>
+<th>Ganas al año en 10 años</th>
+<th>En 20 años</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>15 veces beneficios</td>
+<td class="n">10,0 %</td>
+<td class="n">10,0 %</td>
+</tr>
+<tr class="even">
+<td class="n">20 veces</td>
+<td class="n">6,9 %</td>
+<td class="n">8,4 %</td>
+</tr>
+<tr class="odd">
+<td class="n">30 veces</td>
+<td class="n">2,6 %</td>
+<td class="n">6,3 %</td>
+</tr>
+<tr class="even">
+<td class="n">40 veces</td>
+<td class="n">−0,3 %</td>
+<td class="n">4,7 %</td>
+</tr>
+<tr class="odd">
+<td class="n">60 veces</td>
+<td class="n">−4,2 %</td>
+<td class="n">2,6 %</td>
+</tr>
+</tbody>
+</table>
+<p>La empresa es la misma en las cinco filas y ha hecho todo bien. A 40 veces beneficios, diez años de éxito te dejan como estabas.</p>
+<p>El tiempo lo suaviza, pero no lo borra. <strong>Una empresa maravillosa puede ser una inversión mala durante más tiempo del que aguanta casi cualquiera.</strong></p>
+</div>
+<figure class="graf">
+<img alt="Ejemplo teórico, sin dividendos." src="img/g09-precio.webp"/>
+<figcaption>
+Ejemplo teórico, sin dividendos.
+</figcaption>
+</figure>
+<h2>Lo que tienen en común</h2>
+<p>Puestas en fila, las buenas se parecen:</p>
+<ul>
+<li><strong>Compró con malas noticias.</strong> Watergate, un boicot, una crisis inmobiliaria, un lunes negro.</li>
+<li><strong>El problema era pasajero y el foso, no.</strong> Ese es el juicio difícil. Con IBM y con Tesco creyó lo mismo y se equivocó.</li>
+<li><strong>Compró mucho.</strong> Una idea buena con el 1 % del dinero no cambia nada.</li>
+<li><strong>Casi todas pasaron años malos después.</strong> Ninguna subió en línea recta.</li>
+<li><strong>Pocas veces hizo algo.</strong> En treinta años, con Coca-Cola, su trabajo consistió en no vender.</li>
+</ul>
+<p>A finales de septiembre de 2026, la última foto de su vida, Berkshire declaraba 304.200 millones de dólares en acciones de Estados Unidos. El 71,5 % estaba en cinco empresas: Apple, American Express, Alphabet, Coca-Cola y Bank of America. Dos llevaban allí más de treinta años.</p>
+<h3>Las cartas de este capítulo</h3>
+<div class="carta">
+<p class="ct"><strong>Carta de 1996 · Las inevitables</strong></p>
+<p><em>Cuándo: febrero de 1997. La bolsa lleva dos años subiendo con fuerza.</em></p>
+<p>Llama «inevitables» a las pocas empresas cuyo dominio durará, a su juicio, toda la vida de un inversor. Pone dos, Coca-Cola y Gillette, y avisa de que nunca encontrará cincuenta. Por debajo están las «muy probables», mucho más numerosas y que dan más sustos.</p>
+<p>La carta tiene dos advertencias que se citan menos que el elogio. Una, que una dirección que se distrae puede estropear un negocio inevitable, como hizo Coca-Cola cuando se puso a criar gambas. La otra, que se puede pagar demasiado incluso por la mejor empresa, y que en un mercado recalentado el valor tarda muchísimo en alcanzar al precio. Para la mayoría, recuerda, lo mejor es un <span class="gl" data-g="18">fondo índice</span> barato.</p>
+<p><strong>La frase:</strong> si no la tendrías diez años, «ni se te ocurra tenerla diez minutos».</p>
+<p><strong>Qué pasó después:</strong> tenía razón en la advertencia. Coca-Cola se quedó once años parada. Gillette perdió cuota de mercado en los años siguientes y acabó dentro de Procter &amp; Gamble. De las dos inevitables, una lo fue menos.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/1996.html">berkshirehathaway.com/letters/1996.html</a></em></p>
+</div>
+<div class="carta">
+<p class="ct"><strong>Carta de 2022 · La salsa secreta</strong></p>
+<p><em>Cuándo: febrero de 2023. Buffett tiene noventa y dos años.</em></p>
+<p>Con Coca-Cola y American Express explica cómo unos pocos aciertos tapan una vida de decisiones corrientes. Cada una costó 1.300 millones. A finales de 2022 valían 25.000 y 22.000, alrededor del 5 % del patrimonio de Berkshire cada una, un peso parecido al que tenían cuando las compró.</p>
+<p>Luego imagina un error del mismo tamaño: 1.300 millones en un bono que siguiera valiendo lo mismo. Hoy sería el 0,3 % del patrimonio y daría unos 80 millones al año. Un fallo que no crece se vuelve invisible con el tiempo, mientras que un acierto que crece lo llena todo. Las malas hierbas se marchitan solas si las flores florecen.</p>
+<p><strong>La frase:</strong> el dividendo subía cada año, «tan seguro como los cumpleaños».</p>
+<p><strong>Qué pasó después:</strong> American Express valía más del doble en menos de cuatro años y adelantó a Coca-Cola.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/2022ltr.pdf">berkshirehathaway.com/letters/2022ltr.pdf</a></em></p>
+</div>
+<h3>Ideas clave</h3>
+<ul>
+<li>Una docena de aciertos en sesenta años bastó, porque eran grandes y los dejó crecer.</li>
+<li>Las mejores compras se hicieron con malas noticias y problemas pasajeros.</li>
+<li>El precio de entrada puede anular diez años de buen negocio.</li>
+<li>La mayor parte de la ganancia llega tarde.</li>
+</ul>
+<h3>La pregunta para tu cartera</h3>
+<div class="carta">
+<p><strong>¿Qué tendría que pasar para que vendieras tu mejor inversión?</strong> Si la respuesta es «que suba mucho», vuelve a leer la tabla de American Express.</p>
+</div>
+</section>
+<section class="cap" id="c-cap10"><div class="num">Capítulo 10</div><h1>Anatomía de sus errores</h1><p class="ent">Omaha – 1962 a 2025</p><p>Un inversor que solo cuenta sus aciertos no está enseñando nada. Buffett dejó por escrito, con importe y fecha, una colección de equivocaciones que ninguna otra gran empresa ha publicado. Es la parte más útil de las cartas, porque los aciertos dependen en parte de la suerte y los errores se repiten.</p>
+<p>Este capítulo hace lo que haría un forense: mirar de qué murió cada uno.</p>
+<h2>El catálogo</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Error</th>
+<th>Qué costó</th>
+<th>De qué murió</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Berkshire (1962-1965)</td>
+<td>Él lo cifró en unos 100.000 millones de dólares</td>
+<td>Enfado; negocio malo y barato</td>
+</tr>
+<tr class="even">
+<td>US Air (1989)</td>
+<td>358 millones, rebajados un 75 %</td>
+<td>Creyó que un contrato protegía de un mal negocio</td>
+</tr>
+<tr class="odd">
+<td>Dexter Shoe (1993)</td>
+<td>433 millones, pagados en acciones</td>
+<td><span class="gl" data-g="8">Foso</span> imaginario</td>
+</tr>
+<tr class="even">
+<td><span class="gl" data-g="29">General Re</span> (1998)</td>
+<td>Pérdidas de miles de millones; pagada en acciones</td>
+<td>No revisó lo que compraba</td>
+</tr>
+<tr class="odd">
+<td>Bonos de Energy Future (2007)</td>
+<td>1.390 millones en rebajas hasta 2011</td>
+<td>Apostó por el precio del gas</td>
+</tr>
+<tr class="even">
+<td>ConocoPhillips (2008)</td>
+<td>Varios miles de millones</td>
+<td>Compró petróleo en máximos</td>
+</tr>
+<tr class="odd">
+<td>Bancos irlandeses (2008)</td>
+<td>244 millones, que se quedaron en 27</td>
+<td>Baratos por algo</td>
+</tr>
+<tr class="even">
+<td>IBM (2011)</td>
+<td>Vendida con pérdidas</td>
+<td>Foso que se secaba</td>
+</tr>
+<tr class="odd">
+<td>Tesco (2012-2014)</td>
+<td>444 millones después de impuestos</td>
+<td>Tardó en vender</td>
+</tr>
+<tr class="even">
+<td>Kraft Heinz (2015)</td>
+<td>Rebajas de 3.000 y 3.800 millones</td>
+<td>Pagó demasiado</td>
+</tr>
+<tr class="odd">
+<td>Precision Castparts (2016)</td>
+<td>La mayor parte de 11.000 millones</td>
+<td>Pagó demasiado</td>
+</tr>
+<tr class="even">
+<td>Aerolíneas (2016-2020)</td>
+<td>Vendidas con pérdidas</td>
+<td>Sector malo; y una pandemia</td>
+</tr>
+</tbody>
+</table>
+<p>Doce entierros. Se pueden agrupar en cinco causas.</p>
+<h2>Primera causa: ver un foso donde no lo hay</h2>
+<p>Dexter hacía buenos zapatos en Maine. Buffett escribió que era una de las empresas mejor dirigidas que había visto. Sabía que casi todos los zapatos se importaban ya de países con salarios bajos y pensó que Dexter era distinta.</p>
+<p>No lo era. A los pocos años, su ventaja había desaparecido.</p>
+<p>Lo grave fue la forma de pago. Entregó 25.203 acciones de Berkshire. Mira cómo ha ido engordando la factura:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Fecha</th>
+<th>Lo que valían las acciones entregadas</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="n">1993</td>
+<td>433 millones de dólares</td>
+</tr>
+<tr class="even">
+<td class="n">2007</td>
+<td class="n">3.500</td>
+</tr>
+<tr class="odd">
+<td class="n">2014</td>
+<td class="n">5.700</td>
+</tr>
+<tr class="even">
+<td>Octubre de 2026</td>
+<td>unos 20.700</td>
+</tr>
+</tbody>
+</table>
+<p>Un error pagado en efectivo se queda quieto. Un error pagado con un negocio que crece, crece con él. <strong>Pagar con acciones propias es vender un trozo de lo mejor que tienes.</strong> Lo mismo pasó con General Re.</p>
+<h2>Segunda causa: pagar demasiado</h2>
+<p>Aquí el negocio es bueno y la cuenta, no. Kraft Heinz tenía marcas centenarias. Pero los supermercados habían ganado poder: la marca propia de Costco, con pocas décadas de vida, vendía ya más que Kraft Heinz entera. Buffett admitió en 2019 que había pagado de más.</p>
+<p>En el caso de Precision Castparts fue más preciso. Se equivocó, dijo, al estimar lo que ganaría de media en el futuro, y por tanto al calcular el precio. No culpó a la pandemia.</p>
+<p>Es el error de los buenos inversores. Quien ha aprendido que la calidad vale la pena acaba creyendo, algún día, que vale cualquier cosa.</p>
+<h2>Tercera causa: el contrato no salva el negocio</h2>
+<p>En 1989 puso 358 millones en unas <span class="gl" data-g="21">acciones preferentes</span> de US Air que pagaban un 9,25 % fijo. Parecía seguro: cobraba antes que los accionistas. La compañía perdió 2.400 millones entre 1990 y 1994 y dejó de pagar. Berkshire rebajó la inversión en un 75 %.</p>
+<p>Lo divertido es que acabó bien. La empresa se recuperó un tiempo, pagó los atrasos con recargo y en 1998 salió con una buena ganancia. Luego quebró dos veces.</p>
+<p>Buffett lo contó siempre como un error, aunque ganara. <strong>Un mal razonamiento con buen resultado sigue siendo un mal razonamiento.</strong> Quien no lo apunta así lo repite, y él lo repitió: en 2016 compró acciones de las cuatro grandes aerolíneas del país.</p>
+<h2>Cuarta causa: chuparse el dedo</h2>
+<p>Con Tesco, la cadena británica, llegó a tener 415 millones de acciones. En 2013 empezó a no fiarse de la dirección y vendió 114 millones, con beneficio. Podía haber vendido todo. Fue vendiendo sin prisa. Al salir del todo, había perdido 444 millones después de impuestos.</p>
+<p><span class="gl" data-g="25">Munger</span> tenía para eso una expresión, chuparse el dedo. Buffett escribió que en los negocios las malas noticias suelen llegar en cadena: aparece una cucaracha en la cocina y, con los días, van saliendo sus parientes.</p>
+<p>Veinte años con la textil, más de diez con Kraft Heinz, cuatro con Wells Fargo después del escándalo. Es su error más repetido, y es primo de su mayor virtud. La misma paciencia que le hizo no tocar Coca-Cola le hizo no tocar lo que tenía que haber tirado.</p>
+<h2>Quinta causa: lo que no compró</h2>
+<p>No salen en la tabla porque no salen en ninguna. En 1972 le ofrecieron una televisión en Dallas por 35 millones. Dijo que no sin una buena razón. En 2006 ganaba 73 al año.</p>
+<p>También contó que dejó de comprar Walmart porque la acción subió un poco y él esperaba que volviera a bajar, y calculó que aquel capricho había costado unos 10.000 millones. De Amazon y de Google dijo que las tuvo delante: <span class="gl" data-g="27">GEICO</span> le pagaba a Google por cada clic en sus anuncios, y sabía lo bien que funcionaba.</p>
+<p>¿Cuentan como errores? Puso una condición sensata. Solo valen los negocios que entendía. No haber comprado Microsoft no es una omisión, sino respetar el borde del círculo.</p>
+<div class="caja">
+<p class="cj">Con números</p>
+<p><strong>Por qué importan más los grandes que los muchos</strong></p>
+<p>Dos inversores toman diez decisiones con 10.000 € cada uno, 1.000 por decisión:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th></th>
+<th>Ana</th>
+<th>Bruno</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Aciertos</td>
+<td>8 de 10</td>
+<td>4 de 10</td>
+</tr>
+<tr class="even">
+<td>Lo que ganan los aciertos</td>
+<td>+10 % (los vende enseguida)</td>
+<td>+150 % (los deja correr)</td>
+</tr>
+<tr class="odd">
+<td>Lo que pierden los fallos</td>
+<td>−50 % (espera a recuperar)</td>
+<td>−20 % (corta pronto)</td>
+</tr>
+<tr class="even">
+<td><strong>Al final tienen</strong></td>
+<td class="n"><strong>9.800 €</strong></td>
+<td class="n"><strong>14.800 €</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Ana acierta el doble y pierde dinero.</p>
+<p>Cuando repases tu cartera, no cuentes aciertos. Suma lo ganado con ellos, resta lo perdido con los fallos y mira de cuántas decisiones ha venido la mayor parte. Casi siempre son dos o tres.</p>
+</div>
+<h2>Un protocolo para los tuyos</h2>
+<p>De las doce autopsias se puede sacar un procedimiento que cabe en una hoja.</p>
+<p><strong>Antes de comprar,</strong> escribe tres líneas: por qué, a qué precio dejarías de comprar y qué hecho te demostraría que te equivocas. Ponle fecha.</p>
+<p><strong>Cuando baje,</strong> lee lo escrito antes de mirar el precio. Si ha ocurrido el hecho que anotaste, vende, aunque duela. Si no ha ocurrido, decide si comprarías hoy.</p>
+<p><strong>Cuando suba,</strong> haz lo mismo. La razón para vender es que el negocio haya cambiado o que el precio sea una locura, no que ya ganes un 30 %.</p>
+<p><strong>Una vez al año,</strong> escribe tu carta. Una página, dirigida a alguien de tu familia que no sepa de esto. Qué has hecho, cuánto has ganado comparado con un índice y en qué te has equivocado. Buffett escribía pensando en sus hermanas, Doris y Bertie: gente lista, con dinero en la empresa y sin conocimientos de contabilidad.</p>
+<p>El último punto es el que más enseña. Cuesta mucho contarle una tontería a una hermana sin darse cuenta de que lo es.</p>
+<h3>Las cartas de este capítulo</h3>
+<div class="carta">
+<p class="ct"><strong>Carta de 2008 · Hice algunas tonterías</strong></p>
+<p><em>Cuándo: febrero de 2009, a pocos días del punto más bajo de la bolsa.</em></p>
+<p>Berkshire acaba de vivir el peor año desde que él manda, con una bajada del 9,6 % en su <span class="gl" data-g="1">valor contable</span>. Entre explicaciones sobre la crisis, Buffett separa los fallos por acción y por omisión. Compró mucho de ConocoPhillips cuando el petróleo rozaba máximos y no supo prever lo que vendría en medio año. Compró dos bancos irlandeses que le parecían baratos y perdió el 89 %. Y tardó en reaccionar ante hechos nuevos que ya tenía delante.</p>
+<p>Añade una reflexión sobre los modelos matemáticos que habían llevado a los bancos al desastre. Recomienda desconfiar de las fórmulas hechas por gente que las explica con aire de sacerdote. La historia que usan los modelos suele ser demasiado corta.</p>
+<p><strong>La frase:</strong> «Al invertir, el pesimismo es tu amigo; la euforia, tu enemigo».</p>
+<p><strong>Qué pasó después:</strong> los préstamos que hizo aquel otoño a Goldman Sachs y General Electric dieron grandes beneficios. Los errores de ese año, comparados con ellos, casi no se notaron.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/2008ltr.pdf">berkshirehathaway.com/letters/2008ltr.pdf</a></em></p>
+</div>
+<div class="carta">
+<p class="ct"><strong>Carta de 2020 · Una estimación equivocada</strong></p>
+<p><em>Cuándo: febrero de 2021, en plena pandemia.</em></p>
+<p>Berkshire se apunta una pérdida contable de 11.000 millones de dólares, casi toda por Precision Castparts. Explica que la empresa es buena y su jefe también, que nadie le engañó y que fue él quien calculó mal. No era la primera vez, reconoce.</p>
+<p>Aprovecha para explicar por qué prefiere un trozo pequeño de un negocio extraordinario a controlar entero uno mediocre. Los conglomerados de los años sesenta compraban empresas corrientes pagando con acciones infladas y maquillaban las cuentas, y mientras duró la música todos parecieron genios. La suya, dice, es una mezcla: empresas enteras y pedazos de otras, y el criterio es el mismo.</p>
+<p><strong>La frase:</strong> «Pagué demasiado por la empresa».</p>
+<p><strong>Qué pasó después:</strong> la aviación se recuperó y el negocio mejoró. El precio pagado, que era el error, siguió siendo el mismo.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/2020ltr.pdf">berkshirehathaway.com/letters/2020ltr.pdf</a></em></p>
+</div>
+<h3>Ideas clave</h3>
+<ul>
+<li>Hay cinco causas de muerte: foso falso, precio excesivo, confiar en un contrato, no vender a tiempo y no comprar lo que se entendía.</li>
+<li>Un error pagado con acciones propias crece con los años.</li>
+<li>Juzga el razonamiento, no solo el resultado.</li>
+<li>Importa cuánto ganas cuando aciertas y cuánto pierdes cuando fallas, más que cuántas veces aciertas.</li>
+</ul>
+<h3>La pregunta para tu cartera</h3>
+<div class="carta">
+<p><strong>¿Qué tienes hoy que no volverías a comprar?</strong> Pues eso ya lo has decidido. Falta hacerlo.</p>
+</div>
+</section>
+<section class="cap" id="c-cap11"><div class="num">Capítulo 11</div><h1>El tamaño, los costes y la apuesta</h1><p class="ent">Omaha y Nueva York – 1969 a 2017</p><p>El mayor enemigo de Warren Buffett fue su propio éxito. Lo dijo él de muchas maneras. Una cartera gorda es enemiga de los rendimientos altos.</p>
+<p>La mayoría de los inversores tiene el enemigo contrario. No es el tamaño: son los costes. Este capítulo junta los dos porque responden a la misma pregunta. ¿Por qué es tan difícil ganarle al índice, incluso para el mejor?</p>
+<h2>La tiranía de los ceros</h2>
+<p>Imagina que encuentras una inversión espléndida que ganará 5.000 millones de dólares. Mira lo que significa según lo grande que seas:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Dinero que manejas</th>
+<th>Esa inversión te sube un…</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>10.000 millones</td>
+<td class="n">50 %</td>
+</tr>
+<tr class="even">
+<td>100.000 millones</td>
+<td class="n">5 %</td>
+</tr>
+<tr class="odd">
+<td>700.000 millones</td>
+<td class="n">0,7 %</td>
+</tr>
+</tbody>
+</table>
+<p>A finales de 2025, el patrimonio de Berkshire era de 717.400 millones. La mejor idea del año apenas se nota.</p>
+<p>Y hay otro problema. Para mover la aguja solo sirven las empresas enormes. En todo el mundo hay unas pocas decenas de ese tamaño, las estudia todo el mundo y rara vez están baratas. El Buffett de los años cincuenta podía elegir entre miles. El de 2020, entre un puñado.</p>
+<p>En 1999 dijo que, si manejara un millón de dólares, estaba seguro de poder ganar un 50 % al año. Se ha discutido mucho si era una exageración. La idea de fondo es difícil de negar: <strong>en lo pequeño hay menos ojos mirando.</strong> Es quizá la única ventaja que un particular tiene sobre Berkshire.</p>
+<p>Los números de su propia tabla lo confirman. Hasta 1984 le sacó al índice 18 puntos al año. En los veinte siguientes, 10. En los veintiuno últimos, 0,1. No cambió de ideas. Cambió de talla.</p>
+<h2>La aritmética que nadie puede discutir</h2>
+<p>La otra mitad de la historia es una suma. La explicó en la carta de 2016.</p>
+<p>Divide a todos los inversores en dos grupos. El A son los activos: eligen, compran y venden. El B compra un poco de todo y no hace nada. Entre los dos tienen toda la bolsa.</p>
+<p>El grupo B gana lo mismo que la bolsa. Por fuerza, entonces, el grupo A también gana lo mismo que la bolsa, de media y antes de gastos. Unos ganan más porque otros ganan menos.</p>
+<p>Pero el A gasta mucho más. Paga analistas, comisiones, oficinas con vistas. <strong>Así que, después de gastos, el grupo A tiene que ganar menos que el B.</strong> No es una opinión ni depende de si son listos. Es una resta.</p>
+<p>Dentro del grupo A hay personas que ganan al índice durante muchos años. Buffett calculaba que había conocido a unas diez que se veía venir. El problema es distinguirlas antes, y que cuando se hacen famosas les llega tanto dinero que dejan de poder hacerlo.</p>
+<h2>La apuesta</h2>
+<p>En 2007 puso el argumento a prueba con 318.250 dólares por barba. Sostuvo que un <span class="gl" data-g="18">fondo índice</span> barato ganaría en diez años a cualquier selección de <span class="gl" data-g="19">fondos de cobertura</span> que escogiera un profesional. Aceptó Ted Seides, de la firma Protégé Partners. Eligió cinco fondos que a su vez invertían en más de cien.</p>
+<p>Empezó el 1 de enero de 2008. Fue un comienzo malísimo para Buffett:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Año</th>
+<th>Media de los cinco</th>
+<th>Fondo índice</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="n">2008</td>
+<td class="n">−23,9 %</td>
+<td class="n">−37,0 %</td>
+</tr>
+<tr class="even">
+<td class="n">2009</td>
+<td class="n">16,1</td>
+<td class="n">26,6</td>
+</tr>
+<tr class="odd">
+<td class="n">2010</td>
+<td class="n">8,6</td>
+<td class="n">15,1</td>
+</tr>
+<tr class="even">
+<td class="n">2011</td>
+<td class="n">−2,2</td>
+<td class="n">2,1</td>
+</tr>
+<tr class="odd">
+<td class="n">2012</td>
+<td class="n">6,8</td>
+<td class="n">16,0</td>
+</tr>
+<tr class="even">
+<td class="n">2013</td>
+<td class="n">12,6</td>
+<td class="n">32,3</td>
+</tr>
+<tr class="odd">
+<td class="n">2014</td>
+<td class="n">5,2</td>
+<td class="n">13,6</td>
+</tr>
+<tr class="even">
+<td class="n">2015</td>
+<td class="n">1,2</td>
+<td class="n">1,4</td>
+</tr>
+<tr class="odd">
+<td class="n">2016</td>
+<td class="n">0,8</td>
+<td class="n">11,9</td>
+</tr>
+<tr class="even">
+<td class="n">2017</td>
+<td class="n">14,1</td>
+<td class="n">21,8</td>
+</tr>
+<tr class="odd">
+<td><strong>En diez años</strong></td>
+<td class="n"><strong>36,3 %</strong></td>
+<td class="n"><strong>125,8 %</strong></td>
+</tr>
+</tbody>
+</table>
+<p><em>(La media de los cinco es un cálculo nuestro, año a año. En 2017 solo quedaban cuatro.)</em></p>
+<p>El primer año, los fondos de cobertura hicieron lo que prometían: cayeron menos. Es lo único que ganaron. En los nueve siguientes, el índice fue por delante en todos.</p>
+<figure class="graf">
+<img alt="Uno de los cinco fondos se cerró en 2017 y su línea acaba antes." src="img/g11-apuesta.webp"/>
+<figcaption>
+Uno de los cinco fondos se cerró en 2017 y su línea acaba antes.
+</figcaption>
+</figure>
+<p>Seides defendió después que la muestra era un solo periodo y muy favorable a la bolsa americana, y no le falta razón. Si la apuesta hubiera cubierto de 2000 a 2009, el índice habría perdido dinero. Pero el argumento de Buffett no era que el índice suba siempre. Era sobre quién se queda con lo que sube.</p>
+<h2>Adónde fue el dinero</h2>
+<p>Los fondos elegidos cobraban, más o menos, un 2 % fijo y un 20 % de las ganancias. Los que los elegían añadían su propia comisión. Buffett estimó que alrededor del 60 % de lo que habían ganado los cinco en los nueve primeros años se quedó en manos de los gestores.</p>
+<p>Con la misma lógica hizo un cálculo que él mismo llamó muy tosco: la búsqueda de consejo superior les había costado a los grandes inversores, en una década, más de 100.000 millones de dólares.</p>
+<p>Los que más pagaban no eran los pequeños. Eran las fundaciones, los fondos de pensiones y los muy ricos. Los llamaba la élite. Contaba que, cuando le pedían consejo y recomendaba un fondo barato, el rico le daba las gracias y se iba a buscar a alguien más caro. Está acostumbrado a que en todo lo demás lo caro sea mejor. <strong>En esto, lo que pagas es lo que no recibes.</strong></p>
+<div class="caja">
+<p class="cj">Con números</p>
+<p><strong>Veinte años de comisiones</strong></p>
+<p>Pones 100.000 € en algo que gana un 8 % al año antes de gastos:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th></th>
+<th>Al cabo de 20 años</th>
+<th>Se han llevado</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Fondo índice, 0,05 %</td>
+<td class="n">461.799 €</td>
+<td>unos 4.000 €</td>
+</tr>
+<tr class="even">
+<td>Fondo corriente de banco, 1,5 %</td>
+<td class="n">352.365 €</td>
+<td>unos 114.000 €</td>
+</tr>
+<tr class="odd">
+<td>Fondo de cobertura, 2 % y 20 % de lo ganado</td>
+<td class="n">255.403 €</td>
+<td>unos 211.000 €</td>
+</tr>
+</tbody>
+</table>
+<p><em>(Sin gastos habrían sido 466.096 €. Comisiones restadas de la rentabilidad de cada año. Es un ejemplo nuestro.)</em></p>
+<p>El tercero se queda con más de la mitad de la ganancia. Y tú has puesto todo el dinero y has corrido todo el riesgo.</p>
+<p><strong>Busca hoy los «gastos corrientes» de tu fondo.</strong> Vienen en el documento de datos fundamentales, que es corto y obligatorio. En España es fácil encontrar fondos de bolsa cerca del 1,5 % o por encima.</p>
+</div>
+<h2>Otra lección, escondida en un bono</h2>
+<p>A mitad de la apuesta pasó algo que él consideraba más instructivo que el resultado.</p>
+<p>El dinero estaba en bonos del Tesoro <span class="gl" data-g="22">sin cupón</span>, comprados a 64 centavos por dólar y que valdrían un dólar al final. En 2012 habían subido tanto que solo les quedaba por dar un 0,88 % anual. En ese momento, las empresas del índice pagaban un 2,5 % solo en dividendos.</p>
+<p>¿Qué era más seguro para los cinco años que faltaban? El manual dice que los bonos del Estado. Los dos apostantes los vendieron y compraron acciones de Berkshire. La asociación de niñas de Omaha que debía cobrar un millón recibió 2,2.</p>
+<p>El riesgo no está en la etiqueta «renta fija» o «renta variable». Está en el precio y en el plazo. Para el que necesita el dinero en un año, la bolsa es peligrosa. Para el que lo necesita dentro de treinta, casi siempre lo es más el bono, porque la inflación no descansa.</p>
+<h3>Las cartas de este capítulo</h3>
+<div class="carta">
+<p class="ct"><strong>Carta de 2016 · La élite y sus comisiones</strong></p>
+<p><em>Cuándo: febrero de 2017. Faltan diez meses para que acabe la apuesta y ya está decidida.</em></p>
+<p>Es el alegato más completo de Buffett contra los costes. Cuenta los nueve primeros años, con el índice en un 85,4 % y los cinco fondos entre un 2,9 y un 62,8. Explica la aritmética de los dos grupos y homenajea a Jack Bogle, el fundador de Vanguard, que dedicó su vida a poner fondos baratos al alcance de cualquiera y del que muchos se reían.</p>
+<p>También dedica unas páginas a las <span class="gl" data-g="20">recompras</span>, con el ejemplo de los tres socios que vimos en el capítulo 8, y otras a lo mucho que ha crecido la riqueza de Estados Unidos.</p>
+<p><strong>La frase:</strong> «Ganará el grupo que tenga menos costes».</p>
+<p><strong>Qué pasó después:</strong> los fondos baratos que copian un índice han seguido creciendo y hoy manejan en Estados Unidos más dinero que los que eligen acciones. Hay quien teme que, si todos compran el índice, nadie mire los precios. Es una duda razonable, y de momento no ha ocurrido.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/2016ltr.pdf">berkshirehathaway.com/letters/2016ltr.pdf</a></em></p>
+</div>
+<div class="carta">
+<p class="ct"><strong>Carta de 2017 · Cuentas cerradas</strong></p>
+<p><em>Cuándo: febrero de 2018. La apuesta terminó el 29 de diciembre.</em></p>
+<p>Publica la tabla completa, fondo por fondo y año por año. Subraya que en todo ese tiempo él no tuvo que hacer nada, mientras los gestores tomaron decenas de miles de decisiones. Para invertir bien, concluye, no hace falta una gran inteligencia ni un título: hace falta no contagiarse del miedo ni del entusiasmo de los demás y estar dispuesto a parecer tonto.</p>
+<p>En la misma carta reconoce que de los 65.300 millones que creció el patrimonio de Berkshire en 2017, unos 29.000 no los ganó nadie: se los regaló una bajada de impuestos. Y publica las cuatro grandes caídas de su acción como argumento contra invertir a crédito.</p>
+<p><strong>La frase:</strong> «Los resultados van y vienen. Las comisiones nunca fallan».</p>
+<p><strong>Qué pasó después:</strong> entre 2018 y 2025, el índice ganó de media más de un 14 % al año.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/2017ltr.pdf">berkshirehathaway.com/letters/2017ltr.pdf</a></em></p>
+</div>
+<h3>Ideas clave</h3>
+<ul>
+<li>El tamaño aplasta la rentabilidad. En lo pequeño, un particular tiene una ventaja que Berkshire perdió.</li>
+<li>Antes de gastos, los activos en conjunto empatan con el índice. Después, pierden.</li>
+<li>Una comisión del 1,5 % se come alrededor de un tercio de la ganancia en veinte años.</li>
+<li>El riesgo depende del precio y del plazo, no del nombre del producto.</li>
+</ul>
+<h3>La pregunta para tu cartera</h3>
+<div class="carta">
+<p><strong>¿Cuántos euros, no qué porcentaje, pagaste el año pasado en comisiones?</strong> Súmalos. Luego pregúntate qué te dieron a cambio.</p>
+</div>
+</section>
+<section class="cap" id="c-cap12"><div class="num">Capítulo 12</div><h1>Qué se puede copiar y qué no</h1><p class="ent">Omaha – 2025 a…</p><p>Has llegado al final con una lista de ideas y seguramente con ganas de aplicarlas. Es el momento más peligroso.</p>
+<p>Hay miles de personas que han leído todas las cartas. Casi ninguna ha tenido resultados parecidos. No es que las ideas sean falsas. Es que una parte de lo que hacía Buffett no se puede copiar, y conviene saber cuál antes de poner dinero.</p>
+<h2>Lo que no puedes copiar</h2>
+<p><strong>El dinero barato.</strong> Tuvo hasta 171.000 millones ajenos sin fecha de devolución. Tú tienes tus ahorros.</p>
+<p><strong>Las condiciones.</strong> En 2008, Goldman Sachs le ofreció un 10 % anual y opciones de regalo porque su nombre valía más que su dinero. A ti te ofrecen lo que queda.</p>
+<p><strong>Comprar empresas enteras.</strong> Cuando compraba el cien por cien, decidía adónde iba cada dólar. Podía sacar el dinero de los bombones y meterlo en un ferrocarril sin que Hacienda se llevara nada por el camino.</p>
+<p><strong>El teléfono.</strong> Le llamaban familias que querían vender su empresa a alguien que la cuidara.</p>
+<p><strong>La época.</strong> Empezó en 1950, en el país que mejor iba a funcionar en los setenta años siguientes, cuando las acciones estaban muy baratas y casi nadie leía balances.</p>
+<p><strong>El tiempo de cada día.</strong> Leía cinco o seis horas diarias, durante setenta años, porque le divertía. Si a ti no te divierte, no lo harás, y no pasa nada.</p>
+<p><strong>Ser él.</strong> Tenía una memoria descomunal para los números y una falta de interés igual de grande por casi todo lo demás. Lo segundo ayudaba tanto como lo primero.</p>
+<h2>Lo que sí</h2>
+<p>La lista de lo que se puede copiar es más larga de lo que parece, y ninguna de estas cosas requiere talento.</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>Lo que hacía</th>
+<th>Cómo se hace en casa</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Pensar en negocios, no en cotizaciones</td>
+<td>Mira el precio una vez al mes, y las cuentas una vez al año</td>
+</tr>
+<tr class="even">
+<td>Quedarse en el borde de lo que sabía</td>
+<td>Escribe tres líneas antes de comprar. Si no salen, no compres</td>
+</tr>
+<tr class="odd">
+<td>Esperar</td>
+<td>Acepta que muchos años no habrá nada que hacer</td>
+</tr>
+<tr class="even">
+<td>No deber nada que puedan reclamar</td>
+<td>Colchón primero. Nunca invertir a crédito</td>
+</tr>
+<tr class="odd">
+<td>Pagar pocos impuestos y pocas comisiones</td>
+<td>Mover poco. Mirar los gastos</td>
+</tr>
+<tr class="even">
+<td>Reconocer errores por escrito</td>
+<td>Tu carta anual, de una página</td>
+</tr>
+<tr class="odd">
+<td>Elegir con quién trabajaba</td>
+<td>Desconfía de quien cobra por que te muevas</td>
+</tr>
+<tr class="even">
+<td>Vivir muy por debajo de lo que podía</td>
+<td>Es la única manera de tener algo que invertir</td>
+</tr>
+</tbody>
+</table>
+<p>La mitad derecha no te hará millonario. Te pondrá, sin exagerar, por delante de la mayoría de los inversores, porque casi todo lo que resta rentabilidad a la gente está en no hacer esas ocho cosas.</p>
+<h2>Y entonces, ¿elijo acciones o no?</h2>
+<p>Buffett contestó durante treinta años lo mismo: para la gran mayoría, un <span class="gl" data-g="18">fondo índice</span> barato, comprado poco a poco. Se lo dejó mandado a su propia mujer.</p>
+<p>Si aun así quieres elegir empresas, y este libro es para gente que quiere, hay una manera honrada de hacerlo:</p>
+<ol type="1">
+<li><strong>Pon la base en lo aburrido.</strong> La mayor parte del dinero, en un fondo índice global barato.</li>
+<li><strong>Separa una parte pequeña</strong> para elegir tú. Una que puedas perder a la mitad sin cambiar de vida.</li>
+<li><strong>Mídela aparte,</strong> con dividendos y gastos, contra ese mismo índice.</li>
+<li><strong>Dale cinco años.</strong> Con menos no sabrás si es talento o suerte. Con cinco, tampoco del todo.</li>
+<li><strong>Haz caso al resultado.</strong> Si pierdes contra el índice, ya sabes lo que cuesta tu afición. Hay aficiones peores. Pero no le entregues el resto.</li>
+</ol>
+<p>Es menos emocionante que lo que promete la portada de casi cualquier libro sobre Buffett.</p>
+<h2>Berkshire sin Buffett</h2>
+<p>Dejó la dirección al acabar 2025 y la presidencia en septiembre de 2026. <span class="gl" data-g="26">Greg Abel</span>, un canadiense que venía de la energía, manda desde el 1 de enero de 2026.</p>
+<p>¿Es Berkshire una buena inversión ahora? No lo sabemos, y desconfía de quien lo sepa. Sí podemos poner en una mesa lo que hay a favor y en contra:</p>
+<table class="corta">
+<thead>
+<tr class="header">
+<th>A favor</th>
+<th>En contra</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Negocios variados que ganan dinero haya lo que haya</td>
+<td>Un tamaño que impide crecer deprisa</td>
+</tr>
+<tr class="even">
+<td>Mucho dinero en caja para la próxima crisis</td>
+<td>Mucho dinero en caja que rinde poco mientras no llega</td>
+</tr>
+<tr class="odd">
+<td>Una cultura escrita, con directivos que llevan décadas</td>
+<td>Nadie llama ya preguntando por Warren</td>
+</tr>
+<tr class="even">
+<td>Accionistas que no venden al primer susto</td>
+<td>La costumbre de imitar a los demás acecha a cualquier empresa sin fundador</td>
+</tr>
+</tbody>
+</table>
+<p>Él mismo la dejó descrita en 2014, en la carta de los cincuenta años. Le parecía de las inversiones con menos riesgo de perder el dinero para siempre. Avisaba de que las ganancias futuras no se parecerían a las pasadas y de que esperaba ganarle a la empresa media por poco. Y pedía a su sucesor que peleara contra tres enfermedades que han matado a compañías más fuertes: la arrogancia, la burocracia y la complacencia.</p>
+<p>En su primer año, Abel mantuvo Apple, American Express y Coca-Cola, vendió algo de Bank of America, volvió a recomprar acciones y, por lo que se sabe hasta diciembre, la acción lo hizo mejor que el índice. Un año no significa nada. Lo sabes desde el capítulo 1.</p>
+<div class="caja">
+<p class="cj">Con números</p>
+<p><strong>Diez preguntas antes de comprar una acción</strong></p>
+<p>Es un resumen del libro en forma de examen. Cada sí vale un punto:</p>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th>Pregunta</th>
+<th>Capítulo</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="n">1</td>
+<td>¿Puedo explicar en dos frases cómo gana dinero?</td>
+<td class="n">7</td>
+</tr>
+<tr class="even">
+<td class="n">2</td>
+<td>¿Ha ganado más del 12 % sobre su capital casi todos los años de la última década?</td>
+<td class="n">5</td>
+</tr>
+<tr class="odd">
+<td class="n">3</td>
+<td>¿Sé por qué no le quitan los clientes?</td>
+<td class="n">5</td>
+</tr>
+<tr class="even">
+<td class="n">4</td>
+<td>¿Lo que le queda al dueño, después de invertir para mantenerse, se parece al beneficio que publica?</td>
+<td class="n">4</td>
+</tr>
+<tr class="odd">
+<td class="n">5</td>
+<td>¿Aguantaría dos años malos con la deuda que tiene?</td>
+<td class="n">6</td>
+</tr>
+<tr class="even">
+<td class="n">6</td>
+<td>¿Lo que ha retenido ha servido para ganar más?</td>
+<td class="n">8</td>
+</tr>
+<tr class="odd">
+<td class="n">7</td>
+<td>¿Sale bien la cuenta con un crecimiento modesto y vendiéndola a 15 veces beneficios?</td>
+<td class="n">9</td>
+</tr>
+<tr class="even">
+<td class="n">8</td>
+<td>Si cayera a la mitad mañana, ¿compraría más?</td>
+<td class="n">3</td>
+</tr>
+<tr class="odd">
+<td class="n">9</td>
+<td>¿He escrito qué me haría cambiar de opinión?</td>
+<td class="n">10</td>
+</tr>
+<tr class="even">
+<td class="n">10</td>
+<td>¿De verdad espero que gane a un fondo índice, y por qué?</td>
+<td class="n">11</td>
+</tr>
+</tbody>
+</table>
+<p>Con menos de ocho, pasa a la siguiente. No hay penalización por no jugar. Buffett lo comparaba con un bateador al que nadie puede eliminar por dejar pasar bolas: puede quedarse con el bate al hombro toda la tarde hasta que venga una a su gusto.</p>
+<p><em>(La nota es nuestra, y sirve para ordenar la cabeza. No predice nada.)</em></p>
+</div>
+<h2>Lo que queda</h2>
+<p>En la carta de 1989, al hablar de con quién quería trabajar, Buffett dejó una idea que no tiene fórmula. Prefería asociarse con gente que le gustaba y a la que admiraba, aunque ganara algo menos. Nunca había conseguido hacer un buen negocio con una mala persona.</p>
+<p>Se puede leer como una regla de inversión, y lo es: la honradez del que maneja tu dinero no se puede calcular y es lo primero que hay que mirar.</p>
+<p>También se puede leer de otra manera. Un hombre que podía comprar cualquier cosa decidió muy pronto a qué no iba a dedicar su tiempo. No iba a trabajar con quien no quería. No iba a mudarse a Nueva York. No iba a perseguir lo que perseguían los demás. Construyó una vida en la que podía ir cada mañana a hacer lo que más le gustaba, y resultó que lo que le gustaba producía muchísimo dinero.</p>
+<p>El dinero no se puede copiar. Lo otro, en parte, sí.</p>
+<h3>Las cartas de este capítulo</h3>
+<div class="carta">
+<p class="ct"><strong>Carta de 2014 · Los próximos cincuenta años</strong></p>
+<p><em>Cuándo: febrero de 2015. Aniversario redondo.</em></p>
+<p>Buffett y <span class="gl" data-g="25">Munger</span> escribieron cada uno su versión del medio siglo pasado y del que venía, sin leer la del otro. Buffett explica las ventajas de un conglomerado que se administra bien: puede mover dinero de un negocio a otro sin impuestos ni intermediarios. También recuerda los que se administraron mal, en los sesenta, a base de imprimir acciones y maquillar cuentas.</p>
+<p>A quien piense comprar acciones de Berkshire le pone condiciones: hacerlo a un precio razonable, para cinco años como mínimo y nunca con dinero prestado. A quien compre a casi el doble del <span class="gl" data-g="1">valor contable</span> le avisa de que puede tardar muchos años en ganar. Munger, en su parte, enumera las piezas del sistema: sede diminuta, filiales con mucha autonomía, seguros en el centro, ningún dividendo mientras cada dólar retenido rinda más de un dólar.</p>
+<p><strong>La frase:</strong> sobre la contabilidad creativa, «dos más dos siempre serán cuatro».</p>
+<p><strong>Qué pasó después:</strong> entre 2015 y 2025, Berkshire ganó un 11,6 % anual y el índice, un 13,5. Había dicho que ganaría a la media por poco, y ni eso.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/2014ltr.pdf">berkshirehathaway.com/letters/2014ltr.pdf</a></em></p>
+</div>
+<div class="carta">
+<p class="ct"><strong>Carta de 2019 · Lo que no se reparte</strong></p>
+<p><em>Cuándo: febrero de 2020, tres semanas antes de que el mundo se cerrara.</em></p>
+<p>Rescata a un autor olvidado, Edgar Lawrence Smith, que en 1924 quiso demostrar que los bonos eran mejores que las acciones y descubrió lo contrario. La razón es que las empresas se quedan con parte de lo que ganan y lo reinvierten, y ahí dentro trabaja el interés compuesto. Buffett lo ilustra con sus diez mayores inversiones en bolsa. Aquel año le repartieron 3.798 millones de dólares y se quedaron, para reinvertir, con 8.332 más que también eran suyos.</p>
+<p>Tranquiliza a los accionistas sobre lo que pasará cuando Munger y él falten. Critica a los consejeros que cobran mucho y no preguntan nada. Y avisa de que habrá caídas muy grandes, sin decir cuándo.</p>
+<p><strong>La frase:</strong> las habrá «quizá del 50 % de magnitud o incluso mayores».</p>
+<p><strong>Qué pasó después:</strong> en menos de un mes, la bolsa cayó un 34 % por la pandemia. En cinco meses lo había recuperado.</p>
+<p><em>Carta original, en inglés: <a href="https://www.berkshirehathaway.com/letters/2019ltr.pdf">berkshirehathaway.com/letters/2019ltr.pdf</a></em></p>
+</div>
+<h3>Ideas clave</h3>
+<ul>
+<li>No puedes copiar su dinero barato, sus condiciones ni su época.</li>
+<li>Sí puedes copiar su conducta, que es donde la mayoría pierde.</li>
+<li>Si eliges acciones, mídete contra un índice y haz caso al resultado.</li>
+<li>La primera regla sobre personas: no hay buen negocio con quien no te fías.</li>
+</ul>
+<h3>La pregunta para tu cartera</h3>
+<div class="carta">
+<p><strong>¿Cuánto es bastante para ti, y qué harás el día que lo tengas?</strong> Ninguna de las otras once sirve de mucho si esta no tiene respuesta.</p>
+</div>
+</section>
+<section class="cap" id="c-cierre"><h1>Veinte cartas para leer enteras</h1><p>Las cartas de 1977 a 2024 están en berkshirehathaway.com/letters, en inglés y gratis. Son casi cincuenta. Estas veinte forman un curso razonable. El orden no es el del calendario: es el que seguiríamos para aprender.</p>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th>Carta</th>
+<th>Por qué leerla</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td></td>
+<td></td>
+<td><strong>Para empezar</strong></td>
+</tr>
+<tr class="even">
+<td class="n">1</td>
+<td class="n">2013</td>
+<td>La granja, el local de Nueva York y el consejo a quien no se dedica a esto</td>
+</tr>
+<tr class="odd">
+<td class="n">2</td>
+<td class="n">1987</td>
+<td>El <span class="gl" data-g="15">señor Mercado</span></td>
+</tr>
+<tr class="even">
+<td class="n">3</td>
+<td class="n">2000</td>
+<td>Invertir y especular; los pájaros en el arbusto</td>
+</tr>
+<tr class="odd">
+<td class="n">4</td>
+<td class="n">2011</td>
+<td>Bonos, oro o negocios</td>
+</tr>
+<tr class="even">
+<td></td>
+<td></td>
+<td><strong>Qué es un buen negocio</strong></td>
+</tr>
+<tr class="odd">
+<td class="n">5</td>
+<td class="n">1989</td>
+<td>De las <span class="gl" data-g="11">colillas</span> a la calidad; los errores de veinticinco años</td>
+</tr>
+<tr class="even">
+<td class="n">6</td>
+<td class="n">2007</td>
+<td>Los tres cajones y el <span class="gl" data-g="8">foso</span></td>
+</tr>
+<tr class="odd">
+<td class="n">7</td>
+<td class="n">1983</td>
+<td>El <span class="gl" data-g="9">fondo de comercio</span> y la inflación, con <span class="gl" data-g="28">See's</span></td>
+</tr>
+<tr class="even">
+<td class="n">8</td>
+<td class="n">1985</td>
+<td>Por qué cerró el textil. La mejor explicación de un mal negocio</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td></td>
+<td><strong>Cuánto vale</strong></td>
+</tr>
+<tr class="even">
+<td class="n">9</td>
+<td class="n">1986</td>
+<td>El <span class="gl" data-g="2">beneficio del dueño</span>, en el apéndice</td>
+</tr>
+<tr class="odd">
+<td class="n">10</td>
+<td class="n">1992</td>
+<td>Valor y crecimiento son la misma cuenta</td>
+</tr>
+<tr class="even">
+<td class="n">11</td>
+<td class="n">1996</td>
+<td>Las inevitables, y el peligro de pagarlas demasiado caras</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td></td>
+<td><strong>Cómo se construye una cartera</strong></td>
+</tr>
+<tr class="even">
+<td class="n">12</td>
+<td class="n">1993</td>
+<td>Concentrar o repartir, y qué es el riesgo</td>
+</tr>
+<tr class="odd">
+<td class="n">13</td>
+<td class="n">2012</td>
+<td>Dividendos</td>
+</tr>
+<tr class="even">
+<td class="n">14</td>
+<td class="n">2016</td>
+<td><span class="gl" data-g="20">Recompras</span>, costes y la apuesta</td>
+</tr>
+<tr class="odd">
+<td class="n">15</td>
+<td class="n">2017</td>
+<td>El final de la apuesta y las cuatro caídas</td>
+</tr>
+<tr class="even">
+<td></td>
+<td></td>
+<td><strong>La máquina de Berkshire</strong></td>
+</tr>
+<tr class="odd">
+<td class="n">16</td>
+<td class="n">2004</td>
+<td>Los seguros y el valor de decir que no</td>
+</tr>
+<tr class="even">
+<td class="n">17</td>
+<td class="n">2009</td>
+<td>El modelo, explicado para nuevos accionistas</td>
+</tr>
+<tr class="odd">
+<td class="n">18</td>
+<td class="n">2008</td>
+<td>Qué hacer en una crisis, y qué no</td>
+</tr>
+<tr class="even">
+<td></td>
+<td></td>
+<td><strong>Para terminar</strong></td>
+</tr>
+<tr class="odd">
+<td class="n">19</td>
+<td class="n">2014</td>
+<td>Medio siglo atrás y medio siglo adelante, a dos voces</td>
+</tr>
+<tr class="even">
+<td class="n">20</td>
+<td class="n">2024</td>
+<td>La última</td>
+</tr>
+</tbody>
+</table>
+<p>Un consejo de lectura: salta las páginas dedicadas a cada filial. Eran importantes para los accionistas de aquel año. Lo que dura está antes y después.</p>
+<h2>De dónde salen los datos</h2>
+<ul>
+<li><strong>Cartas a los accionistas de Berkshire Hathaway</strong> citadas en cada capítulo, consultadas en el original. De ellas salen los costes, los valores, el <em><span class="gl" data-g="12">float</span></em> y los ejemplos que atribuimos a Buffett.</li>
+<li><strong>Resultados de 2025:</strong> la carta del nuevo consejero delegado, a través de Morningstar y otros medios, y el informe anual presentado al regulador (sec.gov).</li>
+<li><strong>Cartera a 30 de septiembre de 2026:</strong> la declaración trimestral (formulario 13F) del 16 de noviembre de 2026.</li>
+<li><strong>Buffett's Alpha:</strong> Andrea Frazzini, David Kabiller y Lasse Heje Pedersen, <em>Financial Analysts Journal</em>, 2018.</li>
+<li><strong>Recompras de 2025 y 2026 y cotización de octubre de 2026:</strong> prensa económica estadounidense.</li>
+<li><strong>Anécdotas de las juntas</strong> y de los primeros años: son conocidas y se han contado muchas veces, pero no todas las hemos podido comprobar en una fuente directa. Léelas como lo que son, anécdotas.</li>
+</ul>
+<p>Los cuadros <strong>Con números</strong> que no llevan otra indicación son cálculos nuestros. Las rentabilidades por periodos se obtienen multiplicando la tabla anual de las cartas, con cifras redondeadas a un decimal, y pueden diferir en alguna décima de las oficiales.</p>
+<p>Las cartas están contadas con nuestras palabras. Las frases entre comillas son de Buffett, traducidas por nosotros, y hay una por carta a propósito: lo que merece la pena es leerlas en su sitio.</p>
+<p><em>Este libro tiene fines divulgativos. No es una recomendación de compra ni de venta, ni tiene en cuenta la situación de nadie en particular.</em></p>
+</section>
+<section class="cap" id="c-glosario"><h1>Glosario</h1><p class="ent">Las palabras que pueden necesitar una aclaración.</p><h2>Valorar</h2><p class="gls"><b><span class="gl" data-g="0">Valor intrínseco</span>.</b> El dinero que se podrá sacar de un negocio durante el resto de su vida, traído a dinero de hoy. Es una estimación, nunca un dato.</p><p class="gls"><b><span class="gl" data-g="1">Valor contable</span>.</b> Lo que dicen los libros que valen los dueños: activos menos deudas. Mira hacia atrás.</p><p class="gls"><b><span class="gl" data-g="2">Beneficio del dueño</span>.</b> Beneficio, más gastos que no suponen salida de dinero, menos la inversión necesaria para que el negocio no empeore.</p><p class="gls"><b><span class="gl" data-g="3">Amortización</span>.</b> El gasto que se apunta cada año por el desgaste de máquinas, edificios o marcas compradas. El dinero salió antes.</p><p class="gls"><b><span class="gl" data-g="4">EBITDA</span>.</b> Beneficio antes de intereses, impuestos y amortizaciones. Olvida lo que cuesta mantener las máquinas.</p><p class="gls"><b><span class="gl" data-g="5">PER</span>.</b> Precio de la acción dividido por el beneficio por acción. Dice cuántas veces el beneficio de un año se paga.</p><p class="gls"><b>Descontar.</b> Calcular cuánto vale hoy un dinero que se cobrará en el futuro. Un euro dentro de diez años vale menos que uno hoy.</p><p class="gls"><b><span class="gl" data-g="7">Margen de seguridad</span>.</b> Diferencia entre lo que crees que vale algo y lo que pagas. Protege de los errores de cálculo.</p><h2>Negocios</h2><p class="gls"><b><span class="gl" data-g="8">Foso</span>.</b> La razón concreta por la que los competidores no se llevan a los clientes.</p><p class="gls"><b><span class="gl" data-g="9">Fondo de comercio</span>.</b> Lo que se paga al comprar una empresa por encima de sus activos identificables.</p><p class="gls"><b><span class="gl" data-g="10">Activos netos tangibles</span>.</b> Lo que se puede tocar o cobrar (fábricas, existencias, facturas) menos las deudas.</p><p class="gls"><b><span class="gl" data-g="11">Colilla</span>.</b> Empresa mala y muy barata, de la que se espera sacar una última calada.</p><h2>Seguros</h2><p class="gls"><b><span class="gl" data-g="12">Float</span>.</b> Dinero que una aseguradora ha cobrado y aún no ha pagado en siniestros. No es suyo, pero lo invierte.</p><p class="gls"><b><span class="gl" data-g="13">Ratio combinada</span>.</b> Siniestros más gastos entre primas. Por debajo de 100 se gana con los seguros.</p><p class="gls"><b><span class="gl" data-g="14">Reaseguro</span>.</b> El seguro de las aseguradoras.</p><h2>Mercado</h2><p class="gls"><b><span class="gl" data-g="15">Señor Mercado</span>.</b> El socio de humor cambiante que inventó <span class="gl" data-g="24">Benjamin Graham</span> para explicar la bolsa.</p><p class="gls"><b><span class="gl" data-g="16">Beta</span>.</b> Medida de cuánto se mueve una acción en comparación con el mercado. Buffett no la consideraba una medida del riesgo.</p><p class="gls"><b><span class="gl" data-g="17">S&amp;P 500</span>.</b> Índice de unas quinientas grandes empresas de Estados Unidos. Aquí se usa con dividendos.</p><p class="gls"><b><span class="gl" data-g="18">Fondo índice</span>.</b> Fondo que compra todas las empresas de un índice, sin elegir, con costes muy bajos.</p><p class="gls"><b>Fondo de cobertura.</b> En inglés, hedge fund. Fondo para grandes inversores con muchas libertades y comisiones altas.</p><p class="gls"><b><span class="gl" data-g="20">Recompra</span>.</b> Compra por una empresa de sus propias acciones para eliminarlas.</p><p class="gls"><b><span class="gl" data-g="21">Acciones preferentes</span>.</b> Acciones que cobran un dividendo fijo antes que las demás y suelen votar menos.</p><p class="gls"><b>Bono <span class="gl" data-g="22">sin cupón</span>.</b> Bono que no paga intereses cada año: se compra con <span class="gl" data-g="6">descuento</span> y al final se cobra entero.</p><p class="gls"><b><span class="gl" data-g="23">Letras del Tesoro</span>.</b> Deuda de un Estado a muy corto plazo.</p><h2>Nombres</h2><p class="gls"><b>Benjamin Graham.</b> Maestro de Buffett (1894-1976), autor de «El inversor inteligente».</p><p class="gls"><b><span class="gl" data-g="25">Charlie Munger</span>.</b> Socio y vicepresidente de Berkshire (1924-2023).</p><p class="gls"><b><span class="gl" data-g="26">Greg Abel</span>.</b> Consejero delegado de Berkshire desde el 1 de enero de 2026.</p><p class="gls"><b><span class="gl" data-g="27">GEICO</span>.</b> Aseguradora de coches que vende sin agentes. Entera de Berkshire desde 1996.</p><p class="gls"><b>See&#x27;s.</b> Fabricante de bombones de California, comprado en 1972.</p><p class="gls"><b><span class="gl" data-g="29">General Re</span>.</b> Gran reaseguradora comprada en diciembre de 1998.</p><p class="gls"><b><span class="gl" data-g="30">National Indemnity</span>.</b> Aseguradora de Omaha comprada en 1967, origen del float de Berkshire.</p></section>
+</div></main>
+<button class="dobla ant" onclick="H.ir(H.n-H.k,true)" aria-label="Página anterior"></button>
+<button class="dobla sig" onclick="H.ir(H.n+H.k,true)" aria-label="Página siguiente"></button>
+<div id="pie"><span id="pCap"></span><span id="pNum"></span></div>
+
+<div id="idx" onclick="if(event.target===this)H.idx()"><div class="pan"><h3>Índice</h3><ul><li><a href="#" onclick="H.a('c-intro');return false">Antes de empezar</a></li><li><a href="#" onclick="H.a('c-cap01');return false">1. Sesenta y un años en una tabla</a></li><li><a href="#" onclick="H.a('c-cap02');return false">2. De las colillas a los grandes negocios</a></li><li><a href="#" onclick="H.a('c-cap03');return false">3. El señor Mercado</a></li><li><a href="#" onclick="H.a('c-cap04');return false">4. Cuánto vale de verdad</a></li><li><a href="#" onclick="H.a('c-cap05');return false">5. El foso</a></li><li><a href="#" onclick="H.a('c-cap06');return false">6. El dinero de los seguros</a></li><li><a href="#" onclick="H.a('c-cap07');return false">7. Concentrar o repartir</a></li><li><a href="#" onclick="H.a('c-cap08');return false">8. Dividendos, recompras o reinvertir</a></li><li><a href="#" onclick="H.a('c-cap09');return false">9. Las grandes posiciones, una a una</a></li><li><a href="#" onclick="H.a('c-cap10');return false">10. Anatomía de sus errores</a></li><li><a href="#" onclick="H.a('c-cap11');return false">11. El tamaño, los costes y la apuesta</a></li><li><a href="#" onclick="H.a('c-cap12');return false">12. Qué se puede copiar y qué no</a></li><li><a href="#" onclick="H.a('c-cierre');return false">Veinte cartas para leer enteras</a></li><li><a href="#" onclick="H.a('c-glosario');return false">Glosario</a></li></ul></div></div>
+<script>
+const $=i=>document.getElementById(i);
+const H={on:false,n:0,k:1,pw:1,fs:19,total:1,
+ guarda(k,v){try{localStorage.setItem('queridoaccionista_'+k,v)}catch(e){}},
+ lee(k){try{return localStorage.getItem('queridoaccionista_'+k)}catch(e){return null}},
+ medir(){const L=$('lector'),W=L.clientWidth,Hh=L.clientHeight;const doble=W>=900;this.k=doble?2:1;document.body.classList.toggle('doble',doble);
+  const gap=doble?56:36;const cw=W/this.k;this.pw=cw;const R=document.documentElement.style;R.setProperty('--cw',(cw-gap)+'px');R.setProperty('--gap',gap+'px');R.setProperty('--ph',Hh+'px');
+  this.total=Math.max(1,Math.round($('hojas').scrollWidth/cw))},
+ ir(n,suave){if(!this.on)return;n=Math.max(0,Math.min(n,this.total-1));n-=n%this.k;this.n=n;$('lector').scrollTo({left:n*this.pw,behavior:suave?'smooth':'auto'});this.pie();this.recuerda()},
+ pie(){$('pNum').textContent='Pág. '+(this.n+1)+' de '+this.total;const c=this.capActual();$('pCap').textContent=c?c.querySelector('h1').textContent:'';
+  document.querySelector('.dobla.ant').hidden=this.n===0;document.querySelector('.dobla.sig').hidden=this.n+this.k>=this.total},
+ pagDe(el){return Math.floor((el.getBoundingClientRect().left+$('lector').scrollLeft-$('lector').getBoundingClientRect().left+4)/this.pw)},
+ parrafos(){return[...document.querySelectorAll('#hojas p,#hojas h1,#hojas img,#hojas tr,#hojas li')]},
+ primerVisible(){const P=this.parrafos();if(this.on){return P.find(e=>this.pagDe(e)>=this.n)}const y=innerHeight*0.15;return P.find(e=>e.getBoundingClientRect().bottom>y)},
+ capActual(){const e=this.primerVisible();return e?e.closest('.cap'):null},
+ recuerda(){const e=this.primerVisible();if(e)this.guarda('pos',this.parrafos().indexOf(e))},
+ mostrar(el){if(!el)return;if(this.on)this.ir(this.pagDe(el));else el.scrollIntoView({block:'start'})},
+ a(id){this.idx();const s=$(id);this.mostrar(s.firstElementChild||s)},
+ idx(){$('idx').classList.toggle('on')},
+ letra(d){const ref=this.primerVisible();this.fs=Math.max(14,Math.min(28,this.fs+d));document.documentElement.style.setProperty('--fs',this.fs+'px');this.guarda('letra',this.fs);
+  if(this.on)requestAnimationFrame(()=>{this.medir();this.mostrar(ref)})},
+ modo(v){const ref=this.primerVisible();this.on=v===undefined?!this.on:v;document.body.classList.toggle('libro',this.on);$('bModo').textContent=this.on?'≡ Seguido':'📖 Páginas';this.guarda('modo',this.on?'1':'0');
+  requestAnimationFrame(()=>{if(this.on)this.medir();this.mostrar(ref)})}};
+$('lector').addEventListener('click',e=>{if(!H.on||e.target.closest('a,button,.gl,.dicw'))return;if(String(getSelection()).length)return;H.ir(H.n+(e.clientX/innerWidth>=0.35?H.k:-H.k),true)});
+let tx=null,ty=null;$('lector').addEventListener('touchstart',e=>{tx=e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true});
+$('lector').addEventListener('touchend',e=>{if(!H.on||tx===null)return;const dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy))H.ir(H.n+(dx<0?H.k:-H.k),true);tx=null},{passive:true});
+document.addEventListener('keydown',e=>{if(!H.on)return;if(e.key==='ArrowRight'||e.key===' '){e.preventDefault();H.ir(H.n+H.k,true)}if(e.key==='ArrowLeft')H.ir(H.n-H.k,true)});
+addEventListener('resize',()=>{if(!H.on)return;const r=H.primerVisible();H.medir();requestAnimationFrame(()=>H.mostrar(r))});
+let tsc=null;addEventListener('scroll',()=>{if(H.on)return;clearTimeout(tsc);tsc=setTimeout(()=>H.recuerda(),400)},{passive:true});
+(function(){const f=+H.lee('letra');if(f)H.fs=f;document.documentElement.style.setProperty('--fs',H.fs+'px');
+ const m=H.lee('modo');const pag=m===null?innerWidth>=700:m==='1';const pos=+H.lee('pos')||0;
+ const ini=()=>{H.on=pag;document.body.classList.toggle('libro',pag);$('bModo').textContent=pag?'≡ Seguido':'📖 Páginas';
+  requestAnimationFrame(()=>{if(pag)H.medir();const el=H.parrafos()[pos];if(el&&pos>0)H.mostrar(el);else if(pag)H.ir(0)})};
+ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(ini);else ini();
+ addEventListener('load',()=>{if(H.on){const r=H.primerVisible();H.medir();H.mostrar(r)}})})();
+</script><script>function cuenta(q){try{if(navigator.webdriver||!/historiatotal\.es$/.test(location.hostname))return;fetch('../../api/visita.php',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({k:'b:querido-accionista-'+q}),keepalive:true}).catch(()=>{})}catch(e){}}cuenta('web');</script><div id="desc" style="display:none;position:fixed;inset:0;z-index:40;background:#0008;align-items:center;justify-content:center;padding:16px" onclick="if(event.target===this)DESC()"><div style="background:var(--papel);color:var(--tinta);max-width:340px;width:100%;border-radius:14px;padding:18px;font-family:Nunito,sans-serif;box-shadow:0 8px 30px #0006"><b style="font-size:17px">Descargar el libro</b><a href="querido-accionista.pdf" download onclick="typeof cuenta==='function'&&cuenta('pdf')" style="display:block;margin:14px 0 8px;padding:11px 14px;border-radius:11px;background:var(--rojo,#5b1f1a);color:#fff;text-decoration:none;font-weight:700">⬇ PDF (para leer o imprimir)</a><a href="querido-accionista.epub" download onclick="typeof cuenta==='function'&&cuenta('epub')" style="display:block;margin:0 0 8px;padding:11px 14px;border-radius:11px;background:var(--rojo,#5b1f1a);color:#fff;text-decoration:none;font-weight:700">⬇ EPUB (Kindle y lectores de libros)</a><p style="font-size:13px;margin:8px 0 0;opacity:.8">Para el Kindle: envía el EPUB como adjunto a la dirección de correo de tu Kindle, o ábrelo con la app Kindle del móvil.</p><button onclick="DESC()" style="margin-top:12px;border:0;background:none;color:inherit;font-weight:700;cursor:pointer">Cerrar</button></div></div><script>function DESC(){const d=document.getElementById("desc");d.style.display=d.style.display==="flex"?"none":"flex"}</script><!--GL-INI--><style>
+.gl{text-decoration:underline dotted;text-decoration-color:color-mix(in srgb,currentColor 55%,transparent);text-decoration-thickness:1.5px;text-underline-offset:3px;cursor:pointer}
+.dicw{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(58px + env(safe-area-inset-bottom,0px));z-index:9000;width:min(560px,calc(100% - 24px));background:var(--papel,#fbf7ef);color:var(--tinta,#2a2622);border:1.5px solid var(--glc,#8a5a2b);border-radius:14px;box-shadow:0 8px 28px #0005;padding:11px 14px 12px;font-family:Nunito,system-ui,sans-serif;text-align:left}
+.dicw.hide{display:none}.dicw .dh{display:flex;align-items:baseline;gap:8px}
+.dicw .dp{font:600 19px Georgia,'EB Garamond',serif;flex:1}
+.dicw .dx{border:0;background:none;font-size:24px;line-height:1;color:inherit;opacity:.6;padding:0 2px;cursor:pointer}
+.dicw .dl{margin:5px 0 0;font-size:15px;line-height:1.45;text-indent:0;text-align:left!important;hyphens:none}
+.dicw .dl b{display:block;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--glc,#8a5a2b)}
+.dicw .dr{display:inline-block;margin-top:7px;font-size:13px;color:var(--glc,#8a5a2b)}
+</style><div id="dicw" class="dicw hide"></div><script>
+(function(){const GL=[["Valor intrínseco", "El dinero que se podrá sacar de un negocio durante el resto de su vida, traído a dinero de hoy. Es una estimación, nunca un dato.", "Valorar"], ["Valor contable", "Lo que dicen los libros que valen los dueños: activos menos deudas. Mira hacia atrás.", "Valorar"], ["Beneficio del dueño", "Beneficio, más gastos que no suponen salida de dinero, menos la inversión necesaria para que el negocio no empeore.", "Valorar"], ["Amortización", "El gasto que se apunta cada año por el desgaste de máquinas, edificios o marcas compradas. El dinero salió antes.", "Valorar"], ["EBITDA", "Beneficio antes de intereses, impuestos y amortizaciones. Olvida lo que cuesta mantener las máquinas.", "Valorar"], ["PER", "Precio de la acción dividido por el beneficio por acción. Dice cuántas veces el beneficio de un año se paga.", "Valorar"], ["Descontar", "Calcular cuánto vale hoy un dinero que se cobrará en el futuro. Un euro dentro de diez años vale menos que uno hoy.", "Valorar"], ["Margen de seguridad", "Diferencia entre lo que crees que vale algo y lo que pagas. Protege de los errores de cálculo.", "Valorar"], ["Foso", "La razón concreta por la que los competidores no se llevan a los clientes.", "Negocios"], ["Fondo de comercio", "Lo que se paga al comprar una empresa por encima de sus activos identificables.", "Negocios"], ["Activos netos tangibles", "Lo que se puede tocar o cobrar (fábricas, existencias, facturas) menos las deudas.", "Negocios"], ["Colilla", "Empresa mala y muy barata, de la que se espera sacar una última calada.", "Negocios"], ["Float", "Dinero que una aseguradora ha cobrado y aún no ha pagado en siniestros. No es suyo, pero lo invierte.", "Seguros"], ["Ratio combinada", "Siniestros más gastos entre primas. Por debajo de 100 se gana con los seguros.", "Seguros"], ["Reaseguro", "El seguro de las aseguradoras.", "Seguros"], ["Señor Mercado", "El socio de humor cambiante que inventó Benjamin Graham para explicar la bolsa.", "Mercado"], ["Beta", "Medida de cuánto se mueve una acción en comparación con el mercado. Buffett no la consideraba una medida del riesgo.", "Mercado"], ["S&P 500", "Índice de unas quinientas grandes empresas de Estados Unidos. Aquí se usa con dividendos.", "Mercado"], ["Fondo índice", "Fondo que compra todas las empresas de un índice, sin elegir, con costes muy bajos.", "Mercado"], ["Fondo de cobertura", "En inglés, hedge fund. Fondo para grandes inversores con muchas libertades y comisiones altas.", "Mercado"], ["Recompra", "Compra por una empresa de sus propias acciones para eliminarlas.", "Mercado"], ["Acciones preferentes", "Acciones que cobran un dividendo fijo antes que las demás y suelen votar menos.", "Mercado"], ["Bono sin cupón", "Bono que no paga intereses cada año: se compra con descuento y al final se cobra entero.", "Mercado"], ["Letras del Tesoro", "Deuda de un Estado a muy corto plazo.", "Mercado"], ["Benjamin Graham", "Maestro de Buffett (1894-1976), autor de «El inversor inteligente».", "Nombres"], ["Charlie Munger", "Socio y vicepresidente de Berkshire (1924-2023).", "Nombres"], ["Greg Abel", "Consejero delegado de Berkshire desde el 1 de enero de 2026.", "Nombres"], ["GEICO", "Aseguradora de coches que vende sin agentes. Entera de Berkshire desde 1996.", "Nombres"], ["See's", "Fabricante de bombones de California, comprado en 1972.", "Nombres"], ["General Re", "Gran reaseguradora comprada en diciembre de 1998.", "Nombres"], ["National Indemnity", "Aseguradora de Omaha comprada en 1967, origen del float de Berkshire.", "Nombres"]],GLF={"reaseguradoras": 14, "amortización": 3, "descontamos": 6, "descontadas": 6, "amortizaba": 3, "descuento": 6, "reaseguro": 14, "recompras": 20, "amortiza": 3, "colillas": 11, "recompra": 20, "colilla": 11, "ebitda": 4, "graham": 24, "munger": 25, "fosos": 8, "float": 12, "geico": 27, "see's": 28, "foso": 8, "beta": 16, "abel": 26, "per": 5};const DIC={};let dicT=null,dicUlt='';const W=()=>document.getElementById('dicw');
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const cierra=()=>{W().classList.add('hide');dicUlt=''};window.dicCierra=cierra;
+const pinta=h=>{const w=W();w.innerHTML=h;w.classList.remove('hide')};
+const cab=t=>`<div class="dh"><div class="dp">${esc(t)}</div><button class="dx" onclick="dicCierra()" aria-label="Cerrar">×</button></div>`;
+const gl=i=>{const g=GL[i];pinta(cab(g[0])+`<p class="dl"><b>${esc(g[2])}</b>${esc(g[1])}</p>`)};
+const letra=w=>{const c=w[0];return c==='ñ'?'ñ':c.normalize('NFD')[0]};
+async function carga(l){if(!(l in DIC)){try{const r=await fetch('../../datos/dic/'+encodeURIComponent(l)+'.json');DIC[l]=r.ok?await r.json():{f:{},d:{}}}catch(e){DIC[l]={f:{},d:{}}}}return DIC[l]}
+async function busca(w){const a=await carga(letra(w));const l=a.d[w]?w:(a.f[w]||w);const b=letra(l)===letra(w)?a:await carga(letra(l));return b.d[l]?{l,e:b.d[l]}:null}
+async function dic(pal,mayus){const w=pal.toLowerCase();if(w in GLF)return gl(GLF[w]);const r=await busca(w);const rw=r?r.l:w;
+ const ext=mayus?`<a class="dr" href="https://es.wikipedia.org/wiki/${encodeURIComponent(pal)}" target="_blank" rel="noopener">Más sobre «${esc(pal)}» en Wikipedia ↗</a>`:`<a class="dr" href="https://dle.rae.es/${encodeURIComponent(rw)}" target="_blank" rel="noopener">Buscar «${esc(rw)}» en el diccionario de la RAE ↗</a>`;
+ let h=cab(r&&!mayus?r.l:pal);if(r){const e=r.e;if(e[1])h+=`<p class="dl"><b>En historia</b>${esc(e[1])}</p>`;h+=`<p class="dl">${e[1]?'<b>Significado general</b>':''}${esc(e[0])}</p>`}else h+=`<p class="dl">No está en el diccionario de Historia Total.</p>`;pinta(h+ext)}
+document.addEventListener('click',e=>{const g=e.target.closest('.gl');if(g){e.preventDefault();e.stopPropagation();gl(+g.dataset.g)}},true);
+document.addEventListener('selectionchange',()=>{clearTimeout(dicT);dicT=setTimeout(()=>{const s=getSelection();if(!s||s.isCollapsed)return;
+ const n=s.anchorNode&&(s.anchorNode.nodeType===1?s.anchorNode:s.anchorNode.parentElement);if(!n||n.closest('.dicw,.barra,button,a'))return;
+ const pal=s.toString().trim().replace(/^[«"“'(¿¡—]+|[»"”').,;:!?…—]+$/g,'');if(!/^[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]{2,30}$/.test(pal)||pal===dicUlt)return;
+ dicUlt=pal;const pre=(s.anchorNode.textContent||'').slice(0,s.anchorOffset).trim();dic(pal,pal[0]!==pal[0].toLowerCase()&&pre!==''&&!/[.!?»—]$/.test(pre))},450)});
+document.addEventListener('pointerdown',e=>{const w=W();if(w&&!w.classList.contains('hide')&&!w.contains(e.target)&&!e.target.closest('.gl'))cierra()},true);
+})();</script><!--GL-FIN--></body></html>
