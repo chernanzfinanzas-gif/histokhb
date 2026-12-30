@@ -85,6 +85,24 @@ NUMEROS = {
        'Ciencia · ¿Por qué no se cae una bici?': 'equilibrio', 'Ciencia · La marcha corta': 'marchas', 'Sociedad': 'sociedad',
        'Biografía': 'bartali', 'El documento': 'documento', 'Mito o realidad': 'mitos', 'Para saber más': 'saber',
        'Efemérides': 'efemerides', 'Curiosidades': 'curiosidades'}),
+ 4: dict(tema='El mundo en una taza', fecha='18 de enero de 2027', alt='Portada de Bitácora del Almirante nº 4: El mundo en una taza',
+  carta=['Esta mañana, millones de personas han empezado el día con una taza en la mano. Café, té o chocolate: tres bebidas de tres rincones del mundo, la Amazonía, Etiopía y China, que hace quinientos años casi nadie fuera de su tierra conocía.',
+         'Este número de <b>Bitácora del Almirante</b> sigue su viaje: los reyes mayas que bebían espuma de cacao, los monjes del Yemen que velaban con café, el emperador y su hoja, el jardinero escocés que se disfrazó para sacar el té de China y los cafés de Londres donde se hablaba de todo por un penique. Y, de paso, lo que hace una taza dentro del cerebro y por qué el agua caliente no lo saca todo a la vez.',
+         'La misma historia, contada para los más jóvenes, está en <b>Bitácora del Grumete</b>, la revista hermana con Ammo.'],
+  figuras={
+   'cacao': [('b4-cacao', 'Una noble maya vierte chocolate desde lo alto para levantar espuma, en el patio de un palacio hacia el año 750. Ilustración de la Bitácora.', 1)],
+   'cafete': [('b4-cafe', 'Un café de Estambul hacia 1600: café, ajedrez, música y conversación. Ilustración de la Bitácora.', 1),
+              ('b4-te', 'Un sabio de la dinastía Tang prepara té junto a un manantial, como pedía Lu Yu. Ilustración de la Bitácora.', 11),
+              ('b4-mapa', 'Cómo viajaron el cacao, el café y el té por el mundo. Las fechas son las de las primeras noticias seguras en cada lugar.', 15)],
+   'cerebro': [('b4-cafeina', 'La cafeína se parece tanto a la adenosina que ocupa su sitio en la neurona, pero no da la señal de cansancio.', 6)],
+   'infusion': [('b4-extraccion', 'Cada familia de moléculas tarda lo suyo en salir: por eso el tiempo cambia el sabor de la taza. Esquema, no son medidas.', 7)],
+   'sociedad': [('b4-londres', 'Un café de Londres hacia 1700: periódicos, discusiones y negocios por un penique. Ilustración de la Bitácora.', 1)],
+   'fortune': [('b4-fortune', 'Robert Fortune, con ropa china, observa cómo se seca el té verde en una fábrica de las montañas, en 1848. Ilustración de la Bitácora; no es un retrato.', 1)]},
+  fichas={}, app={},
+  ids={'Historia · El árbol de los dioses': 'cacao', 'Historia · El vino del islam y la hoja del emperador': 'cafete',
+       'Ciencia · Lo que hace una taza en el cerebro': 'cerebro', 'Ciencia · Del grano a la taza': 'infusion',
+       'Sociedad': 'sociedad', 'Biografía': 'fortune', 'El documento': 'documento', 'Mito o realidad': 'mitos', 'Para saber más': 'saber',
+       'Efemérides': 'efemerides', 'Curiosidades': 'curiosidades'}),
  7: dict(tema='Un mar que todavía vota', fecha='Marzo de 2027', alt='Portada de Bitácora del Almirante nº 7: Un mar que todavía vota',
   carta=['Si se colorea un mapa de Alabama según lo que vota cada condado, aparece una media luna que cruza el estado de lado a lado. No la trazó ningún político: la trazó un mar que desapareció hace 66 millones de años. Sobre su fondo blanco se formó una tierra negra; en esa tierra se plantó algodón; para el algodón se llevó allí a cientos de miles de personas esclavizadas; y sus nietos tuvieron que cruzar un puente, en 1965, para poder votar.',
          'Este número de <b>Bitácora del Almirante</b> baja capa a capa, del fondo del mar a las urnas: la ciencia de la creta y de la tierra negra, el reino del algodón, la Constitución de 1901 que quitó el voto, la marcha de Selma a Montgomery y la vida de Amelia Boynton, la mujer del puente. La tierra pone el escenario; lo que pasa encima lo deciden las personas.',
@@ -146,6 +164,7 @@ for parte in partes:
     # citas y fuentes
     cuerpo_h = re.sub(r'<blockquote>\s*<p>(.*?)</p>\s*</blockquote>', r'<div class="cita">\1</div>', cuerpo_h, flags=re.S)
     cuerpo_h = re.sub(r'<hr\s*/?>\s*<p><em>(.*?)</em></p>', r'<p class="fuentes">\1</p>', cuerpo_h, flags=re.S)
+    cuerpo_h = re.sub(r'<hr\s*/?>\s*<p><strong>(.*?)</strong></p>(.*)$', r'<div class="carta caja"><h3>\1</h3>\2</div>', cuerpo_h, flags=re.S)   # caja final tras «---» (desde el nº 4)
     cuerpo_h = cuerpo_h.replace('<h3', '<h2').replace('</h3>', '</h2>') if sec not in ('Efemérides', 'Curiosidades') else cuerpo_h
     if sec == 'Mito o realidad':
         cuerpo_h = re.sub(r'<p><strong>(.*?)</strong>\s*<em>(.*?)\.?</em>\.?', r'<div class="mito"><h3>\1</h3><span class="ver">\2</span><p>', cuerpo_h)
@@ -195,6 +214,7 @@ estilo += ('\n.subt{font:italic 17px/1.4 Lora,Georgia,serif;color:#6b5a3e;margin
            '.mito{border-left:4px solid var(--oro);padding:2px 0 2px 14px;margin:16px 0}.mito h3{font:700 18px/1.3 "Playfair Display",Georgia,serif;color:var(--azul);margin:0}'
            '.mito .ver{display:inline-block;font:700 12px Lora,serif;letter-spacing:1.5px;text-transform:uppercase;color:#fff;background:var(--oro);padding:1px 8px;border-radius:3px;margin:4px 0}'
            '.mito p{margin:4px 0 0}.cur .c h3{font-size:17px}#saber ul{padding-left:20px}#saber li{margin:6px 0}#saber a{color:var(--azul);font-weight:700}'
+           'article table{border-collapse:collapse;margin:12px 0;font-size:15px}article th,article td{border-bottom:1px solid #e3d6bd;padding:5px 10px;text-align:left}article th{color:var(--azul)}'
            '.cita{font:italic 18px/1.55 Lora,Georgia,serif}body.libro .efe .t,body.libro .efe .d{break-inside:auto}')
 fuentes = '<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">'
 tit = f'Bitácora del Almirante nº {num} · {N["tema"]}'
