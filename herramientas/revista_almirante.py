@@ -153,6 +153,24 @@ NUMEROS = {
   ids={'Historia · De plancton a papeletas': 'plancton', 'Historia · El reino del algodón': 'algodon', 'Ciencia': 'ciencia',
        'Sociedad': 'sociedad', 'Biografía': 'boynton', 'El documento': 'documento', 'Mito o realidad': 'mitos', 'Para saber más': 'saber',
        'Efemérides': 'efemerides', 'Curiosidades': 'curiosidades'}),
+ 8: dict(tema='Los idus de marzo', fecha='15 de marzo de 2027', alt='Portada de Bitácora del Almirante nº 8: Los idus de marzo',
+  carta=['El 15 de marzo del año 44 antes de Cristo, más de sesenta senadores rodearon a Julio César en una sala del teatro de Pompeyo y lo mataron de veintitrés puñaladas. Querían salvar la República. Lo que consiguieron fue lo contrario: trece años de guerras civiles y un imperio que duraría siglos, con el apellido de su víctima convertido en título de emperadores, de káiseres y de zares.',
+         'Este número de <b>Bitácora del Almirante</b> cuenta aquella mañana paso a paso y el camino que llevó a ella, del Rubicón a Munda, con buena parte de la historia escrita en Hispania. Explica el calendario de 445 días que todavía usamos con un parche, el cifrado secreto de César, cómo se vivía en la Roma de entonces y la vida de Cleopatra, la última reina de Egipto, contada lejos de la leyenda que escribieron sus enemigos.',
+         'La misma historia, contada para los más jóvenes, sin escenas duras, está en <b>Bitácora del Grumete</b>, la revista hermana con Ammo.'],
+  figuras={
+   'idus': [('b8-curia', 'La sala del complejo de Pompeyo donde se reunió el Senado el 15 de marzo del 44 a. C.: al fondo, la estatua de Pompeyo y la silla dorada de César. Ilustración de la Bitácora.', 9)],
+   'rubicon': [('b8-mapa-cesar', 'Julio César, del 69 al 44 a. C.: las Galias, el Rubicón y las batallas de la guerra civil, de Ilerda a Munda.', 2),
+               ('b8-rubicon', 'Enero del 49 a. C.: César se detiene a la orilla del Rubicón con su legión. Ilustración de la Bitácora; no es un retrato.', 9)],
+   'calendario': [('b8-calendario', 'Un astrónomo en una terraza de Alejandría, con su esfera armilar y el faro al fondo. Ilustración de la Bitácora.', 3),
+                  ('b8-calendarios', 'Lo que dura el año en cada calendario, y cuánto se desvía del año real.', 9)],
+   'cifrado': [('b8-cifrado', 'La rueda del cifrado César: cada letra del anillo exterior se escribe con la del anillo interior, tres puestos más adelante.', 2)],
+   'roma': [('b8-insula', 'Una calle de Roma en el 44 a. C.: ínsulas de ladrillo, una panadería y un puesto de fruta. Ilustración de la Bitácora.', 2)],
+   'cleopatra': [('b8-tarso', 'Tarso, en el 41 a. C.: la nave de Cleopatra sube por el río para encontrarse con Marco Antonio. Ilustración de la Bitácora; no es un retrato.', 9)]},
+  fichas={}, app={},
+  ids={'Historia · Los idus de marzo': 'idus', 'Historia · Del Rubicón a dictador perpetuo': 'rubicon',
+       'Ciencia · El año que duró 445 días': 'calendario', 'Ciencia · El cifrado César': 'cifrado',
+       'Sociedad': 'roma', 'Biografía': 'cleopatra', 'El documento': 'documento', 'Mito o realidad': 'mitos', 'Para saber más': 'saber',
+       'Efemérides': 'efemerides', 'Curiosidades': 'curiosidades'}),
 }
 N = NUMEROS[num]
 
@@ -177,7 +195,7 @@ for parte in partes:
     cuerpo = cuerpo.strip().rstrip('-').strip()
     if sec == 'Efemérides':
         filas = ''
-        for m in re.finditer(r'\*\*(\d+) de (\w+) de (\d+) · (.+?)\.\*\*\s*(.+?)(?=\n\n|\Z)', cuerpo, re.S):
+        for m in re.finditer(r'\*\*(\d+) de (\w+) del? (\d+(?: a\. C\.)?) · (.+?)\.\*\*\s*(.+?)(?=\n\n|\Z)', cuerpo, re.S):
             d, mes, y, t, x = m.groups(); x = x.strip()
             f = re.search(r'\s*\*\(Ficha: (.+?)\.\)\*', x); enl = ''
             if f:
