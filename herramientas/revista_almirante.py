@@ -207,6 +207,26 @@ NUMEROS = {
        'Ciencia · Lo que cuenta la caja naranja': 'cajanegra', 'Sociedad': 'mundo', 'Biografía': 'cierva',
        'El documento': 'documento', 'Mito o realidad': 'mitos', 'Para saber más': 'saber',
        'Efemérides': 'efemerides', 'Curiosidades': 'curiosidades'}),
+ 11: dict(tema='El corazón de fuego', fecha='26 de abril de 2027', alt='Portada de Bitácora del Almirante nº 11: El corazón de fuego',
+  carta=['La pieza de la portada cabe en la palma de la mano. Es un álabe de turbina de alta presión, y procede, al parecer, del motor de un caza F-18. Dentro del motor trabajaba en un chorro de gases más caliente que el punto de fusión de su propio metal, girando a miles de vueltas por minuto con una fuerza de varias toneladas tirando de él. Y no se fundía.',
+         'Este número de <b>Bitácora del Almirante</b> está dedicado a esa pieza, una de las más difíciles de fabricar del mundo: los motores que fallaban por ella, la fluencia que la va estirando, el horno que la hace crecer como un solo cristal, el aire y la cerámica que la protegen del fuego, y cómo ha pasado de los aviones a las centrales eléctricas y a la carrera de la inteligencia artificial. La biografía es la de Frank Whittle, el cadete al que rechazaron por bajito y que inventó el motor a reacción.',
+         'La misma historia, contada para los más jóvenes, con un globo cohete y cristales de azúcar, está en <b>Bitácora del Grumete</b>, la revista hermana con Ammo.'],
+  figuras={
+   'historia': [('b11-heron', 'Alejandría, siglo I: la esfera de Herón gira empujada por el vapor, la primera turbina de reacción de la historia. Ilustración de la Bitácora.', 1),
+                ('b11-turbinia', 'El Turbinia de Charles Parsons pasa a toda velocidad entre los acorazados de la revista naval de 1897. Ilustración de la Bitácora.', 2),
+                ('b11-motor', 'Un motor a reacción por dentro: entrada, compresor, cámara de combustión, turbina y tobera.', 5)],
+   'fluencia': [('b11-fluencia', 'Las tres etapas de la fluencia: un álabe se diseña para no salir nunca de la segunda.', 5)],
+   'monocristal': [('b11-fundicion', 'Una fundición de álabes: un molde de cerámica en forma de árbol sale al rojo vivo del horno al vacío. Ilustración de la Bitácora.', 3),
+                   ('b11-generaciones', 'Fundición normal, grano dirigido y monocristal, y el «sacacorchos» que deja pasar un solo grano.', 7)],
+   'fuego': [('b11-alabe-partes', 'Un álabe de turbina de alta presión de verdad, el de la portada, con sus partes. Procede, al parecer, del motor de un caza F-18.', 1),
+             ('b11-defensas', 'Las tres defensas de un álabe contra el fuego: aire por dentro, película de aire por fuera y piel de cerámica.', 6)],
+   'mundo': [('b11-central', 'Una central de ciclo combinado al anochecer: en su corazón, turbinas de gas con álabes primos de los de un avión. Ilustración de la Bitácora.', 2)],
+   'whittle': [('b11-cranwell', 'Cranwell, 15 de mayo de 1941: despega el Gloster E.28/39 con el motor de Frank Whittle. Ilustración de la Bitácora; no es un retrato.', 8)]},
+  fichas={}, app={},
+  ids={'Historia': 'historia', 'Ciencia · La fluencia, el enemigo lento': 'fluencia', 'Ciencia · Cómo nace un álabe': 'monocristal',
+       'Ciencia · Un cubito de hielo en el horno': 'fuego', 'Sociedad': 'mundo', 'Biografía': 'whittle',
+       'El documento': 'documento', 'Mito o realidad': 'mitos', 'Para saber más': 'saber',
+       'Efemérides': 'efemerides', 'Curiosidades': 'curiosidades'}),
 }
 N = NUMEROS[num]
 
