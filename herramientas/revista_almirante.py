@@ -188,6 +188,25 @@ NUMEROS = {
        'Ciencia · La física del récord': 'fisica', 'Ciencia · El cuerpo al límite': 'cuerpo',
        'Sociedad': 'politica', 'Biografía': 'owens', 'El documento': 'documento', 'Mito o realidad': 'mitos', 'Para saber más': 'saber',
        'Efemérides': 'efemerides', 'Curiosidades': 'curiosidades'}),
+ 10: dict(tema='Más pesado que el aire', fecha='12 de abril de 2027', alt='Portada de Bitácora del Almirante nº 10: Más pesado que el aire',
+  carta=['El 17 de diciembre de 1903, en una playa de Carolina del Norte, un aparato de madera y tela voló doce segundos con un hombre tumbado encima. Aquel primer vuelo fue más corto que el ala de un Boeing 747. Sesenta y seis años después, un hombre pisaba la Luna, y hoy las aerolíneas transportan más de cinco mil millones de pasajeros al año.',
+         'Este número de <b>Bitácora del Almirante</b> cuenta cómo aprendimos a volar, de los globos de los Montgolfier al Atlántico de Lindbergh; explica por qué vuela un avión, desmontando la explicación más repetida, y cómo se gobierna; descubre la caja negra, que no es negra, y el primer controlador aéreo, que trabajaba con dos banderas; y mide lo que el avión ha hecho con el mundo. La biografía es la de Juan de la Cierva, el ingeniero murciano que inventó en Getafe el autogiro, el abuelo de todos los helicópteros.',
+         'La misma historia, contada para los más jóvenes, está en <b>Bitácora del Grumete</b>, la revista hermana con Ammo. Y en el próximo número, la pieza que lo cambió todo: el álabe.'],
+  figuras={
+   'historia': [('b10-linea', 'De la playa a la estratosfera: los grandes hitos de la aviación entre 1783 y 1969.', 1),
+                ('b10-kittyhawk', 'Kitty Hawk, 17 de diciembre de 1903: Orville Wright despega tumbado sobre el ala inferior del Flyer, y Wilbur corre a su lado. Ilustración de la Bitácora.', 6),
+                ('b10-lindbergh', 'Mayo de 1927: un pequeño monoplano plateado cruza solo el Atlántico de noche, camino de París. Ilustración de la Bitácora.', 10)],
+   'vuela': [('b10-fuerzas', 'Las cuatro fuerzas que actúan sobre un avión en vuelo.', 2),
+             ('b10-ala', 'Cómo sostiene un ala: desvía el aire hacia abajo, y el aire la empuja hacia arriba.', 6)],
+   'control': [('b10-ejes', 'Los tres giros de un avión y los mandos que los controlan.', 2)],
+   'cajanegra': [('b10-banderas', 'San Luis, hacia 1929: Archie League dirige el tráfico de su aeropuerto con dos banderas. Ilustración de la Bitácora.', 6)],
+   'mundo': [('b10-jumbo', 'Un Boeing 747 despega al atardecer ante los viajeros de los años setenta. Ilustración de la Bitácora.', 2)],
+   'cierva': [('b10-getafe', 'Getafe, enero de 1923: el autogiro C.4 de Juan de la Cierva se levanta sobre la hierba del aeródromo. Ilustración de la Bitácora; no es un retrato.', 7)]},
+  fichas={}, app={},
+  ids={'Historia': 'historia', 'Ciencia · ¿Por qué vuela un avión?': 'vuela', 'Ciencia · Tres ejes y un ordenador': 'control',
+       'Ciencia · Lo que cuenta la caja naranja': 'cajanegra', 'Sociedad': 'mundo', 'Biografía': 'cierva',
+       'El documento': 'documento', 'Mito o realidad': 'mitos', 'Para saber más': 'saber',
+       'Efemérides': 'efemerides', 'Curiosidades': 'curiosidades'}),
 }
 N = NUMEROS[num]
 
