@@ -1,0 +1,7 @@
+import * as D from './dib.js';import {pon} from './eur.js';import j from 'world-atlas/land-50m.json';import {lienzo,barra,$,$$} from '../../com/lam.js';pon(j);
+(async()=>{if(document.getElementById('v-jornal'))await D.campo('img/campo.webp');await Promise.all(['400 40px Abril','600 40px Barlow'].map(f=>document.fonts.load(f)));
+barra('v-viaje',1400,860,D.usa,(g,k,t)=>D.mapa(-8+k*88,t),26);barra('v-jornal',1400,860,D.usa,(g,k,t)=>D.sueldos(1300+k*240,t),18);
+{const c=document.getElementById('v-cuarentena');if(c){await D.carga('img/bahia.webp','img/barco.webp');const a=$('input',c),o=$('output',c),z=$('.abre',c),d=$('.dice',c),B=D.flota();let va=0,s=0;const e={dias:0,B};let u=null;
+ const l=lienzo('v-cuarentena',1400,860,D.usa,(g,t,dt)=>{if(va&&s<D.DUR){s=Math.min(D.DUR,s+dt*1.6)}u=D.puerto(e,s,t);if(va&&s>=D.DUR){va=0;z.textContent='Probar otra vez';d.textContent=u.entra===0?'Los cuatro barcos apestados se quedaron en la isla. La ciudad ni se ha enterado.':u.entra===4?`Entraron los cuatro. Quedan ${u.vivos} de cada 100 vecinos.`:`Se colaron ${u.entra}. Quedan ${u.vivos} de cada 100 vecinos. ¿Y con más días?`}});
+ const di=()=>{e.dias=+a.value;o.textContent=e.dias?e.dias+' días':'ninguno'};const cero=()=>{va=0;s=0;z.textContent='Abrir el puerto';d.textContent='Llegan catorce barcos. Cuatro traen la peste y no lo saben.'};a.oninput=()=>{cero();di();l.una()};z.onclick=()=>{if(va){cero();l.una();return}s=0;va=1;z.textContent='Parar';d.textContent='…';if(!l.on){s=D.DUR;l.una()}};di();cero();l.una()}}
+})();
