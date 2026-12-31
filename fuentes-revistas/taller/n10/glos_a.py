@@ -1,0 +1,11 @@
+G=[('Avión','sustentación',['sustentación'],'La fuerza del aire que sostiene el ala.'),
+('Avión','ángulo de ataque',['ángulo de ataque'],'La inclinación del ala respecto al aire que le llega.'),
+('Avión','entrada en pérdida',['entrada en pérdida'],'Cuando el ala se inclina demasiado y el aire se despega de ella. No tiene que ver con los motores.'),
+('Avión','flaps',['flaps'],'Piezas que salen por detrás del ala para despegar y aterrizar despacio.'),
+('Avión','winglets',['winglets'],'Aletas verticales en la punta del ala. Ahorran combustible.'),
+('Avión','alerones',['alerones'],'Las piezas móviles del borde trasero del ala. Inclinan el avión.'),
+('Avión','biplano',['biplano'],'Avión con dos alas, una encima de otra.'),
+('Avión','rotor',['rotor'],'Las palas que giran sobre un autogiro o un helicóptero.'),
+('Ciencia','giróscopos',['giróscopos'],'Ruedas que giran tan deprisa que se resisten a cambiar de postura.'),
+('Ciencia','baliza',['baliza'],'Aparato que emite una señal para que lo encuentren.'),
+('Mundo','estelas de condensación',['estelas de condensación'],'Las rayas blancas que dejan los aviones. Son hielo.')]
