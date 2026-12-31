@@ -1,0 +1,1 @@
+python3 ../../com/fotos.py file://$PWD/film.html fr- "ap-vuelta::globalThis.MUDO=1,pinta(61.5)" "ap-tornaviaje::pinta(78.5)" "ap-longitud::pinta(100)" "ap-galeon::pinta(93)" "ap-zendal::pinta(107)" "ruta::pinta(87)" "cartel::globalThis.MUDO=0,pinta(123)" foto0::6 foto1::14 foto2::23 foto3::41 foto4::47 foto5::61 foto6::78 foto7::109
