@@ -1,0 +1,13 @@
+G=[('Mar','nao',['nao','naos'],'Barco de vela redondo y alto, de carga, propio de los siglos XV y XVI.'),
+('Mar','escorbuto',['escorbuto'],'Enfermedad por falta de vitamina C. La sufrían los marinos que pasaban meses sin fruta ni verdura.'),
+('Mar','vientos alisios',['vientos alisios','alisios'],'Vientos constantes que soplan del este cerca del ecuador.'),
+('Mar','derrota',['derrota'],'El rumbo que sigue un barco.'),
+('Mar','maestre',['maestre'],'El que mandaba en un barco después del capitán y se ocupaba de la carga y la gente.'),
+('Mar','corbeta',['corbeta'],'Barco de guerra ligero, de tres palos, más pequeño que una fragata.'),
+('Mar','paje',['paje'],'Niño que hacía las tareas más sencillas a bordo.'),
+('Historia','capitulaciones',['capitulaciones'],'Contrato entre el rey y quien dirigía una expedición.'),
+('Historia','Tratado de Tordesillas',['Tratado de Tordesillas'],'Acuerdo de 1494 por el que Castilla y Portugal se repartieron el mundo con una línea en el Atlántico.'),
+('Historia','casas de expósitos',['casas de expósitos','Casa de Expósitos'],'Hospicios que recogían a los niños abandonados.'),
+('Medicina','pústulas',['pústulas'],'Granos con líquido, como los que dejaba la vacuna en el brazo.'),
+('Ciencia','ballestilla',['ballestilla'],'Vara con una cruceta para medir la altura de los astros sobre el horizonte.'),
+('Ciencia','distancias lunares',['distancias lunares'],'Método para saber la hora midiendo lo lejos que está la Luna de una estrella.')]

@@ -12,7 +12,7 @@ JS=(JS.replace("'hk_libro_modo'","'hk_revista_modo'").replace("g('hk_revista_mod
 BARRA='''.barra{position:fixed!important;inset:0 0 auto!important;z-index:20!important;display:flex!important;justify-content:space-between;align-items:center;gap:10px;transform:none!important;padding:8px 14px!important;min-height:48px;background:var(--bb)!important;color:#fff;font:600 16px/1.2 var(--bf)!important}.barra a{color:#fff;text-decoration:none}.barra .lug{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.barra .desc a{margin-left:12px}.bpag{font-family:var(--bf)!important;font-size:15px!important;min-height:34px}body:not(.libro) main{padding-top:48px}[id]{scroll-margin-top:56px}.dicw{font-family:var(--bf)}#pCap::first-letter{text-transform:uppercase}
 @media(max-width:700px){.barra .lug{display:none!important}.barra{padding:6px 10px!important}}body.libro #lector{padding:0!important}body.libro .prog{display:none}'''
 def montar(slug,sal,css,n,ed,titulo,glos,pdf,vid,limpio,extra=lambda s:s,color='#0b0f14',fuente='Shoulders,sans-serif',papel='#e8ebec',tinta='#191d21',oro='#b8330c',viejo_de=None):
-    D=f'{RP}/biblioteca/{slug}';gru=slug.startswith('bit');her=('almirante-' if gru else 'bitacora-')+n
+    D=f'{RP}/biblioteca/{slug}';gru=slug.startswith('bit');her=('almirante-' if gru else 'bitacora-')+n+('-nueva' if slug.endswith('-nueva') else '')
     viejo=open(f'{RP}/biblioteca/{viejo_de or slug}/index.html').read()
     cont=''.join(re.findall(r'<script(?:(?!</script>).)*?(?:function cuenta)(?:(?!</script>).)*</script>',viejo,re.S))
     s=open(sal+'/index.html').read()
@@ -31,7 +31,7 @@ def montar(slug,sal,css,n,ed,titulo,glos,pdf,vid,limpio,extra=lambda s:s,color='
         if f!='portada.webp' and os.path.exists(f'{sal}/img/{f}'):shutil.copy(f'{sal}/img/{f}',D+'/img/')
     for f in os.listdir(sal):
         if f.endswith(('.js','.woff2')) and f in s+''.join(open(sal+'/'+x).read() for x in os.listdir(sal) if x.endswith('.js')):shutil.copy(sal+'/'+f,D)
-    open(D+'/index.html','w').write(s)
+    os.makedirs(D,exist_ok=True);open(D+'/index.html','w').write(s)
     subprocess.run([sys.executable,H+'glosarios-biblioteca/aplicar_glosario.py',D+'/index.html',glos],check=True)
     shutil.copy(pdf,f'{D}/{slug}.pdf')
     t=tempfile.mkdtemp();subprocess.run(['pdftoppm','-r','130','-f','1','-l','1','-png',pdf,t+'/p'],check=True);p=Image.open(t+'/'+os.listdir(t)[0]).convert('RGB').resize((900,1273),Image.LANCZOS);p.save(D+'/img/portada.webp',quality=88,method=6);p.save(t+'/portada.jpg',quality=90)

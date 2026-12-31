@@ -85,7 +85,8 @@ def pdf(C,O,ff,sal):
 <section class="fotop pp"><h2>La película del número</h2><p>Se ve, con sonido, en la edición web: historiatotal.es, dentro de la Biblioteca. Estos son ocho de sus fotogramas.</p><div>{fot}</div></section>
 {''.join(art(a,False,C) for a in A if a[0]!='documento')}<div class="serv">{art(D['documento'],False,C)}{P['saber']}</div><div class="serv">{P['mitos'].replace('class="mitos"','class="mitos m1"')}{P['curios']}</div><div class="serv">{P['efem']}</div>
 <section class="contra pp"><img src="img/{C['contra']}.webp"><p>Bitácora del Almirante, la revista de Historia Total para adultos.<br>La misma historia, contada para los más jóvenes, está en la Bitácora del Grumete.</p><b>historiatotal.es</b></section>'''
-    imprime(O,body,ff+C['vars']+f':root{{--pie:"Bitácora del Almirante nº {C["n"]} · {C["tit"]}"}}'+open(CO+'print-a.css').read()+open(CO+'print-a2.css').read()+C.get('css_pdf',''),f'Bitácora del Almirante nº {C["n"]} · {C["tit"]}',sal)
+    imprime(O,body,ff+C['vars']+f':root{{--pie:"Bitácora del Almirante nº {C["n"]} · {C["tit"]}"}}'+open(CO+'print-a.css').read()+open(CO+'print-a2.css').read()+C.get('css_pdf',''),f'Bitácora del Almirante nº {C["n"]} · {C["tit"]}',sal,JSA)
+JSA="()=>[...document.querySelectorAll('.serv')].map(e=>{let z=1;while(e.getBoundingClientRect().height>972&&z>.72){z-=.02;[...e.children].forEach(x=>x.style.zoom=z)}return z.toFixed(2)}).join(' ')"
 def imprime(O,body,css,tit,sal,js=None):
     body=body.replace(' loading="lazy"','').replace(' loading=lazy','')
     os.makedirs(O+'/pj',exist_ok=True)
@@ -96,7 +97,7 @@ def imprime(O,body,css,tit,sal,js=None):
     open(O+'/print.html','w').write(f'<!doctype html><html lang="es"><head><meta charset="utf-8"><title>{tit}</title><style>{css}</style></head><body>{body}</body></html>')
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
-        b=p.chromium.launch();pg=b.new_page();pg.goto('file://'+O+'/print.html');pg.evaluate('document.fonts.ready');pg.wait_for_timeout(1200);js and print(pg.evaluate(js));pg.pdf(path=sal,prefer_css_page_size=True,print_background=True)
+        b=p.chromium.launch();pg=b.new_page(viewport={'width':1280,'height':1000} if 'pag ' in body else {'width':673,'height':1000});pg.emulate_media(media='print');pg.goto('file://'+O+'/print.html');pg.evaluate('document.fonts.ready');pg.wait_for_timeout(1200);js and print(pg.evaluate(js));pg.pdf(path=sal,prefer_css_page_size=True,print_background=True)
 def hacer(C,O,sal,que='wp'):
     os.makedirs(O+'/img',exist_ok=True)
     for d,x in C['imgs'].items():conv(x[0],f'{O}/img/{d}.webp',x[1] if len(x)>1 else 1600,box=x[2] if len(x)>2 else None)

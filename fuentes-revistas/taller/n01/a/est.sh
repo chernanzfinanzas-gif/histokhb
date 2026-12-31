@@ -1,0 +1,2 @@
+M="globalThis.MUDO=1,F.usa(G),F.esc"
+python3 ../../com/fotos.py file://$PWD/fijas.html fr- "ap-vuelta::$M(3,4.6)" "ap-tornaviaje::$M(6,9.5)" "ap-longitud::$M(7,7)" "ap-galeon::$M(0,6.5)" "ap-zendal::$M(8,6.5)" "ruta::$M(5,6.5)" "cartel::globalThis.MUDO=0,pinta(100)" foto0::5 foto1::16.5 foto2::32 foto3::41.5 foto4::53.5 foto5::65 foto6::75 foto7::86 "fija-ruta::c.width=1400,c.height=860,D.usa(G),D.ruta(.49,1)" "fija-vientos::D.vientos(D.camino(38),104,2,38)" "fija-longitud::c.height=760,D.longitud(4,6,1)"
