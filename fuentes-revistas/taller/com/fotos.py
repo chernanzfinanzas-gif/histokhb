@@ -8,4 +8,4 @@ with sync_playwright() as p:
     print(pg.evaluate('window.err||""'))
     for x in sys.argv[3:]:
         n,_,e=x.rpartition('::');e=e if n else x;n=n or x.replace('.','_')
-        s=pg.evaluate("e=>{const r=typeof e==='string'&&isNaN(e)?eval(e):pinta(+e);return document.getElementById('c').toDataURL('image/png')}",e);open(sys.argv[2]+n+'.png','wb').write(base64.b64decode(s[22:]))
+        s=pg.evaluate("async e=>{const r=await (typeof e==='string'&&isNaN(e)?eval(e):pinta(+e));return document.getElementById('c').toDataURL('image/png')}",e);open(sys.argv[2]+n+'.png','wb').write(base64.b64decode(s[22:]))

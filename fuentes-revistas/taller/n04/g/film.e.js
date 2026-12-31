@@ -1,0 +1,1 @@
+import * as N from './choco.js';window.N=N;(async()=>{try{const f=new FontFace('Fredoka','url(../../com/fredoka.woff2)',{weight:'300 700'});await f.load();document.fonts.add(f);window.G=document.getElementById('c').getContext('2d');N.usa(G);await N.carga('../../com/',{mano:'ammo-mano.png'});window.pinta=N.pinta;window.listo=1}catch(e){window.err=String(e.stack)}})();
