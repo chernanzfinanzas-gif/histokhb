@@ -1,0 +1,2 @@
+L="G.setTransform(1,0,0,1,0,0),c.width=1400,c.height"
+python3 ../../com/fotos.py file://$PWD/fijas.html fija- "linea::c.width=1400,c.height=800,D.usa(G),D.linea(.4,1)" "linea2::D.linea(.72,1)" "equil::(()=>{c.height=760;const e=D.nueva();e.s[2]=.5;for(let i=0;i<300;i++){D.avanza(e,17/3.6,.01);if(i==110)e.s[2]+=.35;if(i==185)break}D.equilibrio(e)})()" "marchas::D.marchas(34,28,8,.12)" "marchas2::D.marchas(50,11,8,.12)" "caida::(()=>{const e=D.nueva();e.s[2]=.42;for(let i=0;i<150;i++)D.avanza(e,7/3.6,.01);D.equilibrio(e)})()"
