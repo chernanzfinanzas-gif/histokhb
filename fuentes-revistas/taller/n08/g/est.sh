@@ -1,0 +1,1 @@
+python3 ../../com/fotos.py file://$PWD/film.html fr- cartel::79 vin0::2 vin1::13 vin2::19 vin3::29 vin4::36 vin5::46 vin6::53 vin7::62 "cifra::N.usa(G),G.setTransform(1,0,0,1,0,0),N.jCifra({m:'KROD JUXPHWHV',n:-1,mu:0},1)" "calzada::N.calzada(3,1)" "numeros::N.jNumeros({q:'XIV',t:3,ok:3},1)" "portada::N.portada()"

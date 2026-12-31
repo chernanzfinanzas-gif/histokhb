@@ -1,0 +1,5 @@
+import {pon} from '../../n06/a/eur.js';import * as D from './dib.js';import j from 'world-atlas/land-50m.json';import {lienzo,barra,$,$$} from '../../com/lam.js';pon(j);
+(async()=>{await Promise.all(['400 40px Abril','600 40px Barlow','700 40px Barlow'].map(f=>document.fonts.load(f)));
+barra('v-campanas',1400,860,D.usa,(g,k,t)=>D.campanas(D.A0+k*(D.A1-D.A0),t),30);barra('v-deriva',1400,780,D.usa,(g,k,t)=>D.deriva(k,t),24);
+{const c=document.getElementById('v-rueda');if(c){const e={n:3,m:3,tx:'Veni, vidi, vici'},i=$('input[type=text]',c),r=$('input[type=range]',c),o=$('output',c);const l=lienzo('v-rueda',1400,860,D.usa,(g,t,dt)=>{e.n+=(e.m-e.n)*Math.min(1,dt*7);if(Math.abs(e.m-e.n)<.01)e.n=e.m;D.rueda(e,t)});const u=()=>{e.m=+r.value;o.textContent=e.m===0?'nada':(e.m>0?'+':'−')+Math.abs(e.m);e.tx=i.value||' ';const z=D.cifra(i.value,0).replace(/[^A-Z]/g,'').slice(-1);e.re=z?z.charCodeAt(0)-65:null;if(!l.on){e.n=e.m}l.una()};i.oninput=r.oninput=u;$('.abre',c).onclick=()=>{i.value='ORV LGXV GH PDUCR';r.value=-3;u()};u()}}
+})();
