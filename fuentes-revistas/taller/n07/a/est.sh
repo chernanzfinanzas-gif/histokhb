@@ -1,0 +1,2 @@
+python3 ../../com/fotos.py file://$PWD/film.html fr- "ap-plancton::globalThis.MUDO=1,M.pinta(14)" "ap-algodon::M.pinta(37)" "ap-mar::M.pinta(5)" "ap-km87::M.pinta(57)" "ap-boynton::M.pinta(66)" "ap-documento::M.pinta(48)" "ruta::M.pinta(83)" "cartel::globalThis.MUDO=0,M.pinta(85)" foto0::5 foto1::13 foto2::25 foto3::39 foto4::48 foto5::57 foto6::66 foto7::78
+python3 ../../com/fotos.py file://$PWD/fijas.html fr- "fija-capas::F(1400,860,()=>D.capas(1,2))" "fija-corte::F(1400,780,()=>D.corte(.56,2))" "fija-barreras::F(1400,780,()=>D.barreras(4,2))"
