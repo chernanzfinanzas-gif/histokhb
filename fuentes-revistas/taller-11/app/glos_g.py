@@ -1,0 +1,11 @@
+G=[('Inventos','motor a reacción',['motor a reacción','motores a reacción'],'Motor que empuja el avión lanzando hacia atrás un chorro de gases muy calientes.'),
+('Inventos','compresor',['compresor'],'Parte del motor con muchos molinillos que aprietan el aire.'),
+('Inventos','turbina',['turbina','turbinas'],'Rueda con palitas que gira cuando la empuja un gas o un líquido.'),
+('Inventos','álabes',['álabes','álabe'],'Las palitas de una turbina. Las de los motores de avión trabajan dentro del fuego.'),
+('Ciencia','combustible',['combustible'],'Lo que se quema para dar energía, como la gasolina o el queroseno de los aviones.'),
+('Ciencia','cerámica',['cerámica'],'Material duro hecho con barro o minerales cocidos, como los platos. Aguanta mucho calor.'),
+('Ciencia','cristales',['cristales','cristal'],'Sólidos con sus átomos ordenados en filas perfectas, como la sal, el azúcar o los metales.'),
+('Inventos','radiador',['radiador'],'Aparato con tubos por los que corre agua o aire para calentar o enfriar.'),
+('Inventos','centrales eléctricas',['centrales eléctricas'],'Fábricas donde se produce la electricidad que llega a las casas.'),
+('Personas y derechos','Herón',['Herón'],'Sabio griego de Alejandría que, hace dos mil años, inventó una bola que giraba con vapor.'),
+('Inventos','dirigible',['dirigible'],'Globo enorme y alargado, con motor, que llevaba viajeros por el aire.')]
