@@ -6,7 +6,7 @@ const L={frio:clip('frio',240,24,[.5,.5,1,.5,.5,1.02]),drais:clip('drais',240,24
 const D=[
  [8.6,.0,async(t,d)=>{await plano(L.frio,t,d);sombra('de',.55);epoca(t,d,'1816','El año sin verano.\nNo hay avena y los\ncaballos pasan hambre.',1810,{al:'right',y:480});velo('#000',1-ss(0,1.4,t))}],
  [9,.9,async(t,d)=>{await plano(L.drais,t,d);sombra('ar',.6);epoca(t,d,'1817','Karl Drais prueba en Mannheim\nun caballo que no come.',1810,{al:'right',y:290,c:'#fff3dc'})}],
- [5.1,.6,async(t,d)=>{await plano(clip('biciclo',125,24,[.42,.5,1,.45,.5,1.06]),t,d);sombra('de',.5);epoca(t,d,'1875','Para correr más,\nuna rueda cada vez\nmás grande.',1810,{al:'right',y:560,z:170})}],
+ [5.1,.6,async(t,d)=>{await plano(clip('biciclo',124,24,[.42,.5,1,.45,.5,1.06]),t,d);sombra('de',.5);epoca(t,d,'1875','Para correr más,\nuna rueda cada vez\nmás grande.',1810,{al:'right',y:560,z:170})}],
  [5.6,.7,async(t,d)=>{await plano(clip('A',120,21),t,d);sombra('ar',.45);epoca(t,d,'1885','Dos ruedas casi iguales.\nSe llega al suelo\ncon los pies.',80,{y:210,z:160})}],
  [3.3,.3,async(t,d)=>{await plano(clip('B',66,20),t,d);sombra('ab',.5);const a=ent(t,.4,d,.4);T('La cadena jubila\na la rueda gigante.',110,860,84,{...A,a})}],
  [9.7,.7,async(t,d)=>{await plano(clip('mujeres',240,24,[.5,.5,1,.5,.42,1.07]),t,d);sombra('ab',.72);const a=ent(t,.7,3.6),b=ent(t,4,d-.3);T('1896',110,900,190,{...A,a,c:'#ffe9c4'});T('«Ha hecho más por emancipar a la mujer\nque ninguna otra cosa en el mundo.»',960,880,66,{...A,a:b,al:'center'});T('Susan B. Anthony, sobre la bici',960,1022,38,{a:b,al:'center',c:'#ffe9c4'})}],
