@@ -20,7 +20,7 @@ def blo(B,web):
     if k=='su':return f'<h3 class="su">{B[1]}</h3>'
     if k=='mat':return '<ul class="mat">'+''.join(f'<li>{x}</li>' for x in B[1])+'</ul>'
     if k=='pasos':return pasos(B[1],B[2],web)
-    if k=='ojo':return f'<p class="ojo">{B[1]}</p>'
+    if k=='ojo':return '<p class="ojo">'+re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',B[1])+'</p>'
     if k=='tar':return tar(B[1])
     if k=='cam':return cam(B[1])
     if k=='man':return (f'<div class="man ap">{B[1]}<p>{b(B[2])}</p></div>' if web else B[1])

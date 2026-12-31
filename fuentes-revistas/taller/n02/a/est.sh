@@ -1,0 +1,2 @@
+M="globalThis.MUDO=1,F.usa(G),F.esc"
+python3 ../../com/fotos.py file://$PWD/fijas.html fr- "ap-carrera::$M(3,6)" "ap-endurance::$M(5,3)" "ap-hielo::$M(6,11)" "ap-porque::$M(0,6)" "ap-castellvi::$M(8,5)" "ruta::$M(8,3)" "cartel::globalThis.MUDO=0,pinta(108)" foto0::5 foto1::16.5 foto2::34.6 foto3::44 foto4::60 foto5::68 foto6::79 foto7::100 "fija-carrera::c.width=1400,c.height=860,D.usa(G),D.carrera(.36,1)" "fija-hielo::D.taladro(1900,1)" "fija-hielo2::D.taladro(40,1)" "fija-luz::c.height=760,D.luz(-90,11,1)" "fija-luz2::D.luz(40,5,1)"
