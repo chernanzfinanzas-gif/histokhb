@@ -1,0 +1,1 @@
+python3 ../../com/fotos.py file://$PWD/film.html fr- cartel::83.6 vin0::4.8 vin1::14 vin2::22 vin3::28 vin4::44 vin5::53 vin6::60 vin7::76 "carrera::N.usa(G),G.setTransform(1,0,0,1,0,0),N.carrera(1.75,3,{fav:0})" "salto::N.salto({...N.vuelo(.55,6.2)},1)" "deporte::N.deporte({i:2,t:3,ok:2},1)" "portada::N.portada()"

@@ -1,0 +1,11 @@
+G=[('Grecia','estadio',['estadio'],'Carrera de unos 192 metros, y también la medida y el lugar donde se corría.'),
+('Grecia','olimpiada',['olimpiada','olimpiadas'],'Los cuatro años que van de unos Juegos a los siguientes. Los griegos contaban el tiempo así.'),
+('Grecia','cuadriga',['cuadriga','cuadrigas'],'Carro tirado por cuatro caballos.'),
+('Grecia','pancracio',['pancracio'],'Lucha en la que valía casi todo, menos morder y meter los dedos en los ojos.'),
+('Ciencia','centro de gravedad',['centro de gravedad'],'El punto donde se puede suponer reunido todo el peso de un cuerpo.'),
+('Ciencia','VO₂ máx',['VO₂ máx','VO2 máx','VO₂'],'La cantidad máxima de oxígeno que un cuerpo puede gastar por minuto.'),
+('Ciencia','EPO',['EPO','eritropoyetina'],'Hormona que hace fabricar más glóbulos rojos. Se usa como medicina y también para hacer trampa.'),
+('Ciencia','anabolizantes',['anabolizantes'],'Sustancias que hacen crecer el músculo.'),
+('Deporte','decatlón',['decatlón'],'Diez pruebas de atletismo en dos días.'),
+('Historia','apartheid',['apartheid'],'Régimen de Sudáfrica que separaba por ley a blancos y negros, hasta los años noventa.'),
+('Historia','boicot',['boicot','boicots'],'Negarse a participar para presionar.')]
