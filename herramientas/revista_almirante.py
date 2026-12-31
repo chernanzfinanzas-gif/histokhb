@@ -85,6 +85,58 @@ NUMEROS = {
        'Ciencia · ¿Por qué no se cae una bici?': 'equilibrio', 'Ciencia · La marcha corta': 'marchas', 'Sociedad': 'sociedad',
        'Biografía': 'bartali', 'El documento': 'documento', 'Mito o realidad': 'mitos', 'Para saber más': 'saber',
        'Efemérides': 'efemerides', 'Curiosidades': 'curiosidades'}),
+ 4: dict(tema='El mundo en una taza', fecha='18 de enero de 2027', alt='Portada de Bitácora del Almirante nº 4: El mundo en una taza',
+  carta=['Esta mañana, millones de personas han empezado el día con una taza en la mano. Café, té o chocolate: tres bebidas de tres rincones del mundo, la Amazonía, Etiopía y China, que hace quinientos años casi nadie fuera de su tierra conocía.',
+         'Este número de <b>Bitácora del Almirante</b> sigue su viaje: los reyes mayas que bebían espuma de cacao, los monjes del Yemen que velaban con café, el emperador y su hoja, el jardinero escocés que se disfrazó para sacar el té de China y los cafés de Londres donde se hablaba de todo por un penique. Y, de paso, lo que hace una taza dentro del cerebro y por qué el agua caliente no lo saca todo a la vez.',
+         'La misma historia, contada para los más jóvenes, está en <b>Bitácora del Grumete</b>, la revista hermana con Ammo.'],
+  figuras={
+   'cacao': [('b4-cacao', 'Una noble maya vierte chocolate desde lo alto para levantar espuma, en el patio de un palacio hacia el año 750. Ilustración de la Bitácora.', 1)],
+   'cafete': [('b4-cafe', 'Un café de Estambul hacia 1600: café, ajedrez, música y conversación. Ilustración de la Bitácora.', 1),
+              ('b4-te', 'Un sabio de la dinastía Tang prepara té junto a un manantial, como pedía Lu Yu. Ilustración de la Bitácora.', 11),
+              ('b4-mapa', 'Cómo viajaron el cacao, el café y el té por el mundo. Las fechas son las de las primeras noticias seguras en cada lugar.', 15)],
+   'cerebro': [('b4-cafeina', 'La cafeína se parece tanto a la adenosina que ocupa su sitio en la neurona, pero no da la señal de cansancio.', 6)],
+   'infusion': [('b4-extraccion', 'Cada familia de moléculas tarda lo suyo en salir: por eso el tiempo cambia el sabor de la taza. Esquema, no son medidas.', 7)],
+   'sociedad': [('b4-londres', 'Un café de Londres hacia 1700: periódicos, discusiones y negocios por un penique. Ilustración de la Bitácora.', 1)],
+   'fortune': [('b4-fortune', 'Robert Fortune, con ropa china, observa cómo se seca el té verde en una fábrica de las montañas, en 1848. Ilustración de la Bitácora; no es un retrato.', 1)]},
+  fichas={}, app={},
+  ids={'Historia · El árbol de los dioses': 'cacao', 'Historia · El vino del islam y la hoja del emperador': 'cafete',
+       'Ciencia · Lo que hace una taza en el cerebro': 'cerebro', 'Ciencia · Del grano a la taza': 'infusion',
+       'Sociedad': 'sociedad', 'Biografía': 'fortune', 'El documento': 'documento', 'Mito o realidad': 'mitos', 'Para saber más': 'saber',
+       'Efemérides': 'efemerides', 'Curiosidades': 'curiosidades'}),
+ 5: dict(tema='La ciudad detenida', fecha='1 de febrero de 2027', alt='Portada de Bitácora del Almirante nº 5: La ciudad detenida',
+  carta=['Pompeya no era una ciudad especial. Era una ciudad de provincias, con sus panaderías, sus tabernas y sus elecciones municipales. Por eso es tan valiosa: lo que el Vesubio enterró en un día y medio del año 79 no fue un palacio, sino la vida corriente de diez mil personas, parada a media frase.',
+         'Este número de <b>Bitácora del Almirante</b> cuenta aquel día hora a hora, explica por qué un volcán explota en vez de derramarse y sigue a los que volvieron a encontrar la ciudad: un ingeniero de Zaragoza al servicio del futuro Carlos III, un arqueólogo que rellenó de yeso los huecos de la ceniza y los científicos que hoy leen con inteligencia artificial libros que no se pueden abrir. Y la biografía de Plinio el Viejo, el sabio que zarpó hacia el volcán.',
+         'La misma historia, contada para los más jóvenes, está en <b>Bitácora del Grumete</b>, la revista hermana con Ammo.'],
+  figuras={
+   'erupcion': [('b5-erupcion', 'Plinio el Joven y su madre ven la nube con forma de pino desde la terraza de su casa en Miseno, al otro lado del golfo. Ilustración de la Bitácora.', 6),
+                ('b5-mapa-golfo', 'El golfo de Nápoles en el año 79: el viento llevó la pómez hacia el sureste, sobre Pompeya y Estabia.', 12)],
+   'redescubrimiento': [('b5-alcubierre', 'Roque Joaquín de Alcubierre, en una galería excavada bajo Resina, descubre las pinturas del teatro de Herculano. Ilustración de la Bitácora; no es un retrato.', 2)],
+   'volcan': [('b5-corte-volcan', 'Por dentro de una erupción pliniana: la columna, la lluvia de pómez y la nube ardiente. Esquema, no está a escala.', 7)],
+   'ceniza': [('b5-molde-fiorelli', 'Los cuatro pasos del método de Giuseppe Fiorelli, de 1863.', 8)],
+   'sociedad': [('b5-calle', 'Una calle de Pompeya antes de la erupción: el termopolio, la panadería con su molino y las piedras para cruzar. Ilustración de la Bitácora.', 1)],
+   'plinio': [('b5-plinio', 'Plinio el Viejo, al mando de las cuadrirremes de Miseno, se acerca a la costa bajo la lluvia de pómez. Ilustración de la Bitácora; no es un retrato.', 10)]},
+  fichas={}, app={},
+  ids={'Historia · El día que el monte despertó': 'erupcion', 'Historia · La ciudad que volvió a salir': 'redescubrimiento',
+       'Ciencia · Cómo se despierta un volcán': 'volcan', 'Ciencia · Lo que la ceniza guarda': 'ceniza',
+       'Sociedad': 'sociedad', 'Biografía': 'plinio', 'El documento': 'documento', 'Mito o realidad': 'mitos', 'Para saber más': 'saber',
+       'Efemérides': 'efemerides', 'Curiosidades': 'curiosidades'}),
+ 6: dict(tema='El año que se vació el mundo', fecha='15 de febrero de 2027', alt='Portada de Bitácora del Almirante nº 6: El año que se vació el mundo',
+  carta=['En 1338, junto a un lago de Asia central, alguien grabó en una lápida una sola palabra como causa de la muerte: pestilencia. Diez años después, la misma enfermedad recorría Mallorca, Barcelona y Valencia. En cinco años, la peste negra cruzó Europa, el norte de África y Oriente Próximo y se llevó, según la mayoría de los cálculos, entre un tercio y la mitad de la gente que encontró.',
+         'Este número de <b>Bitácora del Almirante</b> sigue su viaje, explica cómo funciona la bacteria y qué huella dejó en nuestros genes, y cuenta cómo cambió el mundo de los supervivientes: los salarios, los pueblos vacíos, los culpables inventados y la invención de la cuarentena. La biografía es la de Guy de Chauliac, el médico del papa que no huyó de Aviñón.',
+         'La misma historia, contada para los más jóvenes, sin escenas duras, está en <b>Bitácora del Grumete</b>, la revista hermana con Ammo.'],
+  figuras={
+   'viaje': [('b6-caravana', 'Una caravana junto al lago Issyk-Kul, en Kirguistán, hacia 1338. En primer plano, las marmotas, el reservorio de la bacteria. Ilustración de la Bitácora.', 1),
+             ('b6-galeras', 'Las galeras genovesas entran en el puerto de Mesina en octubre de 1347. Ilustración de la Bitácora.', 5),
+             ('b6-mapa-peste', 'El viaje de la peste negra, 1338-1353. Fechas de las primeras noticias en cada lugar.', 7)],
+   'despues': [('b6-segadores', 'Tras la peste, los segadores que quedaron pudieron pedir más. Al fondo, casas abandonadas. Ilustración de la Bitácora.', 1)],
+   'bacteria': [('b6-ciclo-peste', 'El ciclo de la peste: de los roedores salvajes a las ratas, y de las ratas a las personas.', 4)],
+   'sociedad': [('b6-cuarentena', 'Ragusa, 1377: los barcos que llegaban de lugares con peste esperaban aislados frente a la ciudad. Ilustración de la Bitácora.', 7)],
+   'chauliac': [('b6-chauliac', 'Guy de Chauliac con el papa Clemente VI entre sus braseros, en Aviñón, en 1348. Ilustración de la Bitácora; no es un retrato.', 4)]},
+  fichas={}, app={},
+  ids={'Historia · De un lago de Asia a todo el mundo': 'viaje', 'Historia · El mundo que quedó': 'despues',
+       'Ciencia · Una bacteria, una pulga y una rata': 'bacteria', 'Ciencia · Lo que la peste dejó en nuestros genes': 'genes',
+       'Sociedad': 'sociedad', 'Biografía': 'chauliac', 'El documento': 'documento', 'Mito o realidad': 'mitos', 'Para saber más': 'saber',
+       'Efemérides': 'efemerides', 'Curiosidades': 'curiosidades'}),
  7: dict(tema='Un mar que todavía vota', fecha='Marzo de 2027', alt='Portada de Bitácora del Almirante nº 7: Un mar que todavía vota',
   carta=['Si se colorea un mapa de Alabama según lo que vota cada condado, aparece una media luna que cruza el estado de lado a lado. No la trazó ningún político: la trazó un mar que desapareció hace 66 millones de años. Sobre su fondo blanco se formó una tierra negra; en esa tierra se plantó algodón; para el algodón se llevó allí a cientos de miles de personas esclavizadas; y sus nietos tuvieron que cruzar un puente, en 1965, para poder votar.',
          'Este número de <b>Bitácora del Almirante</b> baja capa a capa, del fondo del mar a las urnas: la ciencia de la creta y de la tierra negra, el reino del algodón, la Constitución de 1901 que quitó el voto, la marcha de Selma a Montgomery y la vida de Amelia Boynton, la mujer del puente. La tierra pone el escenario; lo que pasa encima lo deciden las personas.',
@@ -100,6 +152,80 @@ NUMEROS = {
   fichas={}, app={},
   ids={'Historia · De plancton a papeletas': 'plancton', 'Historia · El reino del algodón': 'algodon', 'Ciencia': 'ciencia',
        'Sociedad': 'sociedad', 'Biografía': 'boynton', 'El documento': 'documento', 'Mito o realidad': 'mitos', 'Para saber más': 'saber',
+       'Efemérides': 'efemerides', 'Curiosidades': 'curiosidades'}),
+ 8: dict(tema='Los idus de marzo', fecha='15 de marzo de 2027', alt='Portada de Bitácora del Almirante nº 8: Los idus de marzo',
+  carta=['El 15 de marzo del año 44 antes de Cristo, más de sesenta senadores rodearon a Julio César en una sala del teatro de Pompeyo y lo mataron de veintitrés puñaladas. Querían salvar la República. Lo que consiguieron fue lo contrario: trece años de guerras civiles y un imperio que duraría siglos, con el apellido de su víctima convertido en título de emperadores, de káiseres y de zares.',
+         'Este número de <b>Bitácora del Almirante</b> cuenta aquella mañana paso a paso y el camino que llevó a ella, del Rubicón a Munda, con buena parte de la historia escrita en Hispania. Explica el calendario de 445 días que todavía usamos con un parche, el cifrado secreto de César, cómo se vivía en la Roma de entonces y la vida de Cleopatra, la última reina de Egipto, contada lejos de la leyenda que escribieron sus enemigos.',
+         'La misma historia, contada para los más jóvenes, sin escenas duras, está en <b>Bitácora del Grumete</b>, la revista hermana con Ammo.'],
+  figuras={
+   'idus': [('b8-curia', 'La sala del complejo de Pompeyo donde se reunió el Senado el 15 de marzo del 44 a. C.: al fondo, la estatua de Pompeyo y la silla dorada de César. Ilustración de la Bitácora.', 9)],
+   'rubicon': [('b8-mapa-cesar', 'Julio César, del 69 al 44 a. C.: las Galias, el Rubicón y las batallas de la guerra civil, de Ilerda a Munda.', 2),
+               ('b8-rubicon', 'Enero del 49 a. C.: César se detiene a la orilla del Rubicón con su legión. Ilustración de la Bitácora; no es un retrato.', 9)],
+   'calendario': [('b8-calendario', 'Un astrónomo en una terraza de Alejandría, con su esfera armilar y el faro al fondo. Ilustración de la Bitácora.', 3),
+                  ('b8-calendarios', 'Lo que dura el año en cada calendario, y cuánto se desvía del año real.', 9)],
+   'cifrado': [('b8-cifrado', 'La rueda del cifrado César: cada letra del anillo exterior se escribe con la del anillo interior, tres puestos más adelante.', 2)],
+   'roma': [('b8-insula', 'Una calle de Roma en el 44 a. C.: ínsulas de ladrillo, una panadería y un puesto de fruta. Ilustración de la Bitácora.', 2)],
+   'cleopatra': [('b8-tarso', 'Tarso, en el 41 a. C.: la nave de Cleopatra sube por el río para encontrarse con Marco Antonio. Ilustración de la Bitácora; no es un retrato.', 9)]},
+  fichas={}, app={},
+  ids={'Historia · Los idus de marzo': 'idus', 'Historia · Del Rubicón a dictador perpetuo': 'rubicon',
+       'Ciencia · El año que duró 445 días': 'calendario', 'Ciencia · El cifrado César': 'cifrado',
+       'Sociedad': 'roma', 'Biografía': 'cleopatra', 'El documento': 'documento', 'Mito o realidad': 'mitos', 'Para saber más': 'saber',
+       'Efemérides': 'efemerides', 'Curiosidades': 'curiosidades'}),
+ 9: dict(tema='Más rápido, más alto, más fuerte', fecha='29 de marzo de 2027', alt='Portada de Bitácora del Almirante nº 9: Más rápido, más alto, más fuerte',
+  carta=['El 10 de abril de 1896, un aguador griego entró solo en el estadio de mármol de Atenas, después de correr cuarenta kilómetros desde Maratón, y sesenta mil personas se pusieron en pie. Los Juegos Olímpicos habían vuelto, mil quinientos años después de apagarse en Olimpia. Desde entonces han sido muchas cosas a la vez: deporte, ciencia, negocio, propaganda y protesta.',
+         'Este número de <b>Bitácora del Almirante</b> recorre esa historia: los mil años de Olimpia y su única campeona, la primera maratón, la física que ha llevado los 100 metros de 12 segundos a 9,58, el cuerpo de los campeones y la trampa del dopaje, los boicots de la Guerra Fría y la fiesta de Barcelona 92. La biografía es la de Jesse Owens, que ganó cuatro oros en el Berlín de 1936 y al volver a casa tuvo que subir por el ascensor de servicio.',
+         'La misma historia, contada para los más jóvenes, está en <b>Bitácora del Grumete</b>, la revista hermana con Ammo.'],
+  figuras={
+   'olimpia': [('b9-olimpia', 'Un juez corona con olivo silvestre a un campeón ante el templo de Zeus, en Olimpia, hacia el 450 a. C. Ilustración de la Bitácora.', 2),
+               ('b9-cinisca', 'Cinisca de Esparta con sus caballos: la primera mujer campeona olímpica, en el 396 a. C. Ilustración de la Bitácora; no es un retrato.', 11)],
+   'fisica': [('b9-cien-metros', 'Los campeones olímpicos de los 100 metros, de Thomas Burke en 1896 a hoy, y el récord del mundo de Usain Bolt.', 3),
+              ('b9-altura', 'El salto de espaldas que estrenó Dick Fosbury en México 1968: el cuerpo pasa por encima del listón y el centro de gravedad casi por debajo. Ilustración de la Bitácora.', 8)],
+   'politica': [('b9-paises', 'Países participantes en los Juegos de verano entre 1964 y 1996: los huecos son los boicots de la Guerra Fría.', 6),
+                ('b9-montjuic', 'Barcelona, 25 de julio de 1992: la flecha encendida cruza el estadio de Montjuïc hacia el pebetero. Ilustración de la Bitácora.', 10)],
+   'owens': [('b9-berlin', 'Jesse Owens y Luz Long caminan juntos tras el salto de longitud, en Berlín, en agosto de 1936. Ilustración de la Bitácora; no es un retrato.', 10)]},
+  fichas={}, app={},
+  ids={'Historia · Mil años en Olimpia': 'olimpia', 'Historia · Atenas, 1896: los Juegos vuelven a casa': 'atenas',
+       'Ciencia · La física del récord': 'fisica', 'Ciencia · El cuerpo al límite': 'cuerpo',
+       'Sociedad': 'politica', 'Biografía': 'owens', 'El documento': 'documento', 'Mito o realidad': 'mitos', 'Para saber más': 'saber',
+       'Efemérides': 'efemerides', 'Curiosidades': 'curiosidades'}),
+ 10: dict(tema='Más pesado que el aire', fecha='12 de abril de 2027', alt='Portada de Bitácora del Almirante nº 10: Más pesado que el aire',
+  carta=['El 17 de diciembre de 1903, en una playa de Carolina del Norte, un aparato de madera y tela voló doce segundos con un hombre tumbado encima. Aquel primer vuelo fue más corto que el ala de un Boeing 747. Sesenta y seis años después, un hombre pisaba la Luna, y hoy las aerolíneas transportan más de cinco mil millones de pasajeros al año.',
+         'Este número de <b>Bitácora del Almirante</b> cuenta cómo aprendimos a volar, de los globos de los Montgolfier al Atlántico de Lindbergh; explica por qué vuela un avión, desmontando la explicación más repetida, y cómo se gobierna; descubre la caja negra, que no es negra, y el primer controlador aéreo, que trabajaba con dos banderas; y mide lo que el avión ha hecho con el mundo. La biografía es la de Juan de la Cierva, el ingeniero murciano que inventó en Getafe el autogiro, el abuelo de todos los helicópteros.',
+         'La misma historia, contada para los más jóvenes, está en <b>Bitácora del Grumete</b>, la revista hermana con Ammo. Y en el próximo número, la pieza que lo cambió todo: el álabe.'],
+  figuras={
+   'historia': [('b10-linea', 'De la playa a la estratosfera: los grandes hitos de la aviación entre 1783 y 1969.', 1),
+                ('b10-kittyhawk', 'Kitty Hawk, 17 de diciembre de 1903: Orville Wright despega tumbado sobre el ala inferior del Flyer, y Wilbur corre a su lado. Ilustración de la Bitácora.', 6),
+                ('b10-lindbergh', 'Mayo de 1927: un pequeño monoplano plateado cruza solo el Atlántico de noche, camino de París. Ilustración de la Bitácora.', 10)],
+   'vuela': [('b10-fuerzas', 'Las cuatro fuerzas que actúan sobre un avión en vuelo.', 2),
+             ('b10-ala', 'Cómo sostiene un ala: desvía el aire hacia abajo, y el aire la empuja hacia arriba.', 6)],
+   'control': [('b10-ejes', 'Los tres giros de un avión y los mandos que los controlan.', 2)],
+   'cajanegra': [('b10-banderas', 'San Luis, hacia 1929: Archie League dirige el tráfico de su aeropuerto con dos banderas. Ilustración de la Bitácora.', 6)],
+   'mundo': [('b10-jumbo', 'Un Boeing 747 despega al atardecer ante los viajeros de los años setenta. Ilustración de la Bitácora.', 2)],
+   'cierva': [('b10-getafe', 'Getafe, enero de 1923: el autogiro C.4 de Juan de la Cierva se levanta sobre la hierba del aeródromo. Ilustración de la Bitácora; no es un retrato.', 7)]},
+  fichas={}, app={},
+  ids={'Historia': 'historia', 'Ciencia · ¿Por qué vuela un avión?': 'vuela', 'Ciencia · Tres ejes y un ordenador': 'control',
+       'Ciencia · Lo que cuenta la caja naranja': 'cajanegra', 'Sociedad': 'mundo', 'Biografía': 'cierva',
+       'El documento': 'documento', 'Mito o realidad': 'mitos', 'Para saber más': 'saber',
+       'Efemérides': 'efemerides', 'Curiosidades': 'curiosidades'}),
+ 11: dict(tema='El corazón de fuego', fecha='26 de abril de 2027', alt='Portada de Bitácora del Almirante nº 11: El corazón de fuego',
+  carta=['La pieza de la portada cabe en la palma de la mano. Es un álabe de turbina de alta presión, y procede, al parecer, del motor de un caza F-18. Dentro del motor trabajaba en un chorro de gases más caliente que el punto de fusión de su propio metal, girando a miles de vueltas por minuto con una fuerza de varias toneladas tirando de él. Y no se fundía.',
+         'Este número de <b>Bitácora del Almirante</b> está dedicado a esa pieza, una de las más difíciles de fabricar del mundo: los motores que fallaban por ella, la fluencia que la va estirando, el horno que la hace crecer como un solo cristal, el aire y la cerámica que la protegen del fuego, y cómo ha pasado de los aviones a las centrales eléctricas y a la carrera de la inteligencia artificial. La biografía es la de Frank Whittle, el cadete al que rechazaron por bajito y que inventó el motor a reacción.',
+         'La misma historia, contada para los más jóvenes, con un globo cohete y cristales de azúcar, está en <b>Bitácora del Grumete</b>, la revista hermana con Ammo.'],
+  figuras={
+   'historia': [('b11-heron', 'Alejandría, siglo I: la esfera de Herón gira empujada por el vapor, la primera turbina de reacción de la historia. Ilustración de la Bitácora.', 1),
+                ('b11-turbinia', 'El Turbinia de Charles Parsons pasa a toda velocidad entre los acorazados de la revista naval de 1897. Ilustración de la Bitácora.', 2),
+                ('b11-motor', 'Un motor a reacción por dentro: entrada, compresor, cámara de combustión, turbina y tobera.', 5)],
+   'fluencia': [('b11-fluencia', 'Las tres etapas de la fluencia: un álabe se diseña para no salir nunca de la segunda.', 5)],
+   'monocristal': [('b11-fundicion', 'Una fundición de álabes: un molde de cerámica en forma de árbol sale al rojo vivo del horno al vacío. Ilustración de la Bitácora.', 3),
+                   ('b11-generaciones', 'Fundición normal, grano dirigido y monocristal, y el «sacacorchos» que deja pasar un solo grano.', 7)],
+   'fuego': [('b11-alabe-partes', 'Un álabe de turbina de alta presión de verdad, el de la portada, con sus partes. Procede, al parecer, del motor de un caza F-18.', 1),
+             ('b11-defensas', 'Las tres defensas de un álabe contra el fuego: aire por dentro, película de aire por fuera y piel de cerámica.', 6)],
+   'mundo': [('b11-central', 'Una central de ciclo combinado al anochecer: en su corazón, turbinas de gas con álabes primos de los de un avión. Ilustración de la Bitácora.', 2)],
+   'whittle': [('b11-cranwell', 'Cranwell, 15 de mayo de 1941: despega el Gloster E.28/39 con el motor de Frank Whittle. Ilustración de la Bitácora; no es un retrato.', 8)]},
+  fichas={}, app={},
+  ids={'Historia': 'historia', 'Ciencia · La fluencia, el enemigo lento': 'fluencia', 'Ciencia · Cómo nace un álabe': 'monocristal',
+       'Ciencia · Un cubito de hielo en el horno': 'fuego', 'Sociedad': 'mundo', 'Biografía': 'whittle',
+       'El documento': 'documento', 'Mito o realidad': 'mitos', 'Para saber más': 'saber',
        'Efemérides': 'efemerides', 'Curiosidades': 'curiosidades'}),
 }
 N = NUMEROS[num]
@@ -125,7 +251,7 @@ for parte in partes:
     cuerpo = cuerpo.strip().rstrip('-').strip()
     if sec == 'Efemérides':
         filas = ''
-        for m in re.finditer(r'\*\*(\d+) de (\w+) de (\d+) · (.+?)\.\*\*\s*(.+?)(?=\n\n|\Z)', cuerpo, re.S):
+        for m in re.finditer(r'\*\*(\d+) de (\w+) del? (\d+(?: a\. C\.)?) · (.+?)\.\*\*\s*(.+?)(?=\n\n|\Z)', cuerpo, re.S):
             d, mes, y, t, x = m.groups(); x = x.strip()
             f = re.search(r'\s*\*\(Ficha: (.+?)\.\)\*', x); enl = ''
             if f:
@@ -146,6 +272,7 @@ for parte in partes:
     # citas y fuentes
     cuerpo_h = re.sub(r'<blockquote>\s*<p>(.*?)</p>\s*</blockquote>', r'<div class="cita">\1</div>', cuerpo_h, flags=re.S)
     cuerpo_h = re.sub(r'<hr\s*/?>\s*<p><em>(.*?)</em></p>', r'<p class="fuentes">\1</p>', cuerpo_h, flags=re.S)
+    cuerpo_h = re.sub(r'<hr\s*/?>\s*<p><strong>(.*?)</strong></p>(.*)$', r'<div class="carta caja"><h3>\1</h3>\2</div>', cuerpo_h, flags=re.S)   # caja final tras «---» (desde el nº 4)
     cuerpo_h = cuerpo_h.replace('<h3', '<h2').replace('</h3>', '</h2>') if sec not in ('Efemérides', 'Curiosidades') else cuerpo_h
     if sec == 'Mito o realidad':
         cuerpo_h = re.sub(r'<p><strong>(.*?)</strong>\s*<em>(.*?)\.?</em>\.?', r'<div class="mito"><h3>\1</h3><span class="ver">\2</span><p>', cuerpo_h)
@@ -195,6 +322,7 @@ estilo += ('\n.subt{font:italic 17px/1.4 Lora,Georgia,serif;color:#6b5a3e;margin
            '.mito{border-left:4px solid var(--oro);padding:2px 0 2px 14px;margin:16px 0}.mito h3{font:700 18px/1.3 "Playfair Display",Georgia,serif;color:var(--azul);margin:0}'
            '.mito .ver{display:inline-block;font:700 12px Lora,serif;letter-spacing:1.5px;text-transform:uppercase;color:#fff;background:var(--oro);padding:1px 8px;border-radius:3px;margin:4px 0}'
            '.mito p{margin:4px 0 0}.cur .c h3{font-size:17px}#saber ul{padding-left:20px}#saber li{margin:6px 0}#saber a{color:var(--azul);font-weight:700}'
+           'article table{border-collapse:collapse;margin:12px 0;font-size:15px}article th,article td{border-bottom:1px solid #e3d6bd;padding:5px 10px;text-align:left}article th{color:var(--azul)}'
            '.cita{font:italic 18px/1.55 Lora,Georgia,serif}body.libro .efe .t,body.libro .efe .d{break-inside:auto}')
 fuentes = '<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">'
 tit = f'Bitácora del Almirante nº {num} · {N["tema"]}'

@@ -18,15 +18,15 @@ El diario de Pepys, escrito en clave entre 1660 y 1669, es una de las grandes fu
 
 ---
 
-## El mito · Tres historias que se cuentan como verdad
+## Mito o realidad · ¿Verdad o leyenda?
 
-**«Un cabrero etíope descubrió el café al ver bailar a sus cabras.»** La historia de Kaldi no aparece por escrito hasta finales del siglo XVII, en un texto del orientalista Antoine Faustus Nairon, más de doscientos años después de que se empezara a beber café en el Yemen. Es una leyenda, aunque sea cierto que el cafeto es de Etiopía.
+**«Un cabrero etíope descubrió el café al ver bailar a sus cabras.»** *Leyenda.* La historia de Kaldi no aparece por escrito hasta finales del siglo XVII, en un texto del orientalista Antoine Faustus Nairon, más de doscientos años después de que se empezara a beber café en el Yemen. Es una leyenda, aunque sea cierto que el cafeto es de Etiopía.
 
-**«El emperador Shennong descubrió el té en el año 2737 antes de Cristo, cuando le cayeron unas hojas en el agua.»** Shennong es un personaje mitológico, al que la tradición china atribuye también la invención de la agricultura y de la medicina. Las primeras pruebas físicas de té son de la dinastía Han, en el siglo II antes de Cristo.
+**«El emperador Shennong descubrió el té en el año 2737 antes de Cristo, cuando le cayeron unas hojas en el agua.»** *Leyenda.* Shennong es un personaje mitológico, al que la tradición china atribuye también la invención de la agricultura y de la medicina. Las primeras pruebas físicas de té son de la dinastía Han, en el siglo II antes de Cristo.
 
-**«La teína es más suave que la cafeína.»** La teína no existe como sustancia distinta: es la misma molécula que la cafeína. Lo que cambia es la cantidad que lleva cada taza y las otras moléculas que la acompañan.
+**«La teína es más suave que la cafeína.»** *Falso.* La teína no existe como sustancia distinta: es la misma molécula que la cafeína. Lo que cambia es la cantidad que lleva cada taza y las otras moléculas que la acompañan.
 
-**Y uno de propina: «María Teresa de Austria llevó el chocolate a Francia».** Se cuenta mucho que la infanta española, al casarse con Luis XIV en 1660, introdujo el chocolate en la corte francesa. Pero otra infanta española, Ana de Austria, ya se había casado con Luis XIII en 1615, y el chocolate se conocía en Francia antes de 1660. María Teresa lo hizo popular en Versalles; no lo llevó por primera vez.
+**«María Teresa de Austria llevó el chocolate a Francia».** *A medias.* Se cuenta mucho que la infanta española, al casarse con Luis XIV en 1660, introdujo el chocolate en la corte francesa. Pero otra infanta española, Ana de Austria, ya se había casado con Luis XIII en 1615, y el chocolate se conocía en Francia antes de 1660. María Teresa lo hizo popular en Versalles; no lo llevó por primera vez.
 
 ---
 
