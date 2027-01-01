@@ -34,3 +34,5 @@ a:focus-visible,button:focus-visible,input:focus-visible+i,video:focus-visible{o
 .des{border:8px solid var(--t);border-radius:36px}
 .dos canvas{height:100%!important;object-fit:cover}
 @media(max-width:720px){body{font-size:19px}.cover{grid-template-columns:1fr;gap:30px;padding-top:24px}.mast{font-size:19.5vw}.ed{margin-bottom:18px}.arte{width:100%;max-width:440px}.arte span{font-size:5vw}.dosc,.dos,.partes,.man{grid-template-columns:1fr}.dosc>img:first-child{width:62%;margin:auto}.des{width:100%!important}.globot:before{left:50%;top:-23px;border-width:5px 0 0 5px}.s header{align-items:center}.s header h2,.adios h2{font-size:10.4vw;-webkit-text-stroke-width:10px}.am{width:27vw}.juego canvas{aspect-ratio:1800/680}.bots button{font-size:18px}.dos>div{padding:20px}.ph{width:60vw}}
+
+.gemas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:6px 0 20px}.gemas button{width:54px;height:54px;border-radius:50%;border:4px solid #4a2c17;cursor:pointer;padding:0}.gemas [aria-pressed=true]{outline:5px solid #fff;box-shadow:0 0 0 9px #4a2c17}.gemas button:disabled{opacity:.6}

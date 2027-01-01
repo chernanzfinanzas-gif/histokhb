@@ -20,6 +20,8 @@ En el siglo I después de Cristo, Pompeya ocupaba unas 66 hectáreas, rodeadas p
 
 Y tenía, al norte, el Vesubio. Nadie lo temía. Llevaba siglos tranquilo, tenía la cima cubierta de bosque y las laderas plantadas de viñedos que daban un vino famoso. El geógrafo griego Estrabón, unas décadas antes, se fijó en que las rocas de la cumbre parecían quemadas, «como si hubieran sido devoradas por el fuego», y pensó que allí había ardido algo hace mucho. Pero los romanos no tenían una palabra para *volcán*: Vulcano era el dios herrero, y su fragua estaba en las islas Eolias, no allí.
 
+Por dentro se vivía mirando al patio. Una casa con dinero apenas tenía ventanas a la calle, y quien pasaba por delante, si la puerta estaba abierta, veía hasta el fondo: el patio con su estanque para la lluvia, el despacho del dueño y, detrás, el jardín. Estaba calculado para que se viera. El agua llegaba por un ramal del acueducto, construido en tiempos de [Augusto](../../#/f/ant5-8), hasta unas cuarenta fuentes públicas, de modo que casi nadie vivía a más de ochenta metros de una. Las calles eran a la vez desagüe, y para cruzarlas sin mojarse había que saltar de piedra en piedra. Los huecos entre las piedras tienen la medida justa de las ruedas de un carro.
+
 ## El aviso que nadie entendió
 
 El 5 de febrero del año 62 (o del 63; los manuscritos no se ponen de acuerdo), un terremoto violento sacudió Campania. El filósofo Séneca, que escribía entonces un tratado sobre los fenómenos de la naturaleza, le dedicó un libro entero: contó que en Pompeya se habían hundido casas, que en Herculano se cayó parte de la ciudad, que murió un rebaño de seiscientas ovejas y que muchos vecinos se habían marchado para no volver.
@@ -46,6 +48,10 @@ Al caer la tarde la pómez cambió de color: empezó a llegar gris, más pesada,
 
 [[vivo horas|fija-horas|Arrastra la barra y vive el día hora a hora. A la derecha, la altura de las piedras en Pompeya junto a una persona. Las horas son las que proponen hoy los vulcanólogos; pueden bailar un poco.|Las ocho de la tarde del primer día: ya hay un metro de piedras en Pompeya. En la edición web se puede recorrer el día entero.]]
 
+Se ha discutido mucho qué habría sido lo sensato. Con lo que sabemos hoy, marcharse en las cuatro primeras horas, hacia el sur o hacia Nápoles, con una almohada en la cabeza. La piedra pómez cae despacio y casi no hace daño. Muchos lo hicieron. Los que se pararon a cerrar la tienda, a esconder la plata o a esperar a un familiar se encontraron por la noche con que la puerta ya no se abría.
+
+En las bolsas de los muertos están las decisiones de aquella tarde. Hay quien se llevó las llaves, quien cogió una lámpara, quien cargó con cucharas de plata. Un hombre llevaba una caja de instrumentos que parece de médico. En 2024, en la Regio IX, aparecieron un joven y una mujer en un cuarto pequeño: habían entrado allí a esperar, y las piedras bloquearon la puerta. La mujer tenía al lado monedas de oro, de plata y de bronce.
+
 ## Las nubes ardientes
 
 Lo peor llegó de madrugada. Una columna eruptiva se mantiene en pie mientras el chorro de gas es fuerte; cuando se debilita, la columna se desploma sobre sí misma como un surtidor que se apaga. Y lo que cae no se queda quieto: baja por las laderas del volcán como una avalancha de gas ardiente y ceniza, pegada al suelo, a más de cien kilómetros por hora. Es lo que los vulcanólogos llaman una *corriente de densidad piroclástica*, y en los periódicos, una nube ardiente.
@@ -68,6 +74,12 @@ Siglos más tarde, sobre la colina que tapaba la ciudad, los campesinos la llama
 
 [Pompeya, una ciudad detenida, en la app](../../#/d/des-pompeya)
 
+Roma siguió su vida. El año siguiente ardió una parte de la capital y hubo una epidemia, y [el Coliseo](../../#/d/des-coliseo) se inauguró con cien días de juegos. En los libros que nos han llegado, la pérdida de dos ciudades ocupa unas pocas frases. El poeta Marcial dejó un epigrama sobre aquellas laderas que antes eran verdes de parras: todo, dice, yace en llamas y ceniza triste, y ni los dioses habrían querido tener tanto poder.
+
+En 2025 los arqueólogos contaron que algunos sí volvieron. En la Insula Meridionalis hay señales de gente que se instaló años después en los pisos altos que asomaban de la ceniza, y convirtió las antiguas plantas bajas en sótanos. Encendían hornos y molían grano entre las ruinas. Hubo una Pompeya después de Pompeya, pobre y sin nombre, hasta el siglo V.
+
+{{Sigue en historiatotal.es|[Pompeya y Herculano](../../#/f/ant5-9) · [El Imperio romano](../../#/f/ant5-0) · [Pompeya, una ciudad detenida](../../#/d/des-pompeya)}}
+
 @@art redescubrimiento|1738|un pozo|Historia|La ciudad que volvió a salir|Un rey que quería mármoles y un ingeniero aragonés que bajó con una antorcha
 En octubre de 1738 un militar de Zaragoza se ató una cuerda a la cintura y pidió que lo bajaran por un pozo. Iba a buscar mármol para el palacio de verano del rey de Nápoles.
 
@@ -89,11 +101,17 @@ El encargado de las obras era un ingeniero militar español, Roque Joaquín de A
 
 Diez años después, en 1748, Alcubierre empezó a excavar también en la Civita, donde la capa de ceniza era mucho más blanda. Durante años creyó que aquella ciudad era Estabia. No se supo con seguridad que era Pompeya hasta 1763, cuando apareció una inscripción que nombraba a la *res publica Pompeianorum*, la comunidad de los pompeyanos.
 
+Alcubierre no buscaba una ciudad. Buscaba piezas para el rey, y lo hizo como un minero, porque era lo que sabía hacer. Cada galería se abría, se vaciaba y se rellenaba con la tierra de la siguiente. El aire era tan malo que enfermó y tuvo que dejarlo un tiempo. Mandó, eso sí, dibujar planos y llevar un diario en español con lo que salía cada día. Ese diario, seco como un inventario, es hoy de gran ayuda: gracias a él se sabe dónde estaba cada estatua.
+
+Su ayudante suizo, Karl Weber, tuvo mejor cabeza para el asunto. Levantó por túneles, sin ver nunca la casa entera, un plano de la Villa de los Papiros tan exacto que en los años setenta un millonario, Jean Paul Getty, se hizo construir una copia en Malibú.
+
 ## Buscar tesoros
 
 Aquellas primeras excavaciones eran, vistas hoy, un desastre. Se hacían con presos y campesinos, por túneles o en zanjas, y buscaban sobre todo lo que se pudiera llevar: estatuas, bronces, joyas y pinturas. Los frescos se recortaban de las paredes con sierras y se colgaban como cuadros en el museo de Portici. Lo que no parecía valioso se dejaba, se rompía o se volvía a enterrar. Se cuenta que las letras de bronce de una inscripción de Herculano se arrancaron sin apuntar el orden, y así se perdió para siempre lo que decía.
 
 El rey guardaba los hallazgos con celo: solo se podían ver con permiso y estaba prohibido dibujarlos. En 1755 fundó una academia, la Herculanense, para estudiarlos y publicarlos en grandes libros ilustrados, *Las antigüedades de Herculano*, que se regalaban a otros reyes. El sabio alemán Johann Joachim Winckelmann, que visitó las excavaciones varias veces, criticó con dureza los métodos de Alcubierre. Tenía razón en buena parte. Pero sus cartas, que corrieron por toda Europa, hicieron de Pompeya y Herculano una pasión: arquitectos, pintores y viajeros del Grand Tour querían verlas, y el «estilo pompeyano» llenó de grutescos y colores rojos los salones de media Europa.
+
+Los visitantes se llevaron algo más que recuerdos. Goethe pasó por allí en 1787 y anotó que en el mundo han ocurrido muchas desgracias, pero pocas que hayan dado tanto gusto a los que vinieron después. Mozart la visitó con catorce años. El rey Carlos, al embarcar para España en 1759, se quitó del dedo un anillo hallado en las excavaciones y lo dejó en el museo, porque no era suyo. Se cuenta así, al menos. Lo que vino después en [el Madrid de Carlos III](../../#/f/mod4-6) tiene ficha propia.
 
 ## El hombre que numeró las puertas
 
@@ -101,11 +119,15 @@ El cambio de verdad llegó con Giuseppe Fiorelli, un arqueólogo napolitano que 
 
 Y en febrero de 1863 tuvo una idea que cambió para siempre la imagen de Pompeya. Los obreros habían encontrado, dentro de la ceniza endurecida, unos huecos con huesos en el fondo. Fiorelli comprendió que eran los moldes de cuerpos humanos: la ceniza había fraguado alrededor de las víctimas y, cuando los cuerpos se descompusieron, dejaron su forma vacía. Mandó verter yeso líquido en los huecos, esperó a que se secara y retiró la ceniza. Aparecieron personas: tumbadas, encogidas, tapándose la cara, con los pliegues de la ropa y las correas de las sandalias. Hasta hoy se han hecho así 104 moldes.
 
+Fiorelli conocía la prisión por dentro. En 1849 lo habían encerrado por liberal, y en la celda fue ordenando los viejos diarios de excavación que nadie había publicado. Cuando le dieron el mando hizo dos cosas más que no salen en los libros de aventuras. Cobró entrada a todo el mundo, sin distinguir entre príncipes y vecinos, y abrió una escuela de arqueólogos dentro de las ruinas.
+
 ## Bombas y turistas
 
 En el siglo XX, el arqueólogo Amedeo Maiuri excavó durante cuarenta años barrios enteros de Pompeya y Herculano. Pero la ciudad también sufrió. En el verano de 1943, durante la Segunda Guerra Mundial, los bombarderos aliados, que buscaban tropas alemanas, dejaron caer sobre las ruinas más de ciento cincuenta bombas. Después llegaron millones de turistas, los terremotos (el de 1980 dañó cientos de edificios), la falta de dinero y algún derrumbe sonado, como el de la Casa de los Gladiadores en 2010, que dio la vuelta al mundo.
 
 La respuesta fue el Gran Proyecto Pompeya, financiado por la Unión Europea desde 2012, para consolidar muros, tejados y drenajes. Con él se volvió a excavar: en la Regio V, al norte, aparecieron desde 2018 casas pintadas, un termopolio entero y la famosa inscripción a carbón que pone en duda la fecha de la erupción; y en una villa de las afueras, un caballo de silla con sus arreos.
+
+Lo nuevo sale ahora casi cada mes, y se publica al momento en internet. En 2023, una pared con una torta sobre una bandeja de plata, con piñones y frutas, que medio mundo quiso llamar pizza. No lo era, faltaban el tomate y la mozzarella, que no llegarían en muchos siglos. En 2024, un salón negro con escenas de Troya, pintado de ese color para que no se notara el humo de las lámparas. En 2025, un friso con una procesión de Dioniso de tamaño casi natural. Y unos baños privados, con su piscina fría y sitio para treinta invitados, en la casa de alguien que quizá era candidato.
 
 ## Leer lo que no se puede abrir
 
@@ -114,6 +136,8 @@ En una villa a las afueras de Herculano, excavada por túneles en la década de 
 En 2023, un concurso internacional, el Vesuvius Challenge, ofreció premios a quien lograra leerlos sin abrirlos. Los rollos se escanean con rayos X de un acelerador de partículas y unos programas de inteligencia artificial aprenden a reconocer la tinta dentro del rollo, vuelta a vuelta. Ese mismo año se leyó la primera palabra: *porphyras*, «púrpura». En 2025 se leyó por primera vez el título de un rollo cerrado: *Sobre los vicios*, del filósofo epicúreo Filodemo de Gádara. Y en junio de 2026, en la Biblioteca Nacional de Nápoles, se presentó un rollo desenrollado virtualmente, con metro y medio de texto seguido, y un título nuevo del mismo autor: *Sobre los dioses*, libro octavo.
 
 La villa, se cree, no está excavada entera. Podría haber más rollos todavía bajo la ceniza.
+
+{{Sigue en historiatotal.es|[Carlos III y el Madrid ilustrado](../../#/f/mod4-6) · [La España de los primeros Borbones](../../#/f/mod4-2)}}
 
 @@art volcan|a 10 kilómetros de profundidad|30 km|Ciencia|Cómo se despierta un volcán|Por qué unos volcanes se derraman y otros revientan
 Agite una botella de gaseosa cerrada. No pasa nada. El gas está ahí, pero no se ve, porque la presión lo tiene disuelto en el líquido. Ahora ábrala.
@@ -136,6 +160,8 @@ Cada uno de esos fragmentos, al enfriarse en el aire, es una piedra pómez: espu
 
 [[vivo volcan|fija-volcan|Decide cuánto gas lleva la roca fundida y lo espesa que es. Luego abre la botella. Es un modelo sencillo: en un volcán de verdad cuentan más cosas.|Magma espeso y con mucho gas: una erupción pliniana, como la del año 79. En la edición web se pueden cambiar los dos mandos.]]
 
+Es posible que le tentara comprobarlo con un caramelo de menta. Echado en un refresco, provoca un surtidor de varios metros. El caramelo no reacciona con nada. Su superficie está llena de poros diminutos, y en cada poro el gas encuentra un sitio cómodo para empezar una burbuja. En el magma hacen ese papel los cristales que ya lleva dentro. Cuanto más ha esperado en la cámara, más cristales tiene.
+
 ## Treinta kilómetros hacia arriba
 
 Esa mezcla de gas caliente y fragmentos sale del cráter mucho más pesada que el aire. Sube al principio por puro impulso, como el agua de una manguera. Pero al subir se mezcla con el aire de alrededor, lo calienta, el aire caliente se dilata y la columna entera se vuelve más ligera que la atmósfera. Entonces sube sola, como un globo de aire caliente gigantesco, hasta que llega a una altura donde ya pesa lo mismo que el aire que la rodea. Allí se abre en forma de paraguas.
@@ -150,6 +176,10 @@ Lo que cae es una masa de gas ardiente, ceniza y piedras que no puede quedarse q
 
 En Herculano, la primera oleada pasó a unos quinientos grados. Ese calor mata en una fracción de segundo. En Pompeya, más lejos, las oleadas llegaron más frías, quizá a unos doscientos o trescientos grados, pero cargadas de ceniza: quien no murió por el calor se asfixió en pocos minutos.
 
+En 1902 el mundo lo vio en directo. El monte Pelado, en la Martinica, soltó una nube de esas sobre Saint-Pierre, el París del Caribe, y en dos minutos murieron unas veintiocho mil personas. De la ciudad se salvaron dos o tres. Uno, Louis-Auguste Cyparis, estaba en un calabozo de piedra casi sin ventanas, castigado por una pelea. El circo Barnum lo llevó de gira. Hasta entonces los geólogos creían que lo peligroso de un volcán era la lava.
+
+[El Tambora](../../#/d/des-tambora), en 1815, dejó sin verano a medio mundo. Y [la erupción de Thera](../../#/f/ant2-11), mil seiscientos años antes de Pompeya, sepultó otra ciudad con sus pinturas puestas. Allí no se ha encontrado ningún cuerpo. Aquella gente se marchó a tiempo.
+
 ## El despertador sigue puesto
 
 El Vesubio no se ha vuelto a dormir. Desde el año 79 ha tenido docenas de erupciones. La más grave de los tiempos modernos fue la de 1631, que mató a unas cuatro mil personas. La última, en marzo de 1944, en plena Segunda Guerra Mundial, lanzó coladas de lava que se tragaron pueblos y una lluvia de piedras que destrozó unos ochenta bombarderos estadounidenses aparcados en un aeródromo cercano. Desde entonces, silencio. Es el periodo de calma más largo desde 1631, y eso, para un volcán así, no es buena noticia: cuanto más tiempo pasa, más magma y más gas se acumulan.
@@ -157,6 +187,12 @@ El Vesubio no se ha vuelto a dormir. Desde el año 79 ha tenido docenas de erupc
 Hoy el Vesubio es uno de los volcanes más vigilados del mundo. El Observatorio Vesubiano, fundado en 1841, fue el primero de la historia. Sismógrafos, satélites, medidores de gases y de la deformación del suelo controlan la montaña día y noche. La llamada zona roja, la que habría que evacuar antes de una erupción, abarca veinticinco municipios con unos setecientos mil habitantes. El plan prevé sacarlos en setenta y dos horas, con autobuses, trenes y barcos, y repartirlos por las demás regiones de Italia.
 
 [Akrotiri, la Pompeya del Egeo, en la app](../../#/d/des-akrotiri) y [el Tambora y el año sin verano](../../#/d/des-tambora)
+
+Al otro lado de Nápoles hay un vecino que preocupa todavía más, y no tiene aspecto de volcán. Los Campos Flégreos son una caldera de trece kilómetros medio hundida en el mar, con medio millón de personas viviendo dentro. El suelo sube y baja como un pecho que respira. En el mercado romano de Pozzuoli se ve en las columnas, a varios metros de altura, la marca de unos moluscos marinos: la ciudad estuvo bajo el agua y volvió a salir. Desde 2005 el terreno ha subido allí más de un metro, con miles de temblores pequeños. Nadie sabe decir cuándo, ni si pasará algo.
+
+Saberlo exige oír muchas cosas a la vez. Antes de una erupción suele temblar la tierra, el suelo se hincha, cambian los gases y se calienta el agua de los pozos. En 1991, en Filipinas, los vulcanólogos sumaron esas señales en el Pinatubo y convencieron a las autoridades de evacuar a decenas de miles de personas pocos días antes de una de las mayores explosiones del siglo. En Campania, en el verano del 79, hubo varias de esas señales. Plinio el Joven lo apuntó de pasada: llevaba días temblando la tierra, y no nos asustó, porque en Campania es costumbre.
+
+{{Sigue en historiatotal.es|[El Tambora y el año sin verano](../../#/d/des-tambora) · [Akrotiri, la Pompeya del Egeo](../../#/d/des-akrotiri) · [Los continentes crecen: la tectónica de placas](../../#/f/arcaico-5)}}
 
 @@art ceniza|1863 y 2024|104 moldes|Ciencia|Lo que la ceniza guarda|Pan de hace dos mil años, huecos con forma de persona y un ADN que desmiente leyendas
 Durante más de cien años los guías de Pompeya enseñaron la misma escena. Una madre con un brazalete de oro sostiene en brazos a su hijo pequeño. Morían juntos. Los visitantes callaban un momento antes de seguir.
@@ -177,6 +213,10 @@ En Pompeya también se han salvado alimentos, casi siempre carbonizados por el f
 
 Los arqueobotánicos, que estudian los restos de plantas, cuentan las semillas carbonizadas y el polen atrapado en la ceniza para saber qué se cultivaba en los huertos y qué se comía. Los zooarqueólogos hacen lo mismo con los huesos de los animales: en el termopolio de la Regio V, excavado en 2020, en los recipientes del mostrador había restos de pato, cerdo, cabra, pescado y caracoles.
 
+El pan se ha vuelto a hacer. En 2013 el Museo Británico pidió a un panadero que copiara uno de aquellos ochenta y uno. Las marcas eran de verdad para partirlo. Y la hendidura que lleva alrededor, que nadie entendía, resultó encajar con la huella de un cordel, que serviría para llevar la hogaza colgada de la mano.
+
+Las alcantarillas han dado tanto como los palacios. Bajo un bloque de pisos de Herculano se recogieron más de setecientos sacos de lo que los vecinos tiraban por la letrina. Había espinas de decenas de peces distintos, erizos, higos, hinojo, pimienta de la India. Eran tenderos y artesanos. Comían mejor de lo que se suponía.
+
 ## Huecos con forma de persona
 
 Las personas que murieron en Pompeya quedaron envueltas en ceniza húmeda que fraguó alrededor de ellas como una escayola. Con los siglos, los cuerpos se descompusieron y dejaron dentro de la roca un hueco con su forma exacta, con los huesos en el fondo.
@@ -190,6 +230,10 @@ Más tarde se probaron otros materiales. En 1984, en la villa de Oplontis, cerca
 ## Mirar dentro sin romper
 
 En el siglo XXI, los moldes se han estudiado con rayos X y escáneres médicos, en tomografías como las de un hospital. Gracias a ellas se ve el estado de los huesos y de los dientes: los pompeyanos comían poco azúcar y tenían, en general, buena dentadura. También se ve algo menos agradable: muchos moldes fueron retocados por los restauradores de los siglos XIX y XX, que les añadieron o cambiaron detalles para que contaran mejor una historia.
+
+En los huesos de Herculano, que se conservan mejor, se ha leído el oficio de la gente. Hay hombros de remero y espaldas de cargador. Hay un soldado que murió boca abajo en la arena, con la espada al cinto, el cinturón de gala y una bolsa de carpintero a la espalda. Quizá era uno de los que mandó el almirante. Una mujer a punto de dar a luz llevaba dentro los huesos de su hijo, pequeños como cáscaras.
+
+En 2020 se publicó algo todavía más raro. Dentro del cráneo de un hombre que dormía en la sede de los Augustales, tumbado en su cama, el cerebro se había convertido en vidrio negro y brillante. Es el único caso conocido. Para que pase eso hace falta calentar por encima de los quinientos grados y enfriar muy deprisa, todo en minutos.
 
 ## Las historias que no eran
 
@@ -207,6 +251,8 @@ Los papiros de Herculano son el caso más extremo. Son cientos de rollos y fragm
 
 Hoy se leen sin abrir. Se escanean con los rayos X de un sincrotrón, un acelerador de partículas, que obtiene imágenes en tres dimensiones de cada vuelta del rollo. Luego un programa «desenrolla» virtualmente la superficie, capa por capa. El problema era la tinta: los romanos escribían con tinta de carbón sobre un papiro convertido también en carbón, y en los rayos X apenas se distinguen. La solución fue la inteligencia artificial: programas entrenados para encontrar las finas grietas y texturas que deja la tinta. Desde 2023 se han leído palabras, columnas enteras y títulos de libros perdidos hace dos mil años.
 
+{{Sigue en historiatotal.es|[El ADN antiguo](../../#/d/des-adn-antiguo)}}
+
 @@art sociedad|calle de la Abundancia|80 bares|Sociedad|La vida en la calle|Comida para llevar, carteles electorales y una pared que ya no podía con tantas tonterías
 «Los ladronzuelos piden que votéis a Vatia para edil.» El cartel está pintado en rojo, con buena letra, en una calle principal de Pompeya. Un poco más allá hay otro: lo apoyan también los que beben hasta tarde. Y otro más, firmado por los dormilones.
 
@@ -221,6 +267,8 @@ El termopolio más completo se terminó de excavar en 2020, en la Regio V. Su mo
 [[fig b5-calle|Una calle de Pompeya, con el bar a la izquierda y la panadería a la derecha. *Ilustración de la Bitácora.*|ancha]]
 
 Había también unas treinta panaderías, con sus molinos de piedra movidos por burros, y tiendas de *garum*, la salsa de pescado fermentado que los romanos echaban a casi todo. El mayor fabricante de la ciudad, Aulo Umbricio Escauro, estaba tan orgulloso de su producto que mandó poner en el suelo de su casa un mosaico con cuatro jarras de garum y sus etiquetas: «flor de garum de caballa, del taller de Escauro».
+
+El pan lo hacía gente que no salía nunca. En 2023 se excavó en la Regio IX una panadería que era también una cárcel, sin más puerta que la que daba a la casa del amo y con ventanas altas con rejas. En el suelo había unas marcas talladas para que los burros y los hombres, con los ojos vendados, dieran vueltas a los molinos sin chocar. Apuleyo, un siglo después, describió un sitio así: hombres de piel amoratada por el látigo, con la frente marcada y grilletes en los pies.
 
 ## «Es un buen chico»
 
@@ -238,6 +286,8 @@ Hay de todo. Cuentas de la compra, día a día: pan, queso, aceite, vino. Saludo
 
 En 2024 aparecieron en el patio de una casa dibujos a carbón de gladiadores, una cacería y unos niños jugando a la pelota, con el contorno de unas manos pequeñas. Los arqueólogos, con ayuda de psicólogos de la Universidad de Nápoles, creen que los dibujó un niño de entre cinco y siete años, que había visto los combates en el anfiteatro.
 
+A veces dos manos discuten en una misma pared. Un tejedor, Suceso, quiere a la esclava de una tabernera, que se llama Iris y no le hace caso. Lo escribe un rival. Suceso contesta debajo que lo que tiene es envidia, y que no se meta con quien es más guapo. El otro cierra: «He dicho. He escrito. Tú quieres a Iris, y ella no te quiere». Sabemos cómo se llamaban los tres. No sabemos nada más de ninguno.
+
 ## Pan y circo, y una pelea
 
 El anfiteatro de Pompeya, construido hacia el año 70 antes de Cristo, es el más antiguo de piedra que se conserva. Allí luchaban gladiadores y se cazaban fieras, y los carteles anunciaban los juegos como hoy un partido: quién los pagaba, cuántas parejas de gladiadores, si habría toldo contra el sol.
@@ -249,6 +299,12 @@ En el año 59 después de Cristo, durante unos juegos, los pompeyanos y los veci
 Detrás de las fachadas había una sociedad muy desigual. Una parte importante de los habitantes eran esclavos, que hacían desde los trabajos más duros hasta la contabilidad de los negocios. Muchos, con los años, compraban su libertad o la recibían de su dueño, y se convertían en *libertos*. Algunos libertos se hicieron muy ricos con el comercio: la Casa de los Vettii, una de las más lujosas de la ciudad, con su jardín y sus pinturas, era de dos hermanos libertos, Aulo Vettio Restituto y Aulo Vettio Conviva.
 
 Las mujeres no votaban ni podían ser elegidas, pero algunas tenían fortuna y poder. Eumaquia, una sacerdotisa pública, pagó uno de los edificios más grandes del foro, quizá la sede del gremio de los bataneros, que le dedicaron una estatua. Y Julia Félix, la del anuncio, alquilaba pisos y baños en su gran finca.
+
+Los baños eran de todos. Por una moneda de las pequeñas entraba cualquiera, y el agua no se cambiaba tanto como uno querría. En la Casa de los Vettii hay un cuarto junto a la cocina donde una mujer se ofrecía por dos ases, lo mismo que una jarra de vino corriente. Su nombre, Eutiquia, está rayado en la entrada con el precio. La pintura de los amorcillos que juegan a ser orfebres, a diez pasos, sale en todos los libros.
+
+La ficha de [Pompeya y Herculano](../../#/f/ant5-9) y la del [Imperio romano](../../#/f/ant5-0) ponen la ciudad en su mapa.
+
+{{Sigue en historiatotal.es|[El Coliseo](../../#/d/des-coliseo) · [El Coliseo y los gladiadores](../../#/f/ant5-11)}}
 
 @@art plinio|tarde del primer día|20.000 datos|Biografía|El sabio que navegó hacia el volcán|Plinio el Viejo, 23 o 24-79. Quería verlo de cerca
 Plinio el Viejo leía mientras comía, mientras se bañaba y mientras lo llevaban en litera. A un amigo que hizo repetir una palabra mal leída lo riñó: «Hemos perdido diez líneas».
@@ -271,6 +327,8 @@ Fue procurador, una especie de alto funcionario de Hacienda del emperador, en va
 
 De vuelta en Roma, cada mañana, antes del amanecer, iba a ver a Vespasiano, que también madrugaba, para despachar con él. Y después, en casa, a sus libros.
 
+Del paisaje aquel queda [una página en la app](../../#/d/des-medulas). Plinio pone por escrito cosas que ningún minero habría contado a un ministro: que los hombres no veían la luz del sol en muchos meses, que se medía el turno por lo que duraba la lámpara, que un vigía en lo alto daba la voz cuando notaba que la montaña empezaba a ceder y los de dentro echaban a correr.
+
 ## Ni un minuto
 
 Su sobrino lo describió en otra carta con admiración y con algo de asombro. Empezaba a trabajar a medianoche o poco después, a la luz de una lámpara. Durante las comidas, un esclavo le leía en voz alta y él tomaba notas. Una vez, cuenta, un amigo hizo repetir al lector una palabra mal pronunciada, y Plinio le reprochó: «¿No la habías entendido? Entonces, ¿por qué la has hecho repetir? Hemos perdido más de diez líneas». En el baño, mientras lo frotaban y lo secaban, se hacía leer o dictaba. Cuando viajaba, llevaba al lado a un secretario con un libro y unas tablillas, y en invierno le hacía ponerse guantes para que el frío no le impidiera escribir. Una vez riñó a su sobrino por pasear a pie: «Podrías no haber perdido esas horas».
@@ -282,6 +340,12 @@ Tenía un lema que el sobrino recordaba: no hay libro tan malo que no tenga algo
 De todo aquel trabajo se ha conservado una sola obra, la más grande: la *Historia natural*, treinta y siete libros dedicados en el año 77 al hijo de Vespasiano, Tito. Es la primera enciclopedia de la que tenemos noticia. Plinio decía en el prólogo que había reunido veinte mil datos dignos de atención sacados de unos dos mil volúmenes de cien autores escogidos, y que después había añadido muchos más.
 
 Hay de todo, ordenado más o menos así: el universo y los astros, la geografía del mundo conocido, el ser humano, los animales de tierra, del mar, las aves y los insectos, las plantas y los árboles, las medicinas que se sacan de ellos, los metales, la pintura y la escultura, las piedras y las gemas. Plinio copia a otros autores, mezcla observación cuidadosa con cuentos de viajeros, describe pueblos de hombres con un solo pie gigante y anota con precisión cómo se hace el vidrio o cómo se injerta un árbol. Durante quince siglos, la *Historia natural* fue el libro de referencia de Europa sobre la naturaleza. Hoy es una mina para los historiadores: lo que Plinio creía, lo que se sabía y lo que se contaba en su tiempo.
+
+Acertó y falló a partes iguales. Dijo que la Tierra era redonda y que en los antípodas había gente de pie sin caerse. Dijo que el ámbar era resina de árbol, y lo probó porque al frotarlo olía a pino y a veces llevaba un mosquito dentro. Dijo también que el diamante solo se ablanda con sangre de cabrón caliente. Nadie lo comprobó en mil años, porque lo decía Plinio.
+
+Lo que más le molestaba era el lujo. Calculó que Roma mandaba cada año cien millones de sestercios a la India, a China y a Arabia, y remató: eso nos cuestan nuestros lujos y nuestras mujeres. Gracias a ese enfado tenemos el único dato de cuánto movía [la Ruta de la Seda](../../#/f/ant5-17).
+
+Si se abre por cualquier página, la *Historia natural* sigue siendo divertida. En el mismo párrafo cabe cómo escoger un melón y un consejo contra los truenos.
 
 ## El almirante de Miseno
 
@@ -305,6 +369,8 @@ Dos días después encontraron su cuerpo intacto, vestido como estaba: «su aspe
 
 Rectina, por cierto, no sabemos si se salvó. Pero gracias a la carta de su sobrino, Plinio el Viejo es el primer sabio del que sabemos que murió por acercarse a un volcán en erupción. Las erupciones como aquella llevan su apellido.
 
+{{Sigue en historiatotal.es|[Las Médulas](../../#/d/des-medulas) · [Hispania en el Imperio](../../#/f/ant5-12) · [La Ruta de la Seda](../../#/f/ant5-17)}}
+
 @@art documento|documento|Miseno, año 79; escrito hacia el 106|El documento|«Como la de una habitación cerrada con la lámpara apagada»|Plinio el Joven, dos cartas a Tácito (*Cartas*, VI, 16 y 20). Traducción de la Bitácora
 Tenía diecisiete años y aquella tarde prefirió quedarse estudiando. Su tío murió. Un cuarto de siglo después, el historiador Tácito le pidió que se lo contara.
 
@@ -318,14 +384,17 @@ En la segunda carta cuenta su propia huida, con su madre, a la mañana siguiente
 
 **Cómo leerlo.** Son dos cartas cortas, con varias traducciones al español. Se leen en un cuarto de hora.
 
+**La fecha que no cuadra.** En la copia medieval más fiable, la nube aparece nueve días antes de las calendas de septiembre, el 24 de agosto. En otras copias el mes falta o es distinto. Los monjes copiaban números romanos con sueño y con frío. En 2018 apareció en una pared un apunte a carbón fechado a mediados de octubre, sin el año. El carbón se borra en semanas, y por eso muchos piensan que se escribió aquel último otoño. Otros contestan que pudo durar más.
+
 @@mitos
-Seis cosas que se dicen de Pompeya
+Siete cosas que se dicen de Pompeya
 Quedó sepultada bajo la lava|Falso|No le llegó ni una gota. La taparon la piedra pómez y la ceniza.
 Fue el 24 de agosto|Se discute|Lo dicen las copias medievales de Plinio. Pero hay granadas, braseros y vino nuevo, que son de otoño. Muchos expertos proponen el 24 de octubre.
 Los moldes son cuerpos petrificados|Falso|Son de yeso, con los huesos dentro.
 Los romanos sabían que era un volcán|Casi nadie|El geógrafo Estrabón vio piedras quemadas en la cumbre y lo sospechó. No había ni palabra para decirlo.
 Murieron todos|Falso|La mayoría pudo escapar en las primeras horas. Se han encontrado los restos de unas 1.300 personas.
 Ya está excavada entera|Falso|Queda bajo tierra casi un tercio, y se deja así a propósito para los arqueólogos que vengan.
+En Pompeya pintaron una pizza|Falso|Es una torta con fruta y piñones, pintada hacia el año 50. El tomate llegó de América mil quinientos años después.
 
 @@curios
 Pompeya, en pequeño
@@ -335,14 +404,18 @@ Pompeya, en pequeño
 5-7|Años tenía el artista|El niño que dibujó a carbón gladiadores y un jabalí en un patio. Aparecieron en 2024.
 700.000|Vecinos en la zona roja|Los que habría que sacar hoy en setenta y dos horas si el volcán avisara.
 La Civita|La ciudad sin nombre|Así llamaban los campesinos a la colina. Nadie sabía cuál.
+700|Sacos de basura|Los que se sacaron de una alcantarilla de Herculano. Ahí estaba el menú.
+2|Ases|Lo que costaba una jarra de vino corriente. Y cosas peores.
 
 @@efem
 Estos quince días en la historia|Del 1 al 14 de febrero
 2 feb|1709|Rescatan a Robinson|Alexander Selkirk llevaba cuatro años solo en una isla frente a Chile. Defoe tomó nota.
+3 feb|1488|Más allá de África|Bartolomé Dias desembarca en la costa sur sin saber que ya ha doblado el cabo. [Ficha](../../#/f/med5-12)
 5 feb|62|Tiembla Pompeya|Casas y templos caídos. Era el volcán, y nadie lo entendió.
 5 feb|1863|El primer molde|Fiorelli manda echar yeso en un hueco de la ceniza.
 7 feb|1497|La hoguera de las vanidades|Florencia quema espejos, naipes y cuadros. Un año después arde el fraile que lo mandó.
 8 feb|1587|Ejecutan a María Estuardo|Por orden de su prima, Isabel I de Inglaterra.
+10 feb|1996|La máquina gana|Deep Blue vence por primera vez a Kaspárov en una partida. El campeón remontó y ganó el encuentro. Al año siguiente, no.
 11 feb|1990|Mandela sale libre|Tras veintisiete años de cárcel. Cuatro después era presidente.
 12 feb|1809|Nacen Darwin y Lincoln|El mismo día, con un océano por medio.
 13 feb|1633|Galileo llega a Roma|A sus casi setenta años, para que lo juzgue la Inquisición.
@@ -353,3 +426,5 @@ Para seguir excavando
 *Cartas*|Plinio el Joven. Las 16 y 20 del libro VI.
 *Historia natural*|Plinio el Viejo. El libro XXXIII cuenta las minas de oro de Hispania.
 *Pompeya*|Robert Harris. Novela. Un ingeniero de acueductos nota que falta agua, dos días antes.
+*Los tres días de Pompeya*|Alberto Angela. Las últimas horas, siguiendo a personas que se salvaron de verdad.
+

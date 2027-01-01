@@ -108,6 +108,8 @@ Amundsen siguió explorando. En 1926 sobrevoló el Polo Norte a bordo del dirigi
 
 Hoy, en el Polo Sur, se levanta una base científica estadounidense. Se llama Amundsen-Scott.
 
+{{Sigue en historiatotal.es|[El planeta se enfría](../../#/f/cenozoico-5) · [El imperialismo y el reparto de África](../../#/f/con2-3) · [La Belle Époque y las grandes ciudades](../../#/f/con2-18)}}
+
 @@art endurance|69° sur|28 hombres|Historia|Todos vivos|Shackleton quería cruzar la Antártida. No llegó a pisarla, y por eso se le recuerda
 El 30 de agosto de 1916, desde una playa de piedras del fin del mundo, veintidós hombres vieron acercarse un barco pequeño. En el bote que venía hacia ellos iba de pie un hombre que gritaba una pregunta. Quería saber si estaban todos bien.
 
@@ -179,6 +181,8 @@ Shackleton murió de un ataque al corazón el 5 de enero de 1922, a los 47 años
 
 El *Endurance* permaneció más de un siglo en el fondo del mar de Weddell. Varias expediciones lo buscaron sin éxito. El 5 de marzo de 2022, justo cien años después del entierro de Shackleton, un equipo con robots submarinos lo encontró a 3.008 metros de profundidad. El agua helada, en la que no viven los gusanos que devoran la madera, lo había conservado casi intacto: en la popa todavía se lee, en letras doradas, su nombre. Está protegido como monumento histórico y nadie puede tocarlo.
 
+{{Sigue en historiatotal.es|[La Primera Guerra Mundial](../../#/f/con3-0)}}
+
 @@art hielo|3.270 metros|800.000 años|Ciencia|El hielo que recuerda|Un cilindro de nieve vieja guarda el aire que respiraban los mamuts
 En un congelador de Europa hay un trozo de hielo que, si se echa en un vaso de agua, chisporrotea. Son burbujas que se abren. El aire que sale de ellas lleva encerrado cientos de miles de años.
 
@@ -248,6 +252,8 @@ La Antártida guarda alrededor del 70 % del agua dulce del planeta. Si todo su h
 
 [Las glaciaciones, en su ficha](../../#/f/paleolitico-16) y [el cambio climático, en la suya](../../#/f/con5-14)
 
+{{Sigue en historiatotal.es|[Las glaciaciones: el planeta que respira frío y calor](../../#/f/paleolitico-16) · [El cambio climático](../../#/f/con5-14) · [El Tambora y el año sin verano](../../#/d/des-tambora)}}
+
 @@art porque|0° y 90°|22° de sol|Ciencia|¿Por qué hay hielo en los polos?|El sol de lado, un espejo blanco y un continente que se quedó solo
 La respuesta corta la sabe cualquier niño: hace frío porque da poco el sol. Es verdad, y no basta. No explica por qué el Polo Sur es treinta grados más frío que el Polo Norte, ni por qué los exploradores de Scott encontraron hojas de árbol fósiles en las rocas.
 
@@ -308,6 +314,8 @@ Casi nadie le creyó. Wegener no podía explicar qué fuerza movía los continen
 No vivió para ver que tenía razón. En los años sesenta, el estudio del fondo de los océanos demostró que la corteza terrestre está dividida en placas que se mueven unos centímetros al año, más o menos lo que crecen nuestras uñas. Hoy se llama tectónica de placas. Y explica, entre otras muchas cosas, por qué hay hielo en el Polo Sur.
 
 [El planeta se enfría](../../#/f/cenozoico-5) y [Pangea se fragmenta](../../#/f/mesozoico-1), en sus fichas
+
+{{Sigue en historiatotal.es|[Las estaciones: un planeta inclinado](../../#/d/des-estaciones) · [Wegener y la tectónica de placas](../../#/d/des-tectonica) · [La gran glaciación criogénica](../../#/f/proterozoico-6)}}
 
 @@art inuit|68° norte|−40 grados|Sociedad|Los que viven en el hielo|Mientras los exploradores morían de frío, había un pueblo que criaba allí a sus hijos
 En 1854 un médico escocés, John Rae, volvió del Ártico con una noticia. Los 129 hombres de la expedición de Franklin, que toda Inglaterra buscaba desde hacía años, habían muerto de hambre caminando hacia el sur. Se lo habían contado los inuit.
@@ -378,6 +386,8 @@ Ciento sesenta años después, los relatos de los inuit, recogidos y estudiados 
 
 Hoy los inuit viven en casas, usan motos de nieve y teléfonos móviles, y muchos siguen cazando focas y caribúes. También son de los primeros que sufren el cambio climático: el hielo marino, que era su carretera y su terreno de caza, se forma más tarde y se rompe antes cada año. En 2005, la activista inuit Sheila Watt-Cloutier presentó una denuncia ante la Comisión Interamericana de Derechos Humanos con un argumento nuevo: que el calentamiento del Ártico amenazaba su derecho a vivir según su cultura. Lo resumió en una frase: el derecho al frío.
 
+{{Sigue en historiatotal.es|[El poblamiento del planeta](../../#/f/paleolitico-12) · [Los vikingos en América](../../#/f/med2-13) · [L'Anse aux Meadows](../../#/d/des-anse)}}
+
 @@art castellvi|62° sur|1988|Biografía|La mujer que plantó la tienda|Josefina Castellví, Barcelona, 1935-2026. Llevó a España a la Antártida
 A finales de 1984, una bióloga de Barcelona de cuarenta y nueve años desembarcó en la Antártida. España no tenía allí ni una caseta. Tampoco tenía voto cuando los países se sentaban a decidir qué hacer con el continente.
 
@@ -427,6 +437,8 @@ A principios de 2013, para celebrar los veinticinco años de la base, Castellví
 
 Murió en Barcelona el 2 de febrero de 2026, a los noventa años. España mantiene hoy dos bases antárticas, la Juan Carlos I y la Gabriel de Castilla, y un buque oceanográfico, el *Hespérides*. Cada verano austral van a ellas decenas de científicos.
 
+{{Sigue en historiatotal.es|[España: del franquismo a la democracia](../../#/f/con4-6) · [El cambio climático](../../#/f/con5-14)}}
+
 @@art documento|documento|Barrera de Ross, 29 de marzo de 1912|El documento|«Por el amor de Dios, cuidad de nuestra gente»|Última página del diario de Robert F. Scott. British Library, Londres. Traducción de la Bitácora
 La tienda apareció el 12 de noviembre de 1912, medio tapada por la nieve. Dentro estaban Scott, Wilson y Bowers en sus sacos de dormir. Bajo el hombro de Scott había una cartera con sus cuadernos. Las últimas páginas están escritas a lápiz, con los dedos congelados.
 
@@ -437,6 +449,8 @@ La tienda apareció el 12 de noviembre de 1912, medio tapada por la nieve. Dentr
 **Lo que dice y lo que calla.** Scott sabía que lo leerían. En su «Mensaje al público» culpa al mal tiempo y a la mala suerte. Los historiadores han añadido los ponis, los motores y el quinto hombre, con la comida calculada para cuatro. Las dos cosas pueden ser ciertas: aquel marzo fue de verdad mucho más frío de lo normal.
 
 **Cómo leerlo.** El diario completo es de dominio público y está en inglés en el Proyecto Gutenberg.
+
+{{Sigue en historiatotal.es|[La Belle Époque y las grandes ciudades](../../#/f/con2-18)}}
 
 @@mitos
 Seis cosas que se dicen de los polos
@@ -458,14 +472,14 @@ Los polos en cifras
 
 @@efem
 Estos quince días en la historia|Del 21 de diciembre al 3 de enero
+1 ene|1959|Triunfa la revolución cubana|Batista huye de madrugada y los guerrilleros de Fidel Castro toman el poder. [Ficha](../../#/f/con4-12)
+1 ene|2002|El euro llega al bolsillo|Un euro, 166,386 pesetas. Muchos tardaron años en olvidar la cifra. [Ficha](../../#/f/con5-9)
+2 ene|1492|Cae Granada|Boabdil entrega las llaves a los Reyes Católicos. [Ficha](../../#/f/med5-3)
 23 dic|1947|Nace el transistor|En los laboratorios Bell. Hoy un teléfono lleva miles de millones, cada uno más pequeño que un virus.
 24 dic|1968|La Tierra desde la Luna|William Anders, del *Apolo 8*, la fotografía asomando por el horizonte lunar. [Ficha](../../#/f/con4-15)
 25 dic|800|Carlomagno, emperador|El papa León III lo corona en Roma. Hacía más de tres siglos que no había emperador en Occidente. [Ficha](../../#/f/med2-4)
 25 dic|1991|Adiós a la Unión Soviética|Gorbachov dimite por televisión y en el Kremlin se arría la bandera roja. [Ficha](../../#/f/con4-8)
 28 dic|1895|Primera sesión de cine|Los Lumière proyectan en París diez películas de menos de un minuto. Pagaron entrada 33 personas. [Ficha](../../#/f/con2-9)
-1 ene|1959|Triunfa la revolución cubana|Batista huye de madrugada y los guerrilleros de Fidel Castro toman el poder. [Ficha](../../#/f/con4-12)
-1 ene|2002|El euro llega al bolsillo|Un euro, 166,386 pesetas. Muchos tardaron años en olvidar la cifra. [Ficha](../../#/f/con5-9)
-2 ene|1492|Cae Granada|Boabdil entrega las llaves a los Reyes Católicos. [Ficha](../../#/f/med5-3)
 
 @@saber
 Para seguir al sur

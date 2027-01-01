@@ -22,6 +22,10 @@ Los Juegos se celebraban en pleno verano, en la segunda o tercera luna llena des
 
 No era una paz universal: las guerras seguían. Pero durante esas semanas, los atletas y los peregrinos que iban o volvían de Olimpia no podían ser atacados, y ningún ejército podía entrar en el territorio de Élide. Quien rompía la tregua pagaba una multa enorme. En el 420 antes de Cristo, Esparta fue excluida de los Juegos por no pagar la suya.
 
+Ir era una penitencia. Cuarenta mil personas acampaban en agosto en un valle sin sombra, con dos ríos medio secos y los bueyes del sacrificio pudriéndose al sol. No había agua corriente ni letrinas. Lo primero que se hacía era una ofrenda a Zeus Espantamoscas, para que se las llevara al otro lado del río. Se contaba que un amo de Quíos tenía un esclavo perezoso y que la amenaza que mejor funcionaba era llevarlo a Olimpia a ver los Juegos.
+
+Iban igual. Allí estaba todo el mundo: vendedores de amuletos, filósofos dando voces, embajadores, pintores con sus cuadros. Heródoto, según una tradición, leyó en voz alta su *Historia* en el pórtico trasero del templo. Dentro esperaba una de las siete maravillas, el Zeus sentado de Fidias, de oro y marfil y doce metros de alto. Se ha encontrado el taller donde lo hizo, del mismo tamaño que el templo, con moldes, trozos de marfil y una jarrita en cuya base alguien rayó: «soy de Fidias». La app tiene [una página entera del santuario](../../#/d/des-olimpia).
+
 ## Cinco días en agosto
 
 En su época de esplendor, en el siglo V antes de Cristo, los Juegos duraban cinco días. El primero era de juramentos y sacrificios: los atletas juraban ante una estatua de Zeus que llevaban diez meses entrenando y que no harían trampas. Después venían las pruebas:
@@ -31,6 +35,14 @@ Las carreras a pie: el *stadion*, de un estadio; el *diaulos*, de dos; el *dolic
 Los atletas competían desnudos. Los griegos decían que la costumbre empezó en el 720 antes de Cristo, cuando a un corredor de Mégara se le cayó la ropa en plena carrera y ganó.
 
 El tercer día, el de la luna llena, se sacrificaban cien bueyes en el gran altar de Zeus, y su carne se repartía en un banquete. Y el último día se entregaban los premios.
+
+El salto de longitud se hacía con una pesa de piedra o de plomo en cada mano. Parece una locura y tiene sentido: al echarlas hacia delante al despegar y hacia atrás antes de caer, se gana un palmo. Además sonaba una flauta, para coger el ritmo.
+
+La línea de salida sigue en su sitio, una losa con dos ranuras para los dedos de los pies. Había veinte puestos. El que salía antes de tiempo recibía un varazo del juez, a la vista de todos. En ningún otro lugar se azotaba a un ciudadano libre.
+
+El pancracio tiene el final más extraño que se conoce. En el 564 antes de Cristo, a Arriquión de Figalia su rival lo estrangulaba con las piernas. Con las últimas fuerzas le dislocó un tobillo, y el otro, de dolor, levantó la mano. Cuando fueron a coronar a Arriquión estaba muerto. Lo coronaron.
+
+El más famoso de todos fue Milón de Crotona, seis veces campeón de lucha en más de veinte años. De él se decía que empezó cargando a hombros un ternero recién nacido, todos los días, y que cuando el ternero fue un buey seguía cargándolo. Es la primera explicación del entrenamiento progresivo que se conserva. Y es buena.
 
 ## Una corona y bastante más
 
@@ -48,11 +60,18 @@ Pero hubo una mujer campeona olímpica. En las carreras de carros, el premio no 
 
 [[fig b9-cinisca|Cinisca de Esparta, con sus caballos. *Ilustración de la Bitácora.*|ancha]]
 
+## Las cuatro coronas
+Olimpia era la más importante de un circuito de cuatro. Estaban también los Juegos de Delfos, con corona de laurel; los de Corinto, de pino; y los de Nemea, de apio silvestre. Se repartían de modo que hubiera unos o dos cada año. Quien ganaba en los cuatro se llamaba *periodonikes*, el que ha completado la vuelta.
+
+En la [guerra contra los persas](../../#/f/ant4-8), unos griegos que se habían pasado al enemigo contaron al rey Jerjes que sus compatriotas estaban esos días en los Juegos. Uno de los persas preguntó cuál era el premio. Una corona de olivo, le dijeron. El persa se volvió a su general: «¡Ay, Mardonio! ¿Contra qué clase de hombres nos has traído a luchar, que no compiten por dinero, sino por el mérito?». Lo cuenta Heródoto, que era griego y sabía lo que hacía.
+
 ## Se apagan
 
 Los Juegos sobrevivieron a la conquista romana. Los emperadores los apoyaron, y alguno compitió: en el año 67, Nerón ganó la carrera de carros aunque se cayó y no terminó, porque nadie se atrevió a quitarle la victoria.
 
 La fecha que se repite para su final es el 393, cuando el emperador cristiano Teodosio I prohibió los cultos paganos. Pero la arqueología ha demostrado que en Olimpia se siguió compitiendo después, y que los Juegos se fueron apagando poco a poco a lo largo del siglo V. El santuario se abandonó. Los terremotos y las crecidas del río Alfeo lo enterraron bajo varios metros de barro y arena. Así estuvo, olvidado, hasta que los arqueólogos alemanes empezaron a excavarlo en 1875.
+
+{{Sigue en historiatotal.es|[Olimpia, el santuario de los Juegos](../../#/d/des-olimpia) · [Homero y los primeros Juegos Olímpicos](../../#/f/ant3-16) · [La Grecia clásica](../../#/f/ant4-0)}}
 
 @@art atenas|Atenas, abril de 1896|241|Historia|Los Juegos vuelven a casa|Un barón francés, un estadio de mármol y un aguador que ganó la maratón
 Faltaban siete kilómetros cuando el aguador se puso primero. Un ciclista salió disparado hacia el estadio para avisar. Sesenta mil personas esperaban sin saber quién venía.
@@ -79,6 +98,12 @@ Los estadounidenses, diez atletas de dos universidades, ganaron casi todo el atl
 
 Los ganadores no recibieron oro. El primero se llevaba una medalla de plata, una rama de olivo y un diploma; el segundo, una medalla de cobre y una rama de laurel. Los terceros, nada. Las medallas de oro, plata y bronce llegaron en 1904.
 
+Garrett había encargado a un herrero un disco siguiendo un dibujo antiguo. Pesaba más de diez kilos y no había manera de lanzarlo. En Atenas descubrió que el de verdad pesaba dos. Se apuntó por probar. Connolly llegó con el tiempo justo: dicen que los estadounidenses creían tener casi dos semanas para entrenar y se encontraron con que la inauguración era al día siguiente, porque Grecia seguía con el calendario de Julio César y ellos no. Al triple salto se apuntó sin saber qué variante se hacía allí.
+
+John Boland, un irlandés que estudiaba en Oxford, había ido de turista a ver a un amigo. El amigo lo inscribió en tenis. Compró una raqueta, ganó el torneo y, de paso, el de dobles con un alemán al que acababa de conocer.
+
+Peor lo tuvieron los nadadores. Las pruebas eran en mar abierto, en la bahía de Zea, en abril, con el agua a trece grados y mala mar. Los llevaban en barca hasta el punto de salida y los dejaban allí. Alfréd Hajós, un húngaro de dieciocho años que había aprendido a nadar después de que su padre se ahogara en el Danubio, se untó con un dedo de grasa. Ganó dos veces. Más tarde reconoció que su voluntad de vivir pudo por completo con sus ganas de vencer.
+
 ## El aguador
 
 El filólogo francés Michel Bréal, amigo de Coubertin, propuso una carrera nueva inspirada en una leyenda griega: la del mensajero que corrió desde Maratón hasta Atenas para anunciar la victoria sobre los persas en el 490 antes de Cristo, y que murió al llegar. Bréal ofreció una copa de plata para el ganador. Los griegos, que no habían ganado ninguna prueba de atletismo, pusieron en esa carrera todas sus esperanzas.
@@ -89,9 +114,20 @@ Hacia el kilómetro 33, pasó a la cabeza un griego de veintitrés años, Spyrid
 
 Spyridon Louis no volvió a competir. Volvió a su pueblo y vivió del campo. En 1936, ya anciano, vestido con el traje tradicional griego, regaló a Hitler una rama de olivo de Olimpia en la inauguración de los Juegos de Berlín. Hoy el estadio olímpico de Atenas lleva su nombre.
 
+Se cuenta que el rey le preguntó qué quería de premio y que Louis pidió un carro y un burro, para repartir el agua. Se los dieron.
+
 ## La que corrió sola
 
 Una mujer griega, Stamata Revithi, quiso inscribirse en la maratón. No se lo permitieron. Según algunas crónicas, al día siguiente recorrió sola el mismo trayecto, y al llegar a Atenas pidió a unos testigos que firmaran la hora. Las mujeres participaron por primera vez en los Juegos de París de 1900, en tenis y en golf. La maratón olímpica femenina no llegó hasta Los Ángeles en 1984.
+
+## Los años malos
+Atenas salió bien, y los griegos quisieron quedarse los Juegos para siempre. Coubertin no quiso, y estuvo a punto de cargárselos. Los de París de 1900 duraron cinco meses y fueron un apéndice de [la Exposición Universal](../../#/f/con2-18). Se nadó en el Sena a favor de la corriente, se dispararon palomas vivas y se lanzó el disco entre los árboles de un parque. Muchos ganadores murieron sin saber que habían sido campeones olímpicos. Entre ellos, quizá, la primera mujer estadounidense en conseguirlo, la golfista Margaret Abbott. Creyó siempre que había ganado un torneo de París.
+
+San Luis, en 1904, fue peor. Casi no vino nadie de Europa, y los organizadores montaron unos «días antropológicos» en los que hicieron competir a pigmeos, patagones y filipinos que estaban en la feria expuestos como curiosidades, en deportes que nadie les había explicado. Coubertin, al saberlo, dijo que aquello perdería todo su atractivo cuando negros, rojos y amarillos aprendieran a correr y dejaran atrás a los blancos. En eso acertó.
+
+Hasta Londres, en 1908, no hubo unos Juegos parecidos a los de ahora, con equipos por países y estadio propio. Coubertin murió en 1937, arruinado. Está enterrado en Lausana, menos el corazón, que pidió que llevaran a Olimpia. Allí está, dentro de una columna de mármol.
+
+{{Sigue en historiatotal.es|[La Belle Époque y las grandes ciudades](../../#/f/con2-18) · [Las Guerras Médicas: Maratón](../../#/f/ant4-8)}}
 
 @@art fisica|100 metros lisos|9,58 s|Ciencia|La física del récord|Qué ha cambiado en las piernas, en las pistas, en los relojes y en las zapatillas
 Ponga en la misma pista a los campeones de 1896, 1936 y 1968 con Usain Bolt. Dé la salida. Cuando Bolt cruce la meta, al de 1896 le faltarán más de veinte metros.
@@ -108,6 +144,10 @@ Después viene la aceleración, que dura unos 50 o 60 metros. Luego, unos pocos 
 
 Bolt era una rareza. Medía 1,95 metros, y los especialistas creían que un hombre tan alto no podía salir bien de los tacos. Pero con esas piernas cubría los 100 metros en unas 41 zancadas, cuando sus rivales necesitaban 44 o 45.
 
+¿Y qué hace más rápido a un velocista? No mueve las piernas más deprisa que otro. Lo midió en el año 2000 un equipo de Harvard: un campeón y un corredor corriente tardan casi lo mismo en llevar la pierna de atrás hacia delante. La diferencia está en el golpe contra el suelo. En cada apoyo, que dura menos de una décima de segundo, el campeón empuja con una fuerza de cuatro o cinco veces su peso. Correr muy deprisa es, en realidad, botar.
+
+Puestos a comparar, un guepardo llamado Sarah corrió cien metros en 5,95 segundos en 2012, en el zoo de Cincinnati, detrás de un peluche. Tenía once años, que para un guepardo son muchos. Somos unos velocistas muy mediocres. En lo que no nos gana casi nadie es en el fondo, y de eso habla la página siguiente.
+
 ## Debajo de los pies
 
 En 1896, los atletas corrían sobre tierra o ceniza, en pistas que se ablandaban con la lluvia. En México 1968 se usó por primera vez en unos Juegos una pista sintética, de goma y resina, que devuelve mejor la energía de cada pisada. Los tacos de salida, que sustituyeron a los agujeros que los corredores cavaban con una paleta, se aprobaron en los años treinta.
@@ -116,11 +156,15 @@ Las zapatillas han pasado de ser cuero con clavos a ser objetos de ingeniería. 
 
 En natación pasó algo parecido con los bañadores. En 2008 y 2009, unos bañadores de cuerpo entero hechos de poliuretano, que hacían flotar al nadador y reducían el rozamiento con el agua, provocaron una lluvia de récords: solo en el Mundial de 2009 cayeron 43. En 2010 se prohibieron.
 
+Las pistas antiguas eran más lentas de lo que se piensa. El biomecánico Ross Tucker y el periodista David Epstein estimaron lo que perdía Jesse Owens en la ceniza y los hoyos que él mismo cavaba con una paleta de jardín. Les salió que, en una pista moderna, habría llegado un paso detrás de Bolt. Es un cálculo con muchos supuestos. Ayuda a mirar los cien años de mejora con otros ojos: una parte muy grande no está en el cuerpo.
+
 ## El viento y el aire
 
 En las pruebas de velocidad y en los saltos horizontales, un récord no vale si el viento a favor supera los 2 metros por segundo. Parece poco, pero un viento a favor de dos metros por segundo puede quitar una décima en los 100 metros.
 
 El aire también pesa. Correr contra el aire cuesta más energía cuanto más rápido se va, y el aire es menos denso a mayor altitud. Por eso en México 1968, a 2.240 metros sobre el nivel del mar, cayeron récords en todas las pruebas cortas y en los saltos, mientras los fondistas, que necesitaban oxígeno, sufrían.
+
+Este apartado tiene un fantasma. El 16 de julio de 1988, en Indianápolis, Florence Griffith-Joyner corrió los 100 metros en 10,49, casi tres décimas menos que el récord anterior. El aparato marcó viento cero. En la pista de al lado, en la misma tarde, otro aparato marcaba más de cuatro metros por segundo a favor. Los estudios posteriores creen que el medidor estaba averiado. La marca sigue en las tablas y casi cuarenta años después nadie la ha alcanzado.
 
 ## Saltar de espaldas
 
@@ -132,9 +176,17 @@ El salto de altura es el mejor ejemplo de cómo la técnica puede cambiar un dep
 
 En el salto con pértiga, el atleta transforma su carrera en altura. La física da una idea del límite: un atleta que corre a 10 metros por segundo tiene energía para elevar su centro de gravedad unos cinco metros. Con el centro de gravedad ya a un metro del suelo y el empuje final de los brazos, se llega a los seis metros. Por eso el récord está por encima de seis metros y se mejora centímetro a centímetro. La pértiga, que antes era de bambú y luego de aluminio, ahora es de fibra de vidrio o de carbono, y se dobla como un arco para devolver la energía.
 
+Fosbury lo inventó porque lo otro se le daba mal. Era un chico larguirucho de Oregón incapaz de saltar de barriga, que fue inclinándose hacia atrás un poco en cada competición, sin que se lo enseñara nadie. El entrenador le decía que así no llegaría a nada. Un periódico local lo comparó con un pez que se cae en una barca. Lo que lo hizo posible fue la colchoneta: con el foso de serrín de antes, caer de nuca era romperse el cuello. Muchas ideas esperan a que alguien ponga algo blando debajo.
+
 ## Medir una centésima
 
 Durante décadas, los tiempos se tomaban a mano, con cronómetros que tres jueces paraban al ver al corredor cruzar la meta. El error podía llegar a dos décimas. En los Juegos de México se usó el cronometraje eléctrico, con fotografías de la llegada, y desde 1977 solo se aceptan récords medidos así. Hoy las salidas tienen sensores en los tacos, y las llegadas se fotografían miles de veces por segundo.
+
+A veces ni eso alcanza. En la final de París 2024, Noah Lyles y Kishane Thompson pararon el reloj en 9,79. Hubo que mirar los milésimos: 9,784 contra 9,789. Cinco milésimas son unos cinco centímetros. En la foto se ve que el pie de Thompson está por delante. Cuenta el pecho.
+
+En natación se renunció a esa precisión. En Múnich, en 1972, un oro se decidió por dos milésimas. Luego alguien hizo la cuenta de cuánto es eso en el agua, unos tres milímetros, y cayó en que ninguna piscina del mundo está construida con tan poco error. Una calle podía ser más larga que otra. Desde entonces se para en la centésima y, si hay empate, se dan dos medallas.
+
+{{Sigue en historiatotal.es|[Newton y la razón universal](../../#/f/mod4-0)}}
 
 @@art cuerpo|México, 18 de octubre de 1968|8,90 m|Ciencia|El cuerpo al límite|Oxígeno, músculos, altitud y la trampa química
 El aparato que medía los saltos no llegaba. Tuvieron que traer una cinta métrica. Cuando a Bob Beamon le tradujeron los metros a pies, se le doblaron las piernas y cayó de rodillas.
@@ -147,15 +199,25 @@ En una carrera larga, los músculos queman glucosa y grasa con oxígeno para obt
 
 Una parte viene de los genes y otra del entrenamiento, que agranda el corazón, multiplica los capilares y aumenta las mitocondrias, las pequeñas centrales de energía de las células.
 
+El depósito es pequeño. Entre los músculos y el hígado caben unas dos mil kilocalorías de glucosa, y correr un kilómetro gasta más o menos una por cada kilo de peso. Echando la cuenta, a una persona de setenta kilos se le acaba hacia el kilómetro treinta. Lo que sienten los maratonianos ahí tiene nombre, el muro. Queda grasa para ir andando hasta otro país, pero la grasa se quema despacio y pide más oxígeno.
+
+Nuestra ventaja es el sudor. Un caballo galopa más, pero a las dos horas de calor tiene que parar. Nosotros, con la piel desnuda y dos o tres millones de glándulas, somos un radiador. Algunos antropólogos creen que nuestros antepasados cazaban así, trotando detrás de un antílope hasta que el antílope se caía. Lo han visto hacer en el Kalahari. [Homo erectus, el gran caminante](../../#/f/paleolitico-4), ya tenía nuestras piernas.
+
 ## Rápidos y lentos
 
 Los músculos tienen dos grandes tipos de fibras. Las lentas, de color rojo, se cansan poco y trabajan con oxígeno: son las de los fondistas. Las rápidas, más blancas, se contraen con fuerza y deprisa pero se agotan pronto: son las de los velocistas y los saltadores. Cada persona nace con una proporción distinta, y aunque el entrenamiento puede cambiarla algo, un maratoniano y un velocista de élite tienen, literalmente, músculos distintos.
+
+Hay quien nace con una carta escondida. El esquiador finlandés Eero Mäntyranta ganó siete medallas olímpicas en los años sesenta, y durante décadas se sospechó de él porque su sangre llevaba una cantidad absurda de glóbulos rojos. A comienzos de los noventa se descubrió que tenía una mutación en un solo gen, y que muchos de su familia la compartían. Su cuerpo no se enteraba de cuándo parar. Hacía por herencia lo que otros, como se verá, hacen con una jeringuilla. ¿Es justo? Tampoco lo es medir dos metros y jugar al baloncesto.
+
+Y hay quien no nace con nada especial. El checo Emil Zátopek corría con una mueca de dolor tan fea que un periodista escribió que parecía llevar un escorpión en cada zapato. Entrenaba en el bosque, con botas militares, repitiendo cuatrocientos metros hasta cien veces en un día. En Helsinki, en 1952, ganó los 5.000, los 10.000 y, tres días después, la maratón, que no había corrido nunca. A mitad de carrera le preguntó al favorito si aquel ritmo era bueno. El favorito, para hundirlo, le dijo que era lento. Zátopek le dio las gracias y aceleró.
 
 ## La altitud
 
 En la altura, el aire tiene menos oxígeno en cada respiración. En México 1968 los fondistas lo notaron: el favorito de los 10.000 metros, el australiano Ron Clarke, se desplomó al llegar y necesitó oxígeno. Los que ganaron fueron atletas de Kenia y Etiopía, que habían nacido y entrenado en las tierras altas, a más de dos mil metros.
 
 El cuerpo se adapta a la altitud fabricando más glóbulos rojos, las células que transportan el oxígeno en la sangre. Cuando el atleta baja al nivel del mar, durante unas semanas, su sangre lleva más oxígeno. Por eso muchos equipos entrenan en la montaña antes de una gran competición. En España, uno de los centros más conocidos es el de Sierra Nevada, a 2.320 metros.
+
+Ocho años antes de México, en Roma, había corrido la maratón un soldado de la guardia del emperador de Etiopía al que nadie conocía. Las zapatillas que le dieron le hacían ampollas, así que Abebe Bikila salió descalzo. Corrió de noche, entre antorchas, sobre los adoquines de la Vía Apia, y atacó al pasar junto al obelisco de Aksum, que las tropas de Mussolini se habían llevado de su país en 1937. Fue el primer campeón olímpico del África negra. Cuatro años después repitió, con zapatillas y cinco semanas después de operarse de apendicitis. El obelisco volvió a casa en 2005. [Aksum](../../#/f/ant5-15) tiene su ficha.
 
 ## La trampa
 
@@ -173,6 +235,10 @@ En los años noventa llegó la EPO, una hormona que el cuerpo fabrica en los ri�
 
 Los récords siguen cayendo, aunque cada vez más despacio y por menos. Parte de las mejoras recientes viene de la tecnología y de que hoy compite gente de muchos más países: el talento que antes se perdía en un pueblo de Kenia o de Jamaica llega ahora al estadio. Los fisiólogos discuten si el ser humano bajará algún día de los 9,5 segundos en los 100 metros. Pero el récord de Beamon, que parecía imposible en 1968, lo batió en 1991 el estadounidense Mike Powell, con 8,95 metros, y sigue en pie.
 
+Hubo un límite que era mentira. En Ámsterdam, en 1928, se dejó correr a las mujeres los 800 metros por primera vez. Algunas acabaron tumbadas en la hierba, como acaba cualquiera que corre 800 metros en serio, y los periódicos hablaron de un espectáculo lamentable. Los médicos advirtieron de que aquella distancia las haría envejecer. La prueba se retiró hasta 1960. Hoy la mejor marca de una mujer en la maratón habría ganado a todos los hombres hasta los Juegos de 1964.
+
+{{Sigue en historiatotal.es|[Homo erectus, el gran caminante](../../#/f/paleolitico-4) · [Caminar erguidos: el precio y el regalo](../../#/d/des-bipedismo)}}
+
 @@art politica|Berlín, México, Múnich, Moscú|80 países|Sociedad|Juegos y política|Propaganda, puños en alto, una tragedia, tres boicots y Barcelona
 En 1980 fueron a Moscú ochenta países. Ocho años antes habían ido a Múnich ciento veintiuno.
 
@@ -186,11 +252,24 @@ En Estados Unidos y en otros países hubo campañas para boicotear los Juegos, p
 
 España no fue. Había preparado una Olimpiada Popular en Barcelona, en protesta contra los Juegos de Hitler, que debía empezar el 19 de julio de 1936. El día anterior comenzó la Guerra Civil.
 
+Después vino [la guerra](../../#/f/con3-5). No hubo Juegos en 1940 ni en 1944. Londres los organizó en 1948 con las cartillas de racionamiento todavía en vigor: los atletas durmieron en cuarteles y colegios, se llevaron su toalla, y a los equipos se les pidió que trajeran comida. Alemania y Japón no fueron invitados.
+
+El mismo día de la inauguración, en el jardín de un hospital inglés, dieciséis heridos de guerra en silla de ruedas hicieron una competición de tiro con arco. La había organizado su médico, Ludwig Guttmann, un judío alemán que había huido de los nazis. Hasta entonces a un parapléjico se le daba morfina y se esperaba. Él los ponía a jugar. De aquel jardín salieron los Juegos Paralímpicos, que empezaron en Roma en 1960.
+
+## Sangre en la piscina
+En 1956 la política llegó antes que los atletas. A finales de octubre los húngaros se levantaron contra la ocupación soviética, y en noviembre los tanques aplastaron la revuelta. El equipo húngaro se enteró al aterrizar en Melbourne. Cuatro semanas después, en waterpolo, les tocó la Unión Soviética. Hubo patadas y puñetazos bajo el agua desde el primer minuto. Cuando faltaba uno para el final, un soviético partió la ceja a Ervin Zádor, y el árbitro tuvo que parar porque el público bajaba de las gradas. Ganaba Hungría por cuatro a cero. Después de los Juegos, cerca de la mitad de la delegación no volvió a casa. [La Guerra Fría](../../#/f/con4-0) acababa de entrar en el estadio.
+
+Ocho años más tarde, en Tokio, el último relevo de la antorcha lo llevó Yoshinori Sakai, un corredor de diecinueve años. Había nacido cerca de [Hiroshima](../../#/d/des-hiroshima) el 6 de agosto de 1945.
+
 ## México 1968
 
 El 2 de octubre de 1968, diez días antes de la inauguración, el ejército y la policía mexicanos dispararon contra una concentración de estudiantes en la plaza de Tlatelolco, en Ciudad de México. Nunca se ha sabido cuántos murieron: se calcula que entre varias decenas y varios cientos. Los Juegos se celebraron como si nada.
 
 El 16 de octubre, en el podio de los 200 metros, los estadounidenses Tommie Smith, oro, y John Carlos, bronce, escucharon el himno con la cabeza baja y un puño enfundado en un guante negro levantado hacia el cielo. Iban descalzos, con calcetines negros, en protesta por la pobreza y el racismo que sufrían los negros en su país. El australiano Peter Norman, plata, llevaba en el pecho, como ellos, una insignia a favor de los derechos humanos. Los dos estadounidenses fueron expulsados de la villa olímpica. La fotografía es una de las más famosas del siglo.
+
+A Peter Norman le costó caro. Australia no lo llevó a los Juegos siguientes, aunque había hecho la marca de sobra, y no volvieron a contar con él. Su marca de aquel día, 20,06, fue el récord de su país hasta 2024: cincuenta y seis años. Cuando murió, en 2006, el féretro lo llevaron a hombros Smith y Carlos.
+
+En los mismos Juegos, la gimnasta checa Věra Čáslavská bajó la cabeza y miró a otro lado mientras sonaba el himno soviético. Los tanques habían entrado en Praga en agosto, y ella se había entrenado escondida en un bosque, colgándose de las ramas. De vuelta en casa no la dejaron trabajar durante años. [1968](../../#/f/con4-17) fue largo.
 
 ## Múnich 1972
 
@@ -212,9 +291,17 @@ Para España fueron mucho más que deporte. Era la primera vez que el país orga
 
 [[fig b9-montjuic|Barcelona, 25 de julio de 1992: la flecha y el pebetero. *Ilustración de la Bitácora.*|ancha]]
 
+La imagen que mejor lo resume llegó en los 10.000 metros femeninos. La etíope Derartu Tulu ganó en la última vuelta y se convirtió en la primera africana negra campeona olímpica. Se quedó en la meta esperando a la segunda, Elana Meyer, una sudafricana blanca. Se abrazaron y dieron juntas la vuelta de honor, cogidas de la mano. Sudáfrica llevaba unos días de vuelta. [El apartheid](../../#/f/con4-2) aún no había terminado del todo.
+
+La flecha que encendió el pebetero la lanzó Antonio Rebollo, un arquero paralímpico de Madrid que de niño había tenido la polio. Pasó por encima, como estaba previsto, y el gas se prendió a su paso.
+
 ## Hoy
 
 Los conflictos no se han ido. En los últimos Juegos se han excluido países por dopaje de Estado y por guerras, y desde Río 2016 compite un equipo de deportistas refugiados que no pueden representar a sus países. La política sigue entrando en el estadio, porque es ahí donde mira el mundo.
+
+Queda el dinero. Montreal terminó de pagar sus Juegos de 1976 treinta años después. El velódromo de Atenas 2004 se llenó de hierba. Cada vez menos ciudades se presentan, y algunas preguntan antes a sus vecinos, que suelen decir que no. Por eso en París casi todo se hizo en sitios que ya existían.
+
+{{Sigue en historiatotal.es|[Fascismo, nazismo y totalitarismos](../../#/f/con3-2) · [España: la Segunda República y la Guerra Civil](../../#/f/con3-3) · [La Guerra Fría](../../#/f/con4-0) · [España: del franquismo a la democracia](../../#/f/con4-6)}}
 
 @@art owens|Berlín, agosto de 1936|4 oros|Biografía|Jesse Owens entra por la puerta de atrás|Ganó cuatro medallas delante de Hitler. El que no le felicitó fue su presidente
 Nueva York le hizo un desfile con papelillos por Broadway. Después había una recepción en su honor en un gran hotel. Para subir a ella le mandaron al ascensor de servicio.
@@ -235,11 +322,19 @@ Owens entró en la Universidad Estatal de Ohio, aunque no tenía beca: para paga
 
 El 25 de mayo de 1935, en los campeonatos universitarios de Ann Arbor, en Michigan, protagonizó lo que muchos consideran la mejor tarde de la historia del deporte. Llegaba con la espalda lesionada, tanto que su entrenador pensó en retirarle. Entre las 3.15 y las 4.00, en cuatro pruebas, igualó un récord del mundo y batió otros tres: 100 yardas, salto de longitud, 220 yardas y 220 yardas vallas. En el salto, hizo un solo intento: 8,13 metros. Ese récord del mundo duró veinticinco años.
 
+Llegó a aquella pista con la espalda tan dolorida, por una caída jugando con los amigos, que tuvieron que ayudarle a salir del coche. Convenció al entrenador de que le dejara probar una sola carrera. Al acabar la primera ya no le dolía nada. En el salto pidió que pusieran un pañuelo en la hierba a la distancia del récord del mundo, para verlo. Cayó quince centímetros más allá.
+
 ## Berlín
 
 En los Juegos de 1936, Owens ganó el 3 de agosto los 100 metros, en 10,3 segundos. El 4, el salto de longitud. El 5, los 200 metros, con récord olímpico. Y el 9, el relevo 4 × 100, con récord del mundo. Para esa última carrera, los entrenadores estadounidenses retiraron a dos velocistas, Marty Glickman y Sam Stoller, que eran los dos únicos judíos del equipo de atletismo, y pusieron a Owens y a Ralph Metcalfe. Nunca se ha aclarado si fue por no molestar a los anfitriones.
 
 El público alemán, que llenaba el estadio, le aplaudió con entusiasmo y coreaba su nombre. Por las calles de Berlín le seguían cazadores de autógrafos.
+
+Había dudado en ir. En Estados Unidos la principal asociación por los derechos de los negros pidió a los atletas que se quedaran en casa. Otros contestaban que lo mejor que se podía hacer con las teorías de Hitler era adelantarlas por la calle de al lado. Fueron dieciocho y ganaron catorce medallas, una cuarta parte de las del país.
+
+Segundo en los 200 metros, a cuatro décimas de Owens, quedó Mack Robinson. De vuelta en Pasadena no encontró más trabajo que barrer calles por la noche. Lo hacía con la chaqueta del equipo olímpico, que abrigaba. Su hermano pequeño, Jackie, fue once años después el primer negro en las grandes ligas de béisbol.
+
+Con cada medalla entregaban un roble joven en una maceta. Owens se llevó cuatro. Uno creció, enorme, en el patio de un instituto de Cleveland.
 
 ## Luz Long
 
@@ -248,6 +343,8 @@ La prueba más famosa fue el salto de longitud. En la calificación, Owens hizo 
 [[fig b9-berlin|Jesse Owens y Luz Long, en Berlín. *Ilustración de la Bitácora.*|ancha]]
 
 Algunos historiadores dudan del consejo, porque Owens lo contó de formas distintas y no lo mencionó hasta años después. La amistad sí fue real: se escribieron durante años. Luz Long murió en 1943, soldado del ejército alemán, en Sicilia. Owens mantuvo después el contacto con su hijo.
+
+La plata de Long se subastó en 2022. La vendía su familia y alguien pagó por ella cerca de medio millón de dólares.
 
 ## Quién le despreció
 
@@ -267,6 +364,12 @@ Las ofertas no llegaron. Para ganarse la vida, Owens corrió carreras de exhibic
 
 El reconocimiento llegó tarde. En 1976, el presidente Gerald Ford le concedió la Medalla Presidencial de la Libertad, la más alta condecoración civil de Estados Unidos. Owens, que había fumado durante décadas, murió de un cáncer de pulmón el 31 de marzo de 1980 en Tucson, Arizona, a los sesenta y seis años.
 
+En 1968 criticó a Smith y a Carlos por levantar el puño. El puño cerrado no sirve para nada, decía, las armas están dentro, en los dedos, y se llaman dinero. Muchos jóvenes lo llamaron vendido. Cuatro años después publicó otro libro con el título *He cambiado*. En él reconocía que se había equivocado: cualquier negro que no fuera militante en 1970, escribió, era ciego o cobarde.
+
+En Berlín, la avenida que lleva al estadio se llama Jesse Owens desde 1984. El mundo en el que nació, los campos de algodón de Alabama, está en el nº 7 de esta revista, y lo que vino después, en [la ficha de los derechos civiles](../../#/f/con4-14).
+
+{{Sigue en historiatotal.es|[Los derechos civiles en Estados Unidos](../../#/f/con4-14) · [Los años veinte y la Gran Depresión](../../#/f/con3-9)}}
+
 @@art documento|documento|Olimpia, hacia el año 170|El documento|«La única mujer de toda Grecia»|Inscripción de Cinisca de Esparta y Pausanias, *Descripción de Grecia*, V y VI. Traducción de la Bitácora
 Pausanias recorrió Grecia en el siglo II y lo apuntó todo. En Olimpia vio la estatua de una princesa espartana. La base se ha encontrado. Dice así:
 
@@ -282,12 +385,17 @@ La ley decía que había que despeñarla. La perdonaron, porque su padre, sus he
 
 **Cómo leerlo.** Los libros V y VI de Pausanias son una visita guiada a Olimpia, estatua por estatua.
 
+**Por qué lo hizo.** Jenofonte, que conoció a la familia, tiene otra versión. El que empujó a Cinisca a criar caballos fue su hermano, el rey Agesilao. Quería demostrar a los griegos que aquella victoria no probaba valor ninguno, solo dinero: hasta una mujer podía ganar. Puede que fuera así. La inscripción no lo menciona, y en Esparta le levantaron un santuario al lado del de Helena de Troya.
+
+{{Sigue en historiatotal.es|[Olimpia, el santuario de los Juegos](../../#/d/des-olimpia)}}
+
 @@mitos
-Cuatro cosas que se dicen de los Juegos
+Cinco cosas que se dicen de los Juegos
 El corredor de Maratón murió al llegar|Leyenda|Heródoto, que es el más cercano, habla de Filípides, pero corriendo a Esparta a pedir ayuda. La muerte se añadió siglos después.
 La llama viene de la Grecia antigua|A medias|En Olimpia había un fuego sagrado. El relevo de la antorcha es de 1936, y lo inventó el organizador de Berlín.
 Hitler negó la mano a Jesse Owens|A medias|No felicitó a nadie después del primer día. El que no le escribió fue Roosevelt.
 Los atletas griegos eran aficionados|Falso|En sus ciudades les daban dinero, comida de por vida y estatuas.
+Los anillos olímpicos son antiguos|Falso|Los dibujó Coubertin en 1913. Hay una piedra en Delfos con los cinco anillos, pero la talló el equipo de una película en los años treinta.
 
 @@curios
 Los Juegos, en pequeño
@@ -297,6 +405,9 @@ Los Juegos, en pequeño
 18 km|El maratoniano en coche|Fred Lorz los hizo en 1904, y casi le dan la medalla.
 Hohrod y Eschbach|Medalla de literatura|Ganaron en 1912 con una «Oda al deporte». No existían. Era Coubertin.
 5|Anillos para todos|Con sus colores y el blanco se podía pintar cualquier bandera de 1913.
+5,95 s|El récord de Sarah|Los cien metros de un guepardo, en 2012. Corría detrás de un peluche.
+13 °C|El agua de 1896|Se nadaba en el mar, en abril. El ganador se untó de grasa.
+30 años|La factura de Montreal|Lo que tardó en pagar sus Juegos.
 
 @@efem
 Estos quince días en la historia|Del 29 de marzo al 11 de abril
@@ -305,8 +416,10 @@ Estos quince días en la historia|Del 29 de marzo al 11 de abril
 1 abr|1939|Acaba la Guerra Civil|Empiezan casi cuarenta años de dictadura.
 2 abr|1513|Florida|Ponce de León creyó que era una isla. Era Pascua Florida.
 4 abr|1968|Matan a Martin Luther King|En el balcón de un motel de Memphis. Tenía treinta y nueve años.
+5 abr|1722|La isla de Pascua|Jakob Roggeveen la ve el domingo de Pascua. Los que vivían en ella la llamaban de otra manera.
 6 abr|1896|Atenas|Empiezan los primeros Juegos modernos.
 7 abr|1948|Nace la OMS|Por eso es el Día Mundial de la Salud.
+9 abr|1865|Se rinde Lee|Termina en la práctica la guerra civil de Estados Unidos. [Ficha](../../#/f/con1-4)
 10 abr|1912|Zarpa el *Titanic*|Le quedaban cuatro días.
 11 abr|1970|Despega el Apolo 13|No llegó a la Luna. Volvieron los tres.
 
@@ -316,3 +429,5 @@ Para seguir entrenando
 *Triumph*|Jeremy Schaap. Jesse Owens en Berlín, con todos los matices. En inglés.
 *Carros de fuego*|Hugh Hudson, 1981. Película. París, 1924, y la música que ya está sonando en su cabeza.
 *El héroe de Berlín*|Stephen Hopkins, 2016. Película. Owens hasta 1936.
+*Correr*|Jean Echenoz. Novela breve sobre Zátopek. Se lee de una sentada y sin aliento.
+

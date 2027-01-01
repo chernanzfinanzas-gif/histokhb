@@ -6,7 +6,7 @@ def t(s):
     s=html.escape(s,quote=False);s=re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',s);s=re.sub(r'(?<!\w)\*(.+?)\*',r'<i>\1</i>',s);return re.sub(r'\[([^\]]+)\]\(([^)]+)\)',r'<a href="\2">\1</a>',s)
 pl=lambda s:html.escape(re.sub(r'[*]|\[|\]\([^)]*\)','',s))
 def conv(src,dst,w,q=84,box=None):
-    if os.path.exists(dst) and os.path.getmtime(dst)>os.path.getmtime(src):return
+    if os.path.exists(dst) and (not os.path.exists(src) or os.path.getmtime(dst)>os.path.getmtime(src)):return
     i=Image.open(src)
     if box:i=i.crop(box)
     if i.mode!='RGBA':i=i.convert('RGB')
@@ -89,6 +89,7 @@ def pdf(C,O,ff,sal):
 JSA="()=>[...document.querySelectorAll('.serv')].map(e=>{let z=1;while(e.getBoundingClientRect().height>972&&z>.72){z-=.02;[...e.children].forEach(x=>x.style.zoom=z)}return z.toFixed(2)}).join(' ')"
 def imprime(O,body,css,tit,sal,js=None):
     body=body.replace(' loading="lazy"','').replace(' loading=lazy','')
+    body=body.replace('../../#/','https://historiatotal.es/#/')
     os.makedirs(O+'/pj',exist_ok=True)
     for f in set(re.findall(r'img/([\w-]+)\.webp',body+css)):
         i=Image.open(f'{O}/img/{f}.webp')
