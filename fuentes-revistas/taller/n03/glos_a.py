@@ -1,0 +1,12 @@
+G=[('Inventos','draisiana',['draisiana'],'La primera máquina de dos ruedas en fila, de 1817. No tenía pedales.'),
+('Inventos','velocípedo',['velocípedo'],'Nombre que se dio a las primeras bicis con pedales, hacia 1865.'),
+('Inventos','biela',['biela','bielas'],'La barra que une el pedal con el plato.'),
+('Inventos','plato',['plato'],'La rueda dentada delantera, unida a los pedales, que tira de la cadena.'),
+('Inventos','piñón',['piñón'],'Cada una de las ruedas dentadas de atrás, por las que pasa la cadena.'),
+('Inventos','buje',['buje'],'La pieza central de una rueda, la que gira sobre el eje.'),
+('Inventos','horquilla',['horquilla'],'Las dos barras que sujetan la rueda delantera.'),
+('Inventos','cojinetes de bolas',['cojinetes de bolas'],'Aros con bolitas de acero que dejan girar un eje casi sin roce.'),
+('Ciencia','efecto giroscópico',['efecto giroscópico'],'La resistencia de algo que gira deprisa a que le cambien la inclinación. Es lo que mantiene de pie a una peonza.'),
+('Sociedad','reformistas del vestido',['reformistas del vestido'],'Mujeres que desde mediados del siglo XIX pidieron ropa cómoda, sin corsés ni faldas hasta el suelo.'),
+('Historia','Justo entre las Naciones',['Justo entre las Naciones'],'Título que da Yad Vashem a quienes, sin ser judíos, arriesgaron la vida para salvar judíos durante el Holocausto.'),
+('Historia','armisticio',['armisticio'],'Acuerdo para dejar de combatir.')]

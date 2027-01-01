@@ -1,0 +1,4 @@
+import sys;sys.path.insert(0,'/home/claude/rev/com');from app import *;from temas import poner as tema
+poner(6,'El año que se vació el mundo','Ammo y el bicho invisible',dict(noche='#151320',lab='Barlow,sans-serif',papel='#f1ece6',tinta='#231d28',brasa='#a13a3a'))
+tema('almirante-06',titulo='El año que se vació el mundo',sub='La peste negra: su viaje desde Asia, la bacteria, el mundo que quedó, la cuarentena y el médico que se quedó por vergüenza',temas=["De un lago de Asia a todo el mundo","El mundo que quedó","Una bacteria, una pulga y una rata","El culpable estaba en los dientes","Vivir en tiempos de peste","El médico que se quedó por vergüenza"])
+tema('bitacora-06',titulo='Ammo y el bicho invisible',temas=["El bicho invisible","Una pulga, una rata y un barco","La isla de la espera","El cazador de microbios","¡Manos arriba!"])

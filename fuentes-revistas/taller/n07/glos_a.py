@@ -1,0 +1,12 @@
+G=[('Tierra','creta',['creta'],'Roca blanca y blanda hecha de esqueletos de algas. La tiza de antes.'),
+('Tierra','cocolitofóridos',['cocolitofóridos'],'Algas de una sola célula que se cubren de placas de cal.'),
+('Tierra','foraminíferos',['foraminíferos'],'Seres de una sola célula con caparazón, muy abundantes en el mar.'),
+('Tierra','mosasaurios',['mosasaurios','Mosasaurios'],'Reptiles marinos gigantes, parientes de los varanos. Se extinguieron con los dinosaurios.'),
+('Tierra','esmectitas',['esmectitas'],'Arcillas que se hinchan al mojarse y se agrietan al secarse.'),
+('Historia','aparceros',['aparceros'],'Campesinos que cultivan tierra ajena y pagan con parte de la cosecha.'),
+('Historia','desmotadora',['desmotadora'],'Máquina que separa la fibra del algodón de las semillas.'),
+('Historia','creek',['creek'],'Pueblo indígena del sureste de Estados Unidos.'),
+('Historia','Reconstrucción',['Reconstrucción'],'Los años de 1865 a 1877, en los que el gobierno federal intentó rehacer el sur tras la guerra.'),
+('Historia','Confederación',['Confederación'],'Los once estados del sur que se separaron en 1861 para conservar la esclavitud.'),
+('Política','primarias',['primarias'],'Votación con la que un partido elige a su candidato.'),
+('Política','Decimoquinta Enmienda',['Decimoquinta Enmienda'],'El añadido de 1870 a la Constitución que prohíbe negar el voto por la raza.')]

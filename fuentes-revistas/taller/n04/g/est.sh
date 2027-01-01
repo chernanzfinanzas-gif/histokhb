@@ -1,0 +1,1 @@
+python3 ../../com/fotos.py file://$PWD/film.html fr- portada::"N.portada()" cartel::73 vin0::3 vin1::13 vin2::22 vin3::36 vin4::39 vin5::50.8 vin6::56 vin7::64 "tableta::N.jTableta({n:5},1)" "mercado::N.jMercado({i:1,pag:3},1)" "espuma::N.jEspuma({alto:.8,echa:1,fuera:0,esp:.8,est:3},1)"

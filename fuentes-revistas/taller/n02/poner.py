@@ -1,0 +1,3 @@
+import sys;sys.path.insert(0,'/home/claude/rev/com');from app import *;from temas import nueva
+poner(2,'Los polos','Ammo y el pingüino',dict(noche='#0b1f38',lab='Barlow,sans-serif',papel='#eef4f7',tinta='#16242f',brasa='#1f5f8f'),sufijo='-nueva')
+nueva(2,almirante=dict(temas=["La carrera al Polo Sur","Todos vivos: el Endurance","El hielo que recuerda","¿Por qué hay hielo en los polos?","Los que viven en el hielo","La mujer que plantó la tienda"]),bitacora=dict(titulo="Ammo y el pingüino",temas=["¿Norte o sur?","La carrera al Polo Sur","El barco que se tragó el hielo","Una casa de nieve","Josefina, la jefa del hielo"]))
