@@ -1,0 +1,10 @@
+G=[('Tren','explanación',['explanación'],'Allanar el terreno para poder poner encima la vía.'),
+('Tren','ténder',['ténder'],'El vagón enganchado a la locomotora que lleva la leña y el agua.'),
+('Tren','nitroglicerina',['nitroglicerina'],'Explosivo líquido mucho más fuerte que la pólvora. Estalla con un golpe.'),
+('Tren','barrena',['barrena'],'Barra de acero con punta para abrir agujeros en la roca.'),
+('Dinero','bonos',['bonos'],'Papeles con los que el Estado pide dinero prestado y promete devolverlo con intereses.'),
+('Mundo','collado',['collado'],'El paso más bajo entre dos montañas.'),
+('Mundo','reserva',['la reserva'],'Territorio en el que el gobierno obligó a vivir a los pueblos indígenas.'),
+('Salud','fiebre amarilla',['fiebre amarilla'],'Enfermedad grave que transmite un mosquito. Hoy tiene vacuna.'),
+('Ciencia','barómetro',['barómetro'],'Mide la presión del aire. Como baja al subir, sirve para saber la altura.'),
+('Ciencia','longitud',['longitud'],'Lo que un lugar está al este o al oeste de Greenwich.')]
