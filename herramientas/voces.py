@@ -8,6 +8,7 @@
 # los desarrollos usan la voz de su ficha. Escribe audio/<codigo>-<n|g|p|d>.mp3 y actualiza datos/audio.json.
 # Si una petición falla por límite (429) reintenta sola; al final lista lo que falte: volver a lanzar solo eso.
 # Con la clave gratuita de AI Studio: GEMINI_API_KEY_FILE=/ruta/aistudio.txt python3 herramientas/voces.py ... (HILOS=1 para no pasar del límite por minuto).
+import shutil
 import sys,os,re,html,base64,time,subprocess,json,hashlib
 from concurrent.futures import ThreadPoolExecutor
 from comun import REPO,PROJ,TMP,sess,J,fichas_de,seccion_de
@@ -197,6 +198,7 @@ def final_oido(mp3,dur,ultimo):
     nz=lambda t: unicodedata.normalize('NFD',t.lower()).encode('ascii','ignore').decode()
     # «después de Cristo» se dicta como «d. C.»: no cuenta; los números sí (el dictado los escribe en cifras)
     pal=[w for w in re.findall(r'[a-z]{4,}|\d{2,}',nz(ultimo)) if w not in ('despues','antes','cristo')]
+    pal=pal[-25:]   # 1-ene-2027: en 25 s caben unas 25 palabras con contenido; comparar con párrafos enteros rechazaba audios buenos (Prehistoria)
     if not pal: return True
     oido=oye(mp3,max(0,dur-25),25,clave)
     if oido is None: print('  (sin cupo de dictado: final sin comprobar)',mp3,flush=True); return True
@@ -227,7 +229,8 @@ def genera(cod,nivel,html_,voz,kbps,cabecera=None):
             if os.path.exists(w): os.remove(w)
         return None
     if not final_oido(out,dur,' '.join(ps[-2:])):   # las dos últimas líneas: una sola («526 · Muerte.») da muy poco que comprobar   # Granada 1354 (5-nov-2026): las dos últimas líneas eran un murmullo
-        os.remove(out)
+        desc=os.path.join(REPO,'audio','descartes'); os.makedirs(desc,exist_ok=True)   # 1-ene-2027: se guarda el rechazado por si la comprobación se equivoca (cuesta dinero)
+        shutil.move(out,os.path.join(desc,os.path.basename(out)))
         for w in set(wavs+orig):
             if os.path.exists(w): os.remove(w)
         return None
