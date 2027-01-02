@@ -2,7 +2,7 @@
 
 Carlos pega cada imagen en el chat y Claude la guarda con su código. Ammo y portada en Gemini normal; el resto con el Gem. Referencia de Ammo: `img/ammo/ammo-saluda.webp` del repo sobre fondo blanco.
 
-Estado (2-ene): recibidas 1 a 8 (la 5, en su segunda versión). Retocadas: 1 y 2 sin minaretes (minaretes.py); 6 sin minaretes y con banderas rojas lisas (banderas.py). La 8, sin minarete y sin el tubo de cristal del candil (mehmed.py). Falta la 9.
+Estado (2-ene): recibidas 1 a 8 (la 5, en su segunda versión). Retocadas: 1 y 2 sin minaretes (minaretes.py); 6 sin minaretes y con banderas rojas lisas (banderas.py). La 8, sin minarete y sin el tubo de cristal del candil (mehmed.py). La 9 se repite: el mercader judío salía como un tópico y con ropa del siglo XIX.
 
 ## 1 · b13-ammo-portada (Gemini normal, con la referencia de Ammo; portada de Grumete)
 ```
@@ -38,5 +38,5 @@ Ilustración para la portada de una revista, en formato VERTICAL (proporción 3:
 ```
 ## 9 · b13-ciudad (Gem)
 ```
-@histokhb-laminas b13-ciudad: Una calle comercial de Estambul hacia 1475, a media mañana: bajo unos arcos de piedra recién construidos, mercaderes turcos, griegos, armenios y judíos, cada uno con la ropa de su comunidad, venden telas, especias, cobre y pan; unos albañiles levantan un muro con andamios; un niño lleva una bandeja de vasos; al fondo, la cúpula de Santa Sofía con un solo minarete y el mar. Pintura al óleo de tema histórico, luz cálida y rasante, detalle realista, pincelada visible, sin firma ni texto
+@histokhb-laminas b13-ciudad: Una calle comercial de Estambul hacia 1475, a media mañana: bajo unos arcos de piedra recién construidos, una veintena de vecinos de orígenes distintos compran, venden y charlan; todos visten ropa otomana del siglo XV, túnicas largas y caftanes de colores vivos, con turbantes, gorros de fieltro o velos, sin nada que caricaturice a nadie; hay puestos de telas, cuencos de cobre, pan, aceitunas, higos y sacos de especias; un impresor de telas enseña un paño a una familia, un médico lee un libro a la puerta de su tienda, unos albañiles levantan un muro con andamios y un niño lleva una bandeja con cuencos de barro; al fondo, la cúpula de Santa Sofía con un solo minarete y el mar con barcos de vela. Sin sombreros negros de ala, sin balanzas, sin monedas, sin pimientos rojos ni perchas. Pintura al óleo de tema histórico, luz cálida y rasante, detalle realista, pincelada visible, sin firma ni texto
 ```
