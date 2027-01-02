@@ -2,7 +2,7 @@
 
 Carlos pega cada imagen en el chat y Claude la guarda con su código. Ammo y portada en Gemini normal; el resto con el Gem. Referencia de Ammo: `img/ammo/ammo-saluda.webp` del repo sobre fondo blanco.
 
-Estado (2-ene): recibidas 1 a 8 (la 5, en su segunda versión). Retocadas: 1 y 2 sin minaretes (minaretes.py); 6 sin minaretes y con banderas rojas lisas (banderas.py). La 8, sin minarete y sin el tubo de cristal del candil (mehmed.py). La 9 se repite: el mercader judío salía como un tópico y con ropa del siglo XIX.
+Estado (2-ene): LAS NUEVE RECIBIDAS. Retocadas: 1, 2, 6 y 8 (minaretes, banderas y candil; ver los .py). La 5 y la 9 son segundas versiones.
 
 ## 1 · b13-ammo-portada (Gemini normal, con la referencia de Ammo; portada de Grumete)
 ```
