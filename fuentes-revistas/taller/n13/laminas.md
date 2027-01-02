@@ -2,7 +2,7 @@
 
 Carlos pega cada imagen en el chat y Claude la guarda con su código. Ammo y portada en Gemini normal; el resto con el Gem. Referencia de Ammo: `img/ammo/ammo-saluda.webp` del repo sobre fondo blanco.
 
-Estado (2-ene): recibidas 1 a 5 (la 5, en su segunda versión). En la 1 y la 2 se quitaron los minaretes (minaretes.py). Faltan 6, 7, 8 y 9.
+Estado (2-ene): recibidas 1 a 6 (la 5, en su segunda versión). Retocadas: 1 y 2 sin minaretes (minaretes.py); 6 sin minaretes y con banderas rojas lisas (banderas.py). Faltan 7, 8 y 9.
 
 ## 1 · b13-ammo-portada (Gemini normal, con la referencia de Ammo; portada de Grumete)
 ```
