@@ -1,0 +1,10 @@
+G=[('Guerra','jenízaros',['jenízaros'],'Soldados de élite del sultán, a pie y bien entrenados.'),
+('Guerra','fustas',['fustas'],'Barcos de guerra bajos y ligeros, de remo y vela.'),
+('Guerra','almenas',['almenas'],'Los dientes de arriba de una muralla, para asomarse y cubrirse.'),
+('Guerra','empalizada',['empalizada'],'Barrera de palos, aquí rellena de tierra y ramas.'),
+('Gobierno','visir',['gran visir'],'Ministro principal del sultán.'),
+('Gobierno','emiratos',['emiratos'],'Territorios gobernados por un emir, un príncipe musulmán.'),
+('Religión','patriarca',['patriarca'],'Jefe de la Iglesia ortodoxa en la ciudad.'),
+('Religión','derviches',['derviches'],'Religiosos musulmanes que vivían en hermandades.'),
+('Libros','códices',['códices'],'Libros escritos a mano, con hojas cosidas.'),
+('Ciencia','alumbre',['alumbre'],'Sal mineral que fija los tintes en la tela.')]

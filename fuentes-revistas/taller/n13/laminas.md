@@ -2,7 +2,7 @@
 
 Carlos pega cada imagen en el chat y Claude la guarda con su código. Ammo y portada en Gemini normal; el resto con el Gem. Referencia de Ammo: `img/ammo/ammo-saluda.webp` del repo sobre fondo blanco.
 
-Estado (2-ene): LAS NUEVE RECIBIDAS. Retocadas: 1, 2, 6 y 8 (minaretes, banderas y candil; ver los .py). La 5 y la 9 son segundas versiones.
+Estado (2-ene): LAS NUEVE RECIBIDAS. Retocadas: 1, 2, 6 y 8 (minaretes, banderas y candil; ver los .py). La 5 y la 9 son segundas versiones. Revista hecha.
 
 ## 1 · b13-ammo-portada (Gemini normal, con la referencia de Ammo; portada de Grumete)
 ```
