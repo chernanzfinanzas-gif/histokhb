@@ -2,6 +2,8 @@
 
 Carlos pega cada imagen en el chat y Claude la guarda con su código. Ammo y portada en Gemini normal; el resto con el Gem. Referencia de Ammo: `img/ammo/ammo-saluda.webp` del repo sobre fondo blanco.
 
+Estado (2-ene): recibidas 1, 2, 3 y 4. En la 1 y la 2 se quitaron los minaretes (minaretes.py). La 5 salió con los bueyes detrás del cañón: se repite con el texto corregido.
+
 ## 1 · b13-ammo-portada (Gemini normal, con la referencia de Ammo; portada de Grumete)
 ```
 Usa la imagen adjunta como referencia exacta del personaje (Ammo: el pulpito blanco con sombrero de explorador y su caparazón de colores). Ilustración en formato VERTICAL (proporción 3:4), con el tercio de arriba de cielo azul limpio para poner el título: Ammo, con un pañuelo rojo al cuello, asoma muy contento entre las almenas de una muralla enorme de piedra clara con franjas de ladrillo rojo, saluda con un tentáculo y sostiene un catalejo con otro; detrás, una gran ciudad antigua junto al mar con una iglesia de cúpula inmensa, tejados, cipreses y barcos de vela. Estilo de ilustración infantil alegre y colorida, sin texto
@@ -20,7 +22,7 @@ Ilustración para la portada de una revista, en formato VERTICAL (proporción 3:
 ```
 ## 5 · b13-bueyes (Gem)
 ```
-@histokhb-laminas b13-bueyes: Un camino embarrado de Tracia a comienzos de la primavera de 1453: un cañón de bronce descomunal, de unos ocho metros, viaja sobre varios carros encadenados, arrastrado por una larguísima fila de bueyes emparejados; cientos de hombres lo sujetan con cuerdas a los dos lados; delante, unos carpinteros refuerzan un puente de madera; colinas verdes y cielo de nubes bajas. Pintura al óleo de tema histórico, luz cálida y rasante, detalle realista, pincelada visible, sin firma ni texto
+@histokhb-laminas b13-bueyes: Vista de perfil, todo avanza de derecha a izquierda por un camino embarrado de Tracia, en la primavera de 1453. A la izquierda, DELANTE, una larga fila de bueyes emparejados con yugos camina hacia la izquierda y tira con cadenas tensas de lo que llevan detrás. A la derecha, DETRÁS de los bueyes, va la carga: un tubo de bronce gigantesco, liso y muy largo, de unos ocho metros, sin muñones ni adornos, tumbado a ras de suelo y atado con cuerdas sobre una hilera de carros bajos de madera de muchas ruedas. Los bueyes dan la espalda al cañón. A los dos lados, filas de hombres con turbante sujetan el tubo con cuerdas para que no vuelque. Colinas verdes y nubes bajas. Pintura al óleo de tema histórico, luz cálida y rasante, detalle realista, pincelada visible, sin firma ni texto
 ```
 ## 6 · b13-barcos (Gem)
 ```
