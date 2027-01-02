@@ -16,6 +16,8 @@ Los geólogos leen el paisaje como un libro de páginas apiladas: lo de abajo es
 
 [[vivo capas|fija-capas|Seis capas, una encima de otra. Arrastra la barra. La orilla del mar y la franja de creta están dibujadas de forma aproximada; los condados azules son los trece en los que ganó el Partido Demócrata en las presidenciales de 2020.|Alabama por condados en las presidenciales de 2020. La línea de puntos es, más o menos, la franja de creta del mar cretácico. En la edición web se ven las seis capas.]]
 
+No es un capricho de Alabama. En el sur de Gales y en el norte de Inglaterra, durante casi un siglo, el mapa del voto laborista fue el mapa del carbón, que son [bosques de hace trescientos millones de años](../../#/f/paleozoico-11). En Polonia se adivina todavía, elección tras elección, la frontera que separaba en 1900 al imperio alemán del ruso. En Alemania sigue dibujado el Muro. Son líneas que nadie ve al pasar en coche y que aparecen en cuanto alguien cuenta papeletas.
+
 ## 1. Un mar
 
 Hace entre 86 y 66 millones de años, en el Cretácico superior, el golfo de México se metía tierra adentro por un brazo de mar cálido y poco profundo, la Ensenada del Misisipi. Su costa pasaba por el centro de lo que hoy es Alabama. En sus aguas nadaban mosasaurios y amonites, y en la superficie vivían billones de algas microscópicas cubiertas de placas de cal. Al morir caían al fondo, y en millones de años formaron una capa gruesa de creta, la misma roca blanca de los acantilados de Dover. Los geólogos la llaman Grupo Selma. Cuando el mar se retiró, la creta quedó en seco, siguiendo en curva la vieja línea de costa.
@@ -30,6 +32,8 @@ Tras la derrota de los creek en 1814, aquellas tierras se abrieron a los colonos
 
 Si se pone sobre el mapa de la creta del Cretácico el mapa de la esclavitud de 1860, en Alabama son casi el mismo dibujo.
 
+Ponerle números ayuda. En 1860 Alabama tenía 964.000 habitantes y 435.000 eran propiedad de alguien. En un condado del centro, como Greene o Marengo, tres de cada cuatro. En uno de las montañas del norte, como Winston, apenas ninguno: allí, con la tierra llena de piedras, no había plantaciones, y cuando el estado se separó de la Unión los vecinos bromearon con separarse ellos del estado.
+
 ## 4. La gente
 
 La esclavitud terminó en 1865, pero la gente se quedó. Casi nadie tenía tierra ni dinero, y la mayoría siguió trabajando las mismas fincas como aparceros, cultivando la tierra de otro a cambio de una parte de la cosecha. Fue entonces cuando el nombre cambió de sentido. En 1901, el educador Booker T. Washington explicó en su autobiografía que «Black Belt» había nacido por el color del suelo, pero que ya se usaba para nombrar los condados donde la población negra era mayoría. Una misma palabra para las dos cosas, porque las dos estaban en el mismo sitio.
@@ -37,6 +41,8 @@ La esclavitud terminó en 1865, pero la gente se quedó. Casi nadie tenía tierr
 Hubo unos años en que esa mayoría pesó en las urnas. Durante la Reconstrucción, cuando el gobierno federal ocupó el Sur y la Constitución reconoció el voto a los hombres negros, el Black Belt eligió alcaldes, concejales, diputados y senadores negros. En 1870, Benjamin Sterling Turner, que había nacido esclavo en Carolina del Norte y había llegado a Selma de niño con su amo, fue elegido al Congreso de Estados Unidos: el primer congresista negro de Alabama. Después de él, el mismo distrito eligió a Jeremiah Haralson, otro antiguo esclavo de Selma. En 1876 la legislatura del estado redibujó su distrito, y Haralson perdió.
 
 Fue el principio del fin. Durante los veinticinco años siguientes, el voto negro se fue ahogando con fraude y con violencia. En 1901, una nueva Constitución lo hizo legal: impuesto electoral, pruebas de alfabetización y trabas pensadas para dejar fuera a los votantes negros, y de paso a muchos blancos pobres. Lo consiguió. Durante sesenta años, en la mayoría de los condados del Black Belt, los que eran mayoría no votaban.
+
+Hay un sitio donde se ve todo junto. El río Alabama hace una curva cerrada en el condado de Wilcox, y dentro de ella queda Gee's Bend. Los que viven allí son casi todos descendientes de los esclavos de una misma plantación y muchos llevan el apellido de su dueño, Pettway. Las mujeres cosían colchas con ropa vieja, pantalones de faena y sacos de pienso, para no pasar frío. En 2002 alguien las colgó en un museo de Houston y luego en Nueva York, y los críticos las compararon con Matisse. Cuando aquellos vecinos empezaron a ir a inscribirse para votar, en los años sesenta, el condado suprimió la barca que los llevaba al juzgado. El trayecto pasó de unos minutos a más de una hora. La barca volvió en 2006.
 
 ## 5. El voto
 
@@ -52,15 +58,19 @@ El 3 de noviembre de 2026, Sewell fue reelegida por el séptimo distrito, que un
 
 ## La roca no votó a nadie
 
-Que las capas se heredan. Un alga microscópica decidió dónde estaría la mejor tierra; la mejor tierra decidió dónde irían las plantaciones; las plantaciones decidieron dónde vivirían los descendientes de los esclavos; y eso decide hoy cómo vota esa franja y cómo se dibujan sus distritos.
+Las capas se heredan. Un alga microscópica decidió dónde estaría la mejor tierra; la mejor tierra decidió dónde irían las plantaciones; las plantaciones decidieron dónde vivirían los descendientes de los esclavos; y eso decide hoy cómo vota esa franja y cómo se dibujan sus distritos.
 
-Pero que heredar no es estar condenado. El suelo no votó a nadie. Entre la creta y la papeleta hay decisiones humanas en cada paso: comprar personas, negarles el voto, cruzar un puente aunque te esperen con látigos, dibujar un mapa o recurrirlo. La geografía pone el escenario; la obra la escriben las personas. Y hay una prueba: en el extremo este del Black Belt, donde no hay creta, hubo plantaciones, esclavitud y hoy hay voto demócrata igual.
+Pero heredar no es estar condenado. El suelo no votó a nadie. Entre la creta y la papeleta hay decisiones humanas en cada paso: comprar personas, negarles el voto, cruzar un puente aunque te esperen con látigos, dibujar un mapa o recurrirlo. La geografía pone el escenario; la obra la escriben las personas. Y hay una prueba: en el extremo este del Black Belt, donde no hay creta, hubo plantaciones, esclavitud y hoy hay voto demócrata igual.
 
 >> La geología explica dónde pasaron las cosas, no por qué se decidieron así.
 
-Que no es un caso aislado. El mismo cinturón —suelos fértiles, algodón, esclavitud y hoy voto demócrata— se repite, con variaciones, en unos doscientos condados del sur de Estados Unidos, desde Virginia hasta Texas.
+No es un caso aislado. El mismo cinturón —suelos fértiles, algodón, esclavitud y hoy voto demócrata— se repite, con variaciones, en unos doscientos condados del sur de Estados Unidos, desde Virginia hasta Texas.
 
-Y que la pobreza también se hereda. Los condados rurales del Black Belt están hoy entre los más pobres del país. La tierra que hizo ricos a unos pocos en 1860 no hizo ricos a quienes la trabajaron, ni a sus nietos.
+Y la pobreza también se hereda. Los condados rurales del Black Belt están hoy entre los más pobres del país. La tierra que hizo ricos a unos pocos en 1860 no hizo ricos a quienes la trabajaron, ni a sus nietos.
+
+Hay una investigación que afina más. Tres politólogos compararon condados vecinos y parecidos en todo, salvo en cuántos esclavos había en 1860. En los que tuvieron más, los votantes blancos de hoy son, de media, más conservadores en los asuntos de raza. Creen que pesó lo que vino después de la guerra: donde había más gente a la que dominar, hizo falta más violencia para seguir haciéndolo, y eso se enseñó de padres a hijos. Otros investigadores piensan que influyen más la economía y quién se marchó a la ciudad. También en esto hay discusión.
+
+{{Sigue en historiatotal.es|[Estados Unidos: expansión, esclavitud y guerra civil](../../#/f/con1-4) · [Los derechos civiles en Estados Unidos](../../#/f/con4-14)}}
 
 @@art algodon|1814-1865|1.000.000|Historia|El reino del algodón|Una máquina pequeña, unas fábricas al otro lado del océano y un millón de personas arrancadas de su casa
 En 1808 Estados Unidos dejó de traer esclavos de África. A partir de entonces, los plantadores del algodón los compraron dentro del país.
@@ -72,6 +82,10 @@ En medio siglo, cerca de un millón de personas fueron llevadas hacia el sur, a 
 El algodón que mejor crecía en el interior del Sur, el de fibra corta, tenía un problema: sus semillas verdes y pegajosas se agarraban a la fibra, y separarlas a mano era tan lento que no salía a cuenta. En 1793, Eli Whitney construyó en Georgia una desmotadora: un cilindro con púas que arrastraba la fibra a través de una rejilla demasiado estrecha para las semillas. Una persona con una de aquellas máquinas limpiaba en un día lo que antes llevaba semanas.
 
 Al otro lado del Atlántico, las fábricas textiles de Lancashire, en Inglaterra, y poco después las de Nueva Inglaterra, devoraban algodón. Con la desmotadora, el Sur podía dárselo. Solo faltaban dos cosas: tierra y brazos.
+
+La historia de Whitney se ha contado como la del genio solitario. Estaba de invitado en la plantación de una viuda, Catharine Greene, y ella puso el taller, el dinero y, según una tradición que no se ha podido probar, también la idea del cepillo que remata la máquina. Los que de verdad separaban las semillas, hasta entonces, eran esclavos, y es muy posible que alguno hubiera inventado ya peines parecidos. No podían patentarlos. La ley no dejaba a un esclavo tener nada, ni una idea.
+
+Whitney tampoco se hizo rico con ella. Era tan sencilla que cualquier herrero la copiaba. En 1790 el país daba unas tres mil balas de algodón al año. En 1860, cerca de cuatro millones.
 
 ## La fiebre de Alabama
 
@@ -89,11 +103,22 @@ Faltaban los brazos. Estados Unidos prohibió traer esclavos de África en 1808,
 
 En Alabama los compraban en los mercados de Montgomery, de Mobile o de Selma, y los llevaban a las plantaciones del Black Belt. Allí trabajaban de sol a sol, en cuadrillas, bajo la vigilancia de capataces: plantar en primavera, quitar las malas hierbas en verano y, de agosto a diciembre, recoger. Cada persona tenía que llenar un saco con un peso fijado por el amo, y quien no llegaba podía ser azotado.
 
+## Lo que valía una persona
+En 1860 el conjunto de los esclavos del Sur estaba tasado en unos tres mil millones de dólares. Más que todas las fábricas y todos los ferrocarriles del país sumados. Un banco aceptaba a una persona como garantía de un préstamo, y si el préstamo fallaba, se la quedaba. Así se entiende que no hubiera manera de negociar. Estaban defendiendo su fortuna, y su fortuna respiraba.
+
+Solomon Northup lo contó desde dentro. Era un violinista negro y libre del estado de Nueva York, con mujer y tres hijos. En 1841 dos hombres lo emborracharon en Washington y lo vendieron. Pasó doce años en Luisiana. En su libro explica cómo se pesaba el saco al final del día: el que no llegaba recibía latigazos, y el que se pasaba sabía que al día siguiente le exigirían eso mismo. Nadie se acercaba a la báscula sin miedo.
+
+Cuando llegó la libertad, mucha gente echó a andar. Iban a buscar a los suyos. Durante cuarenta años los periódicos de las iglesias negras publicaron anuncios de personas que buscaban a su madre, a su marido, a un hermano. Daban lo que tenían: un nombre de pila, el del amo, el pueblo donde los separaron, una cicatriz. Se han recuperado miles. Se sabe de muy pocos que terminaran bien. [La abolición de la esclavitud](../../#/f/con1-15) tiene su ficha.
+
 ## Diez condados
 
 Hacia 1860, la mitad de las personas esclavizadas de Alabama vivía en solo diez condados del Black Belt, que era una de las regiones más ricas de Estados Unidos. El condado de Dallas producía más algodón que ningún otro del estado; sus amos tenían de media diecisiete esclavos cada uno, bastantes más que en otros condados. En muchos condados del Black Belt, las personas esclavizadas eran mayoría.
 
 Aquella riqueza se veía en las mansiones de columnas blancas de Selma, Demopolis o Eufaula. Y se veía en el puerto de Mobile, por donde salían las balas de algodón río abajo hacia Inglaterra y hacia el norte.
+
+Prohibir la trata de África no bastó para acabar con ella. En una noche de julio de 1860 una goleta, la *Clotilda*, remontó a escondidas la bahía de Mobile con ciento diez personas de Benín. El dueño había apostado a que era capaz. Luego quemó el barco para borrar la prueba. Cinco años después eran libres y, como no reunían dinero para volver, compraron unas parcelas y fundaron su propio pueblo, con sus leyes y su lengua. Se llama Africatown. El casco apareció en el barro en 2019.
+
+La última de aquellas personas vivió en Selma. Matilda McCrear había llegado con dos años, en brazos de su madre. En 1931, ya con más de setenta, caminó veinticuatro kilómetros hasta el juzgado para pedir una indemnización. Le dijeron que no. Murió en 1940. Su nieto estuvo en las protestas de 1965.
 
 ## Cañones en Selma
 
@@ -102,6 +127,12 @@ Los plantadores del Black Belt eran los hombres más poderosos de Alabama, y def
 Durante la guerra, Selma se convirtió en uno de los grandes arsenales del Sur: fundía cañones, fabricaba munición y construía barcos de guerra. Por eso fue atacada. En abril de 1865, las tropas de la Unión tomaron la ciudad y quemaron buena parte de ella.
 
 Pocas semanas después, la guerra terminó. Cerca de cuatro millones de personas esclavizadas en todo el Sur fueron libres. Las tierras negras del Black Belt siguieron en manos de los mismos dueños. Y quienes las habían trabajado sin cobrar empezaron a trabajarlas, como aparceros, a cambio de una parte de la cosecha y casi siempre endeudados. Lo que vino después —el picudo, la tierra cansada, la marcha a las ciudades del norte— lo cuenta el artículo de ciencia.
+
+La guerra llegó también a quien no había visto un esclavo en su vida. El Sur dejó de vender algodón, convencido de que Inglaterra tendría que ayudarlo, y en Lancashire cerraron las fábricas. Medio millón de personas vivieron de la sopa de caridad. En la Nochevieja de 1862, los obreros de Manchester se reunieron y escribieron a Lincoln para darle su apoyo. Él les contestó que aquello era un acto de sublime heroísmo cristiano, y mandó un barco con harina. La carta está grabada en el pedestal de su estatua, en una plaza de la ciudad.
+
+El algodón que faltaba lo empezaron a plantar [la India](../../#/f/con1-13) y Egipto, que se endeudó para hacerlo y acabó ocupado por los ingleses. Un mar del Cretácico puede llegar muy lejos.
+
+{{Sigue en historiatotal.es|[El comercio atlántico y la esclavitud](../../#/f/mod3-5) · [Empieza la Revolución Industrial](../../#/f/mod4-11) · [La abolición de la esclavitud](../../#/f/con1-15) · [Olaudah Equiano y los primeros abolicionistas](../../#/f/mod4-17)}}
 
 @@art mar|Cretácico superior|80 millones|Ciencia|El mar que hizo la tierra|Algas más pequeñas que una mota de polvo fabricaron el suelo más fértil del sur
 En algunas orillas de los ríos de Alabama hay paredes blancas que se rayan con la uña. Con un trozo se puede escribir en una pizarra.
@@ -129,6 +160,10 @@ Los cocolitofóridos son algas de una sola célula que viven flotando cerca de l
 
 En el Cretácico había tantas que el fondo del mar recibía, día tras día, una lluvia continua de placas. A ellas se sumaban las conchas de los foraminíferos, otros seres unicelulares con caparazón de cal. Lejos de los ríos, donde llegaba poca arena, aquel barro blanco se fue acumulando capa sobre capa durante millones de años, hasta formar un espesor de cientos de metros. Con el tiempo y el peso, el barro se endureció y se convirtió en creta: una caliza blanda, blanca o gris, hecha casi entera de restos de seres microscópicos. Es la misma roca de los acantilados de Dover, en Inglaterra, y de la misma época.
 
+Durante mucho tiempo nadie supo qué eran aquellas plaquitas. Un naturalista alemán, Ehrenberg, las había visto en 1836 y las tomó por cristales. En 1857 un barco inglés sondeaba el Atlántico para tender el primer [cable telegráfico](../../#/f/con1-19), y el barro que subía del fondo acabó en la mesa de Thomas Huxley. Vio las mismas plaquitas y les puso nombre. Había una fábrica de creta en marcha, allí abajo, en ese mismo momento.
+
+Once años después, en Norwich, dio una charla para obreros con un trozo de tiza de carpintero en la mano. En una hora sacó de ella un océano, millones de años y el argumento de su amigo [Darwin](../../#/f/con1-14). Un hombre que supiera de verdad la historia de la tiza que lleva en el bolsillo, dijo, entendería mejor el universo que quien conociera todos los libros y no supiera leer la naturaleza.
+
 ## Cuatro pisos de creta
 
 Los geólogos llaman a este conjunto de capas Grupo Selma, porque se describió junto a esa ciudad. En el centro y el oeste de Alabama se divide así, de abajo arriba:
@@ -143,6 +178,10 @@ Los geólogos llaman a este conjunto de capas Grupo Selma, porque se describió 
 Encima ya vienen las capas del Paleoceno, posteriores a la extinción de los dinosaurios.
 
 Hacia el este del estado, la antigua costa estaba más cerca, y los ríos traían arena y barro. Allí la creta desaparece y su lugar lo ocupan formaciones arenosas. Es un detalle que importará más adelante.
+
+En un recodo del río Tombigbee, en un sitio llamado Moscow Landing, se puede poner el dedo en el final. Arriba de la última creta con amonites hay una capa revuelta de arena, trozos de roca y conchas rotas. Por encima, los amonites ya no están. Muchos geólogos creen que la revolvió la ola que levantó [el asteroide de Chicxulub](../../#/d/des-chicxulub), que cayó a mil quinientos kilómetros de allí.
+
+La creta hace algo más por los vecinos. Es casi impermeable, y debajo tiene arena empapada de agua. En el siglo XIX, al perforarla, el agua subía sola. Selma se llamó durante un tiempo la ciudad de los pozos artesianos.
 
 ## De roca blanca a tierra negra
 
@@ -173,6 +212,10 @@ El algodón le sacó al suelo todo lo que tenía. Se cultivó año tras año en 
 
 Luego llegó el picudo del algodón, un escarabajo de seis milímetros que pone sus huevos en la cápsula de la planta. Entró en Estados Unidos desde México en la década de 1890, llegó al condado de Mobile en 1910 y en 1916 ya había infestado todo Alabama. Algunos historiadores lo consideran el hecho más importante de la historia del estado entre la Guerra de Secesión y mediados del siglo XX. Arruinó a miles de aparceros, muchos de ellos negros, y fue uno de los empujones de la Gran Migración hacia las ciudades del norte.
 
+Quien mejor lo entendió fue un hombre que había nacido esclavo. George Washington Carver llegó a Tuskegee en 1896, con un título de botánica y un microscopio. Encontró un suelo gris, sin vida, y unos campesinos que plantaban algodón hasta en la puerta de casa porque era lo único que les compraba el dueño de la tienda. Les propuso plantar cacahuetes, caupís y boniatos: las dos primeras son leguminosas, que llevan en las raíces unas bacterias capaces de coger nitrógeno del aire y devolvérselo a la tierra. Como luego no sabían qué hacer con tanto cacahuete, publicó un folleto con ciento cinco recetas.
+
+El que no podía ir a la escuela la veía llegar. En 1906 puso en marcha un carro de mulas con semillas, una desnatadora y un arado, que iba de granja en granja por el Black Belt.
+
 ## Peces donde hubo algodón
 
 ¿Qué se hace con una tierra que ya no sirve para el algodón? En el Black Belt, buena parte se dedicó a pastos para vacas, a madera… y a peces.
@@ -186,6 +229,10 @@ Setenta millones de años después, el mar del Cretácico sigue decidiendo qué 
 Hay un detalle que impide contar esta historia como si la roca lo decidiera todo. En el este de Alabama, como vimos, no hay creta. Y sin embargo, condados del este como Macon, donde está Tuskegee, o Bullock, tuvieron plantaciones de algodón, mayoría de población esclavizada y hoy votan como el resto del Black Belt. Allí no hubo suelo de creta, pero hubo ríos, buenas tierras de vega y la misma economía de plantación.
 
 La geología pone el escenario. Pero lo que ocurrió sobre él lo decidieron las personas.
+
+Cerca de allí, en el condado de Hale, trabajaron en el verano de 1936 un fotógrafo, Walker Evans, y un escritor, James Agee. Una revista los había mandado a retratar a tres familias de aparceros blancos. La revista no quiso el reportaje. Salió como libro cinco años después, se vendieron seiscientos ejemplares y hoy es un clásico. La cara de Allie Mae Burroughs, con los labios apretados delante de una pared de tablas, es la de una mujer de veintisiete años. La tierra cansada no distinguía de colores.
+
+{{Sigue en historiatotal.es|[Los reptiles marinos](../../#/f/mesozoico-6) · [El impacto que cerró la era de los dinosaurios](../../#/f/mesozoico-5) · [Chicxulub: cómo se resolvió el misterio](../../#/d/des-chicxulub)}}
 
 @@art km87|Selma, 7 de marzo de 1965|87 km|Sociedad|87 kilómetros por un voto|De la Constitución de 1901 al mapa electoral de 2026
 «Tienen dos minutos para dispersarse.» No llegaron a pasar.
@@ -208,6 +255,10 @@ En Selma llevaban años intentándolo. Una de las que más insistían era Amelia
 
 El 18 de febrero, en una marcha nocturna en Marion, en el vecino condado de Perry, un policía estatal disparó a Jimmie Lee Jackson, un joven diácono de 26 años que intentaba proteger a su madre y a su abuelo. Murió ocho días después. Para responder a su muerte, los organizadores decidieron llevar su protesta hasta el gobernador George Wallace, en Montgomery. A pie.
 
+El 22 de enero pasó algo que cambió el ambiente. Más de cien maestros negros, con el cepillo de dientes en el bolsillo por si los encerraban, subieron juntos la escalera del juzgado. Los echaron a empujones tres veces. Un maestro era la persona más respetada de un pueblo y también la que más tenía que perder, porque le pagaba el ayuntamiento. Al día siguiente sus alumnos salieron detrás.
+
+Unos días más tarde, Annie Lee Cooper, una mujer de cincuenta y cuatro años a la que habían despedido de una residencia por intentar inscribirse, llevaba horas en la cola. El sheriff Clark le dio un golpe en el cuello. Ella se volvió y lo tumbó de un puñetazo. Hicieron falta tres ayudantes para sujetarla. La tuvieron once horas en la cárcel, y según contaba ella se las pasó cantando.
+
 ## Domingo, 7 de marzo
 
 Salieron de la iglesia de Brown Chapel, en Selma, unas seiscientas personas, en fila de a dos. Las encabezaban John Lewis, un joven de 25 años del Comité Coordinador Estudiantil No Violento, y Hosea Williams, colaborador de King. Subieron al puente Edmund Pettus, sobre el río Alabama, y desde lo alto vieron lo que les esperaba al otro lado: una fila de policías estatales con cascos y máscaras de gas, y detrás, los hombres a caballo del sheriff.
@@ -217,6 +268,10 @@ Les dieron dos minutos para dispersarse. Antes de que pasaran, cargaron. Golpear
 [[fig b7-puente|El puente Edmund Pettus, el 7 de marzo de 1965. *Ilustración de la Bitácora.*|ancha]]
 
 Las cámaras de televisión estaban allí. Esa noche, la cadena ABC interrumpió una película para emitir las imágenes, y millones de estadounidenses vieron en sus salones a la policía de un estado golpeando a ciudadanos desarmados que querían votar. Aquel día pasó a la historia como el Domingo Sangriento.
+
+La película que interrumpió la cadena era *Vencedores o vencidos*, la del juicio a los jueces nazis en Núremberg. Había cincuenta millones de personas viendo a unos alemanes explicar que ellos no sabían nada. Durante quince minutos muchos creyeron que las imágenes de las porras eran parte de la película.
+
+El policía que mató a Jimmie Lee Jackson siguió en el cuerpo. Un periodista dio con él en 2005. En 2010, con setenta y siete años, se declaró culpable y cumplió cinco meses.
 
 ## El martes de la vuelta
 
@@ -232,11 +287,19 @@ Con el permiso del juez y la protección de soldados federales, la marcha salió
 
 El jueves 25 de marzo llegaron a Montgomery. Ya eran unas 25.000. Se detuvieron ante el Capitolio del estado, en las mismas escaleras donde, en 1861, había jurado su cargo el presidente de la Confederación. King habló a la multitud. Esa misma noche, Viola Liuzzo, una madre de cinco hijos que había venido desde Detroit, fue asesinada por miembros del Ku Klux Klan mientras llevaba de vuelta a Selma a unos manifestantes.
 
+Entre los trescientos iba Jim Letherer, un blanco de Michigan al que le faltaba una pierna. Hizo el camino entero con muletas, y desde la cuneta algunos le marcaban el paso a gritos para reírse. A un periodista le dijo que su problema no era tener una sola pierna, sino no poder hacer más. También estaba el rabino Abraham Heschel, superviviente de una familia asesinada en Europa. Al volver a casa escribió que había sentido que sus piernas rezaban.
+
+La última noche, en un campo embarrado a las afueras de Montgomery, hubo un concierto. No había escenario y lo montaron con ataúdes prestados por funerarias negras. Cantaron Nina Simone, Harry Belafonte, Sammy Davis Jr., Joan Baez y Tony Bennett. El coche en el que volvía Bennett al aeropuerto lo conducía Viola Liuzzo.
+
 ## La ley
 
 El 6 de agosto de 1965, Johnson firmó la Ley de Derecho al Voto. Prohibía las pruebas de alfabetización, enviaba funcionarios federales a inscribir votantes donde las autoridades locales no lo hacían y obligaba a los estados con historia de discriminación, como Alabama, a pedir permiso a Washington antes de cambiar cualquier norma electoral. Su artículo 2 prohibía en todo el país las normas que discriminaran por raza en el voto.
 
 El efecto fue inmediato. En pocos años, la inscripción de votantes negros en el Black Belt se disparó, y los condados de la media luna empezaron a elegir alcaldes, sheriffs y concejales negros. John Lewis llegó a ser congresista por Georgia durante más de treinta años.
+
+La aprobaron los dos partidos. En el Senado, 77 votos contra 19; en la Cámara, 328 contra 74. Los que se opusieron eran sobre todo demócratas del Sur. Johnson, tejano, sabía lo que se jugaba. Al partido de [Lincoln](../../#/f/con1-4) habían votado los negros del Sur durante décadas, y al suyo los blancos. En una generación los dos electorados se cruzaron.
+
+En el condado de Lowndes, por donde había pasado la marcha, el precio fue inmediato. Los dueños de las tierras echaron a las familias que se inscribían, y muchas pasaron dos inviernos en tiendas de campaña junto a la carretera 80. Allí mismo fundaron un partido propio. La ley exigía un dibujo en la papeleta, para quien no supiera leer. Los otros tenían un gallo blanco. Ellos eligieron una pantera negra. El resto de aquella década está en [la ficha de los derechos civiles](../../#/f/con4-14).
 
 ## La discusión sigue
 
@@ -248,6 +311,8 @@ La historia de aquella ley se ha vuelto a escribir, en buena parte, en Alabama:
 - 2 de junio de 2026. El Supremo permitió a Alabama usar en las elecciones de 2026 su mapa de 2023, con un solo distrito de mayoría negra, que un tribunal inferior había considerado intencionadamente discriminatorio. El gobierno del estado defendió que Alabama tiene el mismo derecho que cualquier otro a dibujar sus distritos. Las organizaciones de derechos civiles lo calificaron de discriminación avalada por el tribunal.
 
 El 3 de noviembre de 2026, Alabama votó con ese mapa. Es la misma discusión de 1876, de 1901 y de 1965, con otras palabras: no si los ciudadanos negros pueden votar, sino cuánto pesa su voto según cómo se dibujen las líneas. Cada lector puede sacar sus conclusiones. Lo que no se puede es entender esa discusión sin saber lo que pasó en un puente de Selma un domingo de marzo.
+
+{{Sigue en historiatotal.es|[Los derechos civiles en Estados Unidos](../../#/f/con4-14) · [La ONU y los derechos humanos](../../#/f/con4-10) · [Gandhi y la India](../../#/f/con3-11)}}
 
 @@art boynton|Selma, 1911-2015|104 años|Biografía|Amelia Boynton, la mujer del puente|Llevaba treinta años llamando a puertas cuando salió en la foto
 En la foto está tendida en el asfalto, con el abrigo puesto, y alguien intenta levantarla. Dio la vuelta al mundo. Casi nadie supo su nombre.
@@ -272,11 +337,17 @@ Los Boynton llegaron a una conclusión: aquellas familias no saldrían de la pob
 
 Su hijo Bruce, estudiante de Derecho, se negó en 1958 a moverse de la zona de blancos del restaurante de una estación de autobuses en Virginia, y fue detenido. Su caso llegó al Tribunal Supremo, que en 1960 le dio la razón y prohibió la segregación en las estaciones de autobuses entre estados. Aquella sentencia fue la que pusieron a prueba al año siguiente los Viajeros de la Libertad.
 
+En 1936 escribió una obra de teatro con música, *Through the Years*, para pagar un centro social donde los negros de Selma pudieran reunirse. Contaba la vida de un esclavo que acababa de congresista. Pensaba en Robert Smalls, un pariente de su padre, que en plena guerra robó el barco confederado en el que trabajaba de piloto, metió dentro a su familia y se lo entregó a la Unión. Selma había tenido los suyos, Turner y Haralson. Habían pasado sesenta años y casi nadie los recordaba.
+
+En el despacho colgaba una lista con los nombres de los vecinos que habían logrado inscribirse. Era un cuadro de honor, y estaba a la vista para que la viera todo el que entrase. Cuando hacían falta avales, porque la norma exigía que un votante ya inscrito respondiera por el nuevo, respondía su marido. Por las noches, los dos enseñaban a los vecinos a rellenar los papeles y a no bajar la vista delante del funcionario.
+
 ## La candidata
 
 Samuel Boynton murió en 1963. Al año siguiente, Amelia hizo algo que nadie había hecho: se presentó a las primarias del Partido Demócrata para el Congreso de Estados Unidos. Fue la primera mujer negra, y la primera mujer demócrata, que se presentaba al Congreso en Alabama. En su distrito solo estaba inscrita una pequeña parte de la población negra, y sabía que no podía ganar. Sacó alrededor del 10 % de los votos. Pero su candidatura buscaba otra cosa: demostrar que se podía, y animar a sus vecinos a inscribirse.
 
 Viendo que las cosas avanzaban demasiado despacio, ella y otros líderes de Selma invitaron a Martin Luther King a la ciudad. King llegó en enero de 1965 y convirtió Selma en el centro de la campaña nacional por el voto. Muchas de las reuniones para prepararla se hicieron en casa de Amelia.
+
+El hijo había aprendido en casa. Lo que pidió en aquella estación de Virginia fue una hamburguesa con queso y un té. Le pusieron diez dólares de multa y los recurrió hasta el final. Delante del Tribunal Supremo lo defendió Thurgood Marshall, que siete años después se sentó en ese mismo tribunal como primer juez negro. A Bruce, en cambio, el colegio de abogados de Alabama le tuvo retenida la licencia seis años.
 
 ## El puente
 
@@ -285,6 +356,8 @@ El domingo 7 de marzo, Amelia Boynton iba cerca de la cabeza de la marcha. Cuand
 La fotografía de su cuerpo tendido en el asfalto salió en los periódicos de todo el país. Fue una de las imágenes que convencieron a muchos estadounidenses de que lo que estaba pasando en Alabama no podía seguir. Amelia se recuperó, y el 25 de marzo estaba en Montgomery, al final de la marcha. En agosto asistió en Washington a la firma de la Ley de Derecho al Voto.
 
 Los números dicen lo que cambió. En 1965, después de miles de detenciones, solo unos trescientos vecinos negros de Selma estaban inscritos para votar. En marzo de 1966, un año después del puente, eran unos once mil.
+
+Lo que recordaba de aquel momento lo contó muchas veces, sin adornarlo. Un policía a caballo le dijo que corriera. Ella le preguntó por qué tenía que correr. El primer golpe se lo dieron en el hombro y el segundo en la nuca. Pidieron una ambulancia al sheriff y, según ella, respondió que no pensaba llamar a nadie.
 
 ## La vida siguió
 
@@ -304,6 +377,8 @@ Murió el 26 de agosto de 2015 en un hospital de Montgomery, una semana después
 
 Amelia Boynton no fue una figura de un solo día. Antes de que nadie conociera Selma, se pasó más de treinta años haciendo el trabajo menos visible: llamar a puertas, enseñar a rellenar formularios, acompañar a sus vecinos al juzgado una y otra vez. Cuando llegaron las cámaras, el terreno ya estaba preparado. Y entre su candidatura de 1964, que no podía ganar, y la de Terri Sewell en 2010, que ganó, hay una línea recta que pasa por un puente.
 
+{{Sigue en historiatotal.es|[Sufragistas: el voto de las mujeres](../../#/f/con2-8) · [Las mujeres y el voto](../../#/f/con3-18)}}
+
 @@art documento|documento|Montgomery, 22 de mayo de 1901|El documento|«Establecer la supremacía blanca en este Estado»|John B. Knox, discurso de apertura de la Convención Constituyente de Alabama. Traducción de la Bitácora
 Ciento cincuenta y cinco delegados, todos hombres y todos blancos. Acaban de elegir presidente a un abogado, John B. Knox. Se levanta y dice para qué han venido.
 
@@ -318,6 +393,12 @@ Tenían un problema: la Constitución de Estados Unidos prohibía negar el voto 
 **Cuánto duró.** Más de un siglo. Los tribunales anularon sus artículos racistas, pero las palabras siguieron en el texto hasta que los votantes de Alabama las quitaron en 2022.
 
 **Cómo leerlo.** Las actas completas están digitalizadas en el archivo del estado de Alabama.
+
+**Cómo se aprobó.** La nueva Constitución tenía que votarse en referéndum, y los negros todavía podían votar. Salió que sí, y por mucho, gracias al Black Belt. En tres condados de mayoría negra, Dallas, Hale y Wilcox, se contaron 17.475 votos a favor y 508 en contra. Entre los tres no llegaban a seis mil hombres blancos en edad de votar. O miles de hombres negros votaron para quitarse el voto, o alguien rellenó las urnas.
+
+**Quién protestó.** Un conserje de la oficina de correos de Montgomery, Jackson Giles, que había votado durante treinta años. Fue hasta el Tribunal Supremo. En 1903 le contestaron que, si todo el sistema era un fraude, apuntarlo a él en la lista solo lo haría cómplice, y que de ese asunto debía ocuparse la política.
+
+{{Sigue en historiatotal.es|[Nuevas potencias: Estados Unidos y Japón](../../#/f/con2-5)}}
 
 @@mitos
 Cinco cosas que se dicen
@@ -335,6 +416,8 @@ Alabama, en pequeño
 20 m|Una ballena oficial|El fósil del estado es *Basilosaurus*. Nadó por allí treinta millones de años después de la creta.
 Hale|La capital del bagre|El condado vende más de un tercio de los peces de estanque de Alabama. La arcilla no deja escapar el agua.
 Pettus|Un nombre incómodo|El puente se llama como un general confederado al que muchos historiadores señalan como jefe del Ku Klux Klan.
+17.475 a 508|Un referéndum raro|El resultado de tres condados de mayoría negra en 1901, a favor de quitarles el voto.
+2019|La Clotilda|Aparece en el barro de Mobile el último barco que llevó esclavos a Estados Unidos. Lo había hundido su dueño en 1860.
 
 @@efem
 Estos quince días en la historia|Del 1 al 14 de marzo
@@ -343,7 +426,9 @@ Estos quince días en la historia|Del 1 al 14 de marzo
 3 mar|1861|Rusia libera a sus siervos|Más de veinte millones. Tuvieron que pagar la tierra a plazos.
 6 mar|1857|Dred Scott|Pidió su libertad al Tribunal Supremo. Le contestaron que no era ciudadano.
 7 mar|1965|Domingo Sangriento|En Selma. Lo cuenta este número.
+8 mar|1917|Pan y paz|Las obreras de Petrogrado salen a la calle y el zar cae una semana después. En Rusia era febrero. [Ficha](../../#/f/con3-1)
 10 mar|1876|«Señor Watson, venga aquí»|Primera frase por teléfono. Watson fue.
+11 mar|2004|Atocha|Diez bombas en cuatro trenes de Madrid. Mueren 192 personas, según la sentencia. [Ficha](../../#/d/des-atocha-11m)
 12 mar|1930|Gandhi echa a andar|385 kilómetros para coger un puñado de sal.
 14 mar|1879|Nace Einstein|En Ulm. Tardó en hablar.
 
@@ -353,3 +438,6 @@ Para seguir cavando
 *Selma, Lord, Selma*|Sheyann Webb y Rachel West Nelson. La marcha, vista con ocho y nueve años.
 *The Warmth of Other Suns*|Isabel Wilkerson. Tres vidas para contar cómo seis millones de personas dejaron el sur.
 *Selma*|Ava DuVernay, 2014. Película. De enero a la llegada a Montgomery.
+*Doce años de esclavitud*|Solomon Northup, 1853. Él mismo pesaba el saco cada noche.
+*Elogiemos ahora a hombres famosos*|James Agee y Walker Evans, 1941. Tres familias de aparceros del condado de Hale.
+

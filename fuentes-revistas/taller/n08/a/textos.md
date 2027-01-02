@@ -18,11 +18,17 @@ Para muchos senadores, aquello era intolerable. Roma llevaba casi cinco siglos s
 
 Además, César preparaba una gran campaña contra los partos, en Oriente, y se iría de Roma el 18 de marzo. Si se marchaba, volvería, quizá, como un nuevo Alejandro, y ya nadie podría pararle. Había que actuar antes.
 
+Los idus no tenían nada de siniestro. Los romanos no numeraban los días como nosotros. Tenían tres fechas con nombre en cada mes: las calendas, el día 1; las nonas, el 5 o el 7; y los idus, el 13 o el 15, que en origen caían en la luna llena. Lo demás se contaba hacia atrás: «tres días antes de los idus». El 15 de marzo era el día de pagar las deudas y de Ana Perena, una diosa muy vieja y muy alegre, y la gente salía a merendar junto al Tíber y a beber tantas copas como años quería vivir. Mientras unos clavaban puñales, media Roma estaba de romería.
+
 ## Los conjurados
 
 La conjura la organizaron dos hombres: Cayo Casio Longino, un militar con talento al que César había perdonado después de la guerra civil, y Marco Junio Bruto, un senador serio y respetado, que presumía de descender del Bruto que había expulsado a los reyes. A Bruto, César también lo había perdonado y lo había hecho pretor. Había rumores de que era su hijo, porque César había tenido una larga relación con su madre, Servilia. Casi seguro que no lo era, pero César lo trataba con un afecto especial.
 
 A ellos se unieron muchos otros. El historiador Suetonio dice que fueron más de sesenta. Algunos eran viejos enemigos de César; otros, amigos suyos y oficiales de su ejército, como Décimo Junio Bruto y Cayo Trebonio, que habían luchado a su lado en las Galias. Se reunieron en secreto, en pequeños grupos, y decidieron hacerlo en el Senado, donde César iría sin escolta y donde todos podían estar sin despertar sospechas.
+
+Hubo a quien no se lo dijeron. Cicerón, el orador más famoso de Roma, se enteró cuando ya había pasado. Los conjurados lo consideraban demasiado viejo, demasiado prudente y, sobre todo, demasiado hablador. Él se lo tomó mal. En una carta a Trebonio escribió que ojalá lo hubieran invitado a aquel espléndido banquete de marzo, porque no habrían quedado sobras. Las sobras eran Antonio.
+
+A Porcia, la mujer de Bruto, tampoco se lo contaron. Notó que su marido no dormía. Según Plutarco, se hizo un corte profundo en el muslo, aguantó la fiebre sin quejarse y luego se lo enseñó, para demostrarle que sabía guardar un secreto. Entonces él habló.
 
 ## Un mal sueño
 
@@ -42,6 +48,8 @@ Publio Servilio Casca le dio la primera puñalada, en el cuello, por detrás. Fa
 
 Recibió veintitrés puñaladas. Según el médico que examinó el cuerpo, solo una, la segunda, en el pecho, era mortal. Cayó al pie de la estatua de Pompeyo, que quedó manchada de sangre. Los conjurados, tan apiñados, se hirieron también unos a otros.
 
+El sitio se puede ver. Está en el centro de Roma, junto a la parada del tranvía de Largo Argentina, en un hoyo lleno de ruinas, pinos y gatos. En 2012 un equipo español del CSIC encontró allí un relleno de hormigón de tres metros de ancho. Creen que lo mandó poner Augusto para tapar el punto exacto donde había estado la silla de su padre adoptivo y marcarlo como un lugar maldito. Otros arqueólogos no lo ven tan claro. Encima pasa la gente corriendo para no perder el 8.
+
 ## ¿Y ahora qué?
 
 Los asesinos salieron a la calle gritando que habían liberado a Roma del tirano. Esperaban que el pueblo los aclamara. No pasó. La gente huyó a sus casas y cerró las puertas. El cuerpo de César quedó tirado en la sala vacía hasta que tres esclavos lo cargaron en una litera y lo llevaron a su casa, con un brazo colgando.
@@ -50,6 +58,12 @@ Los conjurados no tenían plan para el día siguiente. Creían que, muerto el ti
 
 >> Tenían un plan para matarlo. No tenían ninguno para el día siguiente.
 
+El médico que contó las heridas se llamaba Antistio. Es el primer informe forense con nombre de autor que se conserva, aunque sea de segunda mano.
+
+En el tumulto del funeral murió un hombre que no había hecho nada. La multitud buscaba a Cinna, un pretor que había hablado contra César. Encontraron a Cinna el poeta, que era amigo del muerto y había ido a despedirse. Lo hicieron pedazos por llamarse igual.
+
+Suetonio apunta un detalle más. Entre los que lloraron en la pira hubo muchos extranjeros, cada uno según su costumbre, y sobre todo los judíos, que volvieron varias noches seguidas. César les había dejado reunirse y guardar el sábado.
+
 ## Lo contrario de lo que querían
 
 Los idus de marzo no salvaron la República: la enterraron. César había nombrado heredero, en su testamento, a un sobrino nieto de dieciocho años, Cayo Octavio. Siguieron trece años de guerras. En el 42 antes de Cristo, Octavio y Antonio derrotaron a Bruto y a Casio en Filipos, en Grecia, y los dos se suicidaron. Después, Octavio y Antonio se enfrentaron entre sí, y Antonio, aliado con Cleopatra, perdió en Accio, en el año 31.
@@ -57,6 +71,12 @@ Los idus de marzo no salvaron la República: la enterraron. César había nombra
 En el 27 antes de Cristo, el Senado dio a Octavio el nombre de Augusto. Nunca se llamó a sí mismo rey: se presentó como el primer ciudadano, el que había restaurado la República. Pero tenía todo el poder, para siempre, y lo heredaron sus sucesores. Había nacido el Imperio. Y el nombre de familia de su padre adoptivo, César, pasó a ser un título: el de los emperadores romanos, y siglos después, el de los *káiser* alemanes y los *zares* rusos.
 
 [Julio César, en la app](../../#/f/ant4-14) y [Augusto, el heredero](../../#/f/ant5-8)
+
+Aquel verano apareció un cometa. Se vio siete noches seguidas, mientras Octavio celebraba unos juegos en memoria de César, y la gente decidió que era el alma del muerto subiendo al cielo. Octavio lo puso en las monedas. Ser hijo de un dios ayuda mucho en política.
+
+También hizo un tiempo horrible. Las crónicas hablan de un sol pálido, de cosechas perdidas y de hambre en los dos años siguientes. En 2020 unos investigadores encontraron el culpable probable en el hielo de Groenlandia: ceniza del Okmok, un volcán de Alaska que reventó a comienzos del 43 antes de Cristo. Roma se hundía en la guerra civil mientras una isla que ningún romano oyó nombrar jamás le tapaba el sol.
+
+{{Sigue en historiatotal.es|[Julio César](../../#/f/ant4-14) · [Augusto y la Pax Romana](../../#/f/ant5-8)}}
 
 @@art rubicon|enero del 49 a. C.|5 años|Historia|Del Rubicón a Munda|Una guerra civil librada en tres continentes y la última batalla de César, en Andalucía
 Con treinta y un años, en Cádiz, César vio una estatua de Alejandro Magno y se echó a llorar. A esa edad, dijo, Alejandro ya había conquistado el mundo. Él era un funcionario que revisaba cuentas.
@@ -83,6 +103,10 @@ Fue una guerra brutal. En el año 52, los galos se unieron bajo un joven jefe ar
 
 César lo contó todo él mismo, en sus *Comentarios sobre la guerra de las Galias*, escritos en tercera persona, en un latín claro y seco que todavía se estudia. Era historia, pero también propaganda: se leían en Roma mientras él seguía en el frente.
 
+La cuenta la hicieron los propios romanos. Plutarco habla de un millón de muertos y otro millón de esclavos en ocho años. Las cifras están infladas, seguramente por el mismo César, que presumía de ellas. Aun quitándoles la mitad, es una de las mayores matanzas de la Antigüedad. En Uxellodunum, el último sitio que resistió, mandó cortar las manos a todos los que habían empuñado un arma y los dejó ir, para que se viera. Lo cuenta uno de sus oficiales, y lo presenta como una prueba de que César ya no necesitaba demostrar que era bueno.
+
+En Roma no todo el mundo aplaudió. Catón propuso en el Senado entregar a César a los germanos, por haber atacado a traición a gente con la que estaba negociando. No se hizo.
+
 ## Un río pequeño y frío
 
 En Roma, mientras tanto, la alianza se había roto. Craso había muerto en Oriente, y Pompeyo se había acercado a los senadores enemigos de César, que querían juzgarle en cuanto dejara el mando. César pidió presentarse a cónsul sin volver a Roma. El Senado se negó y le ordenó entregar el ejército.
@@ -93,9 +117,15 @@ En enero del 49 antes de Cristo, César llegó con una sola legión a la orilla 
 
 Pompeyo y la mayoría de los senadores huyeron de Italia hacia Grecia. César no los persiguió enseguida. Primero, dijo, iba a luchar contra «un ejército sin general» y después contra «un general sin ejército». El ejército sin general estaba en Hispania.
 
+Según Plutarco no lo dijo en latín. Lo dijo en griego, y era una cita de una comedia de Menandro: «que se lance el dado». Hay una diferencia. En latín la suerte ya está echada. En griego el dado sigue en el aire.
+
+Durante siglos tres pueblos de la Romaña se pelearon por cuál de sus tres arroyos era el Rubicón. En 1933 lo zanjó Mussolini por decreto, a favor de uno que se llamaba Fiumicino. Tiene unos metros de ancho. Se puede cruzar en bicicleta sin hacer historia.
+
 ## La guerra pasa por Lérida
 
 Las mejores tropas de Pompeyo estaban en la península, mandadas por sus lugartenientes Afranio y Petreyo. En el verano del 49 se enfrentaron a César junto a Ilerda, la actual Lérida, a orillas del río Segre. Fue una campaña difícil: una crecida del río dejó a César aislado y sin víveres durante semanas. Pero con maniobras, más que con batallas, acorraló a los pompeyanos y los obligó a rendirse por hambre y por sed. A los soldados los dejó marchar. Fue una de sus armas: perdonar a los vencidos, la llamada *clemencia* de César.
+
+Lo que vino después interesa aquí. Cádiz le abrió las puertas, y César dio a todos sus habitantes la ciudadanía romana, de una vez. En la ciudad tenía un amigo de veinte años, Lucio Cornelio Balbo, banquero de familia fenicia, que era quien de verdad llevaba sus asuntos en Roma y el que se escribía con él en clave. En el año 40 antes de Cristo Balbo fue cónsul: el primero nacido fuera de Italia. Lo cuenta la ficha de [la Hispania romana](../../#/f/ant4-3).
 
 ## Veni, vidi, vici
 
@@ -113,6 +143,14 @@ Fue la batalla más dura de su vida. Durante horas, sus legiones retrocedieron, 
 
 La guerra civil había terminado. César volvió a Roma, celebró sus triunfos y en febrero del 44 fue nombrado dictador perpetuo. Le quedaba un mes de vida.
 
+Para llegar, había recorrido los más de dos mil kilómetros de Roma a Porcuna en veintisiete días, y para no aburrirse por el camino compuso un poema que se llamaba *El viaje*. Se ha perdido.
+
+Del campo de batalla salen de vez en cuando, en las tierras de Osuna y de La Lantejuela, balas de honda. Son de plomo, del tamaño de una aceituna, y algunas llevan letras: CN MAG IMP, el nombre de Gneo Pompeyo. En otros asedios de la época llevaban un insulto para el que la recibiera. El autor de la crónica, un soldado que escribía regular, cuenta que al acabar cercaron la ciudad con una empalizada hecha de cadáveres, con las cabezas mirando hacia dentro.
+
+Dejó también colonias. La de Osuna se fundó para gente pobre de la capital, y de ella se conservan las leyes, grabadas en planchas de bronce. Salieron arando, en el siglo XIX. Dicen cuántos días al año debía trabajar cada vecino en las obras públicas y prohíben a los candidatos dar banquetes para pedir el voto.
+
+{{Sigue en historiatotal.es|[Roma: de la República al dominio del mundo](../../#/f/ant4-2) · [Hispania romana: conquista y romanización](../../#/f/ant4-3) · [Alejandro Magno y el helenismo](../../#/f/ant4-1)}}
+
 @@art calendario|46 a. C.|445 días|Ciencia|El año que duró 445 días|Un astrónomo de Alejandría, un dictador con prisa y el calendario que todavía usamos
 Imagine que en su calendario pone 1 de julio y en la calle florecen los almendros. Eso les pasaba a los romanos. La fiesta de la siega caía cuando el trigo aún estaba verde.
 
@@ -128,6 +166,10 @@ En las guerras civiles, con César fuera de Roma años enteros, nadie metió los
 
 [[vivo deriva|fija-deriva|Arriba, las estaciones de verdad. Abajo, lo que decía el calendario romano. Mira dónde cae la siega. El desajuste está redondeado a noventa días.|Hacia el 46 antes de Cristo el calendario romano iba unos noventa días por delante del Sol. En la edición web se ve cómo se torció y cómo se arregló.]]
 
+Solo queda un calendario de los antiguos. Apareció en trozos, pintado en rojo y negro sobre una pared de Anzio, debajo de una villa de Nerón. Cada día lleva una letra, que dice si se podía ir a juicio, votar o ninguna de las dos cosas. Febrero tiene veintiocho. El último de la fila es el mes que se ponía y se quitaba.
+
+Contar el tiempo con la Luna es lo natural, porque se ve. Lo hace el calendario musulmán, que tiene 354 días y por eso el ramadán va recorriendo todas las estaciones. Lo hacen el judío y el chino, que añaden un mes cada dos o tres años. Seguir al Sol cuesta más, porque hay que saber astronomía o tener [unas piedras bien puestas](../../#/d/des-stonehenge).
+
 ## Sosígenes
 
 César era, además de general, *pontifex maximus*, el jefe de los pontífices: el arreglo le tocaba a él. En Egipto, donde había pasado meses en el 48 y el 47, había visto que los egipcios llevaban siglos usando un año fijo de 365 días, sin depender de la Luna. Para la reforma, según Plinio el Viejo, contó con un astrónomo de Alejandría, Sosígenes.
@@ -135,6 +177,8 @@ César era, además de general, *pontifex maximus*, el jefe de los pontífices: 
 La propuesta fue sencilla. El año tendría 365 días repartidos en doce meses de 30 o 31 días, salvo febrero. Y como faltaba casi un cuarto de día al año, cada cuatro años se añadiría un día más. Ese día extra no se puso al final de febrero, como hoy, sino repitiendo el sexto día antes de las calendas de marzo, el 24 de febrero: el *bis sextus*, el «sexto dos veces». De ahí viene nuestra palabra *bisiesto*.
 
 [[fig b8-calendario|Un astrónomo griego en Alejandría, con el faro al fondo. *Ilustración de la Bitácora.*|ancha]]
+
+La reforma cayó mal a los de siempre. Alguien comentó delante de Cicerón que la constelación de la Lira saldría a la noche siguiente. «Claro», contestó él, «por decreto».
 
 ## El año de la confusión
 
@@ -156,6 +200,16 @@ En 1582, el papa Gregorio XIII aprobó el arreglo que propusieron sus astrónomo
 
 Otros países tardaron mucho más. Gran Bretaña no cambió hasta 1752, y Rusia hasta 1918: por eso la Revolución de Octubre de 1917 ocurrió, según nuestro calendario, en noviembre. Pero el calendario gregoriano no es otro calendario: es el de Julio César con un parche. Cada vez que miramos la fecha, contamos los días como se contaron en la Roma del año 45 antes de Cristo.
 
+El que dio con la regla de los cuatrocientos años no fue el papa. Fue Luigi Lilio, un médico de Calabria que murió antes de verla aprobada. La presentó su hermano. El jesuita Clavius, que la defendió durante treinta años contra medio mundo, tiene uno de los mayores cráteres de la Luna. El de Lilio es bastante más pequeño.
+
+Los países protestantes prefirieron, decía Kepler, estar en desacuerdo con el Sol antes que de acuerdo con el papa. Suecia quiso hacerlo poco a poco, se lio, y en 1712 tuvo que poner un 30 de febrero. Quien nació ese día no cumplió años nunca. En Grecia el cambio fue en 1923, y las Iglesias de Rusia, Serbia o Jerusalén siguen con el de César para sus fiestas: por eso su Navidad cae el 7 de enero.
+
+En la Península hubo otra rareza, y duró mil años. Los años se contaban desde el 38 antes de Cristo, la llamada era hispánica. Las lápidas visigodas y los documentos de [Covadonga](../../#/f/med2-3) van treinta y ocho años adelantados. Castilla no pasó a contar desde Cristo hasta 1383.
+
+Aún queda un pico. El año gregoriano es unos veintiséis segundos más largo que el real. Dentro de unos tres mil años habrá que quitar un día. Que lo decida quien esté.
+
+{{Sigue en historiatotal.es|[Egipto ptolemaico: Alejandría y Cleopatra](../../#/f/ant4-4) · [El nacimiento de la ciencia moderna](../../#/f/mod2-5) · [Las estaciones: un planeta inclinado](../../#/d/des-estaciones)}}
+
 @@art cifrado|cartas de César|3 letras|Ciencia|YHQL, YLGL, YLFL|El método más famoso para esconder un mensaje lo rompería hoy un niño
 YHQL, YLGL, YLFL. Cambie cada letra por la que va tres puestos antes y lea.
 
@@ -171,6 +225,8 @@ Es decir: cada letra se sustituye por la que está tres puestos más adelante. L
 
 El mismo Suetonio cuenta que Augusto usaba un método aún más simple: desplazaba una sola letra, escribía la B por la A, y para la última letra, la X, en vez de volver al principio ponía dos A seguidas.
 
+Antes que César ya se escondían palabras. En el libro de Jeremías aparece un reino que no existe, Sesac. Es Babel, escrito al revés del alfabeto: la última letra por la primera, la penúltima por la segunda. Los espartanos enrollaban una tira de cuero en un bastón y escribían a lo largo. Suelta, la tira era una sopa de letras. Quien tuviera un bastón del mismo grosor la leía.
+
 ## Bastaba con eso
 
 Hoy parece un juego de niños. Pero en el siglo I antes de Cristo, muy poca gente sabía leer, y casi nadie había pensado en la posibilidad de que un texto escondiera otro. Un mensajero enemigo que interceptara una carta llena de letras sin sentido pensaría quizá que estaba en otra lengua, o que era un galimatías. Que alguien se pusiera a buscarle un método era poco probable.
@@ -185,6 +241,12 @@ Pero hay una manera aún más rápida, y es la que lo cambió todo. En cualquier
 
 Esta idea, el análisis de frecuencias, la describió por primera vez el sabio árabe al-Kindi en Bagdad, en el siglo IX, en un tratado sobre cómo descifrar mensajes. Funciona no solo contra el cifrado César, sino contra cualquier cifrado que cambie siempre cada letra por la misma otra, aunque el orden sea desordenado. Durante siglos, los criptógrafos buscaron la manera de escapar de esa trampa.
 
+A veces alguien no se ha enterado. En abril de 2006 la policía italiana detuvo en una casa de pastores de Corleone a Bernardo Provenzano, el jefe de la mafia siciliana, que llevaba cuarenta y tres años huido. Daba las órdenes en papelitos escritos a máquina y enrollados, y en ellos ponía números en lugar de nombres. La A era 4, la B era 5, la C era 6. Era el cifrado de César, con tres puestos, dos mil cincuenta años después. La policía tardó poco.
+
+Al-Kindi trabajaba en [la Casa de la Sabiduría](../../#/f/med2-10) de Bagdad. No buscaba espías. Según una explicación muy repetida, los estudiosos del Corán llevaban tiempo contando letras y palabras para saber en qué orden se habían recibido las revelaciones, y de tanto contar salió, sin querer, la primera estadística.
+
+El truco cambió la historia al menos una vez. En 1586 María Estuardo, presa en Inglaterra, se carteaba en clave con unos conspiradores. Sus cartas entraban y salían dentro del tapón de un barril de cerveza. El encargado de leerlas contó los signos más repetidos. Cuando ella aprobó por escrito el asesinato de [su prima Isabel](../../#/f/mod2-11), la clave ya llevaba meses rota.
+
 ## Hasta la Enigma
 
 La primera gran salida fue usar varios desplazamientos distintos, alternándolos según una palabra clave. Es el llamado cifrado de Vigenère, del siglo XVI, que se consideró indescifrable durante casi trescientos años. En el fondo, era un montón de cifrados César combinados.
@@ -196,6 +258,12 @@ Hoy, cada vez que pagamos con tarjeta o enviamos un mensaje por el móvil, nuest
 :: ORV LGXV GH PDUCR
 
 El mensaje está cifrado con tres puestos, en el alfabeto de veintiséis letras, sin la eñe. Es el título de esta revista.
+
+Aquí también se cifraba, y bien. Las cartas de Fernando el Católico al Gran Capitán, en las guerras de Nápoles, usan más de doscientos signos: uno para cada letra, otros para sílabas y palabras enteras, y varios que no significan nada y están para despistar. Nadie supo leerlas enteras hasta 2018. Lo consiguió el servicio secreto español, el CNI, que tardó medio año. El rey se quejaba sobre todo de que le escribían poco.
+
+La Enigma tenía, con todo, un fallo de nacimiento. Por cómo iban los cables, ninguna letra podía cifrarse como ella misma. Una A nunca salía A. Parecía una ventaja y era un regalo: si se sospechaba que el mensaje decía «parte meteorológico», bastaba con deslizar esas letras por debajo y descartar todos los sitios donde alguna coincidiera. Los tres polacos que la abrieron primero, en 1932, se llamaban Marian Rejewski, Jerzy Różycki y Henryk Zygalski. [La Segunda Guerra Mundial](../../#/f/con3-5) se acortó, según algunos cálculos, un par de años.
+
+{{Sigue en historiatotal.es|[La Casa de la Sabiduría y al-Juarismi](../../#/f/med2-10) · [Isabel I de Inglaterra y Shakespeare](../../#/f/mod2-11) · [Internet, el móvil y las redes](../../#/f/con5-10)}}
 
 @@art roma|una calle cualquiera|6 pisos|Sociedad|Vivir en Roma en el año 44|Pisos que se caían, trigo gratis y la cara de un vivo en las monedas
 En Roma, el piso más caro era el de abajo. Cuanto más arriba, más pobre: más escaleras con el cántaro al hombro y menos posibilidades de salir si había fuego.
@@ -212,11 +280,24 @@ Se construía deprisa y mal, con madera y ladrillo de mala calidad, para sacar e
 
 No había un cuerpo de bomberos público. Eso llegó con Augusto, que en el año 6 de nuestra era creó los *vigiles*, unos siete mil libertos repartidos por la ciudad.
 
+El mejor testimonio de un casero es de Cicerón, que tenía bloques en Puteoli y era un hombre de orden. A un amigo le escribió: «Se me han caído dos tiendas y las demás tienen grietas. No solo se han mudado los inquilinos, también los ratones». Y añadía que ya tenía un plan para reconstruir y ganar más con el derrumbe.
+
+El ruido era otra cosa. César prohibió circular a los carros desde el amanecer hasta media tarde, porque no se cabía. El resultado fue que todo el trigo, el vino y los ladrillos de una ciudad de casi un millón de habitantes entraban de noche, con ruedas de hierro sobre losas. Un poeta posterior, Juvenal, dijo que en Roma la mayoría de los enfermos se morían de sueño.
+
+En el año 47, con media ciudad ahogada de deudas, César perdonó un año de alquiler a quien pagara poco. Los caseros lo llamaron robo.
+
 ## El pan del Estado
 
 Roma no podía alimentarse con lo que daba su campo. El trigo llegaba en barco desde Sicilia, Cerdeña, África y, más tarde, Egipto. Desde el año 123 antes de Cristo, el Estado vendía cada mes a los ciudadanos una cantidad de trigo a precio barato. En el 58, el tribuno Clodio lo hizo gratis. Hacia el 46, cuando César hizo un recuento, recibían trigo gratis unos trescientos veinte mil ciudadanos. César revisó las listas casa por casa y las rebajó a ciento cincuenta mil, según cuenta Suetonio, y además envió a decenas de miles de ciudadanos pobres a fundar colonias fuera de Italia, como Cartago, Corinto o varias ciudades de Hispania.
 
 El trigo no era pan. La mayoría de los pisos no tenía horno, así que la gente llevaba su grano a moler y cocer a las panaderías del barrio, o lo comía en gachas, la *puls*, que era la comida básica de los pobres.
+
+## Una de cada tres
+Es difícil saber cuántos esclavos había en la ciudad. Los cálculos van de una cuarta parte a un tercio de la gente. Venían sobre todo de las guerras, y las de César habían llenado los mercados de galos. Un esclavo podía ser el que limpiaba el retrete o el que llevaba la contabilidad, educaba a los niños y leía en voz alta durante la cena. El secretario de Cicerón, Tirón, inventó un sistema de taquigrafía que se usó mil años. Lo liberaron, y vivió, según cuentan, hasta los cien.
+
+Los libertos votaban y abrían negocios. Junto a la Puerta Mayor sigue en pie el monumento que se hizo un panadero, Marco Virgilio Eurisaces, seguramente uno de ellos. Tiene forma de amasadora, y alrededor se ve a los hombres moliendo, amasando y metiendo las hogazas en el horno. Su mujer, dice la placa, está dentro de la panera.
+
+César dio la ciudadanía a todos los médicos y maestros que quisieran trabajar en Roma. Casi todos eran griegos.
 
 ## Pan y juegos
 
@@ -228,6 +309,8 @@ En Roma no había todavía ningún anfiteatro de piedra: los combates de gladiad
 
 En el 59 antes de Cristo, durante su primer consulado, César mandó que se pusieran por escrito y a la vista de todos las actas diarias del Senado y del pueblo, las *acta diurna*. Se colgaban en tablas blancas en el Foro, y los ricos mandaban esclavos a copiarlas para leerlas en casa o enviarlas a provincias. Con el tiempo, además de las decisiones oficiales, recogían nacimientos, bodas, muertes y sucesos. Muchos historiadores las consideran el primer periódico de la historia.
 
+Para todo lo demás estaba la pared y estaba la boca. A César los soldados le cantaban por la calle, el día de su propio triunfo, que los romanos encerraran a sus mujeres, que ahí venía el calvo mujeriego. Era la costumbre: había que bajarle los humos al vencedor para que los dioses no tuvieran envidia. Las mujeres hacían política desde casa. Servilia, la madre de Bruto, presidió el consejo de familia donde se decidió qué harían los asesinos después. Hasta corrigió un decreto del Senado, y Cicerón, presente, no salía de su asombro.
+
 ## Una cara en el dinero
 
 Hasta el año 44, en las monedas de Roma aparecían dioses, símbolos y antepasados ilustres, pero nunca un romano vivo. Era cosa de reyes, como Alejandro o los Ptolomeos, y Roma no tenía reyes. A principios del 44, el Senado autorizó a acuñar denarios con el retrato de César, con su título de dictador perpetuo y, para disimular la calvicie, una corona de laurel. Para muchos fue la prueba definitiva de que César quería ser rey.
@@ -235,6 +318,8 @@ Hasta el año 44, en las monedas de Roma aparecían dioses, símbolos y antepasa
 Dos años después, Bruto respondió con su propia moneda, una de las más famosas de la historia: por un lado, su retrato; por el otro, dos puñales, un gorro de los que se ponían a los esclavos liberados y la leyenda *EID MAR*, los idus de marzo.
 
 [[fig fija-moneda|El denario de los idus: dos puñales, un gorro de liberto y la fecha, EID MAR. *Reconstrucción de la Bitácora.*|ancha]]
+
+{{Sigue en historiatotal.es|[El Imperio romano](../../#/f/ant5-0) · [El Coliseo](../../#/d/des-coliseo)}}
 
 @@art cleopatra|Alejandría, 69-30 a. C.|21 años|Biografía|Cleopatra, la última reina|Griega, políglota y peligrosa para Roma. Su leyenda la escribieron los que ganaron
 Para llegar hasta César sin que la mataran los hombres de su hermano, Cleopatra se metió en un saco de ropa de cama y un siciliano la cargó al hombro hasta el palacio. No fue en una alfombra. Tenía veintiún años.
@@ -246,6 +331,10 @@ Reinó otros tantos. De todos ellos se suele contar solo con quién durmió.
 Cleopatra VII nació en el 69 antes de Cristo, en Alejandría. No era egipcia de origen: era de la familia de los Ptolomeos, descendientes de Ptolomeo, uno de los generales macedonios de Alejandro Magno, que se quedó con Egipto al morir este, en el 323 antes de Cristo. Durante tres siglos, sus descendientes gobernaron Egipto como faraones, pero hablaban griego, vivían en Alejandría, la gran ciudad griega de la costa, y se casaban casi siempre entre hermanos para no mezclar la sangre. No sabemos quién fue la madre de Cleopatra, así que tampoco sabemos si tenía algún antepasado egipcio.
 
 Plutarco cuenta que hablaba muchas lenguas: hablaba sin intérprete con etíopes, árabes, sirios, hebreos, medos y partos, y dice que fue la primera de su familia que se molestó en aprender egipcio, la lengua de su pueblo. Había estudiado en Alejandría, que tenía la mayor biblioteca del mundo.
+
+Gobernaba el país más rico del Mediterráneo, y lo gobernaba en los papeles. En el cartón de una momia, en Abusir, apareció un decreto del año 33 antes de Cristo que perdona impuestos a un romano amigo de Antonio: podrá sacar al año diez mil sacos de trigo y meter cinco mil ánforas de vino sin pagar nada. Al pie, con otra letra, pone en griego *ginesthoi*, «que así se haga». Muchos creen que es de su mano. Es la parte más probable de Cleopatra que podemos ver.
+
+Hubo malas cosechas, dos años seguidos sin crecida del Nilo, y repartió el grano de los almacenes reales. Devaluó la moneda, como cualquier gobierno en apuros.
 
 ## Un saco de ropa de cama
 
@@ -269,6 +358,8 @@ Fue una alianza política y una relación de amor que duró diez años. Tuvieron
 
 En Roma, Octavio, el heredero de César, aprovechó todo aquello para su propaganda. Presentó a Antonio como un romano hechizado por una reina extranjera, y en el 32 declaró la guerra, no a Antonio, sino a Cleopatra.
 
+La historia de la perla es de Plinio el Viejo. Apostó con Antonio a que se gastaría en una cena diez millones de sestercios. Trajeron un cuenco de vinagre. Se quitó un pendiente con una de las perlas más grandes del mundo, la echó dentro, esperó y se la bebió. Una perla es carbonato, y el vinagre la deshace, pero despacio: en un experimento de 2010 una pequeña tardó un día entero. O la machacó antes, o se la tragó, o alguien quiso contar cómo era por lo que gastaba.
+
 ## Accio
 
 El 2 de septiembre del 31 antes de Cristo, las flotas se enfrentaron en Accio, en la costa occidental de Grecia. En plena batalla, la escuadra de Cleopatra rompió la línea y se alejó hacia Egipto, y Antonio la siguió. No sabemos si fue una huida o un plan para salvar el tesoro y la flota. El resto de sus barcos y su ejército de tierra se rindieron a Octavio.
@@ -277,11 +368,19 @@ Un año después, en el verano del 30, Octavio llegó a Alejandría. Antonio, cr
 
 Los autores antiguos dicen que con la mordedura de un áspid, una cobra egipcia, que le llevaron escondida en una cesta de higos. Pero el propio Plutarco reconoce que nadie sabe la verdad, y que no se encontró ninguna serpiente en la habitación. Pudo ser un veneno. Cesarión, que tenía diecisiete años, fue asesinado por orden de Octavio. Los otros tres hijos se criaron en Roma, en casa de Octavia, la hermana de Octavio y antigua esposa de Antonio. Egipto se convirtió en una provincia romana, propiedad del emperador.
 
+La hija tuvo mejor suerte que sus padres. Cleopatra Selene desfiló encadenada por Roma con diez años, disfrazada de luna. Luego la casaron con Juba, un príncipe africano que también había desfilado de niño en un triunfo, el de César, y que era el rey más culto de su época. Les dieron Mauritania. Reinaron juntos veinte años en lo que hoy es la costa de Argelia, llenaron la capital de estatuas griegas y egipcias y acuñaron monedas con un cocodrilo. Él mandó una expedición a unas islas del Atlántico donde había perros enormes y que llamó por eso Canaria. El nieto de Cleopatra, Ptolomeo, fue el último rey de aquella tierra.
+
 ## ¿Cómo era?
 
 No lo sabemos bien. Las monedas acuñadas en su tiempo la muestran con la nariz grande y ganchuda y la barbilla marcada, aunque los retratos de las monedas no buscaban el parecido. Plutarco, el que más se acerca a ella, escribe que su belleza no era incomparable ni dejaba impresionado a quien la veía por primera vez, pero que su trato era irresistible: la conversación, el encanto y el sonido de su voz, que manejaba como un instrumento de muchas cuerdas.
 
 Lo que la hizo peligrosa para Roma no fue la belleza: fue que era una gobernante capaz, rica y ambiciosa, la última que intentó que Egipto fuera algo más que una provincia.
+
+Roma no tuvo prisa por aclararlo. Horacio la llamó monstruo fatal, y brindó. Propercio, la reina ramera. Octavio compró y quemó lo que no le convenía. Los autores árabes, que leyeron otras fuentes, hablan de ella mil años después como de una sabia que escribía de medicina y se reunía con alquimistas. Ninguno menciona si era guapa.
+
+Su tumba no se ha encontrado. Plutarco dice que la enterraron con Antonio, y Alejandría, desde entonces, se ha hundido varios metros en el mar. Una abogada dominicana, Kathleen Martínez, la busca desde 2005 en un templo a cuarenta y cinco kilómetros de allí. La mayoría de los arqueólogos no cree que esté. Ella sigue.
+
+{{Sigue en historiatotal.es|[Egipto ptolemaico: Alejandría y Cleopatra](../../#/f/ant4-4) · [Egipto romano y cristiano](../../#/f/ant5-1) · [Hipatia de Alejandría](../../#/f/ant5-18)}}
 
 @@art documento|documento|Suetonio, hacia el año 120|El documento|«Sin decir una palabra»|Suetonio, *Vida del divino Julio*, 81-82. Traducción de la Bitácora
 Suetonio trabajó en los archivos del emperador Adriano y escribió unos ciento sesenta años después. Su relato es el más detallado que queda.
@@ -295,12 +394,17 @@ Suetonio trabajó en los archivos del emperador Adriano y escribió unos ciento 
 
 **Cómo leerlo.** La vida de César se lee en una tarde. Está llena de detalles pequeños: la calvicie, las manías, las cartas en clave.
 
+**Cuánto fiarse.** Hay cinco relatos antiguos largos de aquella mañana. Ninguno es de alguien que estuviera dentro. El más cercano, Nicolás de Damasco, conoció a los hijos de Cleopatra y trabajó para Augusto, que tenía interés en que su padre adoptivo quedara bien. Dice treinta y cinco heridas. Todos coinciden en la toga sobre la cara.
+
+{{Sigue en historiatotal.es|[Julio César](../../#/f/ant4-14)}}
+
 @@mitos
-Cuatro cosas que se dicen de César
+Cinco cosas que se dicen de César
 Murió diciendo «¿Tú también, Bruto?»|Leyenda|Suetonio dice que murió en silencio.
 La cesárea se llama así porque nació por cesárea|Falso|Su madre vivió hasta que él tenía cuarenta y seis años. Entonces esa operación no se sobrevivía. La palabra viene, seguramente, de *caedere*, cortar.
 Fue el primer emperador|Falso|Fue dictador. El primero fue su heredero, Augusto, en el 27 antes de Cristo. Él puso el nombre: de César salen *káiser* y *zar*.
 Cleopatra era egipcia y bellísima|A medias|Era reina de Egipto, de familia macedonia. Plutarco dice que no deslumbraba, y que lo que atrapaba era su conversación.
+Los ingleses se amotinaron para que les devolvieran once días|Muy dudoso|Se cuenta del cambio de calendario de 1752. Sale de un cuadro satírico de Hogarth, no de ningún informe de disturbios.
 
 @@curios
 César, en pequeño
@@ -310,6 +414,9 @@ Laurel|La corona del calvo|De todos los honores, el que más le gustó fue poder
 2.500|Años hasta las pirámides|Cleopatra vivió más cerca de nosotros que de la Gran Pirámide.
 Neroneus|El abril de Nerón|Quiso ponerle su nombre, como julio y agosto. No le duró.
 400|Leones en una fiesta|Los de las cacerías de sus triunfos, en el 46, según Suetonio.
+30 feb|1712|Existió, una vez, en Suecia. Se habían liado con el calendario.
+4, 5, 6|La clave del padrino|Provenzano, jefe de la mafia, usaba el cifrado de César. Lo detuvieron en 2006.
+27|Días de Roma a Porcuna|Más de dos mil kilómetros para ir a Munda. De camino escribió un poema.
 
 @@efem
 Estos quince días en la historia|Del 15 al 28 de marzo
@@ -318,10 +425,12 @@ Estos quince días en la historia|Del 15 al 28 de marzo
 17 mar|45 a. C.|La batalla de Munda|La última de César. Aún no se sabe dónde fue.
 18 mar|1965|Leónov sale fuera|Primer paseo espacial. El traje se hinchó y casi no puede volver a entrar.
 19 mar|1812|La Pepa|La primera Constitución española, en Cádiz y bajo las bombas francesas.
+20 mar|1815|Vuelve Napoleón|Entra en París en brazos de la gente y sin un disparo. Le duró cien días. [Ficha](../../#/f/con-1808-eu)
 22 mar|1895|La primera película|Los obreros de los Lumière salen de la fábrica. Cuarenta y cinco segundos.
 24 mar|1882|El bacilo de Koch|Era la causa de una de cada siete muertes.
 25 mar|1957|Los Tratados de Roma|Seis países. De ahí viene la Unión Europea.
 26 mar|1827|Muere Beethoven|Llevaba años sin oír su música.
+27 mar|1977|Dos Jumbos en la niebla|Chocan en la pista de Los Rodeos, en Tenerife. Mueren 583 personas. Cambió la manera de hablar por radio en todos los aviones del mundo.
 
 @@saber
 Para seguir leyendo
@@ -329,3 +438,5 @@ Para seguir leyendo
 *César*|Adrian Goldsworthy. La biografía moderna, por un historiador militar.
 *Cleopatra*|Stacy Schiff. Separa lo que se sabe de lo que inventaron los romanos.
 *SPQR*|Mary Beard. Mil años de Roma en un tomo.
+*Los códigos secretos*|Simon Singh. De César a los ordenadores cuánticos, con ejercicios para romper cifrados en casa.
+

@@ -66,6 +66,15 @@ Peor que el hambre fue el escorbuto, la enfermedad de los marinos que pasaban me
 
 [[vivo ruta|fija-ruta|Arrastra la barra y sigue el viaje día a día, de Sanlúcar a Sanlúcar. Las fechas principales son las de Pigafetta; entre ellas, el trazado es aproximado.|La flota en marzo de 1521, a punto de encontrar Guam. En la edición web se puede seguir el viaje día a día.]]
 
+## Los que ya vivían allí
+El océano que los estaba matando de hambre era el patio de otros. Desde hacía más de dos mil años, familias enteras lo habían ido poblando isla a isla, en canoas de doble casco cosidas con fibra de coco, con perros, gallinas, taros y semillas a bordo. Cuando Magallanes salió del estrecho ya habían llegado a Hawái, a la isla de Pascua y a Nueva Zelanda, las tres puntas de un triángulo mayor que Asia. Era el pueblo más extendido del mundo.
+
+No llevaban brújula ni mapas. El navegante memorizaba por dónde salían y se ponían unas doscientas estrellas. De día leía las olas. Cuando un oleaje que viene de lejos choca con una isla, rebota y se dobla, y un hombre tumbado en el fondo de la canoa puede sentir el cruce a cincuenta kilómetros. Sabía qué aves vuelven a tierra al anochecer, y que sobre una laguna el vientre de las nubes se pone verde.
+
+Llegaron incluso a América, o alguien de allí llegó a ellos. El boniato, que es sudamericano, se cultivaba en la Polinesia siglos antes de [Colón](../../#/f/mod1-0), y en 2020 un estudio encontró en los isleños de hoy huellas de una mezcla con gente de la actual Colombia, hacia el año 1200.
+
+Se dudó de ellos mucho tiempo. En los años cincuenta un historiador sostenía que habían llegado a la deriva, por accidente. En 1976 un marino de una isla diminuta de Micronesia, Mau Piailug, que había aprendido de su abuelo, llevó la canoa *Hōkūleʻa* de Hawái a Tahití sin un solo instrumento. Son cuatro mil kilómetros. Tardó treinta y un días y la encontró. Los viajes de la app siguen [a bordo de la otra armada](../../#/d/des-magallanes), la de Magallanes.
+
 ## Las islas de los Ladrones
 
 [[fig bit3-marianas|Las canoas chamorras rodean los barcos en Guam, en marzo de 1521. *Ilustración de la Bitácora.*|alto]]
@@ -111,6 +120,8 @@ España y Portugal discutieron durante años de quién eran las Molucas, porque 
 Elcano no se hizo rico. Volvió al Pacífico en 1525 con otra expedición, la de García Jofre de Loaísa, y murió de escorbuto en medio del océano el 4 de agosto de 1526. Lo echaron al mar, como a tantos compañeros. De los doscientos cuarenta hombres que salieron en 1519, regresaron por la *Victoria* dieciocho, a los que se sumaron después los trece de Cabo Verde y unos pocos supervivientes de la *Trinidad*. 
 
 [La primera vuelta al mundo, en su ficha](../../#/f/mod1-1)
+
+{{Sigue en historiatotal.es|[La primera vuelta al mundo](../../#/f/mod1-1) · [La nao Victoria](../../#/d/des-victoria) · [A bordo: cómo se vivía en la armada de Magallanes](../../#/d/des-magallanes) · [Portugal y el imperio de las especias](../../#/f/mod1-2)}}
 
 @@art tornaviaje|1565|130 días|Historia|La ruta de vuelta|Para volver al este había que subir al norte. Lo entendió un fraile que había sido paje de Elcano
 Durante cuarenta años el Pacífico fue un océano de ida. Los barcos salían de México, el viento los empujaba y en dos o tres meses estaban en Asia. Allí se quedaban.
@@ -169,6 +180,10 @@ La ruta de Urdaneta cambió el mundo. Desde 1565 hasta 1815, durante doscientos 
 
 Urdaneta no volvió a navegar. Regresó a México y murió en el convento de San Agustín de la capital el 3 de junio de 1568. En Ordizia, su pueblo natal, una estatua lo recuerda con el hábito de fraile y un mapa en la mano. Y durante dos siglos y medio, los pilotos de los galeones siguieron subiendo hacia el norte antes de cruzar el océano, como él les había enseñado.
 
+También viajó gente. Filipinos enrolados en los galeones desertaban en Acapulco y se quedaban. Enseñaron en la costa a sacar vino de palma, y algunos siguieron hasta los pantanos de Luisiana, donde levantaron un pueblo de pescadores sobre pilotes. En 1614 desembarcaron en México ciento ochenta japoneses con sus espadas: era la embajada de [Hasekura Tsunenaga](../../#/f/mod2-13), un samurái que iba camino de Madrid y de Roma. Varios de los suyos se quedaron en Coria del Río, junto a Sevilla. Todavía hay allí cientos de vecinos que se apellidan Japón.
+
+{{Sigue en historiatotal.es|[El tornaviaje: la ruta de vuelta de Urdaneta](../../#/d/des-tornaviaje) · [El Imperio de Carlos V y Felipe II](../../#/f/mod1-3)}}
+
 @@art longitud|1761|5 segundos|Ciencia|Perdidos en el mar|Los reyes ofrecieron fortunas y los sabios miraron al cielo. La respuesta la tenía un carpintero
 El 22 de octubre de 1707, con niebla y mal tiempo, una flota británica volvía a casa. Sus pilotos creían navegar por mar abierto, al oeste de Bretaña. En pocas horas cuatro barcos de guerra se deshicieron contra las rocas de las Sorlingas, en la punta de Cornualles. Murieron más de mil cuatrocientos hombres.
 
@@ -181,6 +196,8 @@ La latitud, lo lejos que se está del ecuador, se conocía bien desde la Antigü
 [[fig bit4-piloto|Un piloto mide la altura del sol para saber su latitud. *Ilustración de la Bitácora.*|alto]]
 
 La longitud, lo avanzado hacia el este o hacia el oeste, era otra cosa. El cielo no cambia al moverse hacia el este o el oeste, porque la Tierra gira y todas las estrellas pasan por encima de todos los lugares. La única pista es el tiempo.
+
+Para lo otro había un truco de andar por casa. Se tiraba por la popa un trozo de madera atado a una cuerda con nudos hechos a la misma distancia. Un marinero dejaba correr la cuerda entre los dedos mientras otro miraba un reloj de arena de medio minuto. Los nudos que habían pasado eran la velocidad. Por eso los barcos todavía van a tantos nudos. Con la velocidad, el rumbo y las horas, el piloto pinchaba en la carta dónde creía estar. Al día siguiente partía de ese pinchazo. Cada error se sumaba al anterior, y a los tres meses la suma podía ser media Europa. Se llama navegar a la estima, que es una manera educada de decir a ojo.
 
 ## Una cuestión de horas
 
@@ -233,6 +250,8 @@ A lo largo del siglo siguiente, los cronómetros marinos se hicieron más barato
 Quedaba una última cuestión: desde dónde contar. Cada país usaba su propio meridiano cero: París, Cádiz, Lisboa, Greenwich… En 1884, una conferencia internacional celebrada en Washington eligió el meridiano del observatorio de Greenwich como referencia común para todo el mundo. Desde entonces, cuando decimos que un lugar está a 3 grados oeste, lo medimos desde un patio de las afueras de Londres.
 
 Hoy, un teléfono móvil calcula la longitud gracias a los satélites GPS, que funcionan con el mismo principio que el reloj de Harrison: llevan a bordo relojes atómicos y miden diferencias de tiempo, en este caso de millonésimas de segundo. Los cuatro relojes de Harrison, H1, H2, H3 y H4, se conservan en el Observatorio Real de Greenwich. Y siguen funcionando.
+
+{{Sigue en historiatotal.es|[Cook y el Pacífico](../../#/f/mod4-9) · [Galileo](../../#/f/mod2-15) · [La expedición Malaspina](../../#/d/des-malaspina)}}
 
 @@art galeon|1565-1815|6 meses|Sociedad|Seis meses en un galeón|Seda, porcelana, chinches y agua de lluvia: la vida a bordo de la nao de China
 Cada verano, durante doscientos cincuenta años, salía de Manila un barco enorme cargado hasta los topes de seda y porcelana. Si todo iba bien llegaba a Acapulco por Navidad. Nadie pisaba tierra entre medias.
@@ -292,6 +311,10 @@ En dos siglos y medio se perdieron decenas de galeones, casi siempre por tifones
 Cuando por fin llegaba a Acapulco, el puerto, casi vacío el resto del año, se llenaba de gente. Comerciantes de la Ciudad de México, de Puebla y hasta de Perú acudían a la feria, donde durante semanas se vendían las sedas y las porcelanas al mejor postor. Desde allí, las mercancías subían a lomo de mula hasta la capital, y una parte seguía hasta Veracruz para embarcarse rumbo a España.
 
 Por el galeón llegaron a América muchas cosas que hoy parecen propias de México: el mango de Manila, la palma de coco para hacer tuba, el mantón que después se llamaría *de Manila* y que acabó siendo parte del traje de las sevillanas. Y por él viajaron a Asia el maíz, el cacao, el tabaco, el chile y el cacahuete, que cambiaron para siempre la comida de China y Filipinas.
+
+La plata tuvo un efecto que nadie había previsto. El real de a ocho, acuñado con metal de [Potosí](../../#/f/mod1-10) y de Zacatecas, se convirtió en la primera moneda del mundo. La aceptaban en Cantón, en Calcuta, en Boston y en Estambul. En China le estampaban un sello pequeño cada vez que cambiaba de manos, y hay monedas tan marcadas que ya no se ve al rey. En Estados Unidos fue de curso legal hasta 1857. El dólar nació copiándola, y hay quien cree que su símbolo también.
+
+{{Sigue en historiatotal.es|[El Galeón de Manila](../../#/d/des-galeon-manila) · [Manila y el Galeón](../../#/f/mod2-14) · [El Cerro Rico de Potosí](../../#/d/des-potosi)}}
 
 @@art zendal|1803-1806|22 niños|Biografía|La rectora|Isabel Zendal cruzó dos océanos cuidando a los niños que llevaban la vacuna en el brazo
 De Isabel Zendal no se conserva ningún retrato ni ninguna carta. Sabemos que era de Ordes, cerca de A Coruña, que crio sola a su hijo Benito y que en 1803 dirigía la casa donde se recogía a los niños abandonados de la ciudad.
@@ -360,6 +383,10 @@ En 2020, en plena pandemia, la expedición volvió a la actualidad. La operació
 
 La viruela fue declarada erradicada del mundo en 1979. Es la única enfermedad humana que se ha logrado eliminar por completo.
 
+Ganar tanto costó un trabajo que Balmis habría reconocido. En los años setenta, los equipos de la Organización Mundial de la Salud iban de pueblo en pueblo por la India y por Etiopía con una foto de un niño enfermo, preguntando si alguien había visto algo así. Cuando encontraban un caso vacunaban a todos los que vivían alrededor, y cerraban el círculo. Hoy el virus existe solo en dos congeladores vigilados, uno en Atlanta y otro en Siberia. Se discute desde hace cuarenta años si habría que destruirlos.
+
+{{Sigue en historiatotal.es|[La Real Expedición Filantrópica de la Vacuna](../../#/d/des-balmis) · [Las epidemias y el gran desplome de América](../../#/f/mod1-11)}}
+
 @@art documento|documento|Sanlúcar, 6 de septiembre de 1522|El documento|«Toda la redondeza del mundo»|Carta de Juan Sebastián Elcano al emperador Carlos V, escrita el mismo día del regreso. Archivo General de Indias, Sevilla
 El día en que la *Victoria* echó el ancla en Sanlúcar, su capitán dictó una carta. Es una sola hoja y es el primer informe que existe de una vuelta al mundo. Resume tres años en unas líneas: el estrecho, las islas donde murió Magallanes, el clavo, los cinco meses comiendo solo arroz, los veintiún muertos de hambre, los trece compañeros presos en Cabo Verde. Y contiene esta frase:
 
@@ -370,6 +397,8 @@ El día en que la *Victoria* echó el ancla en Sanlúcar, su capitán dictó una
 **Lo que calla.** Magallanes aparece casi de pasada, como uno más de los muertos. Del motín de San Julián, en el que Elcano participó, no dice nada. Sabía que habría una investigación, y la carta era también su defensa.
 
 **Cómo leerla.** El original está digitalizado y se consulta gratis en PARES, el portal de los archivos españoles.
+
+{{Sigue en historiatotal.es|[Sevilla, puerto de Indias](../../#/d/des-sevilla-indias)}}
 
 @@mitos
 Cinco cosas que se dicen del Pacífico

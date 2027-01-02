@@ -63,16 +63,18 @@ export function alabeN(x,y,h,t,o={}){const c=K.sil,k=h/c.height,w=c.width;g.save
 /* ---------- carrera de cristales ---------- */
 const GEM=[C.m,C.z,C.v,C.r,'#f3b61f','#f07fae'],TOPE=[.13,.30,.47,.64,9,.22];
 const gema=(x,y,r,c,a,t,m=1)=>{en(x,y,1,a,()=>{g.beginPath();for(let i=0;i<6;i++){const q=i/6*6.2832+.52;i?g.lineTo(r*Math.cos(q),r*Math.sin(q)):g.moveTo(r*Math.cos(q),r*Math.sin(q))}g.closePath();g.fillStyle=c;g.fill();trazo(7);g.beginPath();g.moveTo(-r*.55,-r*.35);g.lineTo(-r*.05,-r*.66);g.lineTo(r*.3,-r*.46);g.closePath();g.fillStyle='rgba(255,255,255,.65)';g.fill()});cara(x,y-r*.02,r/125,m,t)};
-export function carrera(p,t,X,Y0,s=1){ // p 0..1; Y0 suelo
+const CLA={4:['#f9c23c','#ffe08a']};
+export function carrera(p,t,X,Y0,s=1,gan=4){ // gan: qué cristal gana
+ const rol=i=>i===gan?4:i===4?gan:i,[cA,cB]=CLA[gan]||[GEM[gan],'rgba(255,255,255,.45)']; // p 0..1; Y0 suelo
  const yB=Y0,yT=yB-150*s,A=150*s,hh=400*s,pt=u=>[X+A*Math.sin(u*2.5*6.2832+Math.PI*.0),yT+14*s-u*(hh+34*s),Math.cos(u*2.5*6.2832)];
  const tubo=z=>{const seg=()=>{g.beginPath();let on=0;for(let i=0;i<=200;i++){const q=pt(i/200);if((q[2]>=0)===z||Math.abs(q[2])<.24){on?g.lineTo(q[0],q[1]):g.moveTo(q[0],q[1]);on=1}else on=0}};g.lineCap='butt';g.lineJoin='round';seg();g.lineWidth=104*s;g.strokeStyle=TI;g.stroke();seg();g.lineWidth=86*s;g.strokeStyle=z?'#d9f1fb':'#a9d3e6';g.stroke()};
  // alabe arriba
  const hA=560*s,k=hA/K.sil.height,w=K.sil.width*k,ax=X-w*.44,ay=yT-20*s-hh-hA+52*s,ll=cl((p-.72)/.24);
  tubo(false);caja(X-235*s,yB,470*s,54*s,20*s,'#d98a4e',9*s+1);txt('placa fría',X,yB+40*s,34*s,{c:'#fff'});
  caja(X-200*s,yT,400*s,150*s,26*s,'#d9f1fb',9*s+1);
- g.drawImage(K.borde,ax,ay,w,hA);const[b,q]=K.u||(K.u=mk(K.sil.width,K.sil.height));q.globalCompositeOperation='copy';q.drawImage(K.sil,0,0);q.globalCompositeOperation='source-in';q.fillStyle='#e7eef2';q.fillRect(0,0,999,999);q.globalCompositeOperation='source-atop';if(ll>0){const y=K.sil.height*(1-ll);q.fillStyle='#f9c23c';q.fillRect(0,y,999,999);q.fillStyle='#ffe08a';for(let i=0;i<9;i++)q.fillRect(i*64+20,y,20,999);q.fillStyle='#fff';if(ll<1)q.fillRect(0,y-6,999,12)}g.drawImage(b,ax,ay,w,hA);
+ g.drawImage(K.borde,ax,ay,w,hA);const[b,q]=K.u||(K.u=mk(K.sil.width,K.sil.height));q.globalCompositeOperation='copy';q.drawImage(K.sil,0,0);q.globalCompositeOperation='source-in';q.fillStyle='#e7eef2';q.fillRect(0,0,999,999);q.globalCompositeOperation='source-atop';if(ll>0){const y=K.sil.height*(1-ll);q.fillStyle=cA;q.fillRect(0,y,999,999);q.fillStyle=cB;for(let i=0;i<9;i++)q.fillRect(i*64+20,y,20,999);q.fillStyle='#fff';if(ll<1)q.fillRect(0,y-6,999,12)}g.drawImage(b,ax,ay,w,hA);
  tubo(true);
- const u=cl((p-.08)/.64);GEM.forEach((c,i)=>{const r=(i==4?47:43)*s,x0=X+(i-2.5)*62*s,y0=yB-62*s-(i%2)*30*s-Math.abs(Math.sin(t*6+i))*10*s;let v=u*[1.5,1.25,1.2,1.12,1,1.35][i]-[.02,.0,.06,.1,.0,.08][i];const at=v>=TOPE[i];v=Math.min(v,TOPE[i]);if(i==4&&v>=1)return;if(v<=0){gema(x0,y0,r,c,0,t+i);return}const q=pt(cl(v)),e=ss(0,.05,v);gema(lerp(x0,q[0],e),lerp(y0,q[1],e),r,c,v*14*(at?0:1)+(at?Math.sin(t*3+i)*.06:0),t+i,at?-1:1)});
+ const u=cl((p-.08)/.64);GEM.forEach((c,i)=>{const o=rol(i),r=(u>0&&o==4?47:43)*s,x0=X+(i-2.5)*62*s,y0=yB-62*s-(i%2)*30*s-Math.abs(Math.sin(t*6+i))*10*s;let v=u*[1.5,1.25,1.2,1.12,1,1.35][o]-[.02,.0,.06,.1,.0,.08][o];const at=v>=TOPE[o];v=Math.min(v,TOPE[o]);if(o==4&&v>=1)return;if(v<=0){gema(x0,y0,r,c,0,t+i);return}const q=pt(cl(v)),e=ss(0,.05,v);gema(lerp(x0,q[0],e),lerp(y0,q[1],e),r,c,v*14*(at?0:1)+(at?Math.sin(t*3+i)*.06:0),t+i,at?-1:1)});
  if(ll>=.98)cara(ax+w*.5,ay+hA*.34,.62*s,1,t)}
 export function globo(x,y,s,t,infl,vuela){en(x,y,s,0,()=>{const w=lerp(70,170,infl),h=lerp(46,104,infl);g.beginPath();g.ellipse(0,0,w,h,0,0,7);g.fillStyle=C.n;g.fill();trazo(9);g.beginPath();g.ellipse(w*.35,-h*.42,w*.24,h*.16,-.3,0,7);g.fillStyle='rgba(255,255,255,.6)';g.fill();g.beginPath();g.moveTo(-w,0);g.lineTo(-w-34,-22);g.lineTo(-w-34,22);g.closePath();g.fillStyle='#d9691c';g.fill();trazo(8);caja(-96,-h-34,192,26,12,'#fff',7);g.fillStyle=C.r;for(let i=0;i<4;i++)g.fillRect(-78+i*46,-h-30,20,18);cara(w*.2,-4,.62*lerp(.7,1,infl),1,t);if(vuela)for(let i=0;i<7;i++){const p=(t*2.2+i/7)%1;g.globalAlpha=1-p;circ(-w-60-p*230,(hash(i)*2-1)*70*p,14+20*p,'#fff',0)}g.globalAlpha=1})}
 /* ---------- escenas ---------- */

@@ -64,6 +64,7 @@ def pdf(C,O,ff,sal):
     js="""()=>[...document.querySelectorAll('.pag:not(.llena)')].map((e,i)=>{const H=[...e.querySelectorAll(':scope>*:not(.np)')],c=getComputedStyle(e),alto=()=>H.reduce((s,x)=>s+x.getBoundingClientRect().height+parseFloat(getComputedStyle(x).marginTop)+parseFloat(getComputedStyle(x).marginBottom),0),max=e.clientHeight-parseFloat(c.paddingTop)-parseFloat(c.paddingBottom);const T=H.filter(x=>x.tagName!=='H2'&&x.tagName!=='svg');let z=1;const pon=()=>T.forEach(x=>x.style.zoom=z);while(alto()>max&&z>.7){z-=.02;pon()}if(z===1){while(alto()<max*.9&&z<1.22){z+=.02;pon()}if(alto()>max){z-=.02;pon()}}return (i+2)+':'+z.toFixed(2)+' '+Math.round(alto()/max*100)+'%'}).join('  ')"""
     alm.imprime(O,''.join(o),css,f'Bitácora del Grumete nº {C["n"]} · {C["tit"]}',sal,js)
 def hacer(C,O,sal,que='wp'):
+    import fichas_g;fichas_g.pon(C)
     os.makedirs(O+'/img',exist_ok=True)
     for d,x in C['imgs'].items():conv(x[0],f'{O}/img/{d}.webp',x[1] if len(x)>1 else 1400,box=x[2] if len(x)>2 else None)
     for k in {a for *_,a in C['secciones'] if a}|{'copa'}|({C['amp']} if C.get('amp') else set()):conv(CO+f'ammo-{k}.png',f'{O}/img/ammo-{k}.webp',700)

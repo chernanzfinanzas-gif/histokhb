@@ -15,7 +15,7 @@ os.makedirs(A+'/web/_b',exist_ok=True)
 for f,d in(('film/film.js','film.js'),('film/base.js','base.js'),('film/flow.js','flow.js'),('web/stub.js','motor.js')):subprocess.run(['cp',f'{A}/{f}',f'{A}/web/_b/{d}'])
 subprocess.run([A+'/node_modules/.bin/esbuild',A+'/web/laminas.js','--bundle','--format=iife','--outfile='+O+'/laminas.js','--log-level=error'],check=True)
 def t(s):
-    s=html.escape(s,quote=False);s=re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',s);return re.sub(r'\*(.+?)\*',r'<i>\1</i>',s)
+    s=html.escape(s,quote=False);s=re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',s);s=re.sub(r'\*(.+?)\*',r'<i>\1</i>',s);return re.sub(r'\[([^\]]+)\]\(([^)]+)\)',r'<a href="\2">\1</a>',s)
 raw=open(A+'/web/textos.md').read();B=[b for b in re.split(r'^@@',raw,flags=re.M) if b.strip()]
 EST=['entrada','compresor','cámara','turbina','tobera'];AP={'historia':'ap-historia','fluencia':'ap-fluencia','cristal':'ap-cristal','fuego':'ap-fuego','mundo':'ap-mundo','whittle':'b11-cranwell'}
 MOT='''<svg class="motorcito" viewBox="0 0 300 60" aria-hidden="true">%s</svg>'''
@@ -99,6 +99,7 @@ def pdf():
         if f!='alabe.webp':
             i=Image.open(O+'/img/'+f).convert('RGB');i.thumbnail((1700,1700));i.save(O+'/pj/'+f[:-5]+'.jpg',quality=86)
     body=re.sub(r'img/((?!alabe\.)[\w-]+)\.webp',r'pj/\1.jpg',body)
+    body=body.replace('../../#/','https://historiatotal.es/#/')
     open(O+'/print.html','w').write(f'<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Bitácora del Almirante nº 11 · El corazón de fuego</title><style>{open(A+"/web/print.css").read()}</style></head><body>{body}</body></html>')
 web()
 if os.path.exists(A+'/web/print.css'):pdf()
